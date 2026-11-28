@@ -1,0 +1,286 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-11-29",
+  "lead": {
+    "zh": "台湾地方选举蓝绿各有斩获，“废核”公投过关；泽连斯基重申可按现有战线停火；美国黑五线上消费创新高。",
+    "en": "Taiwan's local elections split the map and a pro-nuclear referendum passed; Zelensky repeats a front-line ceasefire offer; U.S. Black Friday online spending hits a record."
+  },
+  "am": {
+    "tech": [
+      {
+        "id": "musk-google-spacex-compute",
+        "originalLang": "en",
+        "title": {
+          "zh": "马斯克：谷歌有意向SpaceX租用更多算力",
+          "en": "Musk says Google wants to rent more computing capacity from SpaceX"
+        },
+        "summary": {
+          "zh": "马斯克周六在X上称，谷歌有意向SpaceX租用更多算力，未透露细节。双方已有一份多年期云服务协议：谷歌自今年10月至2029年6月每月向SpaceX支付9.2亿美元。",
+          "en": "Musk said on X on Saturday that Google is interested in renting more computing capacity from SpaceX, without details. Under an existing multi-year deal, Google pays SpaceX $920 million a month from October through June 2029."
+        },
+        "body": {
+          "zh": "现有协议涵盖约11万块英伟达GPU及配套的CPU、内存等组件，是SpaceX上市前签下的。SpaceX在6月的监管文件中披露，与Anthropic和谷歌的算力协议总额超过700亿美元；Anthropic在5月宣布接入SpaceX算力。\n\nSpaceX本月还表示，将在得州Starbase新建超算设施，并在亚利桑那州科奇斯县建第二个园区，计划投资超过740亿美元。马斯克、SpaceX和谷歌均未立即回应路透社的置评请求。\n\n来源：[CNBC/路透社](https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html)",
+          "en": "The existing agreement, signed before SpaceX's IPO, covers about 110,000 Nvidia GPUs plus CPUs, memory and related components. A June regulatory filing put SpaceX's compute agreements with Anthropic and Google at more than $70 billion combined; Anthropic announced its deal in May.\n\nSpaceX said this month it would invest more than $74 billion in a new supercomputer facility at Starbase, Texas, and a second campus in Cochise County, Arizona. Musk, SpaceX and Google did not immediately respond to Reuters.\n\nSource: [CNBC/Reuters](https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html)"
+        },
+        "sources": [
+          {
+            "name": "CNBC (Reuters)",
+            "url": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "iran-starlink-military-report",
+        "originalLang": "en",
+        "title": {
+          "zh": "报道：伊朗曾用星链对美军事行动",
+          "en": "Report: Iran used Starlink in military operations against the U.S."
+        },
+        "summary": {
+          "zh": "据《华盛顿邮报》报道，一份呈交美国防长赫格塞思的机密报告称，美伊开战初期，伊朗在传统通信被打击后改用SpaceX星链，包括用于指挥攻击无人机。五角大楼称“不知道”有这份报告。",
+          "en": "The Washington Post reports that a classified report shared with Defense Secretary Hegseth found Iran used SpaceX's Starlink to run attack-drone operations early in the war after U.S. strikes hit its usual communications. The Pentagon says it is not aware of such a report."
+        },
+        "body": {
+          "zh": "报道称，3月1日伊朗无人机袭击科威特舒艾巴港一处军事设施，造成6名美军死亡。据悉，马斯克在3月得知伊朗军方使用星链后大为恼火，也不满美军在自身无人机行动中使用更便宜版本的“星盾”。此后SpaceX收紧了星链销售，并暂停了间接经销商计划。\n\n来源：[TechCrunch](https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/)（转述《华盛顿邮报》）",
+          "en": "Six U.S. service members were killed in an Iranian drone strike on a facility at Port Shuaiba, Kuwait, on March 1. Musk was reportedly furious on learning of Iran's Starlink use in March, and also upset that the U.S. military used a cheaper Starshield variant for its own drones. SpaceX then tightened Starlink sales and paused its Indirect Reseller Program.\n\nSource: [TechCrunch](https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/), citing The Washington Post."
+        },
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "zelensky-front-line-ceasefire",
+        "originalLang": "en",
+        "title": {
+          "zh": "泽连斯基：可按现有接触线停火，但不承认吞并",
+          "en": "Zelensky: ready to stop at the current line, but won't recognize annexation"
+        },
+        "summary": {
+          "zh": "泽连斯基接受半岛电视台采访时表示，乌克兰准备在现有接触线停火并转入谈判，但不会在法律上承认俄罗斯对被占领土的吞并。俄方此前坚持乌军须先撤出顿巴斯其余地区。",
+          "en": "Zelensky told Al Jazeera Ukraine is ready to halt fighting along the current line of contact and move to talks, but will not legally recognize Russia's annexation of occupied land. Moscow has demanded Ukraine first leave the rest of Donbas."
+        },
+        "body": {
+          "zh": "泽连斯基此前提出，先在双方现有阵地停火，让“人们不再死去”，再谈分界线、监督机制、非军事化、欧洲伙伴参与和重建资金等难题；他反对先敲定完整和平方案再停火，认为那可能说明莫斯科不愿结束战争。\n\n此前一天，乌克兰外长瑟比哈称，基辅已提交黑海停火方案，正等待俄方答复。普京则指责欧盟阻挠美俄之间的协议。目前双方没有达成全面停火。\n\n来源：[半岛电视台](https://www.aljazeera.net/politics/2026/11/29/%d8%b2%d9%8a%d9%84%d9%8a%d9%86%d8%b3%d9%83%d9%8a-%d9%84%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d9%86%d9%82%d8%a8%d9%84-%d9%88%d9%82%d9%81-%d8%a7%d9%84%d9%86%d8%a7%d8%b1-%d8%b9%d9%86%d8%af-%d8%ae%d8%b7)、[The Bridge Media](https://thebridgemedia.com.ua/en/zelensky-proposes-ceasefire-along-the-frontline/)",
+          "en": "Zelensky has proposed stopping at the positions each side now holds so that \"people stop dying,\" then negotiating the demarcation line, a monitoring mission, demilitarization, Europe's role and reconstruction money. He warns against agreeing a full peace plan before any truce, saying that demand may signal Moscow does not want the war to end.\n\nA day earlier, Foreign Minister Sybiha said Kyiv had submitted a Black Sea ceasefire plan and was awaiting Russia's reply. Putin has blamed the EU for blocking a U.S.-Russia deal. No general ceasefire is in place.\n\nSources: [Al Jazeera](https://www.aljazeera.net/politics/2026/11/29/%d8%b2%d9%8a%d9%84%d9%8a%d9%86%d8%b3%d9%83%d9%8a-%d9%84%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d9%86%d9%82%d8%a8%d9%84-%d9%88%d9%82%d9%81-%d8%a7%d9%84%d9%86%d8%a7%d8%b1-%d8%b9%d9%86%d8%af-%d8%ae%d8%b7), [The Bridge Media](https://thebridgemedia.com.ua/en/zelensky-proposes-ceasefire-along-the-frontline/)."
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.net/politics/2026/11/29/%d8%b2%d9%8a%d9%84%d9%8a%d9%86%d8%b3%d9%83%d9%8a-%d9%84%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d9%86%d9%82%d8%a8%d9%84-%d9%88%d9%82%d9%81-%d8%a7%d9%84%d9%86%d8%a7%d8%b1-%d8%b9%d9%86%d8%af-%d8%ae%d8%b7"
+          },
+          {
+            "name": "The Bridge Media",
+            "url": "https://thebridgemedia.com.ua/en/zelensky-proposes-ceasefire-along-the-frontline/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "afghanistan-kunar-school-blast",
+        "originalLang": "en",
+        "title": {
+          "zh": "阿富汗库纳尔省一所中学爆炸，7死逾90伤",
+          "en": "School explosion in Afghanistan's Kunar kills 7, injures more than 90"
+        },
+        "summary": {
+          "zh": "阿富汗东部库纳尔省首府阿萨达巴德郊外一所中学周六上午发生爆炸，至少7人死亡、97人受伤。当地官员称，爆炸疑似源自邻近一处矿业公司存放炸药的仓库，系管理疏忽所致，调查正在进行。",
+          "en": "A blast at a middle school outside Asadabad in eastern Afghanistan's Kunar province killed at least seven and injured 97 on Saturday. Officials said it likely began at a nearby depot of mining explosives through negligence; an investigation is under way."
+        },
+        "sources": [
+          {
+            "name": "The Hindu",
+            "url": "https://www.thehindu.com/news/top-news-of-the-day-november-28-2026/article71754286.ece",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "new-zealand-hung-parliament",
+        "originalLang": "en",
+        "title": {
+          "zh": "新西兰大选最终结果：悬浮议会",
+          "en": "New Zealand's final election count produces a hung parliament"
+        },
+        "summary": {
+          "zh": "新西兰选举委员会公布11月7日大选最终结果：国家党领导的执政联盟获65席，比过半所需的66席少一席；反对派合计58席，工党为最大反对党。组阁前景不明，不排除重新选举。",
+          "en": "Final results of New Zealand's Nov. 7 election give the National-led coalition 65 seats, one short of the 66 needed for a majority, with the opposition on 58 and Labour the largest opposition party. Government formation is uncertain and another election is possible."
+        },
+        "sources": [
+          {
+            "name": "Xinhua",
+            "url": "https://english.news.cn/20261128/29f387bb6551413896cc510fc3c37310/c.html",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "black-friday-online-record",
+        "originalLang": "en",
+        "title": {
+          "zh": "美国黑五线上消费增11%，创131亿美元新高",
+          "en": "U.S. Black Friday online spending rises 11% to a record $13.1 billion"
+        },
+        "summary": {
+          "zh": "Adobe Analytics数据显示，美国黑五线上消费同比增长11%，达131亿美元，高于其约129亿美元的预测。玩具和AI设备热销，消费者也借折扣囤积日用品；同期实体店客流同比下降2.2%。",
+          "en": "Adobe Analytics says U.S. online spending rose 11% to $13.1 billion on Black Friday, beating its forecast of about $12.9 billion. Toys and AI gadgets sold well and shoppers stocked up on essentials, while store foot traffic fell 2.2% from a year earlier."
+        },
+        "body": {
+          "zh": "电子产品和游戏是最强品类，服装、家电的折扣也带动了销售。消费者还趁打折购买清洁用品、宠物用品和个人护理用品等必需品。\n\n美国通胀率目前为3.8%，加上油价高企，家庭的节日预算承压。黑五当天美国门店客流近9.3亿人次，比去年少2.2%。此前Adobe报告感恩节当天线上消费为71亿美元。\n\n来源：[路透社](https://www.investing.com/news/stock-market-news/black-friday-online-shopping-rises-to-131-billion-in-the-us-adobe-analytics-data-shows-5054328)、[Adobe](https://business.adobe.com/resources/holiday-shopping-report.html)",
+          "en": "Electronics and gaming were the strongest categories, and discounts on apparel and appliances helped. Shoppers also used deals on cleaning supplies, pet care and personal hygiene products.\n\nInflation at 3.8% and high gas prices are squeezing holiday budgets. U.S. stores drew nearly 930 million visits on Black Friday, down 2.2% from last year. Adobe earlier reported a record $7.1 billion spent online on Thanksgiving Day.\n\nSources: [Reuters](https://www.investing.com/news/stock-market-news/black-friday-online-shopping-rises-to-131-billion-in-the-us-adobe-analytics-data-shows-5054328), [Adobe](https://business.adobe.com/resources/holiday-shopping-report.html)."
+        },
+        "sources": [
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/black-friday-online-shopping-rises-to-131-billion-in-the-us-adobe-analytics-data-shows-5054328",
+            "lang": "en"
+          },
+          {
+            "name": "Adobe",
+            "url": "https://business.adobe.com/resources/holiday-shopping-report.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "sp-france-outlook-negative",
+        "originalLang": "en",
+        "title": {
+          "zh": "标普将法国评级展望下调至负面，法经济部长称是“警告”",
+          "en": "S&P cuts France's outlook to negative; minister calls it a 'warning'"
+        },
+        "summary": {
+          "zh": "标普维持法国A+主权评级，但将展望由稳定调为负面，理由是增长疲弱、债务和利息成本上升及财政整顿风险。法国刚因第三季度GDP萎缩0.2%陷入技术性衰退。经济部长莱斯屈尔称这是“警告”。",
+          "en": "S&P kept France's A+ rating but moved its outlook to negative, citing weak growth, rising debt and interest costs, and fiscal-consolidation risks. France just entered a technical recession after Q3 GDP fell 0.2%. Economy minister Roland Lescure called it 'a warning'."
+        },
+        "sources": [
+          {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/2026/11/28/frances-sp-outlook-cut-to-negative-economy-minister-calls-it-warning",
+            "lang": "en"
+          },
+          {
+            "name": "France 24",
+            "url": "https://www.france24.com/en/france/20261127-s-p-revises-france-s-outlook-from-stable-to-negative",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "us-stocks-23-5-trading",
+        "originalLang": "en",
+        "title": {
+          "zh": "纳斯达克与NYSE Arca将于12月6日起实行23小时交易",
+          "en": "Nasdaq and NYSE Arca start 23-hour trading on Dec. 6"
+        },
+        "summary": {
+          "zh": "自12月6日（周日）起，纳斯达克和NYSE Arca将提供每周五天、每天23小时的美股交易，从美东时间周日晚9点到周五晚8点，每晚8点至9点暂停一小时。常规交易时段及开盘、收盘竞价不变。",
+          "en": "From Sunday, Dec. 6, Nasdaq and NYSE Arca will offer U.S. stock trading 23 hours a day, five days a week, from 9 p.m. ET Sunday to 8 p.m. ET Friday with a nightly one-hour pause. Regular 9:30–4:00 hours and auctions stay the same."
+        },
+        "sources": [
+          {
+            "name": "Nasdaq",
+            "url": "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading",
+            "lang": "en"
+          },
+          {
+            "name": "Sullivan & Cromwell",
+            "url": "https://www.sullcrom.com/insights/memo/2026/November/Preparing-Issuers-23-5-Trading",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "taiwan-local-elections-2026",
+        "originalLang": "en",
+        "title": {
+          "zh": "台湾地方选举：国民党守住台北、新北，民进党拿下台中",
+          "en": "Taiwan local elections: KMT holds Taipei and New Taipei, DPP takes Taichung"
+        },
+        "summary": {
+          "zh": "11月28日台湾“九合一”选举，22个县市长中国民党得11席、民进党10席、无党籍1席。蒋万安以53.72%得票率连任台北市长；民进党何欣纯以50.68%拿下台中，结束国民党在当地八年执政。",
+          "en": "In Taiwan's Nov. 28 local elections the KMT won 11 of 22 mayor and magistrate races, the DPP 10 and an independent 1. Chiang Wan-an kept Taipei with 53.72%; the DPP's Ho Hsin-chun took Taichung with 50.68%, ending eight years of KMT rule there."
+        },
+        "body": {
+          "zh": "选前国民党执政14个县市、民进党5个。此次民进党从国民党手中拿下台中、彰化、宜兰、新竹县、嘉义市和云林，执政县市翻倍至10个；国民党则从民进党手中夺回澎湖，并拿下金门。\n\n台北市长选举中，蒋万安获78万1312票，民进党沈伯洋获66万4586票（45.69%），沈伯洋在开票后不久承认败选；台北投票率72.14%。新北由国民党李四川胜出，桃园张善政连任。台中何欣纯得77万6310票，击败国民党江启臣（48.39%）。高雄、台南仍由民进党赖瑞隆、陈亭妃当选，陈亭妃将成为台南首位女市长。云林仅差173票，花莲差距也很小，可能重新计票。中选会将于12月4日公告当选名单。\n\n来源：[Taiwan News](https://www.taiwannews.com.tw/news/6482209)、[央广](https://election2026.rti.org.tw/en/results.html)、[BBC中文](https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/simp)",
+          "en": "Before the vote the KMT governed 14 cities and counties and the DPP five. The DPP took Taichung, Changhua, Yilan, Hsinchu County, Chiayi City and Yunlin from the KMT, doubling its count to 10; the KMT won Penghu from the DPP and added Kinmen.\n\nIn Taipei, Chiang won 781,312 votes to 664,586 (45.69%) for the DPP's Puma Shen, who conceded soon after counting; turnout was 72.14%. The KMT's Lee Shu-chuan won New Taipei and Chang San-cheng kept Taoyuan. In Taichung, Ho won 776,310 votes, beating the KMT's Johnny Chiang (48.39%). Kaohsiung and Tainan stayed with the DPP under Lai Jui-lung and Chen Ting-fei, Tainan's first female mayor. Yunlin was decided by 173 votes and Hualien may go to a recount. The election commission announces winners on Dec. 4.\n\nSources: [Taiwan News](https://www.taiwannews.com.tw/news/6482209), [RTI](https://election2026.rti.org.tw/en/results.html), [BBC Chinese](https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/simp)."
+        },
+        "sources": [
+          {
+            "name": "Taiwan News",
+            "url": "https://www.taiwannews.com.tw/news/6482209",
+            "lang": "en"
+          },
+          {
+            "name": "Radio Taiwan International",
+            "url": "https://election2026.rti.org.tw/en/results.html",
+            "lang": "en"
+          },
+          {
+            "name": "BBC 中文",
+            "url": "https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/simp",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "taiwan-nuclear-referendum-passes",
+        "originalLang": "zh",
+        "title": {
+          "zh": "台湾“废除非核家园”公投过关",
+          "en": "Taiwan referendum to scrap the 'nuclear-free homeland' policy passes"
+        },
+        "summary": {
+          "zh": "同日举行的第22案公投以743万4677票同意、455万7768票不同意通过，同意票超过500万959票的法定门槛。行政院表示尊重结果，核能将依核安、核废料处理与社会共识三原则审慎推进。",
+          "en": "Referendum No. 22 passed with 7,434,677 yes votes to 4,557,768 no, clearing the 5,000,959-vote threshold. The Cabinet said it respects the result and will proceed cautiously on nuclear power, guided by nuclear safety, waste disposal and social consensus."
+        },
+        "sources": [
+          {
+            "name": "自由时报",
+            "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657040",
+            "lang": "zh"
+          },
+          {
+            "name": "Focus Taiwan",
+            "url": "https://focustaiwan.tw/politics/202611280030",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "pakistan-astronaut-tiangong-call",
+        "originalLang": "zh",
+        "title": {
+          "zh": "巴基斯坦总理与在天宫的巴航天员天地通话",
+          "en": "Pakistan's prime minister holds a space-to-ground call with its astronaut on Tiangong"
+        },
+        "summary": {
+          "zh": "11月28日，巴基斯坦总理夏巴兹与正在中国空间站执行神舟二十四号任务的巴航天员穆罕默德·齐尚·阿里通话，祝贺他成为首位绕地球轨道飞行的巴基斯坦航天员，并请他向中国航天员转达问候。",
+          "en": "On Nov. 28, Pakistani Prime Minister Shehbaz Sharif spoke with astronaut Muhammad Zeeshan Ali aboard China's space station on the Shenzhou-24 mission, congratulating him as the first Pakistani to orbit Earth and asking him to greet his Chinese crewmates."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/20261128/1bcbf0762f19448db0b7533ee1accc15/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "央视网",
+            "url": "https://tv.cctv.com/2026/11/28/VIDEtbJhVH5VxwCSpZp40leA261128.shtml",
+            "lang": "zh"
+          }
+        ]
+      }
+    ]
+  }
+}

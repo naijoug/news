@@ -1,0 +1,313 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-01",
+  "lead": {
+    "zh": "金正恩乘专列启程访华；美国三部门联合警示在华经营风险；中国对部分腿式机器人实施出口管制；美股11月连跌第三个月。",
+    "en": "Kim Jong Un sets off for China by train; three U.S. agencies warn of China business risks; Beijing curbs legged-robot exports; the S&P 500 logs a third losing month."
+  },
+  "am": {
+    "tech": [
+      {
+        "id": "china-legged-robot-export-controls",
+        "originalLang": "zh",
+        "title": {
+          "zh": "中国对部分腿式机器人实施出口管制",
+          "en": "China imposes export controls on some legged robots"
+        },
+        "summary": {
+          "zh": "商务部、海关总署发布2026年第63号公告，对部分腿式机器人相关物项实施出口管制，出口须申请许可，12月29日起施行。",
+          "en": "MOFCOM and the customs administration issued Announcement No. 63 of 2026, putting some legged-robot items under export control. Exports will need a licence from Dec. 29."
+        },
+        "body": {
+          "zh": "据商务部公告，满足任一条件的腿式机器人即受管制：含电池总重不低于80公斤（不含电池不低于65公斤）、可在55℃以上或零下30℃以下工作、带电台或卫星通信、速度达到每小时20公里、续航达到15公里，或可跳跃60厘米、攀越30厘米。商务部新闻发言人同日就此答记者问。\n\n来源：[商务部公告](https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html)、[商务部答记者问](https://www.mofcom.gov.cn/syxwfb/art/2026/art_08f0172b6a7d492eb6fd8c6bdaaf8581.html)、[新华网](https://www.news.cn/20261130/9c259456485e4ff2abd54755ebc220fc/c.html)",
+          "en": "Under the MOFCOM notice, a legged robot is controlled if it meets any one of these: total weight of 80 kg or more with battery (65 kg without), operation above 55°C or below -30°C, radio or satellite links, speed of 20 km/h, range of 15 km, or the ability to jump 60 cm or climb 30 cm. A ministry spokesperson took questions on the move the same day.\n\nSources: [MOFCOM notice](https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html), [MOFCOM Q&A](https://www.mofcom.gov.cn/syxwfb/art/2026/art_08f0172b6a7d492eb6fd8c6bdaaf8581.html), [Xinhua](https://www.news.cn/20261130/9c259456485e4ff2abd54755ebc220fc/c.html)"
+        },
+        "sources": [
+          {
+            "name": "商务部",
+            "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html",
+            "lang": "zh"
+          },
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/20261130/9c259456485e4ff2abd54755ebc220fc/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "中新网",
+            "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740242.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "sk-hynix-ohio-dram-fab-plan",
+        "originalLang": "en",
+        "title": {
+          "zh": "韩媒：SK海力士拟年内在俄亥俄英特尔园区动工建DRAM厂",
+          "en": "Report: SK hynix plans to break ground on an Ohio DRAM fab this year"
+        },
+        "summary": {
+          "zh": "《每日经济新闻》（韩国）独家报道，SK海力士内部计划年内在英特尔俄亥俄州新奥尔巴尼园区动工建DRAM前道工厂，以赶上12月开工才能拿到的美国先进制造投资税收抵免。SK海力士称并未在洽谈。",
+          "en": "Maeil Business Newspaper reports SK hynix has an internal plan to start building a DRAM front-end fab this year at Intel's New Albany, Ohio campus, to meet a December start needed for a U.S. investment tax credit. SK hynix said it is not in talks."
+        },
+        "sources": [
+          {
+            "name": "Maeil Business Newspaper",
+            "url": "https://www.mk.co.kr/en/business/12221979",
+            "lang": "en"
+          },
+          {
+            "name": "Manufacturing Dispatch",
+            "url": "https://manufacturingdispatch.com/news/sk-hynix-dram-fab-new-albany-ohio-intel-campus/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "eu-tesla-assisted-driving-vote",
+        "originalLang": "en",
+        "title": {
+          "zh": "欧盟或于12月15日表决特斯拉辅助驾驶型式认证",
+          "en": "EU may vote on Tesla Assisted Driving approval on Dec. 15"
+        },
+        "summary": {
+          "zh": "欧盟机动车技术委员会12月15日会议草案议程列入一项决定草案：授权荷兰为“特斯拉辅助驾驶”（FSD的欧洲名称）发放欧盟型式认证，可能表决。欧盟委员会称各方都认为系统需要修改。",
+          "en": "The draft agenda for the EU motor-vehicle technical committee on Dec. 15 lists a draft decision letting the Netherlands grant EU type-approval to Tesla Assisted Driving, FSD's European name, with a possible vote. The Commission says all parties agree changes are needed."
+        },
+        "sources": [
+          {
+            "name": "TCMV draft agenda",
+            "url": "https://circabc.europa.eu/sd/a/cd7afd62-f795-4439-b14f-f7271f3fbd57/Draft%20Agenda%20TCMV%2015.12.2026.pdf",
+            "lang": "en"
+          },
+          {
+            "name": "Not a Tesla App",
+            "url": "https://www.notateslaapp.com/news/5107/eu-says-tesla-fsd-approval-vote-likely-in-december",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "sweden-kristersson-second-term",
+        "originalLang": "en",
+        "title": {
+          "zh": "瑞典议会批准克里斯特松连任首相",
+          "en": "Sweden's parliament gives Kristersson a second term as PM"
+        },
+        "summary": {
+          "zh": "瑞典议会30日以127票赞成、158票反对、63票弃权批准克里斯特松连任。按瑞典规则，只要反对票不过半数（175票）即获通过。他将领导温和党、基督教民主党、自由党和中间党组成的中右少数派政府。",
+          "en": "Sweden's Riksdag approved Ulf Kristersson on Monday by 127 votes to 158, with 63 abstentions; a nominee passes unless 175 members vote no. He will lead a centre-right minority coalition of the Moderates, Christian Democrats, Liberals and Centre Party."
+        },
+        "body": {
+          "zh": "据瑞典议会公布的分党票数，社民党99票全部反对，温和党70票全部赞成，瑞典民主党61票弃权、1人缺席。美联社和《卫报》都指出，中间党转向支持克里斯特松是他得以连任的关键；《卫报》称他是在输掉选举的情况下保住了首相职位。路透社说，新政府仍要依靠极右翼瑞典民主党。\n\n来源：[瑞典议会](https://www.riksdagen.se/en/news/articles/2026/nov/30/ulf-kristersson-mod-approved-as-prime-minister_cmsf4457cab-d100-459b-a560-e21975e5b7e2en/)、[美联社](https://apnews.com/article/sweden-government-4f34d81527cdd5419b84eca32bc09f17)、[卫报](https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support)",
+          "en": "By the Riksdag's party breakdown, all 99 Social Democrats voted no, all 70 Moderates voted yes, and 61 Sweden Democrats abstained with one absent. AP and The Guardian say the Centre Party's switch was decisive; The Guardian notes he kept the job despite losing the election. Reuters says the government again relies on the far-right Sweden Democrats.\n\nSources: [Sveriges riksdag](https://www.riksdagen.se/en/news/articles/2026/nov/30/ulf-kristersson-mod-approved-as-prime-minister_cmsf4457cab-d100-459b-a560-e21975e5b7e2en/), [AP](https://apnews.com/article/sweden-government-4f34d81527cdd5419b84eca32bc09f17), [The Guardian](https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support)"
+        },
+        "sources": [
+          {
+            "name": "Sveriges riksdag",
+            "url": "https://www.riksdagen.se/en/news/articles/2026/nov/30/ulf-kristersson-mod-approved-as-prime-minister_cmsf4457cab-d100-459b-a560-e21975e5b7e2en/",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/sweden-government-4f34d81527cdd5419b84eca32bc09f17",
+            "lang": "en"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "zelensky-security-guarantees-kyiv-talks",
+        "originalLang": "en",
+        "title": {
+          "zh": "泽连斯基在基辅与北约欧洲最高司令、欧盟官员谈安全保障",
+          "en": "Zelensky hosts NATO's Europe commander and EU officials on security guarantees"
+        },
+        "summary": {
+          "zh": "泽连斯基30日在基辅会见北约欧洲盟军最高司令格林克维奇和欧盟代表团，讨论安全保障的具体方案、内容和执行机制，并与乌克兰重建计划挂钩。双方团队将细化方案，为未来几周的乌美高层会晤做准备。",
+          "en": "Zelensky met Gen. Alexus Grynkewich, NATO's top commander in Europe, and an EU delegation in Kyiv on Nov. 30 to discuss concrete security-guarantee options and how to implement them, tied to Ukraine's recovery plan. Teams will now refine the proposals."
+        },
+        "sources": [
+          {
+            "name": "Kyiv Independent",
+            "url": "https://kyivindependent.com/high-level-eu-and-nato-delegations-arrive-in-kyiv-to-discuss-prosperity-post-war-plans/",
+            "lang": "en"
+          },
+          {
+            "name": "Anadolu Agency",
+            "url": "https://www.aa.com.tr/en/world/zelenskyy-us-eu-officials-discuss-security-guarantees-for-ukraine/4143376",
+            "lang": "en"
+          },
+          {
+            "name": "Al Arabiya",
+            "url": "https://english.alarabiya.net/News/world/2026/11/30/eu-nato-representatives-in-kyiv-for-talks-on-security-guarantees-ukrainian-official-says",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "sp500-third-monthly-loss-november",
+        "originalLang": "en",
+        "title": {
+          "zh": "美股11月收官：标普500月跌3.1%，连跌三个月",
+          "en": "S&P 500 ends November down 3.1%, a third straight monthly loss"
+        },
+        "summary": {
+          "zh": "30日标普500涨0.65%至7344.73点，但11月累计下跌3.1%，连续第三个月下跌，为2025年4月以来最长连跌。道指涨0.1%至50823.73点，纳指涨1.45%至24479.21点。",
+          "en": "The S&P 500 rose 0.65% to 7,344.73 on Monday but fell 3.1% in November, its third straight monthly loss and the longest losing streak since April 2025. The Dow added 0.1% to 50,823.73 and the Nasdaq gained 1.45% to 24,479.21."
+        },
+        "body": {
+          "zh": "据MarketWatch，这是今年科技股最剧烈的一轮波动之后，人工智能板块继续反弹。纳指自11月20日低点以来已累计上涨约9%，多头希望涨势就此恢复。\n\n来源：[MarketWatch](https://www.marketwatch.com/story/u-s-stocks-rise-as-ai-rebound-continues-6c874040)、[美联社](https://apnews.com/article/wall-street-stocks-dow-nasdaq-01d37d1c7da807972b4c6e288369340b)",
+          "en": "MarketWatch says the AI rebound continued after one of the year's biggest bouts of tech-stock volatility. The Nasdaq is up roughly 9% since its Nov. 20 low, raising bulls' hopes that the rally is resuming.\n\nSources: [MarketWatch](https://www.marketwatch.com/story/u-s-stocks-rise-as-ai-rebound-continues-6c874040), [AP](https://apnews.com/article/wall-street-stocks-dow-nasdaq-01d37d1c7da807972b4c6e288369340b)"
+        },
+        "sources": [
+          {
+            "name": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/u-s-stocks-rise-as-ai-rebound-continues-6c874040",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-01d37d1c7da807972b4c6e288369340b",
+            "lang": "en"
+          },
+          {
+            "name": "Morningstar",
+            "url": "https://www.morningstar.com/news/dow-jones/202611307994/sp-500-falls-310-this-month-to-734473-data-talk",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "canada-q3-gdp-beats",
+        "originalLang": "en",
+        "title": {
+          "zh": "加拿大三季度GDP年化增长2.2%，超出预期",
+          "en": "Canada's Q3 GDP grows 2.2% annualized, beating forecasts"
+        },
+        "summary": {
+          "zh": "加拿大统计局数据显示，三季度实际GDP年化增长2.2%，高于经济学家预期的1.5%和加拿大央行估计的2%，二季度修正为4.1%。CBC称，这加大了市场押注央行12月加息的可能。",
+          "en": "Statistics Canada said real GDP grew at a 2.2% annualized pace in Q3, above the 1.5% economists expected and the Bank of Canada's 2% estimate; Q2 was revised to 4.1%. CBC says it strengthens bets on a December rate hike."
+        },
+        "sources": [
+          {
+            "name": "Statistics Canada",
+            "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261130/dq261130a-eng.pdf",
+            "lang": "en"
+          },
+          {
+            "name": "CBC News",
+            "url": "https://www.cbc.ca/news/business/canada-gdp-q3-2026-9.7441555",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "india-q2-gdp-7-9-percent",
+        "originalLang": "en",
+        "title": {
+          "zh": "印度7至9月GDP增长7.9%，制造业领涨",
+          "en": "India's GDP grows 7.9% in July–September, led by manufacturing"
+        },
+        "summary": {
+          "zh": "印度官方数据显示，2026-27财年第二季度实际GDP同比增长7.9%，达81.39万亿卢比。制造业增长9.3%，建筑业9.8%，服务业8.8%。彭博社称，印度央行释放了继续加息以抑制通胀的信号。",
+          "en": "India's real GDP grew 7.9% year on year in July–September to ₹81.39 lakh crore. Manufacturing rose 9.3%, construction 9.8% and services 8.8%. Bloomberg says the RBI has signalled more rate hikes to tame inflation."
+        },
+        "sources": [
+          {
+            "name": "PIB (Government of India)",
+            "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/nov/doc_10619_20261130_15175301.pdf",
+            "lang": "en"
+          },
+          {
+            "name": "The Hindu",
+            "url": "https://www.thehindu.com/business/Economy/indias-gdp-grows-79-in-july-september-2026-quarter-fy/article71760815.ece",
+            "lang": "en"
+          },
+          {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2026-11-30/india-economy-powers-ahead-as-rbi-prepares-to-raise-rates-again",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "kim-jong-un-leaves-for-china-by-train",
+        "originalLang": "en",
+        "title": {
+          "zh": "金正恩乘专列启程，对中国进行国事访问",
+          "en": "Kim Jong Un leaves for China by private train for a state visit"
+        },
+        "summary": {
+          "zh": "据朝中社，金正恩30日乘专列离开平壤，预计12月1日前后抵达北京，开始他执政以来首次对华国事访问。习近平将为他举行欢迎仪式、会谈和宴会。",
+          "en": "KCNA says Kim Jong Un left Pyongyang by private train on Nov. 30 and is expected in Beijing around Dec. 1, for his first state visit to China as leader. Xi Jinping is to hold a welcome ceremony, talks and a banquet."
+        },
+        "body": {
+          "zh": "中联部此前已宣布金正恩将应习近平邀请访华，但未公布日期。据韩联社援引朝中社的报道，金正恩已于30日乘专列出发。《联合早报》报道，习近平将为他举行欢迎仪式、正式会谈和欢迎宴会。这将是两人今年第二次会面。\n\n来源：[韩联社](https://en.yna.co.kr/view/AEN20261201000351315)、[联合早报](https://www.zaobao.com.sg/en/news/china/xi-hold-welcome-ceremony-banquet-and-talks-kim-jong-un-during-china-visit)",
+          "en": "China's International Department had announced the visit at Xi's invitation without giving dates. Yonhap, citing KCNA, says Kim set off by private train on Nov. 30. Lianhe Zaobao reports Xi will hold a welcome ceremony, formal talks and a banquet. It will be the two leaders' second meeting this year.\n\nSources: [Yonhap](https://en.yna.co.kr/view/AEN20261201000351315), [Lianhe Zaobao](https://www.zaobao.com.sg/en/news/china/xi-hold-welcome-ceremony-banquet-and-talks-kim-jong-un-during-china-visit)"
+        },
+        "sources": [
+          {
+            "name": "Yonhap",
+            "url": "https://en.yna.co.kr/view/AEN20261201000351315",
+            "lang": "en"
+          },
+          {
+            "name": "Lianhe Zaobao",
+            "url": "https://www.zaobao.com.sg/en/news/china/xi-hold-welcome-ceremony-banquet-and-talks-kim-jong-un-during-china-visit",
+            "lang": "en"
+          },
+          {
+            "name": "SBS News",
+            "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008870855",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "us-china-business-risk-advisory",
+        "originalLang": "en",
+        "title": {
+          "zh": "美国三部门联合警示：在华经营风险上升",
+          "en": "U.S. agencies warn of heightened risks for American firms in China"
+        },
+        "summary": {
+          "zh": "美国国务院、国土安全部和贸易代表办公室30日发布联合《中国商业风险提示》，称中国国务院今年以来出台的六项法规让美企面临更高的法律、监管和经营风险，建议企业评估风险敞口、加强尽职调查。",
+          "en": "State, Homeland Security and the USTR issued a joint China Business Advisory on Nov. 30, saying six Chinese State Council decrees raise legal, regulatory and operational risks for U.S. firms, and urging companies to review their exposure."
+        },
+        "body": {
+          "zh": "据美国国务院声明，这些法规可能惩罚遵守美国法律的企业、限制供应链多元化、管控技术和数据及资本转移、威胁关键矿产多元化布局、允许实施出行限制，并削弱半导体知识产权保护。声明建议企业加强尽职调查并咨询法律顾问。\n\n来源：[美国国务院](https://www.state.gov/releases/office-of-the-spokesman/2026/11/united-states-warns-of-heightened-risks-for-american-businesses-operating-in-china/)、[CNBC](https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html)、[POLITICO](https://www.politico.com/news/2026/11/30/trump-administration-china-warning-01185505)",
+          "en": "Per the State Department, the decrees can penalize compliance with U.S. law, restrict supply-chain diversification, control transfers of technology, data and capital, threaten critical-mineral diversification, enable travel restrictions, and weaken semiconductor IP protection. Firms are urged to strengthen due diligence and consult counsel.\n\nSources: [State Department](https://www.state.gov/releases/office-of-the-spokesman/2026/11/united-states-warns-of-heightened-risks-for-american-businesses-operating-in-china/), [CNBC](https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html), [POLITICO](https://www.politico.com/news/2026/11/30/trump-administration-china-warning-01185505)"
+        },
+        "sources": [
+          {
+            "name": "U.S. Department of State",
+            "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/11/united-states-warns-of-heightened-risks-for-american-businesses-operating-in-china/",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+            "lang": "en"
+          },
+          {
+            "name": "POLITICO",
+            "url": "https://www.politico.com/news/2026/11/30/trump-administration-china-warning-01185505",
+            "lang": "en"
+          }
+        ]
+      }
+    ]
+  }
+}

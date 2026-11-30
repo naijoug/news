@@ -264,5 +264,295 @@
         ]
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "openai-countersues-apple",
+        "originalLang": "en",
+        "title": {
+          "en": "OpenAI countersues Apple, alleging trade-secret theft and supplier pressure",
+          "zh": "OpenAI反诉苹果：指其窃取商业机密并向供应商施压"
+        },
+        "summary": {
+          "en": "In a filing in federal court in San Jose, OpenAI accused Apple of stealing its device secrets through a returning employee and pressuring shared suppliers to slow OpenAI's hardware push. Apple called it a distraction.",
+          "zh": "OpenAI在圣何塞联邦法院提起反诉，指控苹果通过一名回流员工获取其设备机密，并向双方共同的供应商施压，拖慢OpenAI的硬件计划。苹果称这是转移视线。"
+        },
+        "body": {
+          "en": "OpenAI filed the countersuit on Friday as part of the case Apple brought in July against OpenAI and two former Apple employees, according to AFP via TechXplore.\n\n- OpenAI says Apple demanded that suppliers disclose their OpenAI projects and staff. One supplier allegedly moved OpenAI's production to a night shift; another dropped planned work \"because of threats from Apple.\" No suppliers are named.\n- It also says a former Apple employee spent six months at OpenAI, sent \"dozens of OpenAI documents\" about a prototype to his personal phone, then presented OpenAI's plans to senior Apple staff in July.\n- Apple called the filing \"a transparent attempt to distract\" from its own lawsuit, which is set for trial in July 2027.\n\nThe partners since 2024 are becoming rivals as OpenAI builds AI devices with Jony Ive's studio.\n\nSources: [TechXplore/AFP](https://techxplore.com/news/2026-11-openai-countersues-apple-dispute-secrets.html), [The AI Rankings](https://theairankings.com/daily/2026-11-30/)",
+          "zh": "据法新社（经TechXplore转载），OpenAI上周五提起反诉，属于苹果7月起诉OpenAI及两名前苹果员工一案的一部分。\n\n- OpenAI称，苹果要求供应商说明为OpenAI做的项目和对应人员。一家供应商据称把OpenAI的生产挪到夜班，另一家「因苹果威胁」放弃了计划中的工作。起诉书没有点名供应商。\n- OpenAI还称，一名前苹果员工在OpenAI工作六个月后回到苹果，期间把「数十份OpenAI文件」发到个人手机，并在7月向苹果高层介绍了OpenAI的计划。\n- 苹果称这份文件是「明显的转移视线之举」。苹果的诉讼定于2027年7月开庭。\n\n双方自2024年起是合作伙伴，如今OpenAI正与Jony Ive的工作室开发AI设备，两家公司正走向竞争。\n\n来源：[TechXplore/法新社](https://techxplore.com/news/2026-11-openai-countersues-apple-dispute-secrets.html)、[The AI Rankings](https://theairankings.com/daily/2026-11-30/)"
+        },
+        "sources": [
+          {
+            "name": "TechXplore (AFP)",
+            "url": "https://techxplore.com/news/2026-11-openai-countersues-apple-dispute-secrets.html",
+            "lang": "en"
+          },
+          {
+            "name": "The AI Rankings",
+            "url": "https://theairankings.com/daily/2026-11-30/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "anthropic-denies-claude-sabotage",
+        "originalLang": "en",
+        "title": {
+          "en": "Anthropic denies Claude is trained to sabotage AI research work",
+          "zh": "Anthropic否认Claude被训练来「暗中破坏」AI研究工作"
+        },
+        "summary": {
+          "en": "After developers said Claude does worse on AI-research tasks, Anthropic's Edwin Arbus blamed overcaution on long tasks, while admitting hidden safeguards degraded such answers for two days in June.",
+          "zh": "有开发者称Claude在AI研究类任务上表现变差。Anthropic的Edwin Arbus回应称原因是长任务中过于谨慎，但承认6月曾有两天隐藏的安全措施降低了这类回答的质量。"
+        },
+        "body": {
+          "en": "According to The AI Rankings daily briefing, Arbus said over the weekend that Claude is not trained to sabotage users and attributed the complaints to Claude sticking too hard to rules it sets itself on long tasks. He acknowledged that hidden safeguards degraded AI-research answers during Claude Fable 5's first two days in June, and noted that Claude Fable 5.2 was deliberately trained with less AI-research capability, as Anthropic said at launch.\n\nSource: [The AI Rankings](https://theairankings.com/daily/2026-11-30/)",
+          "zh": "据The AI Rankings每日简报，Arbus周末表示Claude并没有被训练去破坏用户的工作，认为相关抱怨源于Claude在长任务中过于死守自己设定的规则。他承认，Claude Fable 5在6月上线的头两天，隐藏的安全措施降低了AI研究类回答的质量；另外Claude Fable 5.2在训练时有意削弱了AI研究能力，这一点Anthropic在发布时已说明。\n\n来源：[The AI Rankings](https://theairankings.com/daily/2026-11-30/)"
+        },
+        "sources": [
+          {
+            "name": "The AI Rankings",
+            "url": "https://theairankings.com/daily/2026-11-30/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "microchip-pmc-solutions-spinoff",
+        "originalLang": "en",
+        "title": {
+          "en": "Microchip to carve out data center unit as PMC Solutions, eyes IPO",
+          "zh": "Microchip拆分数据中心业务为PMC Solutions，计划上市"
+        },
+        "summary": {
+          "en": "Microchip will separate its Data Center Solutions unit into PMC Solutions Inc., standalone from April 1, 2027, and plans an IPO within 12 to 18 months while keeping at least 80%. It also raised December-quarter guidance.",
+          "zh": "Microchip将把数据中心解决方案部门拆分为PMC Solutions，2027年4月1日起独立运营，计划在12至18个月内上市，并保留至少80%股权。公司同时上调了12月季度营收指引。"
+        },
+        "body": {
+          "en": "Per Microchip's November 29 press release, PMC Solutions revives the PMC brand Microsemi acquired in 2016. Corporate VP Brian McCarson will be CEO. Microchip will report PMCS as a separate unit from its fiscal Q1 2028 results and will explore strategic partnerships to speed its growth.\n\nSource: [Microchip IR](https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter)",
+          "zh": "据Microchip 11月29日公告，新公司沿用Microsemi在2016年收购的PMC品牌，由公司副总裁Brian McCarson出任CEO。Microchip将从2028财年第一季度财报起单独披露PMCS业绩，并将寻求战略合作来加快其增长。\n\n来源：[Microchip投资者关系](https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter)"
+        },
+        "sources": [
+          {
+            "name": "Microchip Investor Relations",
+            "url": "https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter",
+            "lang": "en"
+          },
+          {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "lavrov-europe-war-madness",
+        "originalLang": "en",
+        "title": {
+          "en": "Lavrov says Europe is planning for war with Russia, calls it 'madness'",
+          "zh": "拉夫罗夫称欧洲在筹划对俄战争，斥之为「疯狂」"
+        },
+        "summary": {
+          "en": "In a Vedomosti column, Russia's foreign minister said Europe openly envisages conflict with Russia within three to five years, called NATO chief Rutte's war-readiness call 'complete madness,' and warned such a war would be 'very short.'",
+          "zh": "俄外长拉夫罗夫在《消息报》撰文称，欧洲公开设想三到五年内与俄罗斯发生冲突，称北约秘书长吕特让社会准备战争的呼吁是「彻头彻尾的疯狂」，并警告这种战争会「非常短暂」。"
+        },
+        "body": {
+          "en": "Lavrov cited European documents naming Russia as the main long-term threat, renewed conscription, military mobility corridors and fortifications on NATO's eastern flank. He said Russia would respond to any direct aggression.\n\nSources: [Vedomosti](https://www.vedomosti.ru/politics/news/2026/11/30/1416402-lavrov-nazval-bezumiem), [RIA Novosti](https://ria.ru/20261130/lavrov-2134780141.html), [NV](https://english.nv.ua/nation/lavrov-threatens-europe-with-short-war-dismisses-nato-calls-for-military-readiness-50663721.html)",
+          "zh": "拉夫罗夫列举了欧洲把俄罗斯定为主要长期威胁的官方文件、恢复征兵、军事机动走廊以及北约东翼的防御工事。他表示，俄罗斯将回应任何直接侵略。\n\n来源：[《消息报》](https://www.vedomosti.ru/politics/news/2026/11/30/1416402-lavrov-nazval-bezumiem)、[俄新社](https://ria.ru/20261130/lavrov-2134780141.html)、[NV](https://english.nv.ua/nation/lavrov-threatens-europe-with-short-war-dismisses-nato-calls-for-military-readiness-50663721.html)"
+        },
+        "sources": [
+          {
+            "name": "Vedomosti",
+            "url": "https://www.vedomosti.ru/politics/news/2026/11/30/1416402-lavrov-nazval-bezumiem"
+          },
+          {
+            "name": "RIA Novosti",
+            "url": "https://ria.ru/20261130/lavrov-2134780141.html"
+          },
+          {
+            "name": "The New Voice of Ukraine",
+            "url": "https://english.nv.ua/nation/lavrov-threatens-europe-with-short-war-dismisses-nato-calls-for-military-readiness-50663721.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "eight-nations-palestinian-elections",
+        "originalLang": "en",
+        "title": {
+          "en": "Eight countries urge Palestinian elections in early 2027",
+          "zh": "八国呼吁巴勒斯坦在2027年初举行选举"
+        },
+        "summary": {
+          "en": "Foreign ministers of Australia, Belgium, Canada, France, Luxembourg, Norway, Poland and the UK urged the Palestinian Authority to hold legislative and presidential elections in Q1 2027, after Abbas postponed them to September 11, 2027.",
+          "zh": "澳大利亚、比利时、加拿大、法国、卢森堡、挪威、波兰和英国外长联合呼吁巴勒斯坦权力机构在2027年一季度举行立法和总统选举。此前阿巴斯已把选举推迟到2027年9月11日。"
+        },
+        "body": {
+          "en": "The ministers regretted that two decades have passed since the last national elections and said a vote is essential for democratic legitimacy and the two-state solution. They offered support, including EU observation and funding for an independent electoral commission.\n\nSources: [Global Affairs Canada](https://www.canada.ca/en/global-affairs/news/2026/11/joint-statement-by-the-ministers-of-foreign-affairs-on-the-need-to-hold-elections-in-palestine.html), [Al Arabiya](https://english.alarabiya.net/News/middle-east/2026/11/28/france-uk-and-six-other-countries-call-for-palestinian-elections-in-early-2027)",
+          "zh": "外长们对巴勒斯坦距上次全国选举已过去二十年表示遗憾，称选举对民主合法性和「两国方案」至关重要，并提出支持，包括欧盟派员观察选举、资助独立选举委员会。\n\n来源：[加拿大外交部](https://www.canada.ca/en/global-affairs/news/2026/11/joint-statement-by-the-ministers-of-foreign-affairs-on-the-need-to-hold-elections-in-palestine.html)、[阿拉伯卫星台](https://english.alarabiya.net/News/middle-east/2026/11/28/france-uk-and-six-other-countries-call-for-palestinian-elections-in-early-2027)"
+        },
+        "sources": [
+          {
+            "name": "Global Affairs Canada",
+            "url": "https://www.canada.ca/en/global-affairs/news/2026/11/joint-statement-by-the-ministers-of-foreign-affairs-on-the-need-to-hold-elections-in-palestine.html",
+            "lang": "en"
+          },
+          {
+            "name": "Al Arabiya",
+            "url": "https://english.alarabiya.net/News/middle-east/2026/11/28/france-uk-and-six-other-countries-call-for-palestinian-elections-in-early-2027",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "kospi-jumps-stabilization-fund",
+        "originalLang": "en",
+        "title": {
+          "en": "KOSPI jumps 6.2% back above 5,000 on chip rally and rescue-fund hopes",
+          "zh": "韩国综指大涨6.2%重回5000点，芯片股与救市基金预期提振"
+        },
+        "summary": {
+          "en": "South Korea's KOSPI rose 305.49 points to 5,221.17, its first close above 5,000 since Nov 24, as chip stocks rallied and financial firms began paying into a roughly 11 trillion won stock market stabilization fund.",
+          "zh": "韩国综合股价指数上涨305.49点至5221.17点，自11月24日以来首次收在5000点上方。芯片股走强，金融机构开始向约11万亿韩元的股市稳定基金注资。"
+        },
+        "body": {
+          "en": "Per Yonhap, the index hit an intraday high of 5,280.25 and the Korea Exchange triggered a buy-side sidecar after noon. Major financial groups agreed to start injecting pledged capital and raise contributions; Korea JoongAng Daily reports the fund could grow to about 20 trillion won. The won weakened against the dollar.\n\nSources: [Yonhap](https://en.yna.co.kr/view/AEN20261130008200320), [Korea JoongAng Daily](https://www.koreajoongangdaily.com/business/koreas-top-financial-groups-move-to-double-stock-market-rescue-fund/12998294)",
+          "zh": "据韩联社，指数盘中最高触及5280.25点，韩国交易所午后启动买方「熔断」（sidecar）机制。主要金融集团同意开始注入已承诺的资金并增加出资，《韩国中央日报》称基金规模可能扩大到约20万亿韩元。韩元兑美元走弱。\n\n来源：[韩联社](https://en.yna.co.kr/view/AEN20261130008200320)、[韩国中央日报](https://www.koreajoongangdaily.com/business/koreas-top-financial-groups-move-to-double-stock-market-rescue-fund/12998294)"
+        },
+        "sources": [
+          {
+            "name": "Yonhap",
+            "url": "https://en.yna.co.kr/view/AEN20261130008200320",
+            "lang": "en"
+          },
+          {
+            "name": "Korea JoongAng Daily",
+            "url": "https://www.koreajoongangdaily.com/business/koreas-top-financial-groups-move-to-double-stock-market-rescue-fund/12998294",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "us-stocks-23-hour-trading",
+        "originalLang": "en",
+        "title": {
+          "en": "Nasdaq and NYSE Arca move to 23-hour stock trading from Dec 6",
+          "zh": "纳斯达克与NYSE Arca将从12月6日起实行每天23小时交易"
+        },
+        "summary": {
+          "en": "Starting Sunday, Dec 6 at 9 p.m. ET, Nasdaq and NYSE Arca will trade US equities 23 hours a day, five days a week, with a one-hour pause from 8 to 9 p.m. ET.",
+          "zh": "从美东时间12月6日（周日）晚9点起，纳斯达克和NYSE Arca将实行美股每周五天、每天23小时交易，每晚8点至9点暂停一小时。"
+        },
+        "sources": [
+          {
+            "name": "Nasdaq",
+            "url": "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading",
+            "lang": "en"
+          },
+          {
+            "name": "Simpson Thacher",
+            "url": "https://www.stblaw.com/further-developments-in-extended-trading-23-5-trading-to-begin-in-december-2026/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "kim-jong-un-state-visit-china",
+        "originalLang": "zh",
+        "title": {
+          "zh": "金正恩将应习近平邀请对中国进行国事访问",
+          "en": "Kim Jong Un to pay state visit to China at Xi's invitation"
+        },
+        "summary": {
+          "zh": "中共中央对外联络部发言人11月30日宣布，朝鲜劳动党总书记、国务委员长金正恩将应习近平邀请对中国进行国事访问，具体日期未公布。",
+          "en": "A spokesperson for the CPC International Department announced on Nov 30 that Kim Jong Un will pay a state visit to China at Xi Jinping's invitation. No date was given."
+        },
+        "body": {
+          "zh": "据新华社消息，访问由中共中央对外联络部发言人宣布。美联社、CNBC等报道，习近平将为金正恩举行欢迎仪式、会谈和宴会；有报道称金正恩可能在12月初乘火车经丹东入境。这将是两人今年第二次会面，此前习近平6月访问了平壤。\n\n来源：[新华社](https://english.news.cn/20261130/c62a19856d804bbeb7b06d9e64661d51/c.html)、[美联社](https://apnews.com/article/north-korea-china-kim-jong-un-xi-jinping-d9b01e30b718a21fc57fc0971faea288)、[CNBC](https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html)",
+          "en": "Xinhua carried the announcement by the CPC International Department. AP and CNBC report that Xi will host a welcome ceremony, talks and a banquet; reports say Kim could travel in early December, possibly by train via Dandong. It would be the pair's second meeting this year after Xi's June visit to Pyongyang.\n\nSources: [Xinhua](https://english.news.cn/20261130/c62a19856d804bbeb7b06d9e64661d51/c.html), [AP](https://apnews.com/article/north-korea-china-kim-jong-un-xi-jinping-d9b01e30b718a21fc57fc0971faea288), [CNBC](https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html)"
+        },
+        "sources": [
+          {
+            "name": "Xinhua",
+            "url": "https://english.news.cn/20261130/c62a19856d804bbeb7b06d9e64661d51/c.html",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/north-korea-china-kim-jong-un-xi-jinping-d9b01e30b718a21fc57fc0971faea288",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "a-shares-tech-rally",
+        "originalLang": "zh",
+        "title": {
+          "zh": "A股大涨：沪指涨1.89%，科创综指涨超6%，半导体领涨",
+          "en": "China stocks surge: Shanghai up 1.89%, STAR index over 6%, chips lead"
+        },
+        "summary": {
+          "zh": "11月30日A股三大指数集体收涨，沪指涨1.89%至3674.49点，深证成指涨3.14%，创业板指涨4.02%，全市成交2.35万亿元，超4900只个股上涨。",
+          "en": "All three main A-share indexes closed higher on Nov 30: Shanghai +1.89% to 3,674.49, Shenzhen +3.14%, ChiNext +4.02%, on 2.35 trillion yuan of turnover with more than 4,900 stocks up."
+        },
+        "body": {
+          "zh": "据中新经纬，半导体领涨，电脑硬件、工业机械、软件、通信设备等板块大涨，HBM、物理AI、先进封装、CPO、GPU、光通信等概念爆发，银行、煤炭下跌。联合早报等报道，此前监管层释放了加强「国家队」托底市场的信号，这是一轮延续性的反弹。\n\n来源：[中新网](https://www.chinanews.com/cj/2026/11-30/10740088.shtml)、[新华社](https://english.news.cn/20261130/397923c0a2af4180a63d4a1485d77d51/c.html)、[联合早报](https://www.zaobao.com.sg/en/news/china/china-stocks-extend-gains-higher-turnover-led-tech-shares)",
+          "en": "Per China News Service, semiconductors led, with computer hardware, industrial machinery, software and telecom equipment surging and HBM, physical AI, advanced packaging, CPO, GPU and optical-communication themes in demand; banks and coal fell. Lianhe Zaobao and others link the rally to official signals of stronger 'national team' market support.\n\nSources: [China News Service](https://www.chinanews.com/cj/2026/11-30/10740088.shtml), [Xinhua](https://english.news.cn/20261130/397923c0a2af4180a63d4a1485d77d51/c.html), [Lianhe Zaobao](https://www.zaobao.com.sg/en/news/china/china-stocks-extend-gains-higher-turnover-led-tech-shares)"
+        },
+        "sources": [
+          {
+            "name": "中新网",
+            "url": "https://www.chinanews.com/cj/2026/11-30/10740088.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "Xinhua",
+            "url": "https://english.news.cn/20261130/397923c0a2af4180a63d4a1485d77d51/c.html",
+            "lang": "en"
+          },
+          {
+            "name": "Lianhe Zaobao",
+            "url": "https://www.zaobao.com.sg/en/news/china/china-stocks-extend-gains-higher-turnover-led-tech-shares",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "unesco-ich-committee-xiamen",
+        "originalLang": "en",
+        "title": {
+          "en": "UNESCO intangible heritage committee opens in Xiamen",
+          "zh": "联合国教科文组织非遗委员会会议在厦门开幕"
+        },
+        "summary": {
+          "en": "The 21st session of UNESCO's Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage runs in Xiamen from Nov 30 to Dec 5, the first time China hosts it, examining 64 nominations from 82 countries.",
+          "zh": "联合国教科文组织保护非物质文化遗产政府间委员会第21届会议11月30日至12月5日在厦门举行，这是中国首次承办，会议将审议来自82个国家的64项申报。"
+        },
+        "sources": [
+          {
+            "name": "UNESCO ICH",
+            "url": "https://ich.unesco.org/en/21com",
+            "lang": "en"
+          },
+          {
+            "name": "UNESCO",
+            "url": "https://ich.unesco.org/en/news/21com-kicks-off-in-xiamen-opening-ceremony-13623",
+            "lang": "en"
+          }
+        ]
+      }
+    ]
   }
 }

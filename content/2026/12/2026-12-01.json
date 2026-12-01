@@ -309,5 +309,288 @@
         ]
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "anthropic-delays-next-model-pretraining",
+        "originalLang": "en",
+        "title": {
+          "en": "Anthropic delays pretraining of its next model by at least six weeks",
+          "zh": "Anthropic 将下一代模型预训练推迟至少六周"
+        },
+        "summary": {
+          "en": "Dario Amodei said Anthropic moved pretraining of its next model from November to January to harden model-weight security and alignment, and will extend the pause if goals are not met.",
+          "zh": "达里奥·阿莫代伊表示，Anthropic 把下一代模型的预训练从 11 月推到 1 月，以加强模型权重安全和对齐；若届时目标未达成，还会继续推迟。"
+        },
+        "body": {
+          "en": "Amodei said the pause was proactive and not triggered by an incident. He also called for laws to slow the frontier of AI development.\n\nSources: [POLITICO](https://www.politico.com/news/2026/11/30/anthropic-amodei-self-improving-ai-01184892), [AP](https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81), [TechCrunch](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-Amodei-calls-for-laws-to-slow-the-frontier/).",
+          "zh": "阿莫代伊说，这次暂停是主动之举，并非事故所致。他还呼吁立法放缓前沿 AI 的推进速度。\n\n来源：[POLITICO](https://www.politico.com/news/2026/11/30/anthropic-amodei-self-improving-ai-01184892)、[美联社](https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81)、[TechCrunch](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-Amodei-calls-for-laws-to-slow-the-frontier/)。"
+        },
+        "sources": [
+          {
+            "name": "POLITICO",
+            "url": "https://www.politico.com/news/2026/11/30/anthropic-amodei-self-improving-ai-01184892",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81",
+            "lang": "en"
+          },
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-Amodei-calls-for-laws-to-slow-the-frontier/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "nvidia-nemotron-4-open-models",
+        "originalLang": "en",
+        "title": {
+          "en": "Nvidia unveils Nemotron 4 open model family at GTC Washington",
+          "zh": "英伟达在 GTC 华盛顿发布 Nemotron 4 开放模型家族"
+        },
+        "summary": {
+          "en": "Nemotron 4 Super, due in early 2027, targets coding and enterprise agents. Nvidia also announced GR00T 2 for robotics, Alpamayo 2 Edge for physical AI and CodonFM 5B for biology.",
+          "zh": "首款 Nemotron 4 Super 将于 2027 年初推出，主打编程和企业智能体。英伟达同时发布机器人模型 GR00T 2、物理 AI 模型 Alpamayo 2 Edge 和生物模型 CodonFM 5B。"
+        },
+        "body": {
+          "en": "Nvidia says Nemotron 4 Super generates tokens 5x faster with frontier accuracy on agentic tasks. Other releases include the Nemotron 3.5 Decision model and a Model Risk Bench built with Microsoft and others. CNBC notes open models are drawing scrutiny from lawmakers over security risks.\n\nSources: [NVIDIA Newsroom](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries), [CNBC](https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html).",
+          "zh": "英伟达称，Nemotron 4 Super 在智能体任务上保持前沿精度，生成速度快 5 倍。同时发布的还有 Nemotron 3.5 Decision 决策模型，以及与微软等合作的模型风险评测框架 Model Risk Bench。CNBC 指出，开放模型正因安全风险受到立法者关注。\n\n来源：[英伟达新闻室](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries)、[CNBC](https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html)。"
+        },
+        "sources": [
+          {
+            "name": "NVIDIA Newsroom",
+            "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "stepfun-step-5-flagship-model",
+        "originalLang": "zh",
+        "title": {
+          "zh": "阶跃星辰发布新一代旗舰基座模型 Step 5",
+          "en": "StepFun releases its flagship base model Step 5"
+        },
+        "summary": {
+          "zh": "Step 5 面向 AI 编程和专业知识工作等智能体场景，采用稀疏混合专家架构，总参数约 6000 亿、激活约 270 亿，支持 100 万 Token 上下文，Artificial Analysis 综合智能指数得 40 分。",
+          "en": "Step 5 targets agentic coding and knowledge work. It is a sparse MoE model with about 600B total and 27B active parameters and a 1M-token context, scoring 40 on the Artificial Analysis index."
+        },
+        "body": {
+          "zh": "相比预览版，正式版完成整套评测所需的输出 Token 减少约 38%，单任务加权平均 API 成本降低 36%。\n\n来源：[澎湃新闻](https://www.thepaper.cn/expressNews/2026-12-01)。",
+          "en": "Versus the preview, the final release uses about 38% fewer output tokens across the full evaluation suite and cuts weighted average API cost per task by 36%.\n\nSource: [The Paper](https://www.thepaper.cn/expressNews/2026-12-01)."
+        },
+        "sources": [
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/expressNews/2026-12-01",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "spain-sanchez-quits-after-election-loss",
+        "originalLang": "en",
+        "title": {
+          "en": "Sánchez quits as Socialist leader after Spain swings right",
+          "zh": "西班牙右转，桑切斯辞去工人社会党领袖"
+        },
+        "summary": {
+          "en": "The conservative Popular Party won 132 of 350 seats and far-right Vox 52, together above the 176 needed for a majority. Pedro Sánchez resigned as Socialist leader and gave up his seat.",
+          "zh": "保守派人民党拿下 350 席中的 132 席，极右翼呼声党 52 席，合计超过过半所需的 176 席。佩德罗·桑切斯辞去工人社会党领袖，并放弃议员席位。"
+        },
+        "body": {
+          "en": "The right-wing parties are now looking at forming a coalition; AFP says how far right the next government leans is still unclear.\n\nSources: [AP](https://apnews.com/article/spain-election-pedro-sanchez-immigration-a28f1964d1f2be3d8231b1cec95be3b3), [AFP](https://www.afp.com/en/spain-swings-right-how-far-right-unclear-after-sanchez-election-loss), [Anadolu](https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449).",
+          "zh": "右翼政党正在商讨组建联合政府。法新社说，新政府会右到什么程度仍不明朗。\n\n来源：[美联社](https://apnews.com/article/spain-election-pedro-sanchez-immigration-a28f1964d1f2be3d8231b1cec95be3b3)、[法新社](https://www.afp.com/en/spain-swings-right-how-far-right-unclear-after-sanchez-election-loss)、[阿纳多卢通讯社](https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449)。"
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/spain-election-pedro-sanchez-immigration-a28f1964d1f2be3d8231b1cec95be3b3",
+            "lang": "en"
+          },
+          {
+            "name": "AFP",
+            "url": "https://www.afp.com/en/spain-swings-right-how-far-right-unclear-after-sanchez-election-loss",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "iran-threatens-us-data-centers-gulf",
+        "originalLang": "en",
+        "title": {
+          "en": "Iran threatens US companies' data centers in the Middle East",
+          "zh": "伊朗威胁打击美国企业在中东的数据中心"
+        },
+        "summary": {
+          "en": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, told CNN Iran would target US-company AI data centers under construction in the region if Washington resumes military action.",
+          "zh": "伊朗最高国家安全委员会秘书穆赫辛·雷扎伊对 CNN 表示，若美国恢复军事行动，伊朗将打击美国企业在该地区在建的 AI 数据中心。"
+        },
+        "body": {
+          "en": "He warned this could trigger \"the greatest economic crisis of the century\" but named no facilities, countries or companies. He also said Tehran is preparing to break a US naval blockade, which he called an act of war.\n\nSources: [Iran International](https://www.iranintl.com/en/202611302939), [The Times of Israel](https://www.timesofisrael.com/liveblog_entry/iran-threatens-to-target-us-data-centers-across-the-middle-east-if-attacked/), [Anadolu](https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449).",
+          "zh": "他警告这可能引发「本世纪最大的经济危机」，但没有点名具体设施、国家或公司。他还说德黑兰正准备突破美国的海上封锁，并称封锁是战争行为。\n\n来源：[伊朗国际](https://www.iranintl.com/en/202611302939)、[以色列时报](https://www.timesofisrael.com/liveblog_entry/iran-threatens-to-target-us-data-centers-across-the-middle-east-if-attacked/)、[阿纳多卢通讯社](https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449)。"
+        },
+        "sources": [
+          {
+            "name": "Iran International",
+            "url": "https://www.iranintl.com/en/202611302939",
+            "lang": "en"
+          },
+          {
+            "name": "The Times of Israel",
+            "url": "https://www.timesofisrael.com/liveblog_entry/iran-threatens-to-target-us-data-centers-across-the-middle-east-if-attacked/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "asia-markets-mixed-chips-lead",
+        "originalLang": "en",
+        "title": {
+          "en": "Asian stocks mixed: chips lift Korea and Taiwan, China lags",
+          "zh": "亚太股市分化：芯片股带动日韩台，A 股港股走弱"
+        },
+        "summary": {
+          "en": "Kospi rose 1.2% to 5,284.58, Taiex 1.19% and Nikkei 0.46%. Shanghai fell 0.58% to 3,653.22, Shenzhen 1.37% and ChiNext 2.88%; Hang Seng lost 0.44%. Europe opened higher.",
+          "zh": "韩国综指涨 1.2% 至 5284.58 点，台股涨 1.19%，日经涨 0.46%。沪指跌 0.58% 至 3653.22 点，深成指跌 1.37%，创业板指跌 2.88%，恒指跌 0.44%。欧股高开。"
+        },
+        "body": {
+          "en": "A-share turnover was about 1.92 trillion yuan with more than 3,900 stocks down; rare-earth magnets and property led, while AI video, cloud gaming and chips fell.\n\nSources: [Sharecast](https://www.sharecast.com/news/market-report-asia/asia-report-stocks-finish-mixed-as-chip-led-gains-offset-china-weakness--24334032.html), [Yicai](https://www.yicai.com/news/103462374.html), [AP](https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9).",
+          "zh": "A 股成交约 1.92 万亿元，超 3900 只个股下跌；稀土永磁、房地产领涨，AI 视频、云游戏、半导体走弱。\n\n来源：[Sharecast](https://www.sharecast.com/news/market-report-asia/asia-report-stocks-finish-mixed-as-chip-led-gains-offset-china-weakness--24334032.html)、[第一财经](https://www.yicai.com/news/103462374.html)、[美联社](https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9)。"
+        },
+        "sources": [
+          {
+            "name": "Sharecast",
+            "url": "https://www.sharecast.com/news/market-report-asia/asia-report-stocks-finish-mixed-as-chip-led-gains-offset-china-weakness--24334032.html",
+            "lang": "en"
+          },
+          {
+            "name": "第一财经",
+            "url": "https://www.yicai.com/news/103462374.html",
+            "lang": "zh"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "oceanbase-first-round-funding",
+        "originalLang": "zh",
+        "title": {
+          "zh": "蚂蚁旗下 OceanBase 首轮融资有望超 40 亿元",
+          "en": "Ant's OceanBase first funding round may top 4 billion yuan"
+        },
+        "summary": {
+          "zh": "恒生电子公告拟出资约 3 亿元参与 OceanBase A-1 轮，完成后持股约 1.57%。本轮分 A1、A2 两轮，接近尾声，总额有望超 40 亿元，或刷新数据库行业融资纪录。",
+          "en": "Hundsun said it will invest about 300 million yuan in OceanBase's A-1 round for a roughly 1.57% stake. The round, split into A1 and A2, is nearly done and may exceed 4 billion yuan, a possible database-sector record."
+        },
+        "sources": [
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/expressNews/2026-12-01",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "xi-kim-talks-beijing-state-visit",
+        "originalLang": "zh",
+        "title": {
+          "zh": "习近平同金正恩在北京会谈",
+          "en": "Xi holds talks with Kim Jong Un in Beijing"
+        },
+        "summary": {
+          "zh": "12 月 1 日，习近平在北京同来华国事访问的朝鲜劳动党总书记、国务委员长金正恩举行会谈。这是金正恩首次以国事访问名义访华，此前多为「非正式访问」。",
+          "en": "Xi Jinping held talks in Beijing on Dec. 1 with Kim Jong Un, on his first visit to China designated a state visit; earlier trips were billed as working visits."
+        },
+        "body": {
+          "zh": "金正恩乘专列抵京，与夫人一同抵达人民大会堂。BBC 驻京记者认为，北京借此强化对朝影响力，避免莫斯科成为朝鲜最重要的伙伴。\n\n来源：[新华网](https://www.news.cn/politics/leaders/20261201/487b56d640174fd48c41f028f4a0437d/c.html)、[BBC](https://www.bbc.com/news/live/cxj0572756gyt)、[共同社](https://english.kyodonews.net/articles/-/93064)。",
+          "en": "Kim arrived by armoured train and entered the Great Hall of the People with his wife. BBC's Beijing correspondent says Beijing wants to reinforce its influence and keep Moscow from becoming Pyongyang's most important partner.\n\nSources: [Xinhua](https://english.news.cn/20261201/b81e1527b1064a858518d9a8dd44ce06/c.html), [BBC](https://www.bbc.com/news/live/cxj0572756gyt), [Kyodo](https://english.kyodonews.net/articles/-/93064)."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/politics/leaders/20261201/487b56d640174fd48c41f028f4a0437d/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/live/cxj0572756gyt",
+            "lang": "en"
+          },
+          {
+            "name": "Kyodo",
+            "url": "https://english.kyodonews.net/articles/-/93064",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "chinese-cuisine-unesco-heritage",
+        "originalLang": "zh",
+        "title": {
+          "zh": "「中餐」列入人类非物质文化遗产代表作名录",
+          "en": "Chinese cuisine inscribed on UNESCO intangible heritage list"
+        },
+        "summary": {
+          "zh": "在厦门举行的联合国教科文组织保护非物质文化遗产政府间委员会第 21 届常会上，「中餐——中国人关于食物烹饪及享用的知识和实践」通过评审，正式列入名录。",
+          "en": "At the 21st session of UNESCO's intangible heritage committee in Xiamen, \"Chinese cuisine: knowledge and practices of cooking and enjoying food\" was inscribed on the Representative List."
+        },
+        "sources": [
+          {
+            "name": "中新网",
+            "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740647.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "文化和旅游部",
+            "url": "https://www.mct.gov.cn/whzx/whyw/202612/t20261201_967823.htm",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-visa-free-49-countries-2028",
+        "originalLang": "zh",
+        "title": {
+          "zh": "中方对 49 国单方面免签政策延长至 2028 年底",
+          "en": "China extends visa-free entry for 49 countries to end-2028"
+        },
+        "summary": {
+          "zh": "外交部宣布，对法国等 49 国单方面免签政策延长至 2028 年 12 月 31 日。持普通护照者来华经商、旅游、探亲、交流访问或过境，停留不超过 30 天可免签。",
+          "en": "China's foreign ministry extended unilateral visa-free entry for 49 countries, including France, to Dec. 31, 2028. Ordinary passport holders may stay up to 30 days for business, tourism, family visits, exchanges or transit."
+        },
+        "sources": [
+          {
+            "name": "外交部",
+            "url": "https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html",
+            "lang": "zh"
+          },
+          {
+            "name": "央视网",
+            "url": "https://news.cctv.cn/2026/12/01/ARTI2ua0nNy64qPFB8PsdBWH261201.shtml",
+            "lang": "zh"
+          }
+        ]
+      }
+    ]
   }
 }

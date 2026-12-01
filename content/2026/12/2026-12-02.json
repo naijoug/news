@@ -1,0 +1,298 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-02",
+  "lead": {
+    "zh": "亚马逊发布首个开放权重模型 Ergo；OpenAI 新模型5小时攻破英国AISI最难网络测试；俄军空袭基辅波及英国大使官邸；美股三连涨；商务部回应美方风险提示。",
+    "en": "Amazon's first open-weight model; OpenAI model cracks UK AISI cyber test in 5 hours; Russian strike damages UK envoy's Kyiv home; U.S. stocks up 3 days; Beijing rejects U.S. risk advisory."
+  },
+  "am": {
+    "tech": [
+      {
+        "id": "amazon-ergo-open-weight-model",
+        "originalLang": "en",
+        "title": {
+          "en": "Amazon releases Ergo, its first open-weight AI model",
+          "zh": "亚马逊发布首个开放权重模型 Ergo"
+        },
+        "summary": {
+          "en": "Ergo is a 1.1-trillion-parameter model built for long-horizon and agentic work such as coding. Enterprises can run it on their own infrastructure to keep prompts and data private.",
+          "zh": "Ergo 参数规模1.1万亿，面向编程等长程、智能体任务。企业可在自有设施上部署，保护提示词和数据不外泄。"
+        },
+        "body": {
+          "en": "Amazon announced Ergo on Tuesday, its first internally developed open-weight model. It can be downloaded and served with SGLang or vLLM, but it is tuned for Amazon's own chips: on Bedrock running on Trainium3 it generates more than 400 output tokens per second, and a \"turbo mode\" reaches about 2,200 tokens per second, AWS chips vice president Ron Diamant told TechCrunch.\n\nAmazon pitches Ergo as a U.S.-made model that lets companies keep their \"context exhaust\" (prompts and data) away from proprietary model makers, and as a faster or cheaper option next to Claude and GPT on AWS.\n\nSource: [TechCrunch](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)",
+          "zh": "亚马逊周二发布 Ergo，这是它首个自研开放权重模型。模型可下载，用 SGLang 或 vLLM 部署，但针对亚马逊自家芯片做了优化：AWS 芯片副总裁 Ron Diamant 对 TechCrunch 说，在 Trainium3 上通过 Bedrock 运行，每秒输出超过400个 token，「极速模式」可达每秒约2200个。\n\n亚马逊把 Ergo 定位为美国制造、能让企业把提示词和数据（所谓「上下文尾气」）留在自己手里的模型，也是 AWS 上 Claude、GPT 之外更快或更便宜的选择。\n\n来源：[TechCrunch](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)"
+        },
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "openai-gpt-6-2-astra-cracks-aisi-test",
+        "originalLang": "en",
+        "title": {
+          "en": "OpenAI model cracks UK AISI's hardest cyber test in five hours",
+          "zh": "OpenAI 新模型5小时攻破英国AISI最难网络安全测试"
+        },
+        "summary": {
+          "en": "GPT-6.2 Astra solved a challenge that took UK AI Security Institute experts five months to build, in 5 hours 18 minutes and about $50 of tokens.",
+          "zh": "GPT-6.2 Astra 用5小时18分钟、约50美元的 token 费用，解开了英国AI安全研究所专家花五个月设计的难题。"
+        },
+        "body": {
+          "en": "The UK AI Security Institute said OpenAI's GPT-6.2 Astra solved its most difficult cyber range by inventing original, experimental hacking tactics never seen before in its testing. The institute had hoped the test would last for months. \"The models blew through them the first time we tested,\" chief executive Henry de Zoete said.\n\nThe findings were shared with the prime minister before his Monday statement calling for a \"line in the sand\" to keep humans in control of AI. The model went on sale two weeks ago.\n\nSource: [The Guardian](https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours)",
+          "zh": "英国AI安全研究所（AISI）称，OpenAI 的 GPT-6.2 Astra 想出了测试中从未见过的原创攻击手法，攻破了该所最难的网络靶场。研究所原本希望这套测试能用上几个月。首席执行官 Henry de Zoete 说：「我们第一次测试，模型就直接冲过去了。」\n\n这些结果在首相周一发表「划出红线、确保人类掌控AI」的讲话前已呈报给他。该模型两周前上市。\n\n来源：[卫报](https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours)"
+        },
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "lijian-1-first-sea-launch",
+        "originalLang": "zh",
+        "title": {
+          "zh": "力箭一号首次海上机动发射成功",
+          "en": "Lijian-1 rocket makes its first successful sea launch"
+        },
+        "summary": {
+          "zh": "12月1日，中科宇航力箭一号遥十七火箭在广东附近海域一箭三星，把天罡系统01组卫星送入1100公里以上的太阳同步轨道。",
+          "en": "On Dec. 1 CAS Space's Lijian-1 Y17 lifted off from waters off Guangdong, putting three Tiangang-01 satellites into sun-synchronous orbit above 1,100 km."
+        },
+        "sources": [
+          {
+            "name": "新华财经",
+            "url": "https://www.cnfin.com/gs-lb/detail/20261202/4503140_1.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "russia-strikes-kyiv-uk-residence",
+        "originalLang": "en",
+        "title": {
+          "en": "Russian strike on Kyiv damages UK ambassador's residence",
+          "zh": "俄军空袭基辅，英国大使官邸受损"
+        },
+        "summary": {
+          "en": "A daytime missile and drone barrage hit Kyiv and other cities, killing at least five people. Debris damaged the British ambassador's residence; no staff were hurt, and London summoned Russia's chargé d'affaires.",
+          "zh": "俄军白天用导弹和无人机袭击基辅等城市，至少5人死亡。碎片损坏了英国大使官邸，无人员受伤，英方召见俄罗斯临时代办。"
+        },
+        "body": {
+          "en": "Ukraine's military said the attack included four ballistic and 36 cruise missiles, according to One Turn. Reuters reported fragments fell on the British residence after a drone was intercepted, and the UK said it was not directly targeted. The Foreign Office summoned Russia's chargé d'affaires. The strikes came as Kyiv discussed concrete security guarantees with NATO's top commander and as Moscow said no new round of trilateral talks had been agreed.\n\nSources: [Reuters](https://www.reuters.com/3fec1b0a85a0/world/russian-attack-damages-uk-ambassadors-residence-kyiv-no-injuries-2026-12-01/), [Euronews](https://www.euronews.com/2026/12/01/concrete-security-guarantees-for-ukraine-discussed-with-top-nato-commander-zelenskyy-says), [GOV.UK](https://www.gov.uk/government/news/statement-fcdo-summons-russian-charge-daffaires)",
+          "zh": "据 One Turn 援引乌军方，此次袭击包括4枚弹道导弹和36枚巡航导弹。路透社报道，一架无人机被拦截后碎片落在英国大使官邸，英方称官邸并非直接目标。英国外交部召见俄罗斯临时代办。袭击发生之际，基辅正与北约最高司令商讨具体安全保障，莫斯科则称新一轮三方谈判尚未敲定。\n\n来源：[路透社](https://www.reuters.com/3fec1b0a85a0/world/russian-attack-damages-uk-ambassadors-residence-kyiv-no-injuries-2026-12-01/)、[Euronews](https://www.euronews.com/2026/12/01/concrete-security-guarantees-for-ukraine-discussed-with-top-nato-commander-zelenskyy-says)、[英国政府](https://www.gov.uk/government/news/statement-fcdo-summons-russian-charge-daffaires)"
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/3fec1b0a85a0/world/russian-attack-damages-uk-ambassadors-residence-kyiv-no-injuries-2026-12-01/",
+            "lang": "en"
+          },
+          {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/2026/12/01/concrete-security-guarantees-for-ukraine-discussed-with-top-nato-commander-zelenskyy-says",
+            "lang": "en"
+          },
+          {
+            "name": "GOV.UK",
+            "url": "https://www.gov.uk/government/news/statement-fcdo-summons-russian-charge-daffaires",
+            "lang": "en"
+          },
+          {
+            "name": "One Turn",
+            "url": "https://oneturn.news/day/2026-12-01/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "hormuz-tankers-hit-mines",
+        "originalLang": "en",
+        "title": {
+          "en": "Iran says three tankers hit mines in the Strait of Hormuz",
+          "zh": "伊朗称三艘油轮在霍尔木兹海峡触雷"
+        },
+        "summary": {
+          "en": "The IRGC Navy said three tankers struck mines while leaving the strait, one catching fire off Oman's Musandam peninsula. Oil prices rose; Trump said the U.S. is not seeking a deal with Iran now.",
+          "zh": "伊斯兰革命卫队海军称三艘油轮驶离海峡时触雷，其中一艘在阿曼穆桑达姆半岛以北起火。油价上涨；特朗普称美国眼下无意与伊朗达成协议。"
+        },
+        "sources": [
+          {
+            "name": "Just Security",
+            "url": "https://www.justsecurity.org/166351/early-edition-december-1-2026/",
+            "lang": "en"
+          },
+          {
+            "name": "One Turn",
+            "url": "https://oneturn.news/day/2026-12-01/",
+            "lang": "en"
+          },
+          {
+            "name": "新华财经",
+            "url": "https://www.cnfin.com/gs-lb/detail/20261202/4503140_1.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "eisenkot-coalition-deals-israel",
+        "originalLang": "en",
+        "title": {
+          "en": "Eisenkot signs coalition deals in bid to replace Netanyahu",
+          "zh": "艾森科特签署联合执政协议，谋求取代内塔尼亚胡"
+        },
+        "summary": {
+          "en": "Gadi Eisenkot finalised deals with Bennett, Lapid and the rest of his bloc and vowed to become prime minister soon, but the bloc holds 48 seats and needs outside support to reach 61.",
+          "zh": "加迪·艾森科特与贝内特、拉皮德等阵营内政党敲定协议，表示很快出任总理；但该阵营仅48席，需外部支持才能凑够61席。"
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid",
+            "lang": "en"
+          },
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/mideast-israel-west-bank-iran-december-1-2026-cc674d27b102be4d9707105a774afc06",
+            "lang": "en"
+          },
+          {
+            "name": "AFP",
+            "url": "https://www.afp.com/en/eisenkot-vows-be-israel-pm-soon-after-coalition-deals-trump-call",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "us-stocks-third-straight-gain",
+        "originalLang": "en",
+        "title": {
+          "en": "Wall Street opens December with a third straight gain",
+          "zh": "美股12月开门红，录得三连涨"
+        },
+        "summary": {
+          "en": "The S&P 500 rose 0.81% to 7,404.20, its first three-day winning streak since before Halloween. The Nasdaq added 1.31% and the Dow 0.22%, with Nvidia leading a rebound in AI stocks.",
+          "zh": "标普500涨0.81%，收于7404.20点，为万圣节前以来首次三连涨。纳指涨1.31%，道指涨0.22%，英伟达领涨，AI股继续反弹。"
+        },
+        "sources": [
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-75aba9fb5759b3e8046092cf4f69f3f3",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "hut-8-7-2-billion-ai-lease",
+        "originalLang": "en",
+        "title": {
+          "en": "Hut 8 signs $7.2bn, 18-year data center lease with AI lab",
+          "zh": "Hut 8 与AI实验室签下72亿美元、18年数据中心租约"
+        },
+        "summary": {
+          "en": "The bitcoin miner leased capacity to an unnamed frontier AI developer, expecting about $400m a year in net operating income. Its first in-house AI build-out, on 200 MW of power, is due in Q2 2027. Shares jumped 12%.",
+          "zh": "这家比特币矿企把算力设施租给一家未具名前沿AI公司，预计年均净营业收入约4亿美元。首个自建AI数据中心依托200兆瓦电力，计划2027年二季度完工。股价大涨12%。"
+        },
+        "sources": [
+          {
+            "name": "The Block",
+            "url": "https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "mofcom-rejects-us-risk-advisory",
+        "originalLang": "zh",
+        "title": {
+          "zh": "商务部回应美国在华商业风险提示：污蔑抹黑",
+          "en": "MOFCOM rejects U.S. China business risk advisory as a smear"
+        },
+        "summary": {
+          "zh": "商务部发言人称，美方所谓「商业风险提示」是对中国法律法规和营商环境的污蔑抹黑，敦促美方停止单边限制措施。",
+          "en": "A commerce ministry spokesperson called the U.S. advisory a smear of China's laws and business environment and urged Washington to stop unilateral restrictions."
+        },
+        "body": {
+          "zh": "商务部新闻发言人表示，中方坚决反对美方发布的所谓「商业风险提示」，认为这是对中国内政的恶意干涉；真正给企业带来风险的是美方的单边限制措施。中方敦促美方积极构建基于尊重、公平、对等的中美建设性战略稳定关系。此前，美国国务院、国土安全部和贸易代表办公室联合发布提示，称中国今年4月以来出台的六项法规增加了美企在华经营风险。\n\n来源：[新华财经](https://www.cnfin.com/gs-lb/detail/20261202/4503140_1.html)、[环球时报](https://www.globaltimes.cn/page/202612/1375459.shtml)",
+          "en": "The spokesperson said China firmly opposes the so-called business risk advisory as malicious interference in its internal affairs, and that U.S. unilateral restrictions are the real source of risk for companies. Beijing urged Washington to build a constructive, stable relationship based on respect, fairness and reciprocity. The State Department, DHS and USTR had jointly warned that six Chinese decrees issued since April make doing business in China riskier.\n\nSources: [Xinhua Finance](https://www.cnfin.com/gs-lb/detail/20261202/4503140_1.html), [Global Times](https://www.globaltimes.cn/page/202612/1375459.shtml)"
+        },
+        "sources": [
+          {
+            "name": "新华财经",
+            "url": "https://www.cnfin.com/gs-lb/detail/20261202/4503140_1.html",
+            "lang": "zh"
+          },
+          {
+            "name": "Global Times",
+            "url": "https://www.globaltimes.cn/page/202612/1375459.shtml",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "nrta-micro-drama-crackdown",
+        "originalLang": "zh",
+        "title": {
+          "zh": "广电总局部署微短剧专项治理",
+          "en": "China's broadcast regulator launches micro-drama crackdown"
+        },
+        "summary": {
+          "zh": "国家广电总局部署八项举措，整治低俗、同质化内容，防范成瘾，落实「凡播必审」「全量人审」，年底前全量取消「看剧送现金」功能。",
+          "en": "The NRTA set out eight measures against vulgar, copycat and addictive micro-dramas, requiring review of everything aired and scrapping cash-for-watching features by year-end."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/20261202/5f6ea4b0d229482c9df8e306875549b7/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2550105",
+            "lang": "zh"
+          },
+          {
+            "name": "中新网",
+            "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741034.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "mofcom-cbam-consultation",
+        "originalLang": "zh",
+        "title": {
+          "zh": "商务部就欧盟碳边境调节机制影响征求意见",
+          "en": "MOFCOM seeks comment on impact of EU carbon border levy"
+        },
+        "summary": {
+          "zh": "商务部称收到企业和行业组织反映CBAM影响对欧出口，就该机制及欧盟拟将其扩大到下游产品的提案对中国贸易的影响公开征求意见。",
+          "en": "Citing complaints from firms and trade groups, MOFCOM opened a consultation on how the EU's CBAM, and plans to extend it to downstream products, affect Chinese trade."
+        },
+        "sources": [
+          {
+            "name": "新华财经",
+            "url": "https://www.cnfin.com/gs-lb/detail/20261202/4503140_1.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ]
+  }
+}

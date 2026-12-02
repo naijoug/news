@@ -1,0 +1,304 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-03",
+  "am": {
+    "tech": [
+      {
+        "id": "aws-claude-on-prem-ai-factories",
+        "originalLang": "en",
+        "title": {
+          "zh": "AWS把Claude搬进客户自有机房",
+          "en": "AWS brings Claude on-premises through AI Factories"
+        },
+        "summary": {
+          "zh": "AWS在re:Invent宣布与Anthropic合作，让政府和受监管行业在自己的数据中心里运行前沿Claude模型，由AWS部署和运维硬件。",
+          "en": "At re:Invent, AWS said governments and regulated industries can run frontier Claude models inside their own data centers through AWS AI Factories, with AWS deploying and operating the hardware."
+        },
+        "body": {
+          "zh": "据SiliconANGLE报道，AWS在拉斯维加斯re:Invent大会第二天宣布，与Anthropic合作在“AWS AI Factories”中提供前沿Claude模型：硬件放在客户自己的数据中心，由AWS按公有云同等标准部署、运营和管理，面向银行、医疗和政府等受监管客户。AWS首席执行官Matt Garman称“连亚马逊员工也无法访问你的数据”。\n\n同日AWS还发布了一批面向AI智能体的数据库功能：Aurora PostgreSQL数据库分支（预览）、由DuckDB驱动的Athena（预览），以及正式上线的AWS Context。昨日本刊已报道亚马逊开放权重模型Ergo，这次的新进展是把第三方前沿模型也带进了本地部署。",
+          "en": "SiliconANGLE reports that on the second day of re:Invent in Las Vegas, AWS and Anthropic announced frontier Claude models in AWS AI Factories: hardware sits in the customer's own data center, while AWS deploys, operates and manages it to its public-cloud standards. The pitch targets banks, healthcare and governments. AWS CEO Matt Garman said \"not even Amazon employees can access your data.\"\n\nAWS also shipped agent-oriented data features the same day: database branching for Aurora PostgreSQL (preview), Amazon Athena powered by DuckDB (preview), and general availability of AWS Context. Yesterday's edition covered Amazon's Ergo open-weight model; what's new is third-party frontier models running on-premises."
+        },
+        "sources": [
+          {
+            "name": "SiliconANGLE",
+            "url": "https://siliconangle.com/2026/12/02/databases-and-on-prem-models-aws-builds-out-ai-strategy-with-data-management-context-and-anthropic/",
+            "lang": "en"
+          },
+          {
+            "name": "Quartz",
+            "url": "https://qz.com/aws-re-invent-2026-roundup-ergo-model-trainium3sr-chip-claude-on-premises-and-more",
+            "lang": "en"
+          },
+          {
+            "name": "AWS News Blog",
+            "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "google-gemini-4-live",
+        "originalLang": "en",
+        "title": {
+          "zh": "谷歌发布Gemini 4 Live与实时翻译模型",
+          "en": "Google launches Gemini 4 Live and Live Translate"
+        },
+        "summary": {
+          "zh": "谷歌推出新一代实时语音模型：首个音频响应速度比上一代快3倍以上，提供2000多种音色；翻译版覆盖70多种语言，起译时间缩短近一半。",
+          "en": "Google's new real-time voice models cut time to first audio by over 3x, add 2,000+ preset voices, and the translate model halves start time across 70+ languages."
+        },
+        "body": {
+          "zh": "谷歌官方博客称，Gemini 4 Live相比Gemini 3.8 Live把首段音频时间缩短三倍以上，可选“高思考”档位提升多步任务可靠性，并为开发者增加自定义声音复刻、主动视频与实时视觉回应。Gemini 4 Live Translate支持70多种语言，起译时间缩短近一半，并带自动回声消除，适合扬声器和可穿戴设备。\n\n两款模型已在Google AI Studio和Gemini Live API上线；Gemini 4 Live已进入Gemini应用和Antigravity，并正在接入搜索；翻译模型正在进入Google翻译和Google Meet，之后还将用于谷歌新发布的内置Gemini的智能眼镜。",
+          "en": "Google says Gemini 4 Live cuts time to first audio by more than 3x versus Gemini 3.8 Live, adds an optional high thinking level for multi-step tasks, plus custom voice replication, proactive video and real-time visual responses for developers. Gemini 4 Live Translate covers 70+ languages, nearly halves translation start time and adds automatic echo reduction.\n\nBoth are rolling out in Google AI Studio and the Gemini Live API. Gemini 4 Live is in the Gemini app and Antigravity and rolling out in Search; Live Translate is coming to Google Translate and Meet, and later to Google's new Gemini eyewear."
+        },
+        "sources": [
+          {
+            "name": "Google Blog",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "openai-dots-chatgpt-plus",
+        "originalLang": "en",
+        "title": {
+          "zh": "OpenAI把智能体Dots开放给ChatGPT Plus用户",
+          "en": "OpenAI opens its Dots agent to ChatGPT Plus"
+        },
+        "summary": {
+          "zh": "OpenAI的主动式助手Dots扩展到全球Plus订阅用户，并覆盖欧洲经济区、英国和瑞士；新增任务活动视图、密码管理器登录和美国用户代购功能。",
+          "en": "OpenAI's proactive Dots agent now reaches ChatGPT Plus subscribers worldwide, including the EEA, UK and Switzerland, with a task activity view, password-manager sign-in and Wallet purchases in the US."
+        },
+        "body": {
+          "en": "Per TechCrunch, Dots runs on its own virtual computer, remembers preferences from ChatGPT and Codex history and can use 10,000+ plug-ins (Slack, Gmail, OpenTable, Instacart and more) to book tables, order groceries or watch for price drops. New: an activity view to monitor and stop tasks, sign-in via password managers like 1Password, and US Plus users can let Dots buy things through ChatGPT Wallet. OpenAI says Dots will soon get their own email addresses and join meetings."
+        },
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+            "lang": "en"
+          },
+          {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "russia-strikes-kill-25-german-embassy-kyiv",
+        "originalLang": "en",
+        "title": {
+          "zh": "俄军大规模空袭乌克兰至少25死，德国驻基辅使馆受损",
+          "en": "Russian strikes kill at least 25 across Ukraine; German embassy in Kyiv damaged"
+        },
+        "summary": {
+          "zh": "12月2日俄军空袭基辅至少10死，德国使馆外墙受损；哈尔科夫汽车站遭导弹袭击6死34伤。乌方称全国90多人受伤。",
+          "en": "Russian strikes on Dec. 2 killed at least 10 in Kyiv and damaged the German embassy's facade; a missile on Kharkiv's main bus terminal killed six. More than 90 were injured nationwide."
+        },
+        "body": {
+          "zh": "这是继前一日英国大使官邸受损后，又一处欧洲外交建筑在基辅遭殃。据BBC报道，无人机残骸在基辅历史中心引发火灾，乌克兰国家歌剧院与德国使馆之间的街道上多辆汽车起火；德方称使馆外墙受损、无人受伤。歌剧院当时正在排练圣诞演出，窗户被震碎、舞台充满浓烟。\n\n当天上午约10时，哈尔科夫中央汽车站遭导弹击中，6人死亡。扎波罗热州另有4人、敖德萨州3人遇难，波尔塔瓦和斯拉维扬斯克各1人死亡。泽连斯基称这是“蓄意、公然、卑鄙的俄罗斯恐怖”。",
+          "en": "A day after the UK ambassador's residence was hit, another European diplomatic building in Kyiv was damaged. BBC reports drone debris set cars ablaze on the street between the National Opera House and the German embassy; Germany said the facade was damaged and no one was hurt. Opera staff were rehearsing a Christmas show when windows blew out and smoke filled the stage.\n\nAround 10 a.m., a missile struck Kharkiv's main bus terminal, killing six. Four died in Zaporizhzhia region, three in Odesa region, and one each in Poltava region and Sloviansk. Zelensky called it \"absolutely deliberate, brazen and vile Russian terror.\""
+        },
+        "sources": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.com/news/articles/cx7v2m90p87qo",
+            "lang": "en"
+          },
+          {
+            "name": "Kyiv Independent",
+            "url": "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/",
+            "lang": "en"
+          },
+          {
+            "name": "Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/02/russian-strike-central-kyiv-kills-8-damages-german-embassy/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "iran-threatens-gulf-oil-over-blockade",
+        "originalLang": "en",
+        "title": {
+          "zh": "伊朗威胁：美国不解除封锁，海湾石油谁也别想出口",
+          "en": "Iran threatens Gulf oil exports unless US lifts its blockade"
+        },
+        "summary": {
+          "zh": "伊朗议长卡利巴夫称若美国继续封锁伊朗港口，海湾各国石油都无法出口；总参谋长警告将打击地区能源设施。特朗普称不再寻求与伊朗达成协议。",
+          "en": "Iran's speaker Ghalibaf said no one could export Gulf oil if the US blockade of Iranian ports continues; the armed forces chief threatened regional energy sites. Trump said he is no longer seeking a deal."
+        },
+        "body": {
+          "zh": "霍尔木兹局势在油轮触雷后继续升级。新进展：伊朗议长兼首席谈判代表卡利巴夫称美国海上封锁是“一种战争形式”，“如果我们不能在波斯湾出口石油，其他人也不能”，无论目标是油轮、码头还是管道。伊朗武装部队总参谋长阿卜杜拉希周三表示，若伊朗能源设施遭袭，将打击整个地区的能源基础设施，包括石油码头；伊朗海军司令称反制封锁的计划已就绪。\n\n美国中央司令部则称已准备好应对伊朗突破封锁的企图，并已放行约115艘人道物资船。美国财政部称孤立伊朗经济的措施正在奏效，还会追加制裁。布伦特原油周三收于每桶95.33美元。",
+          "en": "The Hormuz crisis kept escalating after this week's mine strikes. New: Iran's parliament speaker and chief negotiator Ghalibaf called the US naval blockade \"a form of war\" and said \"if we are not going to export oil in the Persian Gulf, nobody else can,\" whether by ship, dock or pipeline. Armed forces chief Ali Abdollahi said Wednesday Iran would hit energy infrastructure across the region, including oil terminals, if its own were attacked; the navy chief said counter-blockade plans are ready.\n\nCENTCOM said it is ready to confront attempts to break the blockade and has let about 115 humanitarian vessels through. The US Treasury said its isolation campaign is working and more measures are coming. Brent settled at $95.33 on Wednesday."
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
+            "lang": "en"
+          },
+          {
+            "name": "Iran International",
+            "url": "https://www.iranintl.com/en/202612024833",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      },
+      {
+        "id": "israel-demolishes-settler-outposts",
+        "originalLang": "en",
+        "title": {
+          "zh": "以军罕见清拆六处定居者前哨站",
+          "en": "Israeli troops demolish six settler outposts in rare crackdown"
+        },
+        "summary": {
+          "zh": "以色列军方称在拉姆安拉附近拆除六处未经授权的定居者前哨站，逮捕13名定居者，以遏制针对巴勒斯坦人的暴力。",
+          "en": "Israel's military said it demolished six unauthorized settler outposts near Ramallah used to launch violence against Palestinians, arresting 13 settlers in a rare large-scale operation."
+        },
+        "sources": [
+          {
+            "name": "Reuters via Devdiscourse",
+            "url": "https://www.devdiscourse.com/article/international/4015295-reuters-world-news-summary",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "dow-seven-day-streak-nvidia-slides",
+        "originalLang": "en",
+        "title": {
+          "zh": "道指七连涨创去年5月以来最长，英伟达拖累纳指",
+          "en": "Dow logs longest win streak since May 2025 as Nvidia drags Nasdaq"
+        },
+        "summary": {
+          "zh": "道指涨0.63%至51257点，七连涨；标普500微跌0.04%，纳指跌0.45%。英伟达跌3%，芯片股走弱；ADP显示11月私营部门新增7.6万个就业岗位。",
+          "en": "The Dow rose 0.63% to 51,257 for a seventh straight gain; the S&P 500 slipped 0.04% and the Nasdaq fell 0.45% as Nvidia lost 3%. ADP said private employers added 76,000 jobs in November."
+        },
+        "body": {
+          "zh": "据CNBC，资金从科技股转向医疗和金融股：安进涨3%、联合健康涨2%、Visa涨近2%。英伟达在黄仁勋国会闭门问询后续跌3%，高通、英特尔、闪迪和甲骨文同步走低。\n\nADP数据显示11月私营部门新增7.6万个岗位，略高于预期。美债收益率继续上行，CME FedWatch显示市场约九成押注美联储下周（12月9日）加息25个基点。市场同时在消化巴菲特去世的消息。",
+          "en": "Per CNBC, money rotated from tech into healthcare and financials: Amgen rose 3%, UnitedHealth 2% and Visa nearly 2%. Nvidia fell another 3% after Jensen Huang's closed-door congressional interview, with Qualcomm, Intel, Sandisk and Oracle also lower.\n\nADP said private payrolls grew 76,000 in November, slightly above expectations. Treasury yields kept climbing; CME FedWatch shows about 90% odds of a 25-basis-point Fed hike at next week's Dec. 9 meeting. Markets were also digesting Warren Buffett's death."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
+            "lang": "en"
+          },
+          {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "marvell-q3-record-lumentum-worries",
+        "originalLang": "en",
+        "title": {
+          "zh": "Marvell季度营收创新高，但收购Lumentum的担忧令股价跌约7%",
+          "en": "Marvell posts record quarter, but Lumentum deal worries sink shares"
+        },
+        "summary": {
+          "zh": "Marvell三季度营收31.55亿美元，同比增52%，数据中心业务增75%，并上调2028财年营收指引至220亿美元以上；但投资者担心收购Lumentum的稀释，股价周三下跌。",
+          "en": "Marvell's Q3 revenue hit a record $3.155B, up 52%, with data center up 75%, and it raised fiscal 2028 guidance above $22B. Shares fell Wednesday on dilution worries over the Lumentum deal."
+        },
+        "sources": [
+          {
+            "name": "Marvell",
+            "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
+            "lang": "en"
+          },
+          {
+            "name": "Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/marvell-beats-q3-estimates-q4-revenue-outlook-tops-consensus-5059616",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "kim-jong-un-ends-china-visit",
+        "originalLang": "zh",
+        "title": {
+          "zh": "金正恩结束首次对华国事访问，从天津乘专列返朝",
+          "en": "Kim Jong Un ends first state visit to China, leaves by train from Tianjin"
+        },
+        "summary": {
+          "zh": "据韩联社，金正恩12月2日晚在天津登上专列回国，结束其第七次访华、也是首次正式国事访问；外界预计他3日经丹东进入新义州。",
+          "en": "Kim boarded his train in Tianjin on the night of Dec. 2, ending his seventh China trip and first full state visit, Yonhap reported. He is expected to cross into Sinuiju via Dandong on Dec. 3."
+        },
+        "body": {
+          "zh": "这是前两日习金会谈的后续。据联合早报援引法新社，金正恩此行获红毯、礼炮和国宴等高规格接待，他对习近平表示，把朝中关系发展成“最为特殊、真诚和持久”的关系是朝鲜外交首要战略任务。\n\n分析人士认为，平壤意在争取实质性经济支持；访问时机也让习近平在本月迈阿密二十国集团峰会与特朗普会面时，掌握金正恩的最新立场。有学者指出，北京近年在政治声明中少提无核化，此次高规格接待被部分韩国学者视为事实上默认朝鲜拥核地位。",
+          "en": "A follow-up to this week's Xi–Kim talks. Citing AFP, Lianhe Zaobao says Kim received a red carpet, gun salute and state banquet, and told Xi that making ties \"the most special, sincere and lasting\" is Pyongyang's top diplomatic priority.\n\nAnalysts say Pyongyang wants real economic support, and the timing lets Xi carry Kim's latest position to his meeting with Trump at the G20 in Miami this month. Some South Korean scholars read the lavish reception as de facto acceptance of North Korea's nuclear status, as Beijing has mentioned denuclearization less often."
+        },
+        "sources": [
+          {
+            "name": "联合早报",
+            "url": "https://www.zaobao.com.sg/news/world/story20261203-10096364",
+            "lang": "zh"
+          },
+          {
+            "name": "香港01",
+            "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417575/",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "ai-plus-urban-governance-plan",
+        "originalLang": "zh",
+        "title": {
+          "zh": "九部门印发“人工智能+城市治理”行动意见",
+          "en": "Nine agencies launch an 'AI+ urban governance' action plan"
+        },
+        "summary": {
+          "zh": "住房城乡建设部等9部门发文，提出到2030年打造一批自主可控的“城市治理智能体”，建设城市更新、工程监管等高质量数据集，并开展试点城市建设。",
+          "en": "China's housing ministry and eight other agencies aim to build self-reliant 'urban governance agents' by 2030, with high-quality datasets for urban renewal and construction oversight, plus pilot cities."
+        },
+        "body": {
+          "zh": "据央视新闻，《关于实施“人工智能+城市治理”行动的意见》要求加快建设城市更新、工程监管、房屋建筑和市政设施管理等高质量数据集，创新应用一批自主可控的行业大模型和智能体。到2030年建成一批标志性创新工程，形成“人工智能+城市治理”生态体系。\n\n支持机制上，将开展试点城市建设，引导创投基金和社会资本参与场景开发运营，建设智能社会治理实验基地和联合实验室；鼓励京津冀、长三角、粤港澳大湾区率先探索协同治理。"
+        },
+        "sources": [
+          {
+            "name": "央视网",
+            "url": "https://news.cctv.cn/2026/12/02/ARTIjX96olvBB3nrbj3mxlzj261202.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "中国政府网",
+            "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7087865.htm",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "openai-dots-chatgpt-plus",
+        "angle": {
+          "zh": "AI助手开始替人登录、下单、开会：写一篇“把钱包交给智能体之前要想清楚的五件事”。",
+          "en": "Agents now sign in, shop and join meetings for you: five questions to ask before handing one your wallet."
+        }
+      }
+    ]
+  }
+}

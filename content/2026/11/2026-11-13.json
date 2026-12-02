@@ -43,7 +43,8 @@
             "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       },
       {
         "id": "gemini-4-hydrogen",
@@ -116,7 +117,8 @@
             "url": "https://www.channelnewsasia.com/world/putin-russia-ukraine-war-deal-us-talks-6547041",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "ukraine-talks"
       },
       {
         "id": "hormuz-tankers-trump-iran",
@@ -148,7 +150,8 @@
             "url": "https://www.justsecurity.org/164226/early-edition-november-12-2026/",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       },
       {
         "id": "colom-mississippi-senate",
@@ -363,7 +366,8 @@
             "url": "https://www.cnbc.com/2026/11/13/nvidia-nvda-stock-jensen-huang-transition.html",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       },
       {
         "id": "reuters-china-nvidia-projects",
@@ -382,7 +386,8 @@
             "url": "https://www.investing.com/news/stock-market-news/exclusivehuang-exit-and-us-scrutiny-imperil-3-billion-in-chinese-ai-projects-reliant-on-nvidia-5024462",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       },
       {
         "id": "nonprofits-sue-ai-labs",
@@ -437,7 +442,8 @@
             "url": "https://www.finanzen.ch/nachrichten/aktien/asian-shares-slide-on-inflation-concerns-mounting-fed-tightening-bets-1036760879",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       },
       {
         "id": "ukraine-largest-prisoner-swap",
@@ -461,7 +467,8 @@
             "url": "https://www.cnfin.com/zs-lb/detail/20261113/4495164_1.html",
             "lang": "zh"
           }
-        ]
+        ],
+        "thread": "ukraine-talks"
       },
       {
         "id": "gaza-nasser-hospital-strike",

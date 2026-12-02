@@ -82,7 +82,8 @@
             "url": "https://thenextweb.com/news/alice-huang-chip-network-ft-nyt-prince-group-pla-suppliers",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       }
     ],
     "world": [
@@ -140,7 +141,8 @@
             "url": "https://www.geo.tv/latest/681886-irans-seven-conditions-to-open-hormuz-strait-revealed",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       },
       {
         "id": "trump-yalta-great-powers-post",
@@ -329,7 +331,8 @@
             "url": "https://www.thenationalnews.com/news/mena/2026/11/22/live-bahrain-attack-iran-war/",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       },
       {
         "id": "un-killer-robots-talks-collapse",

@@ -139,7 +139,8 @@
             "url": "https://www.cnfin.com/gs-lb/detail/20261202/4503140_1.html",
             "lang": "zh"
           }
-        ]
+        ],
+        "thread": "hormuz"
       },
       {
         "id": "eisenkot-coalition-deals-israel",
@@ -292,6 +293,29 @@
             "lang": "zh"
           }
         ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "amazon-ergo-open-weight-model",
+        "angle": {
+          "zh": "开放权重落到企业自建：谁在用自己的芯片换数据不出门。",
+          "en": "Open weights on a company's own racks: private data, on Amazon's chips."
+        }
+      },
+      {
+        "storyId": "openai-gpt-6-2-astra-cracks-aisi-test",
+        "angle": {
+          "zh": "靶场撑不过一下午。安全测试的失效本身，比模型分数更值得写。",
+          "en": "The range did not last an afternoon. The broken test is the story."
+        }
+      },
+      {
+        "storyId": "hormuz-tankers-hit-mines",
+        "angle": {
+          "zh": "海峡再次起火，而美方说眼下不谈。把航运、油价和谈判停摆写在同一条线上。",
+          "en": "Another fire in the strait, and Washington says it is not talking."
+        }
       }
     ]
   }

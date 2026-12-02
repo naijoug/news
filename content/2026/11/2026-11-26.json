@@ -140,7 +140,8 @@
             "url": "https://haberintelifi.aa.com.tr/en/eurasia/lavrov-questions-europes-seriousness-in-pursuing-settlement-in-ukraine/4137390",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "ukraine-talks"
       },
       {
         "id": "japan-type25-hypersonic-hokkaido",
@@ -337,7 +338,8 @@
             "url": "https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       }
     ]
   },
@@ -387,7 +389,8 @@
             "url": "https://www.investing.com/news/stock-market-news/exclusiveus-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say-5052154",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       },
       {
         "id": "eu-sovereign-tech-equity-fund",

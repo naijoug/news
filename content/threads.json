@@ -1,0 +1,17 @@
+{
+  "$schema": "../schemas/threads.schema.json",
+  "threads": [
+    {
+      "slug": "hormuz",
+      "title": { "zh": "美伊与霍尔木兹", "en": "Iran and Hormuz" }
+    },
+    {
+      "slug": "ukraine-talks",
+      "title": { "zh": "俄乌谈判", "en": "Ukraine talks" }
+    },
+    {
+      "slug": "nvidia-chips",
+      "title": { "zh": "英伟达与芯片", "en": "Nvidia and chips" }
+    }
+  ]
+}

@@ -76,7 +76,8 @@
             "url": "https://www.politico.com/news/2026/11/15/bessent-pushes-back-chip-sale-legislation-01166709",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       }
     ],
     "world": [
@@ -101,7 +102,8 @@
             "url": "https://www.bbc.com/news/articles/cqn4e2py48kwo",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       },
       {
         "id": "houthis-advance-near-aden",
@@ -205,7 +207,8 @@
             "url": "https://www.politico.com/news/2026/11/15/bessent-pushes-back-chip-sale-legislation-01166709",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       }
     ],
     "china": [
@@ -315,7 +318,8 @@
             "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-monday-november-16-2026/",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       },
       {
         "id": "alibaba-qwen4-max-preview",
@@ -398,7 +402,8 @@
             "url": "https://english.news.cn/20261116/00055113636b428fb787c33ef0bb7cc5/c.html",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       }
     ],
     "business": [

@@ -33,7 +33,8 @@
         "body": {
           "zh": "黄仁勋周四因婚外情风波（其中涉及一名被美方怀疑为中国从事间谍活动的商人）辞职后，英伟达继任问题成为市场焦点。路透援引英国《金融时报》称，董事会已接触Arm CEO雷内·哈斯。\n\n- 英伟达周五收跌约2%，市值跌破4万亿美元，已连续六周下跌，为2012年10月以来最长连跌。\n- 费城半导体指数跌3.4%，AMD跌8.8%，博通跌4.8%。\n- 公司三季度财报定于下周二发布，被视为检验AI行情韧性的关键。\n\n来源：[路透](https://www.streetinsider.com/Market+Check/Wall+St+slides+as+Nvidia+overhang+weighs+on+tech/27338658.html)、[Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-friday-november-13-dow-sp-500-nasdaq-nvidia-ppi-141451558.html)",
           "en": "Succession is now the focus after Jensen Huang resigned Thursday over revelations of extramarital affairs, including one with a businesswoman US officials suspect of spying for China. Reuters, citing the Financial Times, said the board has approached Arm CEO Rene Haas.\n\n- Nvidia fell about 2% Friday and closed below a $4 trillion market value, its sixth straight weekly decline and the longest such streak since October 2012.\n- The Philadelphia Semiconductor Index fell 3.4%; AMD dropped 8.8% and Broadcom 4.8%.\n- Nvidia reports third-quarter results next Tuesday, a test for the wider AI trade.\n\nSources: [Reuters](https://www.streetinsider.com/Market+Check/Wall+St+slides+as+Nvidia+overhang+weighs+on+tech/27338658.html), [Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-friday-november-13-dow-sp-500-nasdaq-nvidia-ppi-141451558.html)"
-        }
+        },
+        "thread": "nvidia-chips"
       },
       {
         "id": "spacex-74b-ai-campuses",
@@ -140,7 +141,8 @@
             "url": "https://www.zaobao.com.sg/specials/cn/daily-brief/20261114",
             "lang": "zh"
           }
-        ]
+        ],
+        "thread": "ukraine-talks"
       },
       {
         "id": "iran-irgc-bahrain-radar-lng-mine",
@@ -164,7 +166,8 @@
             "url": "https://www.npr.org/2026/11/13/nx-s1-6040038/the-news-roundup-for-november-13-2026",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       }
     ],
     "business": [
@@ -446,7 +449,8 @@
         ],
         "body": {
           "en": "Middle East Eye's update says CENTCOM shot down two IRGC one-way attack drones aimed at Bahrain, and UKMTO counted at least seven tankers attacked around Hormuz in the week to November 11. The UN says 25 seafarers have been killed in 134 maritime incidents since the war began in February. X posts summarizing reports say flows through the strait have fallen sharply, with limited independent confirmation."
-        }
+        },
+        "thread": "hormuz"
       },
       {
         "id": "turkiye-qatar-defense-pact",

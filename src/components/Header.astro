@@ -4,7 +4,7 @@ import UiText from './UiText.astro';
 import { href } from '../lib/urls';
 
 interface Props {
-  current?: 'home' | 'archive' | 'tech' | 'world' | 'business' | 'china';
+  current?: 'home' | 'archive' | 'weeks' | 'search' | 'tech' | 'world' | 'business' | 'china';
 }
 
 const { current } = Astro.props;
@@ -16,6 +16,8 @@ const { current } = Astro.props;
       <a href={href('rss.xml')}>
         <UiText zh="订阅" en="RSS" />
       </a>
+      <span class="mark-dot" aria-hidden="true">·</span>
+      <a href={href('atom.xml')}>Atom</a>
       <span class="mark-dot" aria-hidden="true">·</span>
       <button type="button" class="theme-toggle" id="ui-toggle">
         <span class="ui-zh">英文</span>
@@ -37,6 +39,16 @@ const { current } = Astro.props;
         <li>
           <a href={href('archive/')} aria-current={current === 'archive' ? 'page' : undefined}>
             <UiText zh="归档" en="Archive" />
+          </a>
+        </li>
+        <li>
+          <a href={href('weeks/')} aria-current={current === 'weeks' ? 'page' : undefined}>
+            <UiText zh="周览" en="Weekly" />
+          </a>
+        </li>
+        <li>
+          <a href={href('search/')} aria-current={current === 'search' ? 'page' : undefined}>
+            <UiText zh="检索" en="Search" />
           </a>
         </li>
         {

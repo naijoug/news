@@ -131,7 +131,8 @@
             "url": "https://tass.com/world/2219889",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       }
     ],
     "business": [
@@ -171,7 +172,8 @@
             "url": "https://www.axios.com/2026/11/17/nvidia-earnings-jensen-huang-colette-kress",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       },
       {
         "id": "wall-street-nov17-sp500-below-200dma",
@@ -295,7 +297,8 @@
             "url": "https://www.investing.com/news/stock-market-news/nvidia-stops-shipping-usapproved-ai-chips-to-china-5035204",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       },
       {
         "id": "trump-backs-lutnick-chip-controls",
@@ -319,7 +322,8 @@
             "url": "https://www.zaobao.com.sg/en/news/world/donald-j-trump-backs-howard-lutnick-infighting-over-china-policy-intensifies",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       },
       {
         "id": "agentaus-1-sovereign-model",
@@ -373,7 +377,8 @@
             "url": "https://www.thenationalnews.com/business/energy/2026/11/18/adnoc-ls-ship-attacked-at-strait-of-hormuz-with-one-crew-member-missing/",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       },
       {
         "id": "odesa-drone-strike",

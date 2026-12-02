@@ -38,7 +38,8 @@
             "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       },
       {
         "id": "tencent-hy4-flash-open-weights",
@@ -182,7 +183,8 @@
             "url": "https://www.cbsnews.com/news/putin-russia-ukraine-bridge-strike/",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "ukraine-talks"
       },
       {
         "id": "houthi-strike-riyadh-pif-tower",
@@ -546,7 +548,8 @@
             "url": "https://www.thepaper.cn/expressNews/2026-11-20",
             "lang": "zh"
           }
-        ]
+        ],
+        "thread": "ukraine-talks"
       }
     ],
     "business": [

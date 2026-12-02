@@ -19,7 +19,7 @@ interface Props {
   titleEn?: string;
   description: string;
   path: string;
-  current?: 'home' | 'archive' | 'tech' | 'world' | 'business' | 'china';
+  current?: 'home' | 'archive' | 'weeks' | 'search' | 'tech' | 'world' | 'business' | 'china';
   noindex?: boolean;
   prev?: string;
   next?: string;
@@ -28,6 +28,7 @@ interface Props {
 const { title, titleEn = title, description, path, current, noindex = false, prev, next } = Astro.props;
 const canonical = absolute(path);
 const rss = absolute('rss.xml');
+const atom = absolute('atom.xml');
 ---
 
 <!doctype html>
@@ -81,6 +82,7 @@ const rss = absolute('rss.xml');
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     <link rel="alternate" type="application/rss+xml" title="朝夕" href={rss} />
+    <link rel="alternate" type="application/atom+xml" title="朝夕" href={atom} />
     <link rel="icon" href={href('favicon.svg')} type="image/svg+xml" />
     <link rel="apple-touch-icon" href={href('apple-touch-icon.png')} />
     {noindex && <meta name="robots" content="noindex, nofollow" />}

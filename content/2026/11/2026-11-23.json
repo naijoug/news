@@ -124,7 +124,8 @@
             "url": "https://www.straitstimes.com/world/middle-east/iran-to-ration-electricity-as-war-hits-energy-network",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       },
       {
         "id": "trump-permanent-iran-deal",
@@ -148,7 +149,8 @@
             "url": "https://news.rthk.hk/rthk/ch/component/k2/1878732-20261122.htm",
             "lang": "zh"
           }
-        ]
+        ],
+        "thread": "hormuz"
       }
     ],
     "business": [
@@ -334,7 +336,8 @@
             "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       },
       {
         "id": "indonesia-candy-factory-fire",

@@ -150,7 +150,8 @@
             "url": "https://english.alarabiya.net/News/world/2026/11/30/eu-nato-representatives-in-kyiv-for-talks-on-security-guarantees-ukrainian-official-says",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "ukraine-talks"
       }
     ],
     "business": [
@@ -371,7 +372,8 @@
             "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       },
       {
         "id": "stepfun-step-5-flagship-model",
@@ -452,7 +454,8 @@
             "url": "https://www.timesofisrael.com/liveblog_entry/iran-threatens-to-target-us-data-centers-across-the-middle-east-if-attacked/",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       }
     ],
     "business": [

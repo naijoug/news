@@ -62,7 +62,8 @@
             "url": "https://apnews.com/article/nvidia-export-controls-chips-china-remote-access-60f868d3bb430b85a8657b27d421096e",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       },
       {
         "id": "nvidia-board-rules-out-huang-return",
@@ -96,7 +97,8 @@
             "url": "https://m.yicai.com/epaper/pc/202611/17/node_A01.html",
             "lang": "zh"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       }
     ],
     "world": [
@@ -127,7 +129,8 @@
             "url": "https://www.aa.com.tr/en/asia-pacific/pakistan-says-it-hasnt-given-up-on-efforts-to-bring-us-iran-back-to-negotiating-table/4127158",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       },
       {
         "id": "ebola-drc-six-months",
@@ -427,7 +430,8 @@
             "url": "https://worldwatch.media/en/digest/2026-11-17",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       },
       {
         "id": "russian-aircraft-japan-airspace",

@@ -4,6 +4,7 @@ import os from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
+import { isoWeekId } from './weeks.mjs';
 import {
   isRealDate,
   sectionsMatchSchema,
@@ -238,6 +239,84 @@ test('unexpected files fail', () => {
     'notes.json': day(),
   });
   assert.match(messages(result), /path must be content\/YYYY\/MM/);
+});
+
+test('thread, picks, and a weekly file are optional and checked', () => {
+  const bare = withTree({
+    '2026/10/2026-10-27.json': day(),
+  });
+  assert.equal(bare.ok, true, messages(bare));
+
+  const missingRegistry = withTree({
+    '2026/10/2026-10-27.json': day({
+      am: emptyPart([story({ thread: 'hormuz' })]),
+    }),
+  });
+  assert.match(messages(missingRegistry), /threads\.json/);
+
+  const unknown = withTree({
+    'threads.json': {
+      threads: [{ slug: 'other-line', title: { zh: '其他', en: 'Other' } }],
+    },
+    '2026/10/2026-10-27.json': day({
+      am: emptyPart([story({ thread: 'hormuz' })]),
+    }),
+  });
+  assert.match(messages(unknown), /not listed in content\/threads\.json/);
+
+  const duplicateSlug = withTree({
+    'threads.json': {
+      threads: [
+        { slug: 'hormuz', title: { zh: '甲', en: 'One' } },
+        { slug: 'hormuz', title: { zh: '乙', en: 'Two' } },
+      ],
+    },
+    '2026/10/2026-10-27.json': day(),
+  });
+  assert.match(messages(duplicateSlug), /duplicates/);
+
+  const badPick = withTree({
+    '2026/10/2026-10-27.json': day({
+      am: {
+        ...emptyPart([story()]),
+        picks: [{ storyId: 'missing-id', angle: { zh: '一个角度' } }],
+      },
+    }),
+  });
+  assert.match(messages(badPick), /not a story in am/);
+
+  const goodPick = withTree({
+    'threads.json': {
+      threads: [{ slug: 'hormuz', title: { zh: '霍尔木兹', en: 'Hormuz' } }],
+    },
+    '2026/10/2026-10-27.json': day({
+      am: {
+        ...emptyPart([story({ thread: 'hormuz' })]),
+        picks: [{ storyId: 'sample-story', angle: { zh: '一个角度', en: 'An angle.' } }],
+      },
+    }),
+  });
+  assert.equal(goodPick.ok, true, messages(goodPick));
+
+  const week = isoWeekId('2026-10-27');
+  const curated = withTree({
+    '2026/10/2026-10-27.json': day(),
+    [`weekly/${week}.json`]: {
+      week,
+      lead: { zh: '这一周的导语。', en: 'Lead for this week.' },
+      picks: [{ date: '2026-10-27', id: 'sample-story' }],
+    },
+  });
+  assert.equal(curated.ok, true, messages(curated));
+
+  const outside = withTree({
+    '2026/10/2026-10-27.json': day(),
+    'weekly/2026-W01.json': {
+      week: '2026-W01',
+      picks: [{ date: '2026-10-27', id: 'sample-story' }],
+    },
+  });
+  assert.match(messages(outside), /not in 2026-W01/);
 });
 
 test('a UTF-8 BOM fails', () => {

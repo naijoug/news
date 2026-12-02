@@ -1,0 +1,59 @@
+---
+import Base from '../../layouts/Base.astro';
+import UiText from '../../components/UiText.astro';
+import { getWeeks, weekPath } from '../../lib/catalog';
+import { hasRealDay } from '../../lib/editions';
+import { href } from '../../lib/urls';
+
+const weeks = getWeeks();
+---
+
+<Base
+  title="朝夕 · 周览"
+  titleEn="朝夕 · Weekly"
+  description="按 ISO 周回看。周一到周日。有手辑就读所辑，否则按栏目列标题。"
+  path="weeks/"
+  current="weeks"
+  noindex={!hasRealDay()}
+>
+  <header class="page-head">
+    <p class="eyebrow">
+      <UiText zh="七日" en="Seven days" />
+    </p>
+    <h1>
+      <UiText zh="周览" en="Weekly" />
+    </h1>
+    <p class="dek">
+      <UiText
+        zh="一周从周一起，到周日止。写了手辑就读所辑，否则按栏目列标题。"
+        en="Monday through Sunday. A curated file replaces the section list."
+      />
+    </p>
+  </header>
+  <ol class="days week-index">
+    {
+      weeks.map((week) => (
+        <li class="day">
+          <time datetime={week.start}>
+            <a href={href(weekPath(week))}>
+              <UiText zh={week.label} en={week.labelEn} />
+            </a>
+            <span>
+              <UiText zh={week.rangeLabel} en={week.rangeLabelEn} />
+            </span>
+          </time>
+          <div class="day-links">
+            <a href={href(weekPath(week))}>
+              <UiText zh={`${week.storyCount} 则`} en={`${week.storyCount} stories`} />
+            </a>
+            {week.curated && (
+              <span class="week-mark">
+                <UiText zh="所辑" en="Curated" />
+              </span>
+            )}
+          </div>
+        </li>
+      ))
+    }
+  </ol>
+</Base>

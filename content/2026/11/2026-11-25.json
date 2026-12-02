@@ -77,7 +77,8 @@
             "url": "https://www.bostonglobe.com/2026/11/23/nation/nvidia-elizabeth-warren-senate-jensen-huang/",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       }
     ],
     "world": [
@@ -437,7 +438,8 @@
             "url": "https://www.arabnews.com/middle-east/two-oil-tankers-hit-mines-in-the-strait-of-hormuz-irgc-says-3012180",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       }
     ],
     "business": [

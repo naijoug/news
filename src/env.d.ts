@@ -25,11 +25,22 @@ interface FeedItem {
   pubDate: string;
   text: string;
   html: string;
+  category?: string;
+}
+
+interface AtomItem {
+  title: string;
+  link: string;
+  updated: string;
+  text: string;
+  html: string;
+  category?: string;
 }
 
 declare module '../../scripts/feed.mjs' {
   export function xmlEscape(value: string): string;
   export function storyPubDate(date: string, part: string): string;
+  export function storyPubISO(date: string, part: string): string;
   export function renderStoryText(story: FeedStory): string;
   export function renderStoryHtml(story: FeedStory): string;
   export function renderRss(input: {
@@ -40,4 +51,19 @@ declare module '../../scripts/feed.mjs' {
     language?: string;
     items: FeedItem[];
   }): string;
+  export function renderAtom(input: {
+    title: string;
+    link: string;
+    selfUrl: string;
+    description: string;
+    updated?: string;
+    items: AtomItem[];
+  }): string;
+}
+
+declare module '../../scripts/weeks.mjs' {
+  export function isoWeekId(iso: string): string;
+  export function isoWeekRange(id: string): { start: string; end: string };
+  export function isIsoWeek(id: string): boolean;
+  export function dateInIsoWeek(iso: string, id: string): boolean;
 }

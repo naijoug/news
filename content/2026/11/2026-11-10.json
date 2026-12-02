@@ -34,7 +34,8 @@
             "url": "https://www.investing.com/news/stock-market-news/explainerwhat-we-know-about-nvidias-probe-into-ceo-jensen-huang-5010580",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       },
       {
         "id": "meta-muse-ember",
@@ -112,7 +113,8 @@
             "url": "https://www.euronews.com/2026/11/09/trump-says-us-has-won-iran-war-as-rubio-reports-no-progress-in-talks",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       },
       {
         "id": "g7-paris-ukraine-rubio",
@@ -136,7 +138,8 @@
             "url": "https://www.dw.com/en/g7-ministers-meet-as-europe-seeks-greater-say-in-ukraine-peace-talks/a-79894960",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "ukraine-talks"
       }
     ],
     "business": [
@@ -393,7 +396,8 @@
             "url": "https://www.theguardian.com/world/live/2026/nov/10/ukraine-russia-war-us-talks-abu-dhabi-europe-latest-news-updates",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "ukraine-talks"
       },
       {
         "id": "trump-iran-end-fairly-soon",
@@ -421,7 +425,8 @@
             "url": "https://english.news.cn/20261110/eee10e4fe129421394627f7e1015fc4e/c.html",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       }
     ],
     "business": [

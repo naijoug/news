@@ -2,14 +2,19 @@ import Ajv2020 from 'ajv/dist/2020.js';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { dateInIsoWeek, isIsoWeek } from './weeks.mjs';
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const schemaPath = path.join(repoRoot, 'schemas', 'edition.schema.json');
+const threadsSchemaPath = path.join(repoRoot, 'schemas', 'threads.schema.json');
+const weeklySchemaPath = path.join(repoRoot, 'schemas', 'weekly.schema.json');
 const examplePath = path.join(repoRoot, 'schemas', 'edition.example.json');
 const sectionsPath = path.join(repoRoot, 'schemas', 'sections.json');
 
 const FILE_RE = /^(\d{4})\/(\d{2})\/(\d{4}-\d{2}-\d{2})\.json$/;
 const OLD_FILE_RE = /^(\d{4})\/(\d{2})\/(\d{4}-\d{2}-\d{2})-(morning|evening)\.json$/;
+const WEEK_RE = /^weekly\/(\d{4}-W\d{2})\.json$/;
+const THREADS_FILE = 'threads.json';
 const LANGS = ['zh', 'en'];
 
 const FIELD_HINTS = {
@@ -30,6 +35,14 @@ const FIELD_HINTS = {
 
 export function loadSchema() {
   return JSON.parse(fs.readFileSync(schemaPath, 'utf8'));
+}
+
+export function loadThreadsSchema() {
+  return JSON.parse(fs.readFileSync(threadsSchemaPath, 'utf8'));
+}
+
+export function loadWeeklySchema() {
+  return JSON.parse(fs.readFileSync(weeklySchemaPath, 'utf8'));
 }
 
 export function sectionIds() {
@@ -74,8 +87,11 @@ function formatAjvError(error) {
       if (String(error.schema).includes('https://') || String(error.message).includes('https://')) {
         return `${loc} must be an https URL`;
       }
-      if (error.instancePath.endsWith('/id')) {
+      if (error.instancePath.endsWith('/id') || error.instancePath.endsWith('/storyId')) {
         return `${loc} must be a lowercase id of letters, digits, and hyphens (used in the story URL)`;
+      }
+      if (error.instancePath.endsWith('/thread') || error.instancePath.endsWith('/slug')) {
+        return `${loc} must be a lowercase slug of letters, digits, and hyphens`;
       }
       return `${loc} ${error.message}`;
     default:
@@ -220,7 +236,58 @@ function contentErrors(data, ids) {
     const blocking = errors.some((message) => message.includes('missing') || message.includes('unknown'));
     if (!blocking) errors.push('day has no stories; add at least one across am or pm');
   }
+  errors.push(...relationErrors(data, ids));
   return errors;
+}
+
+function relationErrors(data, ids) {
+  const errors = [];
+  if (!data || typeof data !== 'object' || Array.isArray(data)) return errors;
+  for (const partId of ['am', 'pm']) {
+    if (!Object.prototype.hasOwnProperty.call(data, partId)) continue;
+    const part = data[partId];
+    if (!part || typeof part !== 'object' || Array.isArray(part)) continue;
+    const storyIds = new Set();
+    for (const id of ids) {
+      const list = part[id];
+      if (!Array.isArray(list)) continue;
+      for (const story of list) {
+        if (story && typeof story === 'object' && typeof story.id === 'string') storyIds.add(story.id);
+      }
+    }
+    if (!Object.prototype.hasOwnProperty.call(part, 'picks') || !Array.isArray(part.picks)) continue;
+    const seen = new Set();
+    part.picks.forEach((pick, index) => {
+      if (!pick || typeof pick !== 'object' || typeof pick.storyId !== 'string') return;
+      const loc = `/${partId}/picks/${index}/storyId`;
+      if (!storyIds.has(pick.storyId)) {
+        errors.push(`${loc} ${JSON.stringify(pick.storyId)} is not a story in ${partId}`);
+      }
+      if (seen.has(pick.storyId)) errors.push(`${loc} duplicates an earlier pick in ${partId}`);
+      seen.add(pick.storyId);
+    });
+  }
+  return errors;
+}
+
+function storyRefs(data) {
+  const threads = [];
+  const stories = new Map();
+  if (!data || typeof data !== 'object') return { threads, stories };
+  for (const partId of ['am', 'pm']) {
+    const part = data[partId];
+    if (!part || typeof part !== 'object') continue;
+    for (const sectionId of ['tech', 'world', 'business', 'china']) {
+      const list = part[sectionId];
+      if (!Array.isArray(list)) continue;
+      for (const story of list) {
+        if (!story || typeof story !== 'object' || typeof story.id !== 'string') continue;
+        stories.set(story.id, true);
+        if (typeof story.thread === 'string') threads.push(story.thread);
+      }
+    }
+  }
+  return { threads, stories };
 }
 
 function compile(schema) {
@@ -268,18 +335,85 @@ function listFiles(dir) {
   return out.sort();
 }
 
-export function validateContentTree(contentDir, { schema = loadSchema() } = {}) {
+function parseJson(text) {
+  try {
+    return { data: JSON.parse(text) };
+  } catch (error) {
+    const message = error instanceof Error ? error.message : String(error);
+    return { error: `invalid JSON: ${message}` };
+  }
+}
+
+function registrySlugs(data) {
+  const slugs = new Map();
+  const errors = [];
+  const list = data && typeof data === 'object' ? data.threads : undefined;
+  if (!Array.isArray(list)) return { slugs, errors };
+  list.forEach((thread, index) => {
+    if (!thread || typeof thread !== 'object' || typeof thread.slug !== 'string') return;
+    if (slugs.has(thread.slug)) {
+      errors.push(`/threads/${index}/slug duplicates ${slugs.get(thread.slug)}`);
+    } else {
+      slugs.set(thread.slug, `/threads/${index}`);
+    }
+  });
+  return { slugs, errors };
+}
+
+function weeklyRelationErrors(data, weekFromName, storiesByDate) {
+  const errors = [];
+  if (!data || typeof data !== 'object') return errors;
+  if (typeof data.week === 'string' && data.week !== weekFromName) {
+    errors.push(`filename week is ${weekFromName} but "week" is ${JSON.stringify(data.week)}`);
+  }
+  const week = typeof data.week === 'string' ? data.week : weekFromName;
+  if (!isIsoWeek(week)) errors.push(`week ${week} is not a real ISO week`);
+  if (!Array.isArray(data.picks)) return errors;
+  const seen = new Set();
+  data.picks.forEach((pick, index) => {
+    if (!pick || typeof pick !== 'object') return;
+    const loc = `/picks/${index}`;
+    if (typeof pick.date !== 'string' || typeof pick.id !== 'string') return;
+    const key = `${pick.date}/${pick.id}`;
+    if (seen.has(key)) errors.push(`${loc} duplicates ${key}`);
+    seen.add(key);
+    if (isIsoWeek(week) && !dateInIsoWeek(pick.date, week)) {
+      errors.push(`${loc}/date ${pick.date} is not in ${week} (Monday–Sunday)`);
+    }
+    const dayStories = storiesByDate.get(pick.date);
+    if (!dayStories) {
+      errors.push(`${loc}/date ${pick.date} has no day file`);
+    } else if (!dayStories.has(pick.id)) {
+      errors.push(`${loc}/id ${JSON.stringify(pick.id)} is not a story on ${pick.date}`);
+    }
+  });
+  return errors;
+}
+
+export function validateContentTree(
+  contentDir,
+  { schema = loadSchema(), threadsSchema = loadThreadsSchema(), weeklySchema = loadWeeklySchema() } = {},
+) {
   const validate = compile(schema);
+  const validateThreads = compile(threadsSchema);
+  const validateWeekly = compile(weeklySchema);
   const ids = schema.$defs.part.required;
   const errors = [];
   const files = listFiles(contentDir);
   const seen = new Map();
+  const storiesByDate = new Map();
+  const usedThreads = [];
+  let dayCount = 0;
+  let threadsFile = null;
+  const weeklyFiles = [];
+
   if (files.length === 0) {
     errors.push({
       file: path.relative(repoRoot, contentDir) || 'content',
       messages: ['no day files found; add content/YYYY/MM/YYYY-MM-DD.json'],
     });
   }
+
   for (const file of files) {
     const relPath = path.relative(contentDir, file).split(path.sep).join('/');
     const display = `content/${relPath}`;
@@ -288,8 +422,32 @@ export function validateContentTree(contentDir, { schema = loadSchema() } = {}) 
       errors.push({ file: display, messages: [raw.error] });
       continue;
     }
+    if (relPath === THREADS_FILE) {
+      threadsFile = { display, text: raw.text };
+      continue;
+    }
+    if (WEEK_RE.test(relPath)) {
+      weeklyFiles.push({ display, text: raw.text, week: WEEK_RE.exec(relPath)[1] });
+      continue;
+    }
+    if (!FILE_RE.test(relPath) && !OLD_FILE_RE.test(relPath)) {
+      errors.push({
+        file: display,
+        messages: [
+          'path must be content/YYYY/MM/YYYY-MM-DD.json, content/threads.json, or content/weekly/YYYY-Www.json',
+        ],
+      });
+      continue;
+    }
+    dayCount += 1;
     const messages = validateDocument(raw.text, { relPath, validate, ids });
     const match = FILE_RE.exec(relPath);
+    const parsed = parseJson(raw.text);
+    if (match && parsed.data && typeof parsed.data.date === 'string') {
+      const refs = storyRefs(parsed.data);
+      storiesByDate.set(parsed.data.date, refs.stories);
+      for (const slug of refs.threads) usedThreads.push({ display, slug });
+    }
     if (match && messages.length === 0) {
       const key = match[3];
       if (seen.has(key)) messages.push(`duplicates ${seen.get(key)}`);
@@ -297,7 +455,61 @@ export function validateContentTree(contentDir, { schema = loadSchema() } = {}) 
     }
     if (messages.length > 0) errors.push({ file: display, messages });
   }
-  return { ok: errors.length === 0, files: files.length, errors };
+
+  if (dayCount === 0 && !errors.some((item) => item.messages.some((message) => message.includes('no day files')))) {
+    errors.push({
+      file: 'content',
+      messages: ['no day files found; add content/YYYY/MM/YYYY-MM-DD.json'],
+    });
+  }
+
+  let knownSlugs = null;
+  if (threadsFile) {
+    const messages = [];
+    const parsed = parseJson(threadsFile.text);
+    if (parsed.error) messages.push(parsed.error);
+    else if (!validateThreads(parsed.data) && validateThreads.errors) {
+      messages.push(...validateThreads.errors.map(formatAjvError));
+    }
+    if (parsed.data) {
+      const registry = registrySlugs(parsed.data);
+      messages.push(...registry.errors);
+      knownSlugs = registry.slugs;
+    }
+    if (messages.length > 0) errors.push({ file: threadsFile.display, messages });
+  } else if (usedThreads.length > 0) {
+    errors.push({
+      file: 'content/threads.json',
+      messages: ['missing registry; stories set "thread" but content/threads.json does not exist'],
+    });
+  }
+
+  if (knownSlugs) {
+    for (const used of usedThreads) {
+      if (!knownSlugs.has(used.slug)) {
+        errors.push({
+          file: used.display,
+          messages: [`thread ${JSON.stringify(used.slug)} is not listed in content/threads.json`],
+        });
+      }
+    }
+  }
+
+  const seenWeeks = new Map();
+  for (const weekly of weeklyFiles) {
+    const messages = [];
+    const parsed = parseJson(weekly.text);
+    if (parsed.error) messages.push(parsed.error);
+    else if (!validateWeekly(parsed.data) && validateWeekly.errors) {
+      messages.push(...validateWeekly.errors.map(formatAjvError));
+    }
+    if (parsed.data) messages.push(...weeklyRelationErrors(parsed.data, weekly.week, storiesByDate));
+    if (seenWeeks.has(weekly.week)) messages.push(`duplicates ${seenWeeks.get(weekly.week)}`);
+    seenWeeks.set(weekly.week, weekly.display);
+    if (messages.length > 0) errors.push({ file: weekly.display, messages });
+  }
+
+  return { ok: errors.length === 0, files: dayCount, errors };
 }
 
 export function validateExampleFile(file = examplePath, { schema = loadSchema() } = {}) {

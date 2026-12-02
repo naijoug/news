@@ -33,7 +33,8 @@
             "url": "https://www.moneycontrol.com/news/business/companies/nvidia-is-preparing-to-oust-ceo-jensen-huang-wsj-reports-14077450.html",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       },
       {
         "id": "nwpu-h200-chips",
@@ -61,7 +62,8 @@
             "url": "https://www.aljazeera.com/news/2026/11/11/chinese-university-buys-nvidia-ai-h200-chips-despite-us-ban-records-show",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       }
     ],
     "world": [
@@ -286,7 +288,8 @@
             "url": "https://www.washingtonpost.com/technology/2026/11/12/nvidia-board-weighs-jensen-huangs-future-after-affair-with-allege-chinese-spy/",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       },
       {
         "id": "china-ai-overseas-compute",
@@ -310,7 +313,8 @@
             "url": "https://www.anthropic.com/legal/supported-regions",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       },
       {
         "id": "alphagenome-2-gemini-decisions",
@@ -365,7 +369,8 @@
             "url": "https://cbgc.scol.com.cn/news/8135937",
             "lang": "zh"
           }
-        ]
+        ],
+        "thread": "ukraine-talks"
       },
       {
         "id": "indonesia-gibran-resigns",
@@ -408,7 +413,8 @@
             "url": "https://www.aa.com.tr/en/world/morning-briefing-nov-12/4121709",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       }
     ],
     "business": [
@@ -522,7 +528,8 @@
             "url": "https://www.yicai.com/news/103438169.html",
             "lang": "zh"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       },
       {
         "id": "cho-hyun-china-visit",

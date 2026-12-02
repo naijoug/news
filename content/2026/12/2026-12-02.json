@@ -318,5 +318,317 @@
         }
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "huang-house-testimony-chip-diversion",
+        "originalLang": "en",
+        "title": {
+          "zh": "黄仁勋在国会闭门问询中承认部分英伟达芯片流入中国",
+          "en": "Jensen Huang concedes some Nvidia chips were diverted to China, lawmakers say"
+        },
+        "summary": {
+          "zh": "英伟达CEO黄仁勋12月1日接受众议院外交委员会和中国问题特别委员会逾11小时闭门问询。民主党议员米克斯称，黄仁勋宣誓承认部分英伟达芯片曾被转运至中国，与其此前否认的说法不同。",
+          "en": "Nvidia CEO Jensen Huang faced more than 11 hours of closed-door questioning by two House committees on Dec. 1. Rep. Gregory Meeks said Huang admitted under oath that some Nvidia chips had been diverted to China, unlike his earlier denials."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+            "lang": "en"
+          },
+          {
+            "name": "House Foreign Affairs Committee (Democrats)",
+            "url": "https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/",
+            "lang": "en"
+          },
+          {
+            "name": "Axios",
+            "url": "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling",
+            "lang": "en"
+          }
+        ],
+        "body": {
+          "en": "Lawmakers questioned Huang about his relationship with Megaspeed executive Alice Huang, whom the U.S. suspects of being a Chinese spy, alleged chip smuggling to China, and his ties to the White House.\n\n- In prepared remarks, Huang said Nvidia had \"complied with all applicable export control and national security laws\" and that Megaspeed \"did not divert chips to China, to the best of my knowledge.\"\n- Rep. John Moolenaar, chair of the House China committee, said Huang \"dropped his longstanding argument that chip smuggling is 'fake news.'\"\n- Rep. Brian Mast accused him of \"willful blindness\" on national security.\n- Meeks said Huang regularly deletes his text messages and committed to preserving messages with the president and senior officials going forward.\n\nSource: [CNBC](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html).",
+          "zh": "议员们就黄仁勋与新加坡云计算公司Megaspeed高管Alice Huang（美方怀疑其为中国间谍）的关系、芯片走私中国的指控，以及他与白宫的关系进行问询。\n\n- 黄仁勋在书面陈述中称，英伟达“遵守了所有适用的出口管制和国家安全法律”，并称“据我所知，Megaspeed没有把芯片转运到中国”。\n- 众议院中国问题特别委员会主席穆勒纳尔称，黄仁勋放弃了芯片走私是“假新闻”的一贯说法。\n- 众议员马斯特指其在国家安全问题上“故意视而不见”。\n- 米克斯称黄仁勋经常删除短信，并承诺今后保留与总统及高级官员的往来信息。\n\n来源：[CNBC](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html)。"
+        },
+        "thread": "nvidia-chips"
+      },
+      {
+        "id": "nvidia-spacex-kyber-galaxy",
+        "originalLang": "en",
+        "title": {
+          "zh": "英伟达与SpaceX推出太空AI计算系统Kyber Galaxy，计划2027年发射",
+          "en": "Nvidia and SpaceX unveil Kyber Galaxy, an orbital AI system set to launch in 2027"
+        },
+        "summary": {
+          "zh": "英伟达发布为太空重新设计的AI计算系统Kyber Galaxy，集成72颗Rubin GPU，体积约为地面同类Kyber机架的三分之一，将于明年由SpaceX送入轨道，用于在轨推理等任务。",
+          "en": "Nvidia unveiled Kyber Galaxy, an AI system redesigned for space with 72 Rubin GPUs in a box about one-third the size of its Earth-based Kyber rack. SpaceX will launch it into orbit next year for tasks such as inference."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+            "lang": "en"
+          },
+          {
+            "name": "NVIDIA Newsroom",
+            "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+            "lang": "en"
+          }
+        ],
+        "thread": "nvidia-chips"
+      },
+      {
+        "id": "ai-labs-plead-for-regulation",
+        "originalLang": "en",
+        "title": {
+          "zh": "Anthropic、OpenAI等头部AI公司再度呼吁立法监管",
+          "en": "Top AI labs again call for binding regulation"
+        },
+        "summary": {
+          "zh": "据Axios报道，ChatGPT发布四周年之际，Anthropic的阿莫代伊提议强制风险评估、独立审计及新模型用于研发下一代前暂停60至90天；奥特曼与布罗克曼呼吁为超级智能设定共同上限。白宫科技顾问萨克斯批评这是“监管俘获”。",
+          "en": "On ChatGPT's fourth anniversary, Anthropic's Dario Amodei proposed mandatory risk assessments, independent audits and a 60-90 day pause between models; Altman and Brockman urged shared limits on superintelligence. David Sacks called it \"regulatory capture,\" Axios said."
+        },
+        "sources": [
+          {
+            "name": "Axios",
+            "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "houthi-strike-yemeni-troops-saudi",
+        "originalLang": "en",
+        "title": {
+          "zh": "胡塞武装导弹袭击沙特境内也门政府军基地，死亡升至31人",
+          "en": "Houthi missile strike on Yemeni troops in Saudi Arabia kills 31"
+        },
+        "summary": {
+          "zh": "也门军方消息人士告诉新华社，胡塞武装11月30日深夜用导弹袭击沙特西南部阿西尔地区一处驻有也门政府军的基地，已致31人死亡、逾100人受伤，死亡人数可能继续上升。沙特和也门政府尚未发表官方声明。",
+          "en": "A Houthi missile attack late on Nov. 30 on a base housing Yemeni government forces in Saudi Arabia's Asir region has killed 31 and wounded more than 100, a Yemeni military source told Xinhua. Neither Riyadh nor the Yemeni government had commented."
+        },
+        "sources": [
+          {
+            "name": "Xinhua",
+            "url": "https://english.news.cn/20261202/62a18633d7cb42fd885a1a0ab69b800b/c.html",
+            "lang": "en"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "un-report-israel-war-crimes-lebanon",
+        "originalLang": "en",
+        "title": {
+          "zh": "联合国人权报告：以色列在黎巴嫩的行为构成战争罪，可能构成危害人类罪",
+          "en": "UN rights report finds Israeli war crimes in Lebanon, possible crimes against humanity"
+        },
+        "summary": {
+          "zh": "联合国人权高专办发布报告，认为以色列无人机袭击明确标识的救援人员、医护人员和记者构成战争罪，强迫黎南部数十万平民流离失所可能构成危害人类罪；报告同时认定真主党对以北部平民的袭击构成战争罪。",
+          "en": "A UN rights office report found Israeli drone strikes on marked rescuers, medics and journalists were war crimes, and mass forced displacement in south Lebanon likely crimes against humanity. It found Hezbollah attacks on northern Israel were also war crimes."
+        },
+        "sources": [
+          {
+            "name": "UN News",
+            "url": "https://news.un.org/en/story/2026/12/1168906",
+            "lang": "en"
+          },
+          {
+            "name": "OHCHR",
+            "url": "https://www.ohchr.org/en/press-releases/2026/12/lebanon-un-human-rights-report-charges-war-crimes-and-crimes-against",
+            "lang": "en"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026",
+            "lang": "en"
+          }
+        ],
+        "body": {
+          "en": "The report covers violations by all parties between 2 March and 15 June 2026, plus Israeli attacks on southern Lebanon since then. Investigators interviewed more than 350 victims, witnesses and officials.\n\n- It says Hezbollah's presence \"provided no military necessity for Israel's destruction of 60 villages and 23,000 homes.\"\n- On 8 April, Israeli strikes hit more than 100 locations within 10 minutes, killing at least 370 people, citing Lebanese authorities.\n- High Commissioner Volker Türk urged Israel to let displaced Lebanese return and said accountability was a message to \"any new government that is being formed\" in Israel.\n\nSource: [UN News](https://news.un.org/en/story/2026/12/1168906).",
+          "zh": "报告涵盖2026年3月2日至6月15日各方的违法行为，以及此后以军对黎巴嫩南部的持续袭击。调查人员访谈了350多名受害者、证人和官员。\n\n- 报告称，真主党在当地的军事存在“不构成以色列摧毁60个村庄和2.3万栋房屋的军事必要”。\n- 援引黎方数据，4月8日以军在10分钟内空袭黎境内100多处地点，造成至少370人死亡。\n- 联合国人权事务高级专员蒂尔克敦促以色列允许流离失所者返乡，并称追责是向以色列“正在组建的任何新政府”发出的信息。\n\n来源：[UN News](https://news.un.org/en/story/2026/12/1168906)。"
+        }
+      }
+    ],
+    "business": [
+      {
+        "id": "warren-buffett-dies-at-96",
+        "originalLang": "en",
+        "title": {
+          "zh": "“股神”巴菲特去世，享年96岁",
+          "en": "Warren Buffett dies at 96"
+        },
+        "summary": {
+          "zh": "伯克希尔·哈撒韦宣布，荣誉董事长沃伦·巴菲特于美国时间12月1日安详离世，享年96岁。董事会主席霍华德·巴菲特称公司“交在了很好的人手中”；公司和家人将在下届股东大会上纪念他。",
+          "en": "Berkshire Hathaway said Chairman Emeritus Warren Buffett passed away peacefully on Dec. 1 at 96. Board chairman Howard Buffett said the company is \"in excellent hands\"; Berkshire and the family will honor him at the next annual meeting."
+        },
+        "sources": [
+          {
+            "name": "Berkshire Hathaway",
+            "url": "https://berkshirehathaway.com/news/dec0126.pdf",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/warren-buffett-dies-philanthropy-berkshire-hathaway-omaha-eb3d24dc3a4446eb853d72a21edd84e0",
+            "lang": "en"
+          },
+          {
+            "name": "ABC News",
+            "url": "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758",
+            "lang": "en"
+          }
+        ],
+        "body": {
+          "en": "Buffett was born in Omaha in 1930 and took control of Berkshire Hathaway, then a struggling New England textile mill, in 1965. He retired as chairman in September 2026.\n\n- CEO Greg Abel's tribute calls him \"the greatest investor of all time\" and a teacher who gave away what he knew through shareholder letters and annual meetings.\n- Abel noted Buffett's decision to entrust his Berkshire holdings to his children Susie, Howard and Peter.\n- In his last Thanksgiving message, Buffett wrote that kindness \"compounds, and at a better rate than anything Charlie and I ever bought.\"\n\nSource: [Berkshire Hathaway statement](https://berkshirehathaway.com/news/dec0126.pdf).",
+          "zh": "巴菲特1930年生于奥马哈，1965年接手当时陷入困境的新英格兰纺织厂伯克希尔·哈撒韦，2026年9月卸任董事长。\n\n- CEO格雷格·阿贝尔在悼文中称他是“史上最伟大的投资者”，也是一位通过致股东信和股东大会无私分享所学的老师。\n- 阿贝尔提到，巴菲特决定把伯克希尔持股托付给子女苏茜、霍华德和彼得。\n- 巴菲特在最后一封感恩节信中写道，善意“会复利增长，回报率比我和查理买过的任何东西都高”。\n\n来源：[伯克希尔·哈撒韦声明](https://berkshirehathaway.com/news/dec0126.pdf)。"
+        }
+      },
+      {
+        "id": "oil-rises-more-hormuz-mine-strikes",
+        "originalLang": "en",
+        "title": {
+          "zh": "霍尔木兹海峡再有两艘油轮触雷起火，油价续涨",
+          "en": "Oil extends gains as two more tankers catch fire in Hormuz"
+        },
+        "summary": {
+          "zh": "后续进展：伊朗革命卫队海军称，又有两艘油轮周二晚在霍尔木兹海峡触雷起火。布伦特原油周三一度涨1.3%至每桶96.06美元，前一交易日已涨逾4美元。ING认为海湾石油仍在外运，油价难大幅走高。",
+          "en": "Update: Iran's Revolutionary Guards navy said two more tankers caught fire after hitting mines in Hormuz on Tuesday night. Brent rose 1.3% to $96.06 on Wednesday after jumping over $4 the day before; ING said Gulf oil still flows, limiting further gains."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      },
+      {
+        "id": "asia-stocks-mixed-australia-gdp",
+        "originalLang": "en",
+        "title": {
+          "zh": "亚太股市涨跌不一，澳大利亚三季度GDP仅增0.3%",
+          "en": "Asian stocks mixed; Australia's Q3 GDP grows only 0.3%"
+        },
+        "summary": {
+          "zh": "周三日经225指数涨0.46%，韩国综指涨1.22%，上证指数涨0.40%，恒生指数跌0.6%。黄仁勋国会问询引发对英伟达的担忧，部分科技股午后走弱。澳大利亚三季度GDP环比增长0.3%，低于预期，同比增速降至1.9%。",
+          "en": "On Wednesday the Nikkei rose 0.46%, the Kospi 1.22% and Shanghai 0.40%, while the Hang Seng fell 0.6%. Worries after Huang's testimony weighed on some tech stocks. Australia's Q3 GDP grew 0.3%, below forecasts, with annual growth slowing to 1.9%."
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c",
+            "lang": "en"
+          },
+          {
+            "name": "Sharecast",
+            "url": "https://www.sharecast.com/news/asia_report/asia-report-markets-broadly-up-as-nvidia-concerns-temper-risk-appetite--24346312.html",
+            "lang": "en"
+          },
+          {
+            "name": "Yonhap Infomax",
+            "url": "https://en.infomaxai.com/news/articleView.html?idxno=151330",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "li-qiang-1-plus-10-dialogue",
+        "originalLang": "zh",
+        "title": {
+          "zh": "李强在厦门同主要国际经济组织负责人举行“1+10”对话会",
+          "en": "Li Qiang holds \"1+10\" dialogue with heads of major international economic bodies"
+        },
+        "summary": {
+          "zh": "12月2日，李强在厦门同世行、IMF、世贸组织等10个国际经济组织负责人对话，称中国作为“超级买家”“超级卖家”和创新大国为世界经济提供稳定力量，中国融入世界经济的决心不会变。今年是该对话机制建立10周年。",
+          "en": "In Xiamen on Dec. 2, Premier Li Qiang met heads of 10 bodies including the World Bank, IMF and WTO, describing China as a \"super buyer,\" \"super seller\" and innovator that steadies the world economy. This year marks the dialogue's 10th anniversary."
+        },
+        "sources": [
+          {
+            "name": "中国政府网",
+            "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087805.htm",
+            "lang": "zh"
+          },
+          {
+            "name": "外交部",
+            "url": "https://www.mfa.gov.cn/fyrbt_673021/202612/t20261202_12071795.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "basic-education-guideline-2030",
+        "originalLang": "zh",
+        "title": {
+          "zh": "中办国办发文推进基础教育高质量发展：稳步扩大免费教育范围",
+          "en": "China issues guideline on basic education, aims to widen free schooling"
+        },
+        "summary": {
+          "zh": "中办、国办印发意见，提出到2030年义务教育优质均衡水平显著提升、免费教育范围稳步扩大、普通高中学位持续增加，并探索延长义务教育年限；要求中小学生每天一节体育课，严禁以“状元”、升学率评价奖励学校和教师。",
+          "en": "A State Council and Party guideline targets better-balanced compulsory education, wider free schooling and more high-school places by 2030, and explores extending compulsory education. It mandates a daily PE class and bans rewarding schools by top scorers or admission rates."
+        },
+        "sources": [
+          {
+            "name": "中国政府网",
+            "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-special-chemical-group-new-soe",
+        "originalLang": "zh",
+        "title": {
+          "zh": "新央企中国特种化工集团组建，央企增至101家",
+          "en": "China forms new central SOE, China Special Chemical Group"
+        },
+        "summary": {
+          "zh": "国务院国资委12月2日公告，经国务院批准组建中国特种化工集团有限公司，由国资委履行出资人职责，在央企名录中序号为10。目前国资委管理的央企共101家；公告未披露业务范围与资产整合方案。",
+          "en": "SASAC said on Dec. 2 that, with State Council approval, it has formed China Special Chemical Group, listed 10th in its roster, bringing central SOEs under SASAC to 101. Its business scope and asset plan were not disclosed."
+        },
+        "sources": [
+          {
+            "name": "中国新闻网",
+            "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741502.shtml",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "warren-buffett-dies-at-96",
+        "angle": {
+          "zh": "他把所知全送了出去。写一篇“巴菲特教给普通人的三件事”，比讲财富数字更动人。",
+          "en": "He gave away what he knew. Write what Buffett taught ordinary investors, not his net worth."
+        }
+      },
+      {
+        "storyId": "huang-house-testimony-chip-diversion",
+        "angle": {
+          "zh": "从“走私是假新闻”到宣誓承认：一句话的转向，背后是出口管制的漏洞。",
+          "en": "From \"fake news\" to an admission under oath: one shift exposes export-control gaps."
+        }
+      },
+      {
+        "storyId": "ai-labs-plead-for-regulation",
+        "angle": {
+          "zh": "造车的人求装刹车。为什么AI公司主动要监管，又为什么有人说这是“监管俘获”。",
+          "en": "Builders asking for brakes, and critics calling it regulatory capture."
+        }
+      }
+    ]
   }
 }

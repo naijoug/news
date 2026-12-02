@@ -1,0 +1,218 @@
+---
+import Base from '../layouts/Base.astro';
+import UiText from '../components/UiText.astro';
+import { SECTIONS, PARTS, hasRealDay } from '../lib/editions';
+import { href } from '../lib/urls';
+
+const indexUrl = href('search-index.json');
+const storyRoot = href('stories/');
+const sections = SECTIONS.map((section) => ({
+  id: section.id,
+  zh: section.name.zh || section.id,
+  en: section.name.en || section.id,
+}));
+const parts = Object.fromEntries(PARTS.map((part) => [part.id, { zh: part.zh, en: part.en }]));
+---
+
+<Base
+  title="朝夕 · 检索"
+  titleEn="朝夕 · Search"
+  description="在标题和摘要里查找，并可按栏目筛选。"
+  path="search/"
+  current="search"
+  noindex={!hasRealDay()}
+>
+  <header class="page-head">
+    <p class="eyebrow">
+      <UiText zh="查找" en="Find" />
+    </p>
+    <h1>
+      <UiText zh="检索" en="Search" />
+    </h1>
+    <p class="dek">
+      <UiText zh="查标题和摘要。栏目可单选。" en="Search titles and summaries. Filter by one section." />
+    </p>
+  </header>
+  <form class="search-form" role="search" id="search-form">
+    <label class="search-label" for="search-q">
+      <svg class="line-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+        <circle cx="7" cy="7" r="4.2"></circle>
+        <path d="M10.2 10.2 14 14"></path>
+      </svg>
+      <span class="sr-only">
+        <UiText zh="检索标题或摘要" en="Search titles or summaries" />
+      </span>
+      <input id="search-q" class="search-input" type="search" name="q" autocomplete="off" enterkeyhint="search" />
+    </label>
+    <div class="filter-row" role="group" aria-labelledby="filter-label">
+      <p id="filter-label" class="sr-only">
+        <UiText zh="栏目" en="Section" />
+      </p>
+      <button type="button" data-section="" aria-pressed="true">
+        <UiText zh="全部" en="All" />
+      </button>
+      {
+        SECTIONS.map((section) => (
+          <button type="button" data-section={section.id} aria-pressed="false">
+            <UiText zh={section.name.zh} en={section.name.en} />
+          </button>
+        ))
+      }
+    </div>
+  </form>
+  <p class="search-status" id="search-status" aria-live="polite"></p>
+  <ol class="search-hits" id="search-hits"></ol>
+  <script is:inline define:vars={{ indexUrl, storyRoot, sections, parts }}>
+    (function () {
+      var form = document.getElementById('search-form');
+      var input = document.getElementById('search-q');
+      var status = document.getElementById('search-status');
+      var list = document.getElementById('search-hits');
+      var buttons = form ? form.querySelectorAll('[data-section]') : [];
+      var section = '';
+      var rows = null;
+      var loading = null;
+
+      function ui() {
+        return document.documentElement.getAttribute('data-ui') === 'en' ? 'en' : 'zh';
+      }
+      function text(bag) {
+        var zh = (bag && (bag.zh || bag.en)) || '';
+        var en = (bag && (bag.en || bag.zh)) || '';
+        return (
+          '<span class="ui-zh" lang="zh-Hans">' +
+          esc(zh) +
+          '</span><span class="ui-en" lang="en">' +
+          esc(en) +
+          '</span>'
+        );
+      }
+      function esc(value) {
+        return String(value)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+      function sectionName(id) {
+        for (var i = 0; i < sections.length; i++) {
+          if (sections[i].id === id) return sections[i];
+        }
+        return { zh: id, en: id };
+      }
+      function applyChrome() {
+        if (!input) return;
+        var en = ui() === 'en';
+        input.placeholder = en ? 'Title or summary' : '标题或摘要';
+        input.setAttribute('aria-label', en ? 'Search titles or summaries' : '检索标题或摘要');
+        render();
+      }
+      function haystack(row) {
+        return [row.title && row.title.zh, row.title && row.title.en, row.summary && row.summary.zh, row.summary && row.summary.en]
+          .filter(Boolean)
+          .join('\n')
+          .toLowerCase();
+      }
+      function load() {
+        if (rows) return Promise.resolve(rows);
+        if (loading) return loading;
+        loading = fetch(indexUrl)
+          .then(function (response) {
+            if (!response.ok) throw new Error('index');
+            return response.json();
+          })
+          .then(function (data) {
+            rows = data;
+            return rows;
+          });
+        return loading;
+      }
+      function render() {
+        if (!list || !status || !input) return;
+        var query = input.value.trim().toLowerCase();
+        var en = ui() === 'en';
+        if (!query && !section) {
+          list.innerHTML = '';
+          status.innerHTML = en
+            ? '<span class="ui-en">Type a word, or choose a section.</span>'
+            : '<span class="ui-zh">输入一个词，或先选栏目。</span>';
+          return;
+        }
+        if (!rows) {
+          status.innerHTML = en ? '<span class="ui-en">Opening the index…</span>' : '<span class="ui-zh">正在取索引…</span>';
+          load().then(render).catch(function () {
+            status.innerHTML = en
+              ? '<span class="ui-en">The index did not open.</span>'
+              : '<span class="ui-zh">索引没有打开。</span>';
+          });
+          return;
+        }
+        var matched = [];
+        for (var i = 0; i < rows.length; i++) {
+          var row = rows[i];
+          if (section && row.section !== section) continue;
+          if (query && haystack(row).indexOf(query) === -1) continue;
+          matched.push(row);
+          if (matched.length === 80) break;
+        }
+        var count = 0;
+        for (var j = 0; j < rows.length; j++) {
+          var item = rows[j];
+          if (section && item.section !== section) continue;
+          if (query && haystack(item).indexOf(query) === -1) continue;
+          count += 1;
+        }
+        if (count === 0) {
+          list.innerHTML = '';
+          status.innerHTML = en ? '<span class="ui-en">No matches.</span>' : '<span class="ui-zh">没有相符的条目。</span>';
+          return;
+        }
+        var extra = count > matched.length ? (en ? ' Showing 80.' : ' 先显示 80 则。') : '';
+        status.innerHTML = en
+          ? '<span class="ui-en">' + count + ' stories.' + extra + '</span>'
+          : '<span class="ui-zh">共 ' + count + ' 则。' + extra + '</span>';
+        list.innerHTML = matched
+          .map(function (row) {
+            var part = parts[row.part] || { zh: row.part, en: row.part };
+            var sec = sectionName(row.section);
+            var sample = row.sample
+              ? '<span class="pill"><span class="ui-zh">示例</span><span class="ui-en">Sample</span></span>'
+              : '';
+            return (
+              '<li class="search-hit"><p class="search-meta">' +
+              text({ zh: row.dateLabel, en: row.dateLabelEn }) +
+              '<span class="mark-dot" aria-hidden="true">·</span>' +
+              text(part) +
+              '<span class="mark-dot" aria-hidden="true">·</span>' +
+              text(sec) +
+              sample +
+              '</p><a href="' +
+              esc(storyRoot + row.date + '/' + row.id + '/') +
+              '">' +
+              text(row.title) +
+              '</a><p class="search-summary">' +
+              text(row.summary) +
+              '</p></li>'
+            );
+          })
+          .join('');
+      }
+      if (form) form.addEventListener('submit', function (event) { event.preventDefault(); render(); });
+      if (input) input.addEventListener('input', render);
+      buttons.forEach(function (button) {
+        button.addEventListener('click', function () {
+          section = button.getAttribute('data-section') || '';
+          buttons.forEach(function (other) {
+            other.setAttribute('aria-pressed', other === button ? 'true' : 'false');
+          });
+          render();
+        });
+      });
+      applyChrome();
+      var root = document.documentElement;
+      if (window.MutationObserver) {
+        new MutationObserver(applyChrome).observe(root, { attributes: true, attributeFilter: ['data-ui'] });
+      }
+    })();
+  </script>
+</Base>

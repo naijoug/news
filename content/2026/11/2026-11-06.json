@@ -109,7 +109,8 @@
             "url": "https://www.aljazeera.com/news/liveblog/2026/11/6/iran-war-live-trump-warns-us-may-have-to-destroy-rest-of-iran",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       },
       {
         "id": "hormuz-tankers-hit-nov5",
@@ -137,7 +138,8 @@
             "url": "https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-nov-6-2026",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       },
       {
         "id": "paraguay-pena-resigns",
@@ -250,7 +252,8 @@
             "url": "https://www.investing.com/news/stock-market-news/exclusivenvidia-chips-pile-up-in-hong-kong-as-china-withholds-import-approval-5003223",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       }
     ],
     "china": [

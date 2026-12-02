@@ -2,6 +2,7 @@
 import Base from '../../../layouts/Base.astro';
 import InkLabel from '../../../components/InkLabel.astro';
 import Sources from '../../../components/Sources.astro';
+import ThreadLink from '../../../components/ThreadLink.astro';
 import UiText from '../../../components/UiText.astro';
 import VersionFold from '../../../components/VersionFold.astro';
 import {
@@ -64,6 +65,7 @@ const hasBody = Boolean(story.bodyHtml?.zh || story.bodyHtml?.en);
         }
         <UiText zh={part.zh} en={part.en} />
       </p>
+      <ThreadLink slug={story.thread} />
       <div
         class="copy"
         data-original={story.originalLang}

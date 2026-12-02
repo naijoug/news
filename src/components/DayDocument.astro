@@ -1,5 +1,6 @@
 ---
 import DayFeed from './DayFeed.astro';
+import Picks from './Picks.astro';
 import UiText from './UiText.astro';
 import { dayPath, type Day } from '../lib/editions';
 import { href } from '../lib/urls';
@@ -58,6 +59,7 @@ const { day, older = null, newer = null, showPermalink = false } = Astro.props;
   }
 </header>
 <DayFeed day={day} />
+<Picks day={day} />
 {
   (older || newer) && (
     <nav class="pager" aria-label="days">

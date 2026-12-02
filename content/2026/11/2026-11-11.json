@@ -70,7 +70,8 @@
         ],
         "body": {
           "en": "Nvidia reportedly tightened overseas AI chip rentals to Chinese customers, requiring cloud partners to reserve at least 51% of their services for non-Chinese clients. The same report said B300 server racks were selling for up to $2.8 million in China.\n\nThe stock fell 5.5% on Tuesday, its second straight decline as reports about CEO Jensen Huang and an alleged Chinese spy continued to weigh on it, according to CNBC.\n\nSources: [The Neuron](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-tuesday-november-10-2026/), [CNBC](https://www.cnbc.com/2026/11/10/stock-market-today-live-updates.html)"
-        }
+        },
+        "thread": "nvidia-chips"
       }
     ],
     "world": [
@@ -105,7 +106,8 @@
         "body": {
           "zh": "时隔九个月重启的美俄乌三方会谈首日在阿布扎比举行，持续近4小时，议题包括人道主义问题、交换战俘和安全保障。美国国务卿鲁比奥称会谈“非常有成效”，但仍有大量工作要做，并主张把欧洲盟友纳入谈判。会谈计划次日继续。\n\n- 会谈开始当天，俄军夜间空袭乌克兰10个地区，打击5座主要变电站，造成大面积停电，2人死亡（路透社）。\n- 丹麦同日宣布向乌克兰提供6.43亿欧元军援。\n\n来源：[美联社](https://apnews.com/article/russia-ukraine-war-putin-zelenskyy-uae-3d878a3e56d5df5bd198a6d20c824d18)、[路透社](https://www.reuters.com/3fec1b0a85a0/world/russia-pounds-ukraines-power-grid-talks-open-abu-dhabi-2026-11-10/)",
           "en": "The first day of US-mediated Russia-Ukraine talks in Abu Dhabi, the first in nine months, ran nearly four hours and covered humanitarian issues, prisoner exchanges and security guarantees. Secretary of State Marco Rubio called them \"very productive\" but said much work remains and urged bringing in European allies. Talks were set to continue the next day.\n\n- Overnight Russia struck 10 Ukrainian regions, hitting five major substations, causing widespread outages and killing two people (Reuters).\n- Denmark pledged EUR 643 million in military aid the same day.\n\nSources: [AP](https://apnews.com/article/russia-ukraine-war-putin-zelenskyy-uae-3d878a3e56d5df5bd198a6d20c824d18), [Reuters](https://www.reuters.com/3fec1b0a85a0/world/russia-pounds-ukraines-power-grid-talks-open-abu-dhabi-2026-11-10/)"
-        }
+        },
+        "thread": "ukraine-talks"
       },
       {
         "id": "qatar-us-iran-progress",
@@ -129,7 +131,8 @@
             "url": "https://www.iranintl.com/en/202611103166",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       },
       {
         "id": "australia-ai-safety-regulator",
@@ -404,7 +407,8 @@
         "body": {
           "zh": "美国斡旋的俄乌阿布扎比会谈11月11日结束，第二天会谈不到两小时，未立即公布任何进展。据 Politico 报道，当天议题为领土问题；Axios 称会谈分为军事组（停火监督与安全）和政治组（领土分歧）。乌克兰代表团会后与美国及欧洲代表另行会面，泽连斯基欢迎欧洲参与谈判。\n\n- 分歧依旧：俄方要求控制整个顿巴斯，乌方拒绝割让领土；乌方坚持先停火和获得安全保障，俄方则主张顺序相反。俄外长拉夫罗夫拒绝停火。\n- 会谈期间俄军袭击乌克兰四个州的六处主要电力设施，克里维里赫部分停电停暖。\n- 列宁格勒州称击落150架乌克兰无人机，乌斯季卢加港区起火，3名工人受伤；俄国防部称一夜拦截627架无人机。\n\n来源：[RFE/RL](https://www.rferl.org/a/ukraine-russia-talks-resume-in-abu-dhabi-amid-drone-attacks/33895197.html)、[美联社](https://apnews.com/article/russia-ukraine-war-talks-kushner-witkoff-7c8d1024302e0c6ad8be064eec852a64)、[Euronews](https://www.euronews.com/2026/11/11/constructive-abu-dhabi-talks-resume-but-a-ceasefire-is-nowhere-near)",
           "en": "US-brokered Russia-Ukraine talks in Abu Dhabi wrapped up on Nov 11 after a second-day session of under two hours, with no immediate word on progress. Politico reported the day focused on territory; Axios said the talks split into a military group on ceasefire monitoring and security and a political group on territorial disputes. Ukraine's delegation then met US and European envoys separately, and Zelenskyy welcomed Europe's involvement.\n\n- The gaps remain: Moscow demands all of Donbas and Kyiv refuses to cede land; Ukraine wants a ceasefire and guarantees first, Russia the reverse. Foreign Minister Lavrov rejected a ceasefire.\n- During the talks Russia hit six major power facilities in four Ukrainian regions, leaving Kryvyi Rih partly without power and heat.\n- Russia's Leningrad region said 150 Ukrainian drones were downed and the Ust-Luga port area caught fire, injuring three; Russia's defense ministry claimed 627 drones intercepted overnight.\n\nSources: [RFE/RL](https://www.rferl.org/a/ukraine-russia-talks-resume-in-abu-dhabi-amid-drone-attacks/33895197.html), [AP](https://apnews.com/article/russia-ukraine-war-talks-kushner-witkoff-7c8d1024302e0c6ad8be064eec852a64), [Euronews](https://www.euronews.com/2026/11/11/constructive-abu-dhabi-talks-resume-but-a-ceasefire-is-nowhere-near)"
-        }
+        },
+        "thread": "ukraine-talks"
       },
       {
         "id": "cop31-leaders-summit",

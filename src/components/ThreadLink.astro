@@ -1,0 +1,27 @@
+---
+import UiText from './UiText.astro';
+import { threadBySlug, threadPath } from '../lib/catalog';
+import { href } from '../lib/urls';
+
+interface Props {
+  slug?: string;
+}
+
+const { slug } = Astro.props;
+const thread = slug ? threadBySlug(slug) : undefined;
+---
+
+{
+  thread && thread.title.zh && thread.title.en && (
+    <p class="thread-link">
+      <a href={href(threadPath(thread.slug))}>
+        <svg class="line-icon" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+          <path d="M1.4 8h3.4"></path>
+          <circle cx="8" cy="8" r="1.7"></circle>
+          <path d="M11.2 8h3.4"></path>
+        </svg>
+        <UiText zh={thread.title.zh} en={thread.title.en} />
+      </a>
+    </p>
+  )
+}

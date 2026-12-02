@@ -119,7 +119,8 @@
             "url": "https://www.democracynow.org/2026/11/23/headlines",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       }
     ],
     "business": [
@@ -149,7 +150,8 @@
             "url": "https://apnews.com/article/stocks-markets-rates-technology-ai-anthropic-49ba1beba78fa4ed2bd5898029f79c91",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       }
     ],
     "china": [
@@ -278,7 +280,8 @@
             "url": "https://www.aljazeera.com/news/liveblog/2026/11/24/iran-war-live-iran-says-three-ships-catch-fire-after-hitting-hormuz-mines",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       },
       {
         "id": "ukraine-patriot-delay",

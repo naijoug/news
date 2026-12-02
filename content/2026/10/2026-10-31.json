@@ -106,7 +106,8 @@
             "url": "https://www.npr.org/2026/10/30/nx-s1-6023370/the-news-roundup-for-october-30-2026",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       },
       {
         "id": "oleshky-evacuation",
@@ -130,7 +131,8 @@
             "url": "https://english.news.cn/20261030/2bc7973bc3164b06a685a17ab2f42927/c.html",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "ukraine-talks"
       },
       {
         "id": "eu-canada-associate",
@@ -591,7 +593,8 @@
             "url": "https://www.aa.com.tr/en/world/morning-briefing-oct-31-2026/4107022",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       }
     ]
   }

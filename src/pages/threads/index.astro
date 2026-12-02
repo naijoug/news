@@ -1,0 +1,49 @@
+---
+import Base from '../../layouts/Base.astro';
+import UiText from '../../components/UiText.astro';
+import { getThreadPages, threadPath } from '../../lib/catalog';
+import { hasRealDay } from '../../lib/editions';
+import { href } from '../../lib/urls';
+
+const threads = getThreadPages().filter((thread) => thread.stories.length > 0);
+---
+
+<Base
+  title="朝夕 · 事件线"
+  titleEn="朝夕 · Threads"
+  description="同一件事，按日子先后连成一条线。"
+  path="threads/"
+  noindex={!hasRealDay()}
+>
+  <header class="page-head">
+    <p class="eyebrow">
+      <UiText zh="连载" en="Threads" />
+    </p>
+    <h1>
+      <UiText zh="事件线" en="Threads" />
+    </h1>
+    <p class="dek">
+      <UiText zh="跨日仍在继续的事，按时间排开。" en="Ongoing stories, in the order they happened." />
+    </p>
+  </header>
+  {
+    threads.length === 0 ? (
+      <p class="empty">
+        <UiText zh="还没有事件线。" en="No threads yet." />
+      </p>
+    ) : (
+      <ol class="thread-index">
+        {threads.map((thread) => (
+          <li>
+            <a href={href(threadPath(thread.slug))}>
+              <UiText zh={thread.title.zh} en={thread.title.en} />
+            </a>
+            <span>
+              <UiText zh={`${thread.stories.length} 则`} en={`${thread.stories.length} stories`} />
+            </span>
+          </li>
+        ))}
+      </ol>
+    )
+  }
+</Base>

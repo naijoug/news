@@ -1,5 +1,6 @@
 ---
 import InkLabel from './InkLabel.astro';
+import ThreadLink from './ThreadLink.astro';
 import UiText from './UiText.astro';
 import VersionFold from './VersionFold.astro';
 import { partMeta, sectionById, storyPath, sectionPath, type Story } from '../lib/editions';
@@ -9,9 +10,10 @@ interface Props {
   story: Story;
   showSection?: boolean;
   showPart?: boolean;
+  showThread?: boolean;
 }
 
-const { story, showSection = true, showPart = true } = Astro.props;
+const { story, showSection = true, showPart = true, showThread = true } = Astro.props;
 const section = sectionById(story.sectionId);
 const part = partMeta(story.part);
 const hasZh = Boolean(story.title.zh && story.summary.zh);
@@ -63,4 +65,5 @@ const hasEn = Boolean(story.title.en && story.summary.en);
     </div>
   </a>
   <VersionFold originalLang={story.originalLang} title={story.title} summary={story.summary} />
+  {showThread && <ThreadLink slug={story.thread} />}
 </article>

@@ -26,9 +26,16 @@ export interface Story {
   body?: Localized;
   bodyHtml?: Localized;
   sources: Source[];
+  thread?: string;
   part: PartId;
   sectionId: string;
   date: string;
+}
+
+export interface StoryPick {
+  storyId: string;
+  angle: Localized;
+  story: Story;
 }
 
 export interface SectionInfo {
@@ -40,6 +47,7 @@ export interface SectionInfo {
 export interface Part {
   id: PartId;
   storiesBySection: Record<string, Story[]>;
+  picks: StoryPick[];
 }
 
 export interface Day {
@@ -211,6 +219,7 @@ function asStory(value: unknown, label: string, date: string, part: PartId, sect
         en: body.en ? renderMarkdown(body.en) : undefined,
       }
     : undefined;
+  const thread = typeof story.thread === 'string' ? story.thread : undefined;
   return {
     id,
     originalLang,
@@ -219,10 +228,28 @@ function asStory(value: unknown, label: string, date: string, part: PartId, sect
     body,
     bodyHtml,
     sources,
+    thread,
     part,
     sectionId,
     date,
   };
+}
+
+function asPicks(block: Record<string, unknown>, stories: Story[], label: string): StoryPick[] {
+  if (!Object.prototype.hasOwnProperty.call(block, 'picks')) return [];
+  const raw = block.picks;
+  if (!Array.isArray(raw)) fail(`${label} picks is not an array`);
+  const byId = new Map(stories.map((story) => [story.id, story]));
+  return raw.map((pick, index) => {
+    if (!pick || typeof pick !== 'object') fail(`${label} picks[${index}] is not an object`);
+    const row = pick as Record<string, unknown>;
+    if (typeof row.storyId !== 'string') fail(`${label} picks[${index}] is missing storyId`);
+    const story = byId.get(row.storyId);
+    if (!story) fail(`${label} picks[${index}] storyId ${row.storyId} is not in this block`);
+    const angle = asLocalized(row.angle);
+    if (!angle || (!angle.zh && !angle.en)) fail(`${label} picks[${index}] is missing angle`);
+    return { storyId: row.storyId, angle, story };
+  });
 }
 
 function loadDay(contentRoot: string, file: string): Day {
@@ -270,7 +297,12 @@ function loadDay(contentRoot: string, file: string): Day {
       });
       stories.push(...storiesBySection[section.id]);
     }
-    parts.push({ id: partId, storiesBySection });
+    const partStories = SECTIONS.flatMap((section) => storiesBySection[section.id] ?? []);
+    parts.push({
+      id: partId,
+      storiesBySection,
+      picks: asPicks(block as Record<string, unknown>, partStories, `content/${rel} ${partId}`),
+    });
   }
   const formatted = formatDate(date);
   return {
@@ -284,10 +316,12 @@ function loadDay(contentRoot: string, file: string): Day {
   };
 }
 
+const DAY_REL_RE = /^\d{4}\/\d{2}\/\d{4}-\d{2}-\d{2}\.json$/;
+
 export function getDays(): Day[] {
   const contentRoot = path.join(process.cwd(), 'content');
   const days = walk(contentRoot)
-    .filter((file) => file.endsWith('.json'))
+    .filter((file) => DAY_REL_RE.test(path.relative(contentRoot, file).split(path.sep).join('/')))
     .map((file) => loadDay(contentRoot, file));
   if (days.length === 0) {
     fail('No days found. Add content/YYYY/MM/YYYY-MM-DD.json');

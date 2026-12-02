@@ -51,7 +51,8 @@
             "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "hormuz"
       }
     ],
     "world": [
@@ -80,7 +81,8 @@
             "url": "https://thebridgemedia.com.ua/en/zelensky-proposes-ceasefire-along-the-frontline/",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "ukraine-talks"
       },
       {
         "id": "afghanistan-kunar-school-blast",

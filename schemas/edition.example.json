@@ -22,6 +22,7 @@
         "body": {
           "en": "Optional longer copy. Use Markdown paragraphs, lists, and https links only.\n\n- Point one.\n- See the [sample source](https://example.com/tech)."
         },
+        "thread": "sample-thread",
         "sources": [
           { "name": "Example Lab", "url": "https://example.com/tech", "lang": "en" }
         ]
@@ -29,6 +30,15 @@
     ],
     "world": [],
     "business": [],
-    "china": []
+    "china": [],
+    "picks": [
+      {
+        "storyId": "sample-eval",
+        "angle": {
+          "zh": "示例选题。正式稿没有角度就删掉 picks。",
+          "en": "Sample angle. Omit picks when a block has none."
+        }
+      }
+    ]
   }
 }

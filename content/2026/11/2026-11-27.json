@@ -34,7 +34,8 @@
         "body": {
           "zh": "据《金融时报》报道，英伟达已通知戴尔、超微等服务器合作伙伴，暂停向马来西亚、新加坡、泰国和印度尼西亚发运AI服务器。起因是美国新的出口规则：向这四国出口先进芯片需申请许可证，目标是堵住中国企业通过海外渠道获取先进GPU。\n\n- 报道称暂停可能是临时性的，待合规流程理顺后恢复；云服务商有90天期限申请许可。\n- CNBC同日报道，新兴云服务商购买英伟达GPU时被要求排除中国租户。\n\n来源：[TechCrunch](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/)、[Engadget](https://www.engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia/)、[CNBC](https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html)",
           "en": "Nvidia has told server partners including Dell and Supermicro to pause AI server shipments to Malaysia, Singapore, Thailand and Indonesia, according to the Financial Times. New US export rules now require licences for advanced chips to those four countries, aimed at closing overseas routes Chinese firms use to reach top GPUs.\n\n- The pause may be temporary while compliance procedures are worked out; cloud providers have a 90-day window to obtain licences.\n- CNBC separately reported that neocloud buyers of Nvidia GPUs are being told to rule out Chinese renters.\n\nSources: [TechCrunch](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/), [Engadget](https://www.engadget.com/2329200/nvidia-reportedly-halts-chip-shipments-to-southeast-asia/), [CNBC](https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html)"
-        }
+        },
+        "thread": "nvidia-chips"
       },
       {
         "id": "amodei-rejects-ai-governance-claims",

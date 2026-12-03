@@ -1,0 +1,326 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-04",
+  "lead": {
+    "zh": "黄仁勋首次公开出席参院听证遭两党围攻；挪威撤换诺贝尔和平奖委员会主席；美股分化，网安股因后量子加密警告大涨。",
+    "en": "Jensen Huang faces a bipartisan grilling in his first public hearing; Norway ousts the Nobel peace committee chair; cybersecurity stocks surge on encryption fears."
+  },
+  "am": {
+    "tech": [
+      {
+        "id": "huang-first-public-senate-hearing",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "en": "Jensen Huang grilled by both parties in first public Senate hearing",
+          "zh": "黄仁勋首次公开出席参院听证，遭两党议员轮番质询"
+        },
+        "summary": {
+          "en": "In a roughly 3.5-hour Senate Banking hearing, Huang acknowledged Nvidia chips had been smuggled to China, said he did not disclose an affair with alleged spy Alice Huang to his board, and still denied Megaspeed diverted chips.",
+          "zh": "在约三个半小时的参院银行委员会听证中，黄仁勋承认有英伟达芯片被走私到中国，并承认未向董事会披露与涉嫌间谍Alice Huang的婚外情，但仍否认Megaspeed转运芯片。"
+        },
+        "body": {
+          "en": "**What's new:** after Tuesday's closed-door House session and Wednesday's written Senate testimony, this was Huang's first public appearance since Nvidia's board reinstated him as CEO on Nov. 23.\n\n- Republicans and Democrats alike attacked his credibility; Sen. Ruben Gallego told him \"You sold out your country.\" He was warned of possible prosecution if caught lying and urged to resign.\n- Huang admitted an affair with Alice Huang, whose Singapore-based Megaspeed is suspected of diverting chips to China, lasting until \"early 2026,\" and an affair with an Nvidia employee. He said he did not believe she was a Chinese intelligence asset.\n- Pressed by Sen. Elizabeth Warren on his claim that Nvidia \"counted every one\" of Megaspeed's chips, he said it was \"not a lie\" and that he believed Megaspeed had not diverted chips.\n- Commerce Secretary Howard Lutnick is due before the same committee on Dec. 17; the panel authorized a subpoena if he does not appear. Trump told The New York Times he wants \"the total truth to come out.\"\n- Nvidia shares closed down 0.8%.\n\nSources: [CNBC](https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html), [The Verge](https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments), [AP](https://apnews.com/article/nvidia-huang-senate-hearing-12fa076ae441296b2a8f456869eb0a30).",
+          "zh": "**新进展：**继周二众议院闭门问询、周三向参院提交书面证词后，这是黄仁勋11月23日复任CEO以来首次公开作证。\n\n- 两党议员都质疑他的可信度，民主党参议员加列戈当面说“你出卖了你的国家”；有议员警告若作伪证可能被起诉，并要求他辞职。\n- 黄仁勋承认与Alice Huang的婚外情持续到“2026年初”，并承认与一名英伟达员工有婚外情；Alice Huang旗下的新加坡公司Megaspeed涉嫌把芯片转运到中国。他表示不认为她是中国情报人员。\n- 沃伦追问他此前称英伟达“逐一清点”了Megaspeed芯片的说法，他回应“不是谎言”，并坚持认为Megaspeed没有转运芯片。\n- 商务部长卢特尼克定于12月17日到该委员会作证，委员会已授权在其不出席时发出传票。特朗普对《纽约时报》说希望“全部真相水落石出”。\n- 英伟达股价当日收跌0.8%。\n\n来源：CNBC、The Verge、美联社。"
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+            "lang": "en"
+          },
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/nvidia-huang-senate-hearing-12fa076ae441296b2a8f456869eb0a30",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "intuit-openai-nightfalcon",
+        "originalLang": "en",
+        "title": {
+          "en": "Intuit and OpenAI open-source NightFalcon AI security reviewer",
+          "zh": "Intuit与OpenAI开源AI安全审查工具NightFalcon"
+        },
+        "summary": {
+          "en": "NightFalcon maps code and business workflows, uses specialized agents to hunt authorization and business-logic flaws, then adversarially validates findings. Intuit says 87% of its findings were confirmed and fixed.",
+          "zh": "NightFalcon会梳理代码与业务流程，用专门的智能体查找权限、认证和业务逻辑漏洞，再做对抗式验证。Intuit称其发现中87%被确认并已修复。"
+        },
+        "sources": [
+          {
+            "name": "OpenAI",
+            "url": "https://openai.com/business/customer-stories/intuit",
+            "lang": "en"
+          },
+          {
+            "name": "Intuit Blog",
+            "url": "https://www.intuit.com/blog/innovative-thinking/tech-innovation/nightfalcon-context-aware-security-review/",
+            "lang": "en"
+          },
+          {
+            "name": "GitHub",
+            "url": "https://github.com/intuit/NightFalcon",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "norway-ousts-nobel-peace-chair",
+        "originalLang": "en",
+        "title": {
+          "en": "Norway's Labour Party ousts Nobel Peace Prize committee chair",
+          "zh": "挪威工党撤换诺贝尔和平奖委员会主席，史上首次"
+        },
+        "summary": {
+          "en": "Jørgen Watne Frydnes will leave at year-end, the first chair in the prize's 125 years not renewed. Labour nominated theologian Sturla Stålsett. Trump said it proved the committee is \"politically controlled.\"",
+          "zh": "弗吕德内斯将于年底离任，成为诺奖125年来首位未获续任的委员会主席。工党提名神学家斯托尔赛特接任。特朗普称此举证明委员会“受政治控制”。"
+        },
+        "body": {
+          "en": "The move appears driven by internal Labour Party wrangling rather than foreign policy, the BBC reports. Frydnes, who became the youngest-ever chair in 2025, faced criticism over his earlier leadership of the Utøya organisation, which neared bankruptcy while he was CEO; he denies wrongdoing.\n\nThe committee warned in a letter quoted by Norwegian media that its independence matters and that the change could have serious consequences for Norway. The committee has drawn strong criticism from both Trump and Beijing. The 2026 prize, awarded to former UN rights chief Navi Pillay, will be presented in Oslo next Thursday.\n\nSources: [BBC](https://www.bbc.com/news/articles/cw987n7qrqnyo), [NBC News](https://www.nbcnews.com/world/europe/rare-move-norway-ousts-nobel-peace-prize-chair-rcna612559).",
+          "zh": "据BBC报道，这一决定更多出于工党内部角力而非外交考量。弗吕德内斯2025年成为史上最年轻的委员会主席，但因此前执掌于特岛（Utøya）机构期间该机构濒临破产而受批评，他否认有不当行为。\n\n挪威媒体援引委员会信函称，委员会强调独立性，并警告此举可能给挪威带来严重后果。该委员会近来同时受到特朗普和中国政府的强烈批评。2026年和平奖得主为前联合国人权事务高级专员皮莱，颁奖仪式将于下周四在奥斯陆举行。\n\n来源：BBC、NBC News。"
+        },
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/articles/cw987n7qrqnyo",
+            "lang": "en"
+          },
+          {
+            "name": "NBC News",
+            "url": "https://www.nbcnews.com/world/europe/rare-move-norway-ousts-nobel-peace-prize-chair-rcna612559",
+            "lang": "en"
+          },
+          {
+            "name": "NRK",
+            "url": "https://www.nrk.no/artikkel/arbeiderpartiet-vraker-lederen-av-nobelkomiteen-1534585",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "rubio-russia-not-serious-peace",
+        "originalLang": "en",
+        "thread": "ukraine-talks",
+        "title": {
+          "en": "Rubio told NATO allies Russia is not serious about a peace deal",
+          "zh": "鲁比奥对北约盟友直言：俄罗斯对和平协议并无诚意"
+        },
+        "summary": {
+          "en": "Reuters, citing four people, says Rubio told NATO ministers in Brussels that Moscow is in the talks but not serious about a settlement, contrasting with Trump envoys Witkoff and Kushner, who met UK, French and German advisers Thursday.",
+          "zh": "路透社援引四名知情人士称，鲁比奥在布鲁塞尔北约外长会上表示俄方虽参与谈判但无意达成和解，与特朗普特使威特科夫、库什纳的说法相反；两人周四与英法德国家安全顾问会面。"
+        },
+        "body": {
+          "en": "**What's new:** after the NATO ministerial ended without consensus on shooting down missiles over Ukraine, reporting on Rubio's closed-door remarks shows a sharper US assessment. One person quoted him saying a settlement would be \"hard\"; another said he called Putin's invasion a major mistake and said Kyiv needs continued support to strengthen its negotiating hand.\n\nWitkoff called Thursday's Washington meeting with European security advisers \"productive\"; talks resume Friday, when the Europeans meet Rubio. Russian strikes continued, including an attack on a Kyiv shopping mall on Thursday that killed four. Ukraine separately said it struck the TANECO refinery in Tatarstan.\n\nSources: [Reuters via NST](https://www.nst.com.my/world/world/2026/12/1591920/rubio-says-russia-not-serious-about-ukraine-peace-deal), [Kyiv Independent](https://kyivindependent.com/ukraine-strikes-major-russian-oil-refinery-in-tatarstan-general-staff-says/).",
+          "zh": "**新进展：**北约外长会未就拦截乌克兰上空导弹达成共识之后，鲁比奥闭门讲话的细节显示美方评估更趋强硬。一名知情人引述他说达成和解“很难”；另一人称他把普京发动入侵称为重大错误，并表示基辅需要持续支援以增强谈判筹码。\n\n威特科夫称周四在华盛顿与欧洲安全顾问的会面“富有成效”，谈判周五继续，届时欧方将与鲁比奥会面。俄军空袭仍在持续，周四基辅一处商场遇袭致4死。乌方另称打击了鞑靼斯坦的TANECO炼油厂。\n\n来源：路透社（经NST转载）、Kyiv Independent。"
+        },
+        "sources": [
+          {
+            "name": "Reuters via NST",
+            "url": "https://www.nst.com.my/world/world/2026/12/1591920/rubio-says-russia-not-serious-about-ukraine-peace-deal",
+            "lang": "en"
+          },
+          {
+            "name": "Kyiv Independent",
+            "url": "https://kyivindependent.com/ukraine-strikes-major-russian-oil-refinery-in-tatarstan-general-staff-says/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "eu-curbs-russian-tourist-visas",
+        "originalLang": "en",
+        "title": {
+          "en": "EU agrees to cut visas for Russian tourists \"to the minimum\"",
+          "zh": "欧盟同意将俄罗斯游客签证削减到“最低限度”"
+        },
+        "summary": {
+          "en": "EU interior ministers backed a non-binding pledge to reduce visas for Russian tourists, athletes and teams, with tighter scrutiny, limits on non-biometric passports and Schengen-wide security alerts. Member states will implement it.",
+          "zh": "欧盟内政部长会议通过不具约束力的承诺，减少向俄罗斯游客、运动员和运动队发放签证，加强审查、限制非生物识别护照，并在申根区通报安全威胁人员，由各成员国执行。"
+        },
+        "sources": [
+          {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/2026/12/03/eu-countries-agree-to-curb-visas-for-russian-tourists-to-the-minimum",
+            "lang": "en"
+          },
+          {
+            "name": "Council of the EU",
+            "url": "https://irish-presidency.consilium.europa.eu/en/news/results-of-the-justice-and-home-affairs-council-3-december-2026/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "stocks-mixed-cyber-stocks-surge",
+        "originalLang": "en",
+        "title": {
+          "en": "Dow snaps seven-day streak as encryption fears lift cybersecurity stocks",
+          "zh": "道指七连涨终结，加密安全担忧推高网安股"
+        },
+        "summary": {
+          "en": "The Dow fell 0.20% to 51,156.87, the S&P 500 rose 0.06% to 7,405.98 and the Nasdaq gained 0.34% to 24,773.02. Palo Alto, CrowdStrike and Zscaler jumped over 13%; the chip index rose 3.9%; Nvidia fell 0.8%.",
+          "zh": "道指跌0.20%至51156.87点，标普500涨0.06%至7405.98点，纳指涨0.34%至24773.02点。Palo Alto、CrowdStrike、Zscaler涨超13%，费城半导体指数涨3.9%，英伟达跌0.8%。"
+        },
+        "body": {
+          "en": "**What's new:** a day after Big Tech's joint call to speed up post-quantum cryptography, money rotated into security names. Netskope jumped 28% to a record on strong results; AMD and Micron rose more than 5%. Crypto stocks fell again, with Strategy down over 15% and Coinbase almost 10% as bitcoin hit a two-year low before recovering toward $52,000–55,000.\n\nElsewhere, Salesforce fell about 5% on a weak fourth-quarter revenue outlook, Anthropic's shares rose as much as 10% to their highest since last month's debut, and Biogen surged 19% on a positive late-stage lupus trial. Apple, Meta and Microsoft fell 1.2%–2.9%.\n\nSources: [Reuters via StreetInsider](https://www.streetinsider.com/Market+Check/Wall+Street+ends+mixed+after+US+senators+grill+Nvidia+CEO/27430831.html), [CoinDesk](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto).",
+          "zh": "**新进展：**科技巨头前一天联名呼吁加速后量子加密迁移后，资金转向网络安全股。Netskope凭强劲财报大涨28%创新高；AMD和美光涨超5%。加密货币相关股继续下跌，Strategy跌逾15%，Coinbase跌近10%，比特币一度创两年新低，随后回升至约5.2万至5.5万美元。\n\n此外，Salesforce因第四季度营收指引不及预期跌约5%；Anthropic股价盘中最多涨10%，创上月上市以来新高；百健因狼疮新药三期试验达标大涨19%。苹果、Meta、微软跌1.2%至2.9%。\n\n来源：路透社（经StreetInsider转载）、CoinDesk。"
+        },
+        "sources": [
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Market+Check/Wall+Street+ends+mixed+after+US+senators+grill+Nvidia+CEO/27430831.html",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-0db2db40f8cd6c091c4a099bd5dea407",
+            "lang": "en"
+          },
+          {
+            "name": "CoinDesk",
+            "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "ism-services-55-8-fed-hike-bets",
+        "originalLang": "en",
+        "title": {
+          "en": "US services PMI hits nine-month high; markets bet on a Fed hike",
+          "zh": "美国服务业PMI升至九个月高点，市场押注美联储加息"
+        },
+        "summary": {
+          "en": "The ISM services PMI rose to 55.8 in November from 54.5, with new orders at 61.9, near a five-year high, while employment slipped to 48.9. Futures price a 91.5% chance of a 25bp Fed hike on Dec. 9, ahead of Friday's jobs report.",
+          "zh": "11月ISM服务业PMI由54.5升至55.8，新订单61.9接近五年高位，就业分项降至48.9。周五非农公布前，市场预计美联储12月9日加息25个基点的概率为91.5%。"
+        },
+        "body": {
+          "en": "Business activity rose to 59.4. The 10-year Treasury yield held near 5.08% and the 2-year around 4.86%–4.89%. Markets also priced an 8.5% chance of a 50bp hike; a hotter-than-expected payrolls number could raise those odds. Weekly jobless claims fell to their lowest in more than 57 years.\n\nSources: [ISM via PR Newswire](https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html), [CNBC](https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html).",
+          "zh": "商业活动指数升至59.4。10年期美债收益率维持在5.08%左右，2年期约4.86%至4.89%。市场还计入8.5%的加息50个基点概率；若非农数据超预期，概率可能上升。上周首次申领失业救济人数降至57年多来最低。\n\n来源：ISM（经PR Newswire）、CNBC。"
+        },
+        "sources": [
+          {
+            "name": "PR Newswire (ISM)",
+            "url": "https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/03/treasury-yields-bonds-fed.html",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "mfa-japan-stop-provocations-east-china-sea",
+        "originalLang": "zh",
+        "title": {
+          "zh": "东部战区东海战备巡航，外交部：日方应立即停止侵权挑衅",
+          "en": "PLA patrols East China Sea; Beijing tells Japan to stop \"provocations\""
+        },
+        "summary": {
+          "zh": "东部战区称组织军机在东海相关空域战备巡航，系对日方近期“侵权挑衅”的必要回应。外交部发言人毛宁表示已向日方交涉，日方应深刻反思纠错；日本防卫省不接受中方指控。",
+          "en": "The PLA Eastern Theater Command said its aircraft held combat-readiness patrols over the East China Sea in response to Japanese \"provocations.\" Spokesperson Mao Ning said China lodged representations; Japan's defense ministry rejected the accusation."
+        },
+        "sources": [
+          {
+            "name": "外交部",
+            "url": "https://www.mfa.gov.cn/web/fyrbt_673021/202612/t20261203_12072584.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "国防部",
+            "url": "https://www.mod.gov.cn/gfbw/wzll/dbzq/16503443.html",
+            "lang": "zh"
+          },
+          {
+            "name": "The Japan Times",
+            "url": "https://www.japantimes.co.jp/news/2026/12/03/japan/patrols-east-china-sea/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "us-house-chinese-car-ban-mfa",
+        "originalLang": "en",
+        "title": {
+          "en": "US House to vote on Chinese car ban; Beijing calls it protectionism",
+          "zh": "美众议院下周表决中国汽车禁令，中方批其搞保护主义"
+        },
+        "summary": {
+          "en": "The House may vote the week of Dec. 7 on H.R. 8730, which would bar Chinese-linked vehicles and technology for 15 years with possible extensions. China's foreign ministry said protectionism hurts US firms and consumers.",
+          "zh": "美国众议院可能在12月7日当周表决H.R. 8730法案，拟对涉华汽车及相关技术实施15年禁令并可延长。外交部回应称搞保护主义只会损害美国企业和消费者利益，希望美方停止将经贸问题政治化。"
+        },
+        "sources": [
+          {
+            "name": "Roll Call",
+            "url": "https://www.rollcall.com/2026/12/03/more-tweaks-to-chinese-car-ban-bill-boost-prospects-for-passage",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
+            "lang": "en"
+          },
+          {
+            "name": "外交部",
+            "url": "https://www.mfa.gov.cn/web/fyrbt_673021/202612/t20261203_12072584.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "norinco-humanoid-combat-robot",
+        "originalLang": "en",
+        "title": {
+          "en": "China shows a life-size humanoid combat-support robot before Zhuhai air show",
+          "zh": "兵器工业集团人形作战保障机器人亮相，将参展珠海航展"
+        },
+        "summary": {
+          "en": "CCTV aired footage of Norinco's armour-clad humanoid prototype crawling and placing a demolition charge alongside quadruped \"robot wolves.\" It is aimed at engineering, reconnaissance and chemical-defense tasks.",
+          "zh": "央视播出画面显示，中国兵器工业集团研制的着甲人形机器人原型可匍匐前进、放置爆破装药，并与四足“机器狼”协同，定位于工程作业、侦察和防化等任务，将在中国航展公开亮相。"
+        },
+        "sources": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/china/military/article/3376760/chinese-military-unveils-life-size-humanoid-combat-support-robot",
+            "lang": "en"
+          },
+          {
+            "name": "Global Times",
+            "url": "https://www.globaltimes.cn/page/202612/1375543.shtml",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "huang-first-public-senate-hearing",
+        "angle": {
+          "zh": "从“芯片外流”到“个人丑闻”：科技领袖的私生活何时成为国家安全问题？",
+          "en": "When does a tech CEO's private life become a national-security question?"
+        }
+      },
+      {
+        "storyId": "stocks-mixed-cyber-stocks-surge",
+        "angle": {
+          "zh": "后量子加密一句警告，为何让比特币大跌、网安股大涨？给普通人讲清楚。",
+          "en": "Explain simply why one post-quantum warning sank bitcoin and lifted security stocks."
+        }
+      }
+    ]
+  }
+}

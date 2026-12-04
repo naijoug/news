@@ -1,0 +1,327 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-05",
+  "lead": {
+    "zh": "英伟达推迟季报并扩大对黄仁勋及出口管制的调查；美军F-16在霍尔木兹海峡坠海，飞行员获救；美股大跌，11月非农意外减少6000人。",
+    "en": "Nvidia delays its 10-Q as the board probes Huang and export controls; a U.S. F-16 goes down over Hormuz and the pilot is rescued; Wall Street slumps after a surprise jobs drop."
+  },
+  "am": {
+    "tech": [
+      {
+        "id": "nvidia-delays-10q-filing",
+        "originalLang": "en",
+        "title": {
+          "zh": "英伟达推迟10-Q季报，董事会调查黄仁勋及出口管制",
+          "en": "Nvidia delays 10-Q as board probes Huang and export controls"
+        },
+        "summary": {
+          "zh": "英伟达周五未能按期向SEC提交截至10月25日财季的10-Q，称财务报告内控存在重大缺陷，高管“未能树立恰当的高层基调”。董事会正调查黄仁勋相关关系及是否违反出口管制。这是2006年9月以来首次迟交季报，公司称争取周三前提交。股价跌约7.8%。",
+          "en": "Nvidia missed Friday's SEC deadline for its 10-Q, citing control weaknesses and a poor \"tone at the top.\" The board is probing CEO Huang and possible export-control breaches, the first late filing since 2006. It aims to file by Wednesday. Shares fell about 7.8%."
+        },
+        "body": {
+          "zh": "公司已于11月17日公布财报，但未同步提交通常当天发布的10-Q。SEC要求季报在季末45天内提交；英伟达该季于10月25日结束，12月4日为截止日。公司称可在SEC五日宽限期内提交，并表示正在重新评估本周国会听证及台湾出货相关披露。\n\n董事会独立成员已聘请外部律师，在其监督下开展调查。调查自11月8日启动，内容包括黄仁勋与新加坡AI云公司Megaspeed前高管的关系是否违反美国法律或公司利益冲突政策，以及他与员工之间的关系。公司还在调查前销售主管Ajay Puri与超微电脑（Super Micro）一名前销售负责人的关系，并审查是否存在违反出口管制的情况。Semafor援引知情人士称，对Puri关系的举报此前未被理会；内部对措辞的分歧及黄仁勋周四听证，也是推迟提交的原因。\n\n财务长科莱特·克雷斯本周在瑞银会议上还曾表示，10-Q“已接近完成”。英伟达股价周五下跌近8%，盘后再跌约1%。\n\n来源：[CNBC](https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html)、[Semafor](https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony)。",
+          "en": "Nvidia reported fiscal third-quarter results on Nov. 17 but did not file the 10-Q it usually issues the same day. The SEC requires the filing within 45 days of quarter-end; Nvidia's quarter ended Oct. 25, making Dec. 4 the deadline. The company said it expects to file within the SEC's five-day extension and is reevaluating disclosures after this week's congressional hearings and shipments in Taiwan.\n\nIndependent directors have retained outside counsel to run the investigation under their oversight. It began on Nov. 8 and covers whether Huang's relationship with a former executive at Singapore AI cloud firm Megaspeed violated U.S. law or Nvidia's conflict-of-interest policy, as well as his relationships with employees. Nvidia is also examining former sales executive Ajay Puri's relationship with a former sales leader at Super Micro Computer, and whether export-control rules were broken. Semafor, citing people familiar with the matter, said whistleblower reports about Puri had been ignored, and that disagreements over the filing's language and Huang's Thursday testimony contributed to the delay.\n\nCFO Colette Kress had told a UBS conference earlier this week that the 10-Q was nearly complete. Shares fell almost 8% on Friday and slipped about 1% after hours.\n\nSources: [CNBC](https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html), [Semafor](https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony)."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+            "lang": "en"
+          },
+          {
+            "name": "Semafor",
+            "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony",
+            "lang": "en"
+          }
+        ],
+        "thread": "nvidia-chips"
+      },
+      {
+        "id": "alibaba-qwen4-35b-a3b",
+        "originalLang": "zh",
+        "title": {
+          "zh": "阿里千问开源 Qwen4-35B-A3B，面向端侧部署",
+          "en": "Alibaba's Qwen open-sources Qwen4-35B-A3B for on-device use"
+        },
+        "summary": {
+          "zh": "12月4日，阿里千问开源Qwen4系列首款中小尺寸模型Qwen4-35B-A3B。该模型为原生多模态混合专家架构，总参数约350亿，每次推理激活约30亿，支持文本、图像和视频输入及100万token上下文。权重已在魔搭和Hugging Face上线，采用Apache 2.0协议，可免费下载、部署和商用。",
+          "en": "Alibaba's Qwen team on Dec. 4 open-sourced Qwen4-35B-A3B, a multimodal MoE model with about 35 billion parameters that activates about 3 billion per token, plus a 1 million-token context. Weights are on ModelScope and Hugging Face under Apache 2.0."
+        },
+        "body": {
+          "zh": "据第一财经介绍，该模型采用Qwen4新一代架构，部分能力可媲美千亿参数的Qwen3.8-Flash。Hugging Face在配套博文中称，主参数约350亿、每次约激活38亿，另有约205亿层内N-gram嵌入参数；并已在transformers、llama.cpp、vLLM、SGLang等框架提供首日支持。\n\n来源：[第一财经](https://www.yicai.com/news/103467754.html)、[Hugging Face](https://huggingface.co/blog/qwen4)。",
+          "en": "Yicai said the new architecture lets the model match Qwen3.8-Flash, which has hundreds of billions of parameters, on some tasks. A Hugging Face blog put active parameters at about 3.8 billion per token, plus about 20.5 billion per-layer n-gram embedding parameters, and said day-0 support is available in transformers, llama.cpp, vLLM and SGLang.\n\nSources: [Yicai](https://www.yicai.com/news/103467754.html), [Hugging Face](https://huggingface.co/blog/qwen4)."
+        },
+        "sources": [
+          {
+            "name": "第一财经",
+            "url": "https://www.yicai.com/news/103467754.html",
+            "lang": "zh"
+          },
+          {
+            "name": "Hugging Face",
+            "url": "https://huggingface.co/blog/qwen4",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "us-f16-down-hormuz",
+        "originalLang": "en",
+        "title": {
+          "zh": "美军F-16在霍尔木兹海峡坠海，飞行员由无人艇救起",
+          "en": "U.S. F-16 goes down over Hormuz; pilot rescued by drone boat"
+        },
+        "summary": {
+          "zh": "后续进展：美国官员称，一架单座F-16周五在霍尔木兹海峡执行例行巡逻时坠海，飞行员成功弹射，由美军无人艇救起，情况稳定，正被送回岸上接受救治。坠因仍在调查。CBS援引一名官员称，战机涉嫌被地对空导弹击落，但NBC称目前尚不清楚是否遭到敌对火力。",
+          "en": "Update: A U.S. F-16 went down Friday on patrol over the Strait of Hormuz. The pilot ejected, was rescued by a drone boat, and was being taken ashore, alive and stable. The cause is under investigation. CBS cited an official suspecting a SAM; NBC said hostile fire was unconfirmed."
+        },
+        "body": {
+          "zh": "NBC援引知情官员称，飞行员在接受医疗检查前已被确认存活且伤势稳定。《华尔街日报》率先报道此事。ABC此前还称，救援动用了Saronic Corsair无人艇；五角大楼发言人拒绝置评。今年4月，另一架美军F-15曾被伊朗肩扛式导弹击落，两名飞行员同样获救。\n\n同日，美国中央司令部称，本周第二次摧毁一艘试图在海峡布设水雷的伊朗伊斯兰革命卫队无人艇，并表示国际航道仍保持通畅。伊朗方面则继续宣称海峡在其条件得到满足前不会开放。\n\n来源：[NBC](https://www.nbcnews.com/news/us-news/f-16-goes-strait-hormuz-pilot-rescued-us-drone-boat-rcna612916)、[CBS](https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/)、[美联社](https://apnews.com/article/f16-pilot-rescued-strait-hormuz-96ed1f4b390d5e3e8be845d7e1181b46)。",
+          "en": "An official familiar with the incident told NBC the pilot was alive and stable but had not yet had a medical check. The Wall Street Journal first reported the downing. ABC earlier said a Saronic Corsair drone boat carried out the rescue; a Pentagon spokesperson declined to comment. In April, Iran shot down a U.S. F-15 with a shoulder-fired missile; both airmen were rescued.\n\nSeparately on Friday, U.S. Central Command said it had destroyed an IRGC mine-laying sea drone in the strait for the second time this week, and that international transit lanes remained clear. Iran continues to say the waterway will stay closed until its conditions are met.\n\nSources: [NBC](https://www.nbcnews.com/news/us-news/f-16-goes-strait-hormuz-pilot-rescued-us-drone-boat-rcna612916), [CBS](https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/), [AP](https://apnews.com/article/f16-pilot-rescued-strait-hormuz-96ed1f4b390d5e3e8be845d7e1181b46)."
+        },
+        "sources": [
+          {
+            "name": "NBC",
+            "url": "https://www.nbcnews.com/news/us-news/f-16-goes-strait-hormuz-pilot-rescued-us-drone-boat-rcna612916",
+            "lang": "en"
+          },
+          {
+            "name": "CBS",
+            "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/f16-pilot-rescued-strait-hormuz-96ed1f4b390d5e3e8be845d7e1181b46",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      },
+      {
+        "id": "bolton-sentenced-six-months",
+        "originalLang": "en",
+        "title": {
+          "zh": "前国家安全顾问博尔顿因保留国防机密获刑六个月",
+          "en": "Former NSA John Bolton sentenced to six months for retaining secrets"
+        },
+        "summary": {
+          "zh": "美国马里兰州联邦法院周五判处前国家安全顾问约翰·博尔顿监禁六个月，并处罚金225万美元。他承认在2019年离职后保留高度敏感的国防信息，并写入日记、用于2020年出版的白宫回忆录。检方曾求刑五年。特朗普称他是“十足的卑鄙小人”。",
+          "en": "A Maryland federal judge on Friday sentenced former national security adviser John Bolton to six months in prison and a $2.25 million fine for keeping sensitive defense information after leaving office in 2019 and using it in a 2020 memoir. Prosecutors had sought five years."
+        },
+        "body": {
+          "zh": "现年78岁的博尔顿今年6月在最初18项指控中承认一项罪名，并已放弃联邦养老金和医疗待遇。美国司法部称，他将履职期间获悉的最高至绝密及敏感隔离信息写入私人“日记”，并通过个人账户发送给无权接触这些材料的家人；其个人邮箱后来据称遭与伊朗有关的网络行为体入侵，他向政府报了黑客攻击，但未说明邮箱中存有国防信息。\n\n主审法官西奥多·庄表示，按其罪行通常应判两到三年，但考虑到年龄、长期公职及入狱后的安全问题，最终从轻。博尔顿在庭上说：“我错了。我很抱歉。”\n\n来源：[CNBC](https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html)、[美联社](https://apnews.com/article/bolton-trump-classified-information-sentence-3651cef49f0a7c6d6ea4a0cec0a59842)。",
+          "en": "Bolton, 78, pleaded guilty in June to a single count after being charged with 18 counts of retaining and transmitting national defense information, and forfeited his federal pension and health coverage. The Justice Department said he put information classified up to Top Secret and Sensitive Compartmented Information into personal \"diary\" entries and sent material from personal accounts to relatives who were not authorized to receive it. After a personal email account was hacked by a cyber actor allegedly linked to Iran, he reported the breach but did not tell the government the account held national defense information.\n\nJudge Theodore Chuang said two to three years would ordinarily be appropriate, but imposed a shorter term given Bolton's age, long public service and security concerns in custody. Bolton told the court, \"I was wrong. I am sorry.\"\n\nSources: [CNBC](https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html), [AP](https://apnews.com/article/bolton-trump-classified-information-sentence-3651cef49f0a7c6d6ea4a0cec0a59842)."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/bolton-trump-classified-information-sentence-3651cef49f0a7c6d6ea4a0cec0a59842",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "eisenkot-rebuffs-netanyahu-unity",
+        "originalLang": "en",
+        "title": {
+          "zh": "内塔尼亚胡加码让步求组联合政府，艾森科特拒绝",
+          "en": "Eisenkot rebuffs Netanyahu's last-minute unity government offer"
+        },
+        "summary": {
+          "zh": "后续进展：以色列总理内塔尼亚胡周五再次提议与反对派领导人艾森科特组建轮替联合政府，并新增让步：由双方商定的法官主持“10月7日”国家调查委员会、冻结司法改革，以及制定能获最高法院认可的超正统派兵役法。他愿让艾森科特先任总理。《华盛顿邮报》称艾森科特拒绝，指其在操控舆论。组阁授权将于周日到期。",
+          "en": "Update: Netanyahu on Friday again offered Gadi Eisenkot a rotating unity government—an Oct. 7 inquiry, a judicial-reform freeze and a High Court-viable ultra-Orthodox draft law, with Eisenkot first. The Washington Post said Eisenkot rejected it. His mandate expires Sunday."
+        },
+        "sources": [
+          {
+            "name": "The Jerusalem Post",
+            "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917119",
+            "lang": "en"
+          },
+          {
+            "name": "The Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/04/eisenkot-rebuffs-11th-hour-unity-government-push-by-netanyahu/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "wall-street-friday-selloff",
+        "originalLang": "en",
+        "title": {
+          "zh": "英伟达拖累美股大跌，纳指跌2.37%，甲骨文跌超9%",
+          "en": "Nvidia leads Wall Street lower; Nasdaq falls 2.37%, Oracle over 9%"
+        },
+        "summary": {
+          "zh": "周五，标普500跌1.47%报7297.07点，纳指跌2.37%报24186.78点，道指跌0.77%报50760.79点。英伟达因推迟10-Q跌7.8%，费城半导体指数跌6.4%；甲骨文跌9.5%，创三年多新低，CoreWeave、Nebius、IREN均跌逾11%。全周标普与道指基本持平，纳指微涨0.2%。",
+          "en": "The S&P 500 fell 1.47% on Friday to 7,297.07, the Nasdaq 2.37% to 24,186.78 and the Dow 0.77% to 50,760.79. Nvidia dropped 7.8% on its delayed 10-Q; chips lost 6.4%. Oracle sank 9.5%; CoreWeave, Nebius and IREN each fell over 11%. The S&P and Dow were nearly flat on the week."
+        },
+        "body": {
+          "zh": "路透社称，除英伟达推迟季报外，市场仍在消化《华尔街日报》关于OpenAI落后于四季度内部收入目标的报道。科技板块跌3.8%，领跌标普11个行业。超微电脑和戴尔跌幅均超过5%。网络安全公司SentinelOne因季度营收好于预期、上调全年指引而涨20%；已上市的Anthropic涨4.1%，将于本月晚些时候纳入纳斯达克100指数。\n\n来源：[路透社](https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825)。",
+          "en": "Reuters said that besides Nvidia's delayed filing, investors were still digesting a Wall Street Journal report that OpenAI is trailing its internal fourth-quarter revenue targets. Information technology led the S&P 500's 11 sectors lower, down 3.8%. Super Micro and Dell each lost more than 5%. Cybersecurity firm SentinelOne jumped 20% after a better-than-expected quarter and a raised full-year outlook. Anthropic rose 4.1% and will join the Nasdaq 100 later this month.\n\nSource: [Reuters](https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825)."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "us-november-jobs-decline",
+        "originalLang": "en",
+        "title": {
+          "zh": "美国11月非农就业减少6000人，失业率降至4.0%",
+          "en": "U.S. payrolls fall 6,000 in November; unemployment edges down to 4.0%"
+        },
+        "summary": {
+          "zh": "美国劳工统计局周五公布，11月非农就业季节性调整后减少6000人，远低于市场预期的增加8.6万；失业率降至4.0%，劳动力减少17.8万。9月、10月合计下修7.8万人，近三个月平均仅增4.7万。平均时薪环比升0.2%、同比升3.0%。市场仍普遍预计美联储下周加息25个基点，但对明年继续加息的押注回落。",
+          "en": "U.S. payrolls unexpectedly fell 6,000 in November, versus an 86,000 gain expected. Unemployment edged down to 4.0% as the labor force shrank by 178,000. Prior months were revised down 78,000, leaving a 47,000 three-month average. Markets still expect a 25 bp hike next week."
+        },
+        "body": {
+          "zh": "医疗保健增1.7万、制造业增1.3万；运输仓储减1.3万，零售减6000，政府部门减1.2万，金融活动减5000。劳动力参与率降至61.8%。更广口径的U-6失业率降至7.5%，为2025年1月以来最低。平均失业持续时间升至27.4周，为2021年12月以来最长。\n\n这是美联储12月9日议息前最后一项关键数据。高盛资产管理仍预计下周加息，并可能在1月或3月再加一次；阿波罗首席经济学家托尔斯滕·斯洛克则认为，疲弱就业使“下周是否加息不再显而易见”，可能加深委员会分歧。\n\n来源：[CNBC](https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html)、[中新网](https://www.chinanews.com.cn/gj/2026/12-05/10743132.shtml)。",
+          "en": "Healthcare added 17,000 jobs and manufacturing 13,000. Transportation and warehousing lost 13,000, retail 6,000, government 12,000 and financial activities 5,000. The participation rate fell to 61.8%. The broader U-6 unemployment rate dropped to 7.5%, the lowest since January 2025. The average duration of unemployment lengthened to 27.4 weeks, the longest since December 2021.\n\nThe report is the last major data point before the Fed's Dec. 9 decision. Goldman Sachs Asset Management still expects a hike next week and possibly another in January or March. Apollo chief economist Torsten Slok said soft payrolls make a hike \"no longer obvious\" and may deepen a split on the committee.\n\nSources: [CNBC](https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html), [China News Service](https://www.chinanews.com.cn/gj/2026/12-05/10743132.shtml)."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+            "lang": "en"
+          },
+          {
+            "name": "中新网",
+            "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743132.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "oecd-outlook-buffers-thin",
+        "originalLang": "en",
+        "title": {
+          "zh": "经合组织上调2026年全球增长至3.2%，警告缓冲变薄",
+          "en": "OECD raises 2026 global growth to 3.2%, warns buffers are wearing thin"
+        },
+        "summary": {
+          "zh": "经合组织周五发布经济展望，预计2026年全球增长3.2%，2027年和2028年均为3.3%，较6月预测分别上调0.4和0.2个百分点；2025年为3.4%。报告称中东能源冲击好于预期，AI投资提供动能，但通胀上升、公共债务高企，且若AI投资回报不及预期，股市调整可能外溢。中国今明后三年增长预计为4.6%、4.3%和4.1%。",
+          "en": "The OECD raised 2026 global growth to 3.2%, and 3.3% for 2027-28, up 0.4 and 0.2 points from June, after 3.4% in 2025. It said AI investment cushioned the Middle East energy shock, but inflation, high debt and a possible AI sell-off leave buffers thin. China: 4.6%, 4.3%, 4.1%."
+        },
+        "body": {
+          "zh": "美国增长预计为2.5%、2.4%和2.2%，欧元区为1.0%、1.1%和1.3%。二十国集团通胀预计2026年升至3.9%，此后逐步回落。秘书长沙尔马·科尔曼称：“增长慢于去年，通胀已经抬头，吸收下一轮冲击的缓冲正在变薄。”模拟显示，若能源价格持续高企并叠加股市调整和风险溢价上升，2027年全球增长可能再低约0.7个百分点。\n\n来源：[经合组织](https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html)、[CNBC](https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html)。",
+          "en": "U.S. growth is projected at 2.5%, 2.4% and 2.2%; the euro area at 1.0%, 1.1% and 1.3%. G20 inflation is seen rising to 3.9% in 2026 before easing. Secretary-General Mathias Cormann said growth is slower than last year, inflation has risen, and \"the buffers available to absorb the next shock are wearing thin.\" Simulations suggest persistently high energy prices plus an equity correction and higher risk premiums could cut global growth by about 0.7 percentage points in 2027.\n\nSources: [OECD](https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html), [CNBC](https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html)."
+        },
+        "sources": [
+          {
+            "name": "OECD",
+            "url": "https://www.oecd.org/en/about/news/press-releases/2026/12/oecd-economic-outlook-growth-holds-but-buffers-are-wearing-thin.html",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "un-peaceful-use-resolution",
+        "originalLang": "zh",
+        "title": {
+          "zh": "联大第四次通过中国提交的科技和平利用决议",
+          "en": "UN General Assembly adopts China's peaceful-use resolution a fourth time"
+        },
+        "summary": {
+          "zh": "北京时间12月4日，第81届联合国大会全会通过中国提交的“在国际安全领域促进和平利用国际合作”决议。外交部发言人郭嘉昆表示，这是联大第四次通过该决议，反映发展中国家和平利用科技的诉求，并对取消不当限制提出具体要求。他称滥用出口管制、构筑“科技铁幕”不得人心。",
+          "en": "The UN General Assembly on Dec. 4 adopted China's resolution on promoting the peaceful use of technology in the security field, for the fourth time. Guo Jiakun said it reflects developing countries' demands and calls for lifting undue restrictions, not a \"tech iron curtain.\""
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/20261204/246c1ef6eaf24e24a03465cb59a2acb9/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "外交部",
+            "url": "https://www.mfa.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261204_12073436.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "germany-fm-wadephul-visit",
+        "originalLang": "zh",
+        "title": {
+          "zh": "德国外长瓦德富尔将于12月7日访华",
+          "en": "German foreign minister Wadephul to visit China on Dec. 7"
+        },
+        "summary": {
+          "zh": "外交部4日宣布，应王毅邀请，德国外长约翰·瓦德富尔将于12月7日访华，并举行第九轮中德外交与安全战略对话。同日宣布的还有波兰总理图斯克12月7日至9日正式访华安排。",
+          "en": "China's foreign ministry said German Foreign Minister Johann Wadephul will visit on Dec. 7 at Wang Yi's invitation for the ninth China-Germany Strategic Dialogue on Diplomacy and Security. It also confirmed Polish Prime Minister Tusk's official visit from Dec. 7 to 9."
+        },
+        "sources": [
+          {
+            "name": "外交部",
+            "url": "https://www.mfa.gov.cn/web/wjdt_674879/wsrc_674883/202612/t20261204_12073293.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "Ministry of Foreign Affairs",
+            "url": "https://www.mfa.gov.cn/eng/xw/fyrbt/202612/t20261204_12073630.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "enterprise-fee-violation-rules",
+        "originalLang": "zh",
+        "title": {
+          "zh": "两部门出台《涉企收费违法行为处理办法》，明年施行",
+          "en": "China issues rules against illegal fees on businesses, effective 2027"
+        },
+        "summary": {
+          "zh": "市场监管总局4日通报，该局与财政部联合印发《涉企收费违法行为处理办法》，自2027年1月1日起施行。办法对行政机关、事业单位、行业协会和公用事业等领域向企业乱收费、变相收费或转嫁费用划出禁令，并可责令退费、警告及处十万元以下罚款。",
+          "en": "China's market regulator said on Dec. 4 that it and the finance ministry had issued rules on illegal fees charged to businesses, effective Jan. 1, 2027. Officials, institutions and certain utilities may not impose or shift fees onto firms, with refunds and fines to 100,000 yuan."
+        },
+        "body": {
+          "zh": "新华社报道，办法针对四类主体列出禁止性负面清单，包括不得将自身应承担费用转嫁企业、不得在目录清单之外擅自设项收费、不得借电子政务平台重复收费，以及不得捆绑搭售或强迫接受不合理交易条件。对存在违规风险的单位，可提醒敦促或行政约谈；对违法行为，由县级以上市场监管部门责令改正、限期退还多收费用。\n\n来源：[中国政府网](https://www.gov.cn/lianbo/202612/content_7087987.htm)。",
+          "en": "Xinhua said the rules set prohibition lists for four types of bodies, including shifting costs onto firms, creating fees outside official catalogues, charging again through e-government platforms, and bundling services or forcing unreasonable terms. Regulators may issue reminders or hold talks where risks appear, and county-level or higher market regulators can order corrections and refunds.\n\nSource: [Gov.cn](https://www.gov.cn/lianbo/202612/content_7087987.htm)."
+        },
+        "sources": [
+          {
+            "name": "中国政府网",
+            "url": "https://www.gov.cn/lianbo/202612/content_7087987.htm",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "nvidia-delays-10q-filing",
+        "angle": {
+          "zh": "一家把持AI算力的公司连季报都迟交了：从“高层基调”到出口管制，普通人该如何读懂这次调查。",
+          "en": "When the company that supplies AI compute files late: how to read a 'tone at the top' probe and export-control risk."
+        }
+      },
+      {
+        "storyId": "us-f16-down-hormuz",
+        "angle": {
+          "zh": "无人艇从海峡里救出飞行员：写清楚这次坠机已知和未知的部分，以及它如何改变霍尔木兹的风险计算。",
+          "en": "A drone boat pulled a pilot from the strait: separate what is known from what is not, and what it changes about risk in Hormuz."
+        }
+      }
+    ]
+  }
+}

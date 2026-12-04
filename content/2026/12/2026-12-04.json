@@ -322,5 +322,313 @@
         }
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "minimax-m4-frontier-model",
+        "originalLang": "en",
+        "title": {
+          "zh": "MiniMax发布M4大模型：2.74万亿参数、百万上下文，权重待安全评估后开放",
+          "en": "MiniMax launches M4: 2.74T-parameter model with 1M context, open weights after safety checks"
+        },
+        "summary": {
+          "zh": "上海AI公司MiniMax发布M4，为2.74万亿参数（激活660亿）的多模态混合专家模型，支持100万token上下文，针对非英伟达芯片做了软硬件协同优化。目前仅通过API和MiniMax Code提供，开放权重要等内部及第三方安全评估后发布，未给出日期。",
+          "en": "Shanghai's MiniMax released M4, a 2.74T-parameter (66B active) multimodal MoE model with 1M-token context, tuned for non-Nvidia chips. It is API and MiniMax Code only for now; open weights will follow safety evaluations, with no date."
+        },
+        "body": {
+          "zh": "MiniMax于美西时间12月3日发布M4，并附78页技术报告。据VentureBeat，M4在机构金融、模拟电路设计和桌面电脑操作等基准上领先其他开放权重模型，每百万输出token价格3.1美元，约为OpenAI GPT-6.2 Sol的三分之一、谷歌Gemini 4 Neon的近五分之一。\n\n- 公司称模型可连续数小时处理复杂工程任务；在出口管制和算力紧张背景下，强调可在国产加速芯片上运行。\n- 权重“稍后开放”：需先完成内部与第三方安全评估，许可证和日期均未确定。\n- 同一天，阿里发布可本地运行的开放权重模型Qwen4-35B-A3B；DeepSeek则公布新政策，称在网络、化生、操纵与失控等风险上达到前沿水平的模型，须证明有足够安全余量才会开源权重——中国头部实验室的“开源默认”正在加上安全闸门。\n\n来源：[MiniMax](https://www.minimax.io/blog/m4)、[VentureBeat](https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come)、[Quartz](https://qz.com/deepseek-open-source-limits-safety-policy-120326)",
+          "en": "MiniMax released M4 on Dec. 3 (US Pacific time) with a 78-page technical report. VentureBeat reports it leads open-weight models on benchmarks in institutional finance, analog circuit design and desktop computer use, at $3.10 per million output tokens, about a third of OpenAI's GPT-6.2 Sol and roughly a fifth of Google's Gemini 4 Neon.\n\n- MiniMax says it can work on complex engineering tasks for hours and stresses that it runs on domestic Chinese accelerators amid export controls and compute limits.\n- Weights are coming \"later\": after internal and third-party safety evaluations, with no license or date confirmed.\n- The same day Alibaba shipped a locally runnable open-weight Qwen4-35B-A3B, while DeepSeek published a policy saying models at or above the frontier in cyber, chem-bio, manipulation or loss-of-control risk need a documented safety margin before open-weight release. Chinese labs' open-by-default stance is gaining safety gates.\n\nSources: [MiniMax](https://www.minimax.io/blog/m4), [VentureBeat](https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come), [Quartz](https://qz.com/deepseek-open-source-limits-safety-policy-120326)"
+        },
+        "sources": [
+          {
+            "name": "MiniMax 官方博客",
+            "url": "https://www.minimax.io/blog/m4",
+            "lang": "en"
+          },
+          {
+            "name": "VentureBeat",
+            "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "deepseek-open-weights-safety-policy",
+        "originalLang": "en",
+        "title": {
+          "zh": "DeepSeek新政策：前沿风险模型可能不再开源",
+          "en": "DeepSeek says safety reviews may keep its top models closed"
+        },
+        "summary": {
+          "zh": "DeepSeek公布新的开源政策：在网络攻击、化学/生物、有害操纵或失控风险上达到或超过前沿水平的模型，必须有书面安全余量才能以开放权重发布；低风险模型仍会开源，且会在关闭服务端防护的情况下评估可下载版本。",
+          "en": "DeepSeek's new policy says models at or above the frontier in cyber, chem-bio, manipulation or loss-of-control risk need a documented safety margin before open-weight release. Lower-risk models can still be open."
+        },
+        "sources": [
+          {
+            "name": "Quartz",
+            "url": "https://qz.com/deepseek-open-source-limits-safety-policy-120326",
+            "lang": "en"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-for-safety",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "cognition-78b-valuation",
+        "originalLang": "en",
+        "title": {
+          "zh": "Devin开发商Cognition融资超30亿美元，估值三个月从480亿升至780亿",
+          "en": "Devin maker Cognition raises $3B+ at $78B, up from $48B three months ago"
+        },
+        "summary": {
+          "zh": "AI编程公司Cognition宣布完成逾30亿美元融资，估值780亿美元，由Founders Fund、General Catalyst、Lightspeed、Khosla和Avenir参投。公司称年化收入从9月的近9亿美元增至逾14亿美元；这是其今年第三轮融资。",
+          "en": "AI coding startup Cognition raised over $3B at a $78B valuation, led by Founders Fund, General Catalyst, Lightspeed, Khosla and Avenir. Annualized revenue rose from nearly $900M in September to over $1.4B; it is the third round this year."
+        },
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+            "lang": "en"
+          },
+          {
+            "name": "Cognition",
+            "url": "https://cognition.com/blog/cognition-at-78b",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "rezaei-hormuz-seven-conditions",
+        "originalLang": "en",
+        "title": {
+          "zh": "伊朗称满足七项条件前不开放霍尔木兹海峡，革命卫队称又有三艘油轮触雷",
+          "en": "Iran says Hormuz stays shut until seven conditions are met; IRGC says three more tankers hit mines"
+        },
+        "summary": {
+          "zh": "伊朗安全事务负责人雷扎伊12月4日表示，在德黑兰七项条件全部满足前，霍尔木兹海峡将保持关闭，并称特朗普“没有勇气承认失败”。伊斯兰革命卫队海军称又有三艘油轮触雷爆炸起火，另有两艘折返海湾。",
+          "en": "Iran's security chief Mohsen Rezaei said on Dec. 4 the Strait of Hormuz stays closed until all seven of Tehran's conditions are met. The IRGC Navy said three more tankers hit mines, exploded and caught fire, and two others turned back."
+        },
+        "body": {
+          "zh": "这是霍尔木兹僵局的最新进展：昨日伊朗威胁以海湾石油报复美国封锁、革命卫队称又一艘油轮触雷，今天伊朗把立场明确为“七项条件，一条不让”。\n\n- 新内容：雷扎伊列出的条件包括结束战争、解除美国海上封锁和制裁、归还被冻结资产、赔偿、安全保证，以及承认伊朗对海峡的管辖权。\n- 革命卫队海军称三艘油轮在阿曼哈萨布港和穆桑代姆半岛附近触雷爆炸起火，两艘油轮折返；未公布船名或伤亡。\n- 伊朗常驻联合国代表达尔齐在安理会海上安全会议上要求安理会促美国立即停止“侵略”、解除封锁，称封锁是对伊朗人民的“集体惩罚”。\n\n来源：[Al Arabiya](https://english.alarabiya.net/News/middle-east/2026/12/04/iran-says-strait-of-hormuz-will-remain-closed-until-seven-conditions-are-met)、[Anadolu](https://www.aa.com.tr/en/middle-east/iran-says-3-oil-tankers-exploded-in-strait-of-hormuz-after-striking-naval-mines/4147668)、[Türkiye Today](https://www.turkiyetoday.com/region/iran-demands-end-to-us-naval-blockade-refuses-to-reopen-strait-of-hormuz-3233810)",
+          "en": "The latest in the Hormuz standoff: after yesterday's threats against Gulf oil and another reported mine strike, Tehran today hardened its position to \"seven conditions, no concessions\".\n\n- New: Rezaei's conditions include ending the war, lifting the US naval blockade and sanctions, releasing frozen assets, compensation, security guarantees and recognition of Iran's authority over the strait.\n- The IRGC Navy said three tankers hit mines near Oman's Khasab port and the Musandam Peninsula, exploding and catching fire, while two turned back; no vessel names or casualties were given.\n- At a UN Security Council meeting on maritime security, Iran's envoy Gholam Hossein Darzi urged the council to demand the US halt its \"aggression\" and lift the blockade, calling it \"collective punishment\".\n\nSources: [Al Arabiya](https://english.alarabiya.net/News/middle-east/2026/12/04/iran-says-strait-of-hormuz-will-remain-closed-until-seven-conditions-are-met), [Anadolu](https://www.aa.com.tr/en/middle-east/iran-says-3-oil-tankers-exploded-in-strait-of-hormuz-after-striking-naval-mines/4147668), [Türkiye Today](https://www.turkiyetoday.com/region/iran-demands-end-to-us-naval-blockade-refuses-to-reopen-strait-of-hormuz-3233810)"
+        },
+        "sources": [
+          {
+            "name": "Al Arabiya",
+            "url": "https://english.alarabiya.net/News/middle-east/2026/12/04/iran-says-strait-of-hormuz-will-remain-closed-until-seven-conditions-are-met",
+            "lang": "en"
+          },
+          {
+            "name": "Anadolu",
+            "url": "https://www.aa.com.tr/en/middle-east/iran-says-3-oil-tankers-exploded-in-strait-of-hormuz-after-striking-naval-mines/4147668",
+            "lang": "en"
+          },
+          {
+            "name": "Türkiye Today",
+            "url": "https://www.turkiyetoday.com/region/iran-demands-end-to-us-naval-blockade-refuses-to-reopen-strait-of-hormuz-3233810",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      },
+      {
+        "id": "sarov-nuclear-center-fire",
+        "originalLang": "en",
+        "title": {
+          "zh": "俄罗斯萨罗夫核研究中心起火致5人死亡",
+          "en": "Fire at Russia's Sarov nuclear research center kills five"
+        },
+        "summary": {
+          "zh": "俄罗斯紧急情况部门12月4日称，萨罗夫联邦核中心一处非核工业设施在例行作业中发生“紧急情况”并起火，5名员工死亡。中心称未涉及裂变材料、辐射正常，对公众和环境无威胁；原因在调查中。同日泽连斯基称乌军打击了下诺夫哥罗德州“重要设施”。",
+          "en": "A fire at a non-nuclear industrial site of Russia's federal nuclear center in Sarov killed five employees during routine work on Dec. 4. The center said no fissile material was involved and radiation is normal; the cause is under investigation."
+        },
+        "sources": [
+          {
+            "name": "DW",
+            "url": "https://www.dw.com/en/fire-at-russian-nuclear-research-center-kills-5-employees/a-80138476",
+            "lang": "en"
+          },
+          {
+            "name": "The Globe and Mail",
+            "url": "https://www.theglobeandmail.com/world/article-five-killed-incident-fire-russian-nuclear-research-centre/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "paris-shadow-fleet-conference",
+        "originalLang": "en",
+        "title": {
+          "zh": "英法在巴黎召集约40国，围堵俄罗斯“影子船队”",
+          "en": "France and UK rally about 40 countries in Paris against Russia's shadow fleet"
+        },
+        "summary": {
+          "zh": "法国和英国12月4日在巴黎主办部长级会议，约40国及乌克兰、欧盟外交和安全政策高级代表卡拉斯与会，商讨扩大船只检查、堵住船旗漏洞、制裁更多油轮，并打击为影子船队提供保险、船员和资金的网络。",
+          "en": "France and the UK hosted about 40 countries in Paris on Dec. 4, with Ukraine and EU's Kaja Kallas, to expand ship inspections, close flagging loopholes, sanction more tankers and target the insurance, crewing and finance behind Russia's shadow fleet."
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/paris-shadow-fleet-1ac499830e322741ba81105fbfa8ab52",
+            "lang": "en"
+          },
+          {
+            "name": "RFI",
+            "url": "https://www.rfi.fr/en/international/20261204-eu-tightens-the-net-around-russia-s-shadow-fleet-ahead-of-paris-meeting",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "openai-misses-q4-revenue-target",
+        "originalLang": "en",
+        "title": {
+          "zh": "《华尔街日报》：OpenAI年化收入约500亿美元，较四季度内部目标低近两成",
+          "en": "WSJ: OpenAI's run-rate revenue near $50B, about 20% below its Q4 target"
+        },
+        "summary": {
+          "zh": "据《华尔街日报》，OpenAI截至11月底年化收入约500亿美元，与9月底基本持平，比内部四季度目标低近20%，GPT-6.2发布后增长放缓。消息令软银股价从盘中涨15%转为跌逾10%，纳指期货一度跌约2.6%，CoreWeave、Nebius、ARM、AMD等盘前大跌。",
+          "en": "The WSJ reported OpenAI ended November at about $50B annualized revenue, flat since September and nearly 20% below its Q4 target. SoftBank swung from +15% to over -10%, Nasdaq futures fell about 2.6%, and neocloud and chip stocks slid premarket."
+        },
+        "body": {
+          "zh": "《华尔街日报》援引知情人士称，OpenAI截至11月底的年化收入约500亿美元，与两个月前大致相同，比内部第四季度目标低近20%；GPT-6.2反响平淡后，客户支出增长放缓。OpenAI未回应CNBC置评请求。\n\n- 市场反应：纳指期货跌约2.6%、标普期货跌1.3%；新云厂商CoreWeave跌7.5%、Nebius跌7%、Iren跌6%，ARM跌7.3%、AMD跌5.7%、英伟达跌4%（均为美东周五盘前）。\n- 东京：软银早盘一度涨15.1%，午后转跌最多10.3%，日经225指数收跌2.7%。\n- 背景：英国《金融时报》本周二报道，OpenAI已把新一轮融资目标从至少1.4万亿美元估值下融300亿美元，下调到1.25万亿美元估值下融最多200亿美元；公司正为可能的2027年上市做准备，而对手Anthropic上月已上市。\n\n来源：[CNBC](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html)、[MarketWatch](https://www.marketwatch.com/story/softbank-group-shares-fall-sharply-on-concerns-about-openai-s-growth-pace-6d52f8a5)、[RTHK](https://news.rthk.hk/rthk/en/component/k2/1880329-20261204.htm)",
+          "en": "The Wall Street Journal, citing people familiar, reported that OpenAI ended November with about $50 billion in annualized revenue, roughly where it was two months earlier and nearly 20% below its internal fourth-quarter target, as spending growth slowed after GPT-6.2's muted debut. OpenAI did not respond to CNBC.\n\n- Markets: Nasdaq futures fell about 2.6% and S&P 500 futures 1.3%; CoreWeave fell 7.5%, Nebius 7%, Iren 6%, ARM 7.3%, AMD 5.7% and Nvidia 4% in Friday premarket trading.\n- Tokyo: SoftBank rose as much as 15.1% in the morning before falling up to 10.3%; the Nikkei 225 closed down 2.7%.\n- Context: the FT reported on Tuesday that OpenAI cut its fundraising goal to up to $20 billion at a $1.25 trillion valuation, from $30 billion at $1.4 trillion or more, as it prepares for a possible 2027 listing; rival Anthropic went public last month.\n\nSources: [CNBC](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html), [MarketWatch](https://www.marketwatch.com/story/softbank-group-shares-fall-sharply-on-concerns-about-openai-s-growth-pace-6d52f8a5), [RTHK](https://news.rthk.hk/rthk/en/component/k2/1880329-20261204.htm)"
+        },
+        "sources": [
+          {
+            "name": "CNBC（转引《华尔街日报》）",
+            "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+            "lang": "en"
+          },
+          {
+            "name": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/softbank-group-shares-fall-sharply-on-concerns-about-openai-s-growth-pace-6d52f8a5",
+            "lang": "en"
+          },
+          {
+            "name": "RTHK",
+            "url": "https://news.rthk.hk/rthk/en/component/k2/1880329-20261204.htm",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "asia-selloff-kospi-chinext-cyber-rally",
+        "originalLang": "en",
+        "title": {
+          "zh": "亚太股市重挫：韩股跌5%、创业板指跌4.5%，A股网安股逆势大涨",
+          "en": "Asian stocks slump: Kospi -5%, ChiNext -4.5%, while China cyber stocks rally"
+        },
+        "summary": {
+          "zh": "12月4日亚太股市普遍下跌：韩国综合指数跌5.01%（三星电子跌6%、SK海力士跌6.3%），日经225跌2.7%，恒指跌1.2%，上证指数跌1.24%，深证成指跌3.03%，创业板指跌4.48%。“国家队”推动的反弹退潮，新能源车股因美国众议院拟表决禁中国汽车而重挫；受后量子加密警告带动，国盾量子、三未信安等网安股大涨。比特币跌至两年低点。",
+          "en": "Asian stocks fell on Dec. 4: Kospi -5.01%, Nikkei -2.7%, Hang Seng -1.2%, Shanghai -1.24%, ChiNext -4.48%. A state-backed rally faded and EV makers slid ahead of a US House vote on Chinese cars, while Chinese cybersecurity stocks jumped."
+        },
+        "sources": [
+          {
+            "name": "RTHK",
+            "url": "https://news.rthk.hk/rthk/en/component/k2/1880329-20261204.htm",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/stocks-markets-bitcoin-rates-oil-241e864d287230b0b68d809d508db46d",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "tusk-china-visit-dec-7-9",
+        "originalLang": "zh",
+        "title": {
+          "zh": "波兰总理图斯克将于12月7日至9日访华",
+          "en": "Polish PM Tusk to visit China Dec. 7-9"
+        },
+        "summary": {
+          "zh": "外交部发言人郭嘉昆4日宣布，应李强邀请，波兰总理图斯克将于12月7日至9日正式访华，习近平将会见，李强、赵乐际分别会谈会见。今年是中波全面战略伙伴关系建立10周年。",
+          "en": "China's foreign ministry said Polish PM Donald Tusk will visit China Dec. 7-9 at Premier Li Qiang's invitation, meeting Xi Jinping, Li and Zhao Leji. 2026 marks 10 years of the China-Poland comprehensive strategic partnership."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.xinhuanet.com/world/20261204/d6e4c8f0e12f4b669e19d94aa776c55a/c.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "thailand-seven-measures-chinese-tourists",
+        "originalLang": "zh",
+        "title": {
+          "zh": "多起中国游客在泰失联，泰国警方发布七项游客安全措施",
+          "en": "After Chinese tourists go missing, Thai police announce seven safety measures"
+        },
+        "summary": {
+          "zh": "泰国政府4日就近期多起中国游客在泰失踪失联事件举行发布会，警方公布七项措施：与中国等交换出入境信息、加强机场安保、在机场至景区和酒店路上设卡、检查酒店景区、排查服务区和客运站、加强边境管控、追查犯罪网络。泰方已与中方会商，拟成立工作组。",
+          "en": "After several Chinese tourists went missing, Thai police announced seven measures on Dec. 4, including sharing entry-exit data with China, airport and route checkpoints, site inspections, tighter border control and pursuit of criminal networks."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/20261204/1a58ce153dee4af39629a62b570ef95f/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/expressNews/2026-12-04",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "miit-16-advanced-manufacturing-clusters",
+        "originalLang": "zh",
+        "title": {
+          "zh": "工信部新增16个国家先进制造业集群，人工智能、机器人、低空装备入选",
+          "en": "MIIT names 16 new national advanced manufacturing clusters, including AI and robotics"
+        },
+        "summary": {
+          "zh": "工信部4日公布2026年国家先进制造业集群名单，上海、深广韶、杭甬三个人工智能集群，以及机器人、智能网联新能源汽车、低空装备、新型显示、关键金属材料等16个集群入选。至此全国累计培育96个国家级集群。",
+          "en": "China's industry ministry named 16 national advanced manufacturing clusters for 2026, including three AI clusters (Shanghai, Shenzhen-Guangzhou-Shaoguan, Hangzhou-Ningbo), robotics, connected EVs and low-altitude aircraft. China now has 96."
+        },
+        "sources": [
+          {
+            "name": "央视网（新华社）",
+            "url": "https://news.cctv.com/2026/12/04/ARTIyI5RB5vNdOI4WvKQ1mS4261204.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "工业和信息化部",
+            "url": "https://wap.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_2d781a7a08e24b648c914b5b332509de.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "openai-misses-q4-revenue-target",
+        "angle": {
+          "zh": "500亿美元年化收入为什么还“不够”：用一张图讲清AI公司的估值、收入和算力账，普通投资者该看哪些信号。",
+          "en": "Why $50B run-rate isn't enough: one chart on AI valuations, revenue and compute bills, and what signals retail investors should watch."
+        }
+      },
+      {
+        "storyId": "minimax-m4-frontier-model",
+        "angle": {
+          "zh": "中国大模型从“默认开源”到“安全评估后开源”：MiniMax和DeepSeek同一天表态，意味着什么？",
+          "en": "From open-by-default to open-after-review: what MiniMax and DeepSeek's same-day moves say about Chinese AI labs."
+        }
+      }
+    ]
   }
 }

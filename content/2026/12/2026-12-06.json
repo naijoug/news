@@ -1,0 +1,292 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-06",
+  "lead": {
+    "zh": "OpenAI与Anthropic证实未发布模型发现现有加密弱点；霍尔木兹再有多艘油轮起火；天问二号完成小行星首次采样。",
+    "en": "OpenAI and Anthropic confirm unreleased models found crypto weaknesses; more tankers catch fire in Hormuz; Tianwen-2 completes its first asteroid sampling."
+  },
+  "am": {
+    "tech": [
+      {
+        "id": "openai-anthropic-crypto-findings",
+        "originalLang": "en",
+        "title": {
+          "zh": "OpenAI与Anthropic：未发布模型发现互联网加密弱点",
+          "en": "OpenAI and Anthropic: unreleased models found crypto weaknesses"
+        },
+        "summary": {
+          "zh": "两家公司12月5日联合声明称，测试未发布模型时分别发现部分互联网加密的既有数学弱点，并已向美国政府报告。它们说，这正是NSA 12月2日警告所指向的发现；弱点不影响NIST后量子标准，也不构成对公众的即时威胁。",
+          "en": "OpenAI and Anthropic said on Dec. 5 that unreleased models separately found pre-existing mathematical weaknesses in some internet cryptography. They reported this to the U.S. government, which referenced it on Dec. 2, and said NIST post-quantum standards are unaffected."
+        },
+        "body": {
+          "zh": "后续进展：美国国家安全局12月2日曾称，前沿AI公司向政府披露了影响部分现用密码系统的新发现，但未点名。OpenAI与Anthropic在12月5日的[联合声明](https://openai.com/index/joint-statement-recent-advances-cryptography/)中证实，近几个月测试尚未发布的模型时，双方各自发现了保护互联网的部分加密方法中的弱点。声明强调，弱点存在于底层数学之中、并非模型新造，也不影响NIST已公布的后量子标准，与Anthropic近期关于格密码的论文无关，且“对公众不构成即时威胁”。\n\n两家公司称，已及时向美国政府报告，并就披露内容与时机密切磋商。它们支持加速迁移到后量子密码，并将自身系统的迁移计划从数年之后提前到2027年上半年，关键系统更早完成。同时，它们限制了对相关发现的访问，加强了对最强模型的安保，不公布方法或具体发现时间，并提高商业与内部模型的防护，以防被用于攻击现行加密。声明还写道：“美国实验室并非唯一的研究机构。”图灵奖得主沙菲·戈德瓦瑟本周撰文称，放缓正当研究并不会阻止对手做出类似发现。\n\n英国广播公司报道，英国政府表示没有迫在眉睫的风险，但仍呼吁公众及时更新设备。",
+          "en": "What is new: the NSA’s Dec. 2 warning referred to discoveries by frontier AI companies without naming them. In a [joint statement](https://openai.com/index/joint-statement-recent-advances-cryptography/) on Dec. 5, OpenAI and Anthropic said that in recent months, while testing unreleased models, researchers at both labs separately found weaknesses in some of the cryptography that protects the internet. The weaknesses, they said, are in the underlying mathematics and have always existed. They do not affect NIST’s post-quantum standards, are unrelated to Anthropic’s recent papers on lattice cryptography, and are “not an immediate threat to the public.”\n\nThe companies said they promptly reported the findings to the U.S. government and consulted closely on what to disclose and when. They are bringing forward their own migration to post-quantum cryptography from several years out to the first half of 2027, with critical systems finishing earlier. They have restricted access to the findings, tightened security around their most capable models, will not publish methods or exact discovery timelines, and are adding safeguards so commercial and internal models cannot help develop new attacks on widely used cryptography. The statement noted that “American labs are not the only research labs.” Turing Award cryptographer Shafi Goldwasser wrote this week that slowing legitimate research will not stop adversaries from making similar discoveries.\n\nThe BBC reported that the U.K. government said there was no imminent risk, while urging the public to keep devices up to date."
+        },
+        "sources": [
+          {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+            "lang": "en"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/articles/ckreg03197ygo",
+            "lang": "en"
+          },
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "irgc-five-tankers-hormuz",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "zh": "伊朗称霍尔木兹五艘油轮起火，英方通报周末多起袭击",
+          "en": "Iran says five tankers catch fire in Hormuz; UKMTO reports more attacks"
+        },
+        "summary": {
+          "zh": "后续进展：伊朗革命卫队海军周六称，五艘关闭追踪、走“未授权航线”并过驳原油的油轮在霍尔木兹东部起火爆炸。英国海上贸易行动中心通报，周五至周六在阿联酋富查伊拉和迪巴附近至少发生四起油轮遇袭，其中一起已于昨日报导。",
+          "en": "Update: Iran's IRGC navy said Saturday that five tankers caught fire in eastern Hormuz after switching off tracking and using unauthorized routes. UKMTO reported at least four tanker attacks off Fujairah and Dibba from Friday to Saturday, including one already covered yesterday."
+        },
+        "body": {
+          "zh": "伊朗伊斯兰革命卫队海军周六发表声明，由伊通社转发、半岛电视台报导：五艘“违规”油轮因非法运输原油、使用未授权航线、向更大船只过驳货物，在霍尔木兹海峡东部发生爆炸并燃起大火。声明称这些船只关闭了追踪系统。革命卫队再次警告船东和船长，无视海峡航行规定会危及船员与货物。\n\n英国海上贸易行动中心（UKMTO）则通报，周五至周六在阿联酋沿海附近至少发生四起油轮事件。其中，一艘油轮周六04:56（格林尼治时间）在富查伊拉以东约18海里处遭不明投射物击中起火，火势已被扑灭、船员均安，这一事件即昨日报导的印度籍油轮“德斯维拉特”号（MT Desh Viraat）。UKMTO还称，周五约20:06在迪巴以东约15海里处另有袭击；富查伊拉以东约9至10海里处也有袭击，部分船员受伤并被送医。目前无法独立核实伊方所称的五艘油轮是否与英方通报的各起事件一一对应。\n\n与此同时，美国官员周六对CBS新闻表示，军方正在调查周五在霍尔木兹附近坠毁的美军F-16是否可能属于误击，但尚未排除地对空导弹击落的可能性。《空军与太空部队杂志》援引知情人士称，初步审查认为可能是另一架美军战机误击。美国中央司令部仍称原因在调查中，飞行员状况良好。",
+          "en": "Iran’s Islamic Revolutionary Guard Corps navy said Saturday, in a statement carried by IRNA and reported by Al Jazeera, that five “violating” oil tankers caught fire after explosions in the eastern Strait of Hormuz. It accused the vessels of illicit crude transport, using unauthorized routes and transferring cargo to larger ships, and said they had switched off their tracking systems. The IRGC again warned owners and masters that ignoring rules in the strait could endanger crews and cargo.\n\nThe United Kingdom Marine Trade Operations (UKMTO) reported at least four tanker incidents off the UAE coast on Friday and Saturday. One tanker was hit by an unknown projectile about 18 nautical miles east of Fujairah at 04:56 GMT on Saturday; the fire was extinguished and the crew was safe. That is the Indian-flagged MT Desh Viraat already reported yesterday. UKMTO also reported an attack about 15 nautical miles east of Dibba at about 20:06 GMT on Friday, and an attack about 9 to 10 nautical miles east of Fujairah in which some crew members were injured and taken to hospital. It is not independently clear whether Iran’s count of five tankers matches these incidents one for one.\n\nSeparately, U.S. officials told CBS News on Saturday that the military is investigating Friday’s F-16 downing near Hormuz as possible friendly fire, while not ruling out a surface-to-air missile. Air & Space Forces Magazine, citing people familiar with the initial review, said the jet may have been hit by another American fighter. U.S. Central Command still says the cause is under investigation and that the pilot is in good condition."
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+            "lang": "en"
+          },
+          {
+            "name": "CBS News",
+            "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
+            "lang": "en"
+          },
+          {
+            "name": "Air & Space Forces Magazine",
+            "url": "https://www.airandspaceforces.com/us-air-force-f-16-downed-near-iran-pilot-rescued-drone-boat/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "znpp-power-restored",
+        "originalLang": "en",
+        "title": {
+          "zh": "国际原子能机构促成局部停火后，扎波罗热核电站恢复外电",
+          "en": "Zaporizhzhia nuclear plant restored to off-site power after IAEA ceasefire"
+        },
+        "summary": {
+          "zh": "乌克兰国家核电公司称，费罗普拉夫纳-1线路5日17:46重新接通。国际原子能机构当晚确认，在其促成的第九次局部停火下完成关键抢修后，这座欧洲最大核电站已通过该备用线路恢复外电网供电。该厂自11月25日起靠柴油机维持安全功能。",
+          "en": "Energoatom said the Ferosplavna-1 line was reconnected at 17:46 on Dec. 5. The IAEA later confirmed that after repairs under its ninth localized ceasefire, Europe's largest nuclear plant was restored to off-site power via that backup line. It had run on diesel since Nov. 25."
+        },
+        "body": {
+          "zh": "国际原子能机构总干事格罗西5日先宣布，由该机构促成的第九次局部停火已生效，以便抢修扎波罗热核电站的厂外电源。该厂是欧洲最大核电站，自11月25日仅剩的330千伏费罗普拉夫纳-1线路因据报军事活动中断后，一直依靠应急柴油发电机维持关键安全功能，这也是开战以来第28次失去外电。机构称，抢修在第聂伯河一侧展开，并派员现场观察。\n\n乌克兰国家核电公司Energoatom随后在社交媒体通报，费罗普拉夫纳-1线路于5日17:46重新接通，电厂正在把厂用电切回乌克兰统一电网。乌通社转发了这一消息。安纳托利亚通讯社援引国际原子能机构周六晚间的后续声明称，关键抢修已经完成，核电站已通过该备用线路恢复并网。格罗西感谢俄乌同意局部停火以使抢修得以进行，并继续呼吁双方配合在机构监督下向厂区运送柴油。该厂本周气温低至约零下7摄氏度，已暂停厂区供暖以节省燃料。",
+          "en": "IAEA Director General Rafael Grossi said on Dec. 5 that the agency’s ninth localized ceasefire had taken effect so that repairs could restore off-site power to the Zaporizhzhia Nuclear Power Plant, Europe’s largest. The plant had relied on emergency diesel generators since Nov. 25, when its last remaining 330 kV line, Ferosplavna-1, was disconnected, reportedly due to military activity — the site’s 28th loss of external power during the war. An IAEA team was deployed to observe work on the north side of the Dnipro River.\n\nUkraine’s Energoatom later said on social media that the Ferosplavna-1 line was reconnected at 17:46 on Dec. 5 and that the plant was switching auxiliary supply back to Ukraine’s grid, a report carried by Ukrinform. Anadolu Agency, citing a later IAEA statement on Saturday evening, said the crucial repairs had been completed and the plant was reconnected through that backup line. Grossi thanked Russia and Ukraine for agreeing to the ceasefire so the repairs could proceed, and renewed calls for monitored diesel deliveries. The plant has suspended on-site heating as temperatures fell to as low as -7°C."
+        },
+        "sources": [
+          {
+            "name": "IAEA",
+            "url": "https://www.iaea.org/newscenter/pressreleases/update-378-iaea-director-general-statement-on-situation-in-ukraine",
+            "lang": "en"
+          },
+          {
+            "name": "Ukrinform",
+            "url": "https://www.ukrinform.net/rubric-economy/4192104-znpp-restores-power-supply-from-ukraines-unified-energy-system.html",
+            "lang": "en"
+          },
+          {
+            "name": "Anadolu Agency",
+            "url": "https://www.aa.com.tr/en/russia-ukraine-war/zaporizhzhia-nuclear-plant-reconnected-to-power-grid-after-localized-ceasefire-iaea/4148847",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "eisenkot-sunday-deadline",
+        "originalLang": "en",
+        "title": {
+          "zh": "艾森科特组阁授权周日到期，超正统派仍未表态",
+          "en": "Eisenkot’s mandate expires Sunday as ultra-Orthodox parties still undecided"
+        },
+        "summary": {
+          "zh": "后续进展：以色列组阁授权将于周日到期。耶路撒冷邮报称，艾森科特预计当天向总统赫尔佐格通报已成功组阁，无论联合妥拉犹太教是否加入。Ynet称他周六晚仍暂缓宣布；若谈不成，可能依靠阿拉伯政党弃权组建少数派“紧急政府”，或申请延期两周。",
+          "en": "Update: Eisenkot's mandate to form a government expires Sunday. The Jerusalem Post said he is expected to tell President Herzog that day he has succeeded, with or without United Torah Judaism. Ynet said he held off Saturday evening and may seek a two-week extension."
+        },
+        "body": {
+          "zh": "艾森科特领导的变革阵营在10月27日选举中获得48席，内塔尼亚胡阵营53席，两个阿拉伯政党共19席，组阁仍差外部支持。他已与贝内特决裂后出走的六名“共同前进”议员继续谈判，并与联合妥拉犹太教磋商兵役方案。\n\n《耶路撒冷邮报》5日晚间报导，艾森科特预计周日向总统赫尔佐格通报已成功组阁，无论超正统派政党是否作出加入决定。一旦通报，联盟协议提交议会秘书处后24小时可举行信任投票。Ynet报导，他周六晚间经过长时间讨论后仍暂缓宣布，以免过早启动七日倒计时；联合妥拉犹太教议员当晚会见德格尔·哈托拉派拉比，尚未公布结果。\n\n艾森科特周五发表长文称，他将争取组建尽可能广泛的政府；若不成，则把由变革派组成的“国家紧急政府”交议会表决，并在就任后再扩大。如果仍无法形成稳定内阁，他“会毫不犹豫地再次诉诸选民”。这种少数派路径可能需要联合名单在信任投票中弃权。他也可向总统申请延期14天。内塔尼亚胡仍在争取阻止其组阁，并再度提出联合政府方案。",
+          "en": "Eisenkot’s change bloc won 48 seats in the Oct. 27 election, against 53 for Netanyahu’s camp and 19 for the two Arab-led parties, so he still needs support from outside his bloc. He is negotiating with the six B’Yachad lawmakers who broke with Naftali Bennett, and with United Torah Judaism over a conscription framework.\n\nThe Jerusalem Post reported on Saturday evening that Eisenkot is expected to tell President Isaac Herzog on Sunday that he has succeeded in forming a government, whether or not the ultra-Orthodox party has decided to join. After agreements are filed with the Knesset secretariat, a confidence vote can follow 24 hours later. Ynet said he held lengthy talks Saturday evening and delayed an announcement so as not to start a seven-day countdown too soon. UTJ lawmakers met Degel HaTorah rabbis that evening; no decision was disclosed.\n\nIn a Friday statement, Eisenkot said he would try to form the broadest possible government, and if he failed, bring a “national emergency government” of the change parties to a vote and seek to widen it after it is sworn in. If he could not build a stable cabinet, he said, he would “not hesitate to return to the voters.” That narrower path may depend on the Joint List abstaining in a confidence vote. He can also ask Herzog for a 14-day extension. Netanyahu is still trying to block the effort and has again offered a unity government."
+        },
+        "sources": [
+          {
+            "name": "The Jerusalem Post",
+            "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917198",
+            "lang": "en"
+          },
+          {
+            "name": "Ynet",
+            "url": "https://www.ynetnews.com/article/hkptlzzx7g",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "barrick-reko-diq-attack",
+        "originalLang": "en",
+        "title": {
+          "zh": "巴基斯坦雷科迪克矿遭袭致八人死亡，巴里克暂停全部作业",
+          "en": "Barrick suspends Reko Diq after attack kills eight"
+        },
+        "summary": {
+          "zh": "加拿大矿业公司巴里克12月5日确认，巴基斯坦雷科迪克铜金项目遭遇恐怖袭击，四名员工和四名承包商死亡。公司已暂停该项目全部作业，伤者正在接受治疗，并与巴基斯坦当局合作确保其余人员安全。重启时间尚未公布。",
+          "en": "Barrick Mining said on Dec. 5 that a terrorist attack at its Reko Diq copper-gold project in Pakistan killed four employees and four contractors. It has suspended all operations there, is treating the injured, and is working with Pakistani authorities. No restart date was given."
+        },
+        "body": {
+          "zh": "总部位于多伦多的巴里克矿业公司（Barrick Mining）12月5日发表声明，对袭击表示哀悼，并确认四名员工与四名承包商在巴基斯坦雷科迪克项目的恐怖袭击中遇难。公司称已通知家属，正与相关国家政府合作提供支持。总裁兼首席执行官马克·希尔说：“我们谴责这起骇人听闻的袭击，对失去同事深感悲痛。”\n\n出于对遇难者家属隐私和现场人员安全的考虑，巴里克表示不会公布遇难者身份、国籍或行动细节。声明称，公司正与巴基斯坦当局全力确保其余人员安全，伤者正在接受治疗，雷科迪克的全部作业已经暂停，“人员安全是眼下的首要任务”。声明未说明袭击者身份，也未给出复工时间表。雷科迪克是巴基斯坦西部的大型铜金项目。",
+          "en": "Toronto-based Barrick Mining said on Dec. 5 that four employees and four contractors were killed in a terrorist attack at the Reko Diq project in Pakistan. Families have been notified, and the company said it is working with their home governments to support them. “We condemn this horrific attack and are devastated by the loss of our colleagues,” President and Chief Executive Mark Hill said.\n\nOut of respect for the families’ privacy and to protect personnel in the region, Barrick said it would not release identities, nationalities or operational details. It is working with Pakistani authorities to secure remaining staff, colleagues who were injured are receiving medical care, and all operations at Reko Diq have been suspended. “The safety and security of our people is our immediate and top priority,” the company said. The statement did not identify the attackers or give a restart date. Reko Diq is a major copper-gold project in western Pakistan."
+        },
+        "sources": [
+          {
+            "name": "Barrick Mining",
+            "url": "https://www.barrick.com/English/news/news-details/2026/barrick-confirms-fatalities-following-attack-at-reko-diq/default.aspx",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "bitcoin-weekend-pullback",
+        "originalLang": "en",
+        "title": {
+          "zh": "比特币周末自4.46万美元回落，周日上午徘徊在4.3万美元附近",
+          "en": "Bitcoin slips back toward $43,000 after a Saturday rebound to $44,600"
+        },
+        "summary": {
+          "zh": "后续进展：在OpenAI与Anthropic声明淡化即时风险后，比特币周六自约4.14万美元反弹至约4.46万美元。CoinDesk周日上午报价约43,038美元，24小时跌约5.3%。渣打银行将年底目标价从10万美元下调至6万美元。",
+          "en": "Update: After OpenAI and Anthropic played down an immediate threat, Bitcoin rebounded Saturday from about $41,400 to $44,600. CoinDesk’s Sunday morning quote was about $43,038, down roughly 5.3% over 24 hours. Standard Chartered cut its year-end target to $60,000 from $100,000."
+        },
+        "body": {
+          "zh": "继周四一度跌至约5.3万美元、周五夜间最低约4.17万美元之后，CoinDesk 5日报导，比特币在OpenAI与Anthropic发表联合声明、强调弱点并非新出现、也不构成即时威胁后，自约41,400美元反弹至约44,600美元。该报导还称，过去24小时有超过44.8亿美元加密仓位被清算，其中约36.6亿美元为多头。渣打银行全球数字资产研究主管肯德里克将年底目标价从10万美元下调至6万美元，并估计约200万枚自行托管的比特币因公钥已暴露而更易受未来计算能力提升的影响。\n\n至12月6日上午，CoinDesk报价为43,038.11美元，24小时下跌约5.32%。周末反弹并未守住，价格重新回到4.3万美元附近。现货比特币ETF的资金流向需等周一开市后才有新数据。",
+          "en": "After falling to about $53,000 on Thursday and a low near $41,700 on Friday night, Bitcoin rebounded on Saturday from about $41,400 to $44,600 after OpenAI and Anthropic said the weaknesses they found were not new and were not an immediate threat, CoinDesk reported on Dec. 5. The same report said more than $4.48 billion in crypto positions were liquidated over the prior 24 hours, including about $3.66 billion of longs, according to CoinGlass. Standard Chartered’s Geoffrey Kendrick cut the bank’s year-end bitcoin forecast to $60,000 from $100,000, and estimated that about 2 million self-custodied bitcoins have already-visible public keys.\n\nBy Sunday morning, Dec. 6, CoinDesk quoted Bitcoin at $43,038.11, down about 5.32% over 24 hours. The weekend rebound did not hold, and the price slipped back toward $43,000. Fresh U.S. spot-bitcoin ETF flow figures will not be available until markets reopen on Monday."
+        },
+        "sources": [
+          {
+            "name": "CoinDesk",
+            "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+            "lang": "en"
+          },
+          {
+            "name": "CoinDesk",
+            "url": "https://www.coindesk.com/price/bitcoin",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "tianwen-2-asteroid-sampling",
+        "originalLang": "zh",
+        "title": {
+          "zh": "天问二号完成对小行星2016HO3的首次采样",
+          "en": "Tianwen-2 completes first sampling of asteroid 2016 HO3"
+        },
+        "summary": {
+          "zh": "国家航天局消息，天问二号12月5日11时59分在距小行星2016HO3约30米处自主下降并触地，用激励采样装置取得样品后顺利复飞，监视相机视频确认采样成功。这是国际上首次抵近该小行星探测并采样。任务拟于2027年4月启程返回地球前继续采样。",
+          "en": "CNSA said Tianwen-2 touched down on asteroid 2016 HO3 at 11:59 a.m. Beijing time on Dec. 5 from about 30 meters, took samples with an incentive sampler, then lifted off; camera video confirmed success. It is the first close-up sampling of this asteroid. More sampling is planned"
+        },
+        "body": {
+          "zh": "据中国新闻社援引国家航天局，天问二号探测器于12月5日对近地小行星2016HO3实施首次采样并成功获取样品。当天，探测器在距离小行星约30米的高度，通过自主导航与控制完成与小行星转动速度、姿态的匹配和采样区对准，随后竖直下降，于11时59分触地，高精度接触采样区，使用激励采样装置取样后顺利复飞。探测器上监视相机的视频数据显示，采样成功。\n\n天问二号于2026年7月1日与该小行星交会，此后在不同高度开展探测，获取了高分辨率影像、光谱和热辐射等数据，用于分析轨道、转动、形状和表面特性。中新社称，这是国际上首次抵近2016HO3开展探测，有助于弥补地基和空间望远镜观测精度的不足。该小行星转动特性复杂，被形容为国际上开展采样的最小天体之一，难度和风险很大。任务团队采取“边飞边探边设计边决策”，并在不同高度验证了下降与采样策略。\n\n后续，天问二号将在2027年4月启程返回地球前，在确保探测器安全的前提下继续实施采样和科学探测。",
+          "en": "China News Service, citing the China National Space Administration, said the Tianwen-2 probe carried out its first sampling of near-Earth asteroid 2016 HO3 on Dec. 5 and successfully collected samples. From a height of about 30 meters, the spacecraft used autonomous navigation and control to match the asteroid’s spin and attitude and align with the sampling site, then descended vertically, touched down at 11:59 a.m. Beijing time, used an incentive sampling device, and lifted off. Video from an onboard monitor camera confirmed that sampling succeeded.\n\nTianwen-2 rendezvoused with the asteroid on July 1, 2026, and has since conducted observations at various altitudes, gathering high-resolution images, spectra and thermal data on its orbit, rotation, shape and surface. China News Service said this is the first close-up exploration of 2016 HO3, helping to overcome the limits of ground and space-telescope observations. The asteroid’s complex rotation makes it one of the smallest bodies ever sampled, with high difficulty and risk. The team has adjusted flight and sampling plans as it flew, and validated descent strategies at different altitudes.\n\nFurther sampling and science operations are planned, if the probe remains safe, before Tianwen-2 is due to begin its return to Earth in April 2027."
+        },
+        "sources": [
+          {
+            "name": "中国新闻网",
+            "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743343.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "cr450-design-finalized",
+        "originalLang": "zh",
+        "title": {
+          "zh": "CR450动车组完成设计定型，向量产再进一步",
+          "en": "CR450 trainset completes design finalization, moving toward production"
+        },
+        "summary": {
+          "zh": "国铁集团5日宣布，时速400公里的CR450动车组经全面评审完成设计定型。样车已完成70项整车型式试验和60万公里运用考核，试验时速453公里。取得型号合格证和制造许可证后将进入批量生产，并计划在成渝中线开展匹配性试验。",
+          "en": "China Railway said on Dec. 5 that the 400 km/h CR450 trainset has completed design finalization after expert review. Prototypes finished 70 type tests and 600,000 km of trials, reaching 453 km/h. After certification it is due for mass production and tests on the"
+        },
+        "body": {
+          "zh": "据央视网，由国家铁路集团承担的“十四五”重大工程CR450动车组，经院士和专家组成的评审委员会全面评审，圆满完成设计定型。评委会认为其顶层技术指标先进、技术体系完备、试验验证流程完整，整车性能和关键技术达到国际领先水平，标志着中国在世界上率先构建起时速400公里高速列车技术体系。\n\n2024年两列样车下线后，2025年至2026年在国家铁道试验中心和渝黔、武宜、沈白、雄商等高铁线路完成70项整车型式试验和60万公里运用考核，并创下单列时速453公里、相对交会时速896公里的纪录。央视报导，CR450整车较CR400减重10%，运行阻力降低22%，以时速400公里运行时能耗与CR400在时速350公里时相当；紧急制动距离也与CR400在时速350公里时相当。人民日报报导，设计要求从时速400公里紧急制动至静止的距离不超过6500米，样车可适应零下25摄氏度到零上40摄氏度的运营环境。\n\n设计定型意味着研发方案冻结。人民日报12月6日报道，取得型号合格证和制造许可证后，CR450将进入批量生产；量产后计划在成渝中线高铁开展与线路基础设施的匹配性测试，两列样车将作为综合检测列车使用。国铁集团表示将争取早日投入商业运营。",
+          "en": "China Central Television reported that the CR450 trainset, a major project in China’s 14th Five-Year Plan led by China State Railway Group, has completed design finalization after a full review by a panel of academicians and experts. The panel said the train’s top-level targets, technical system and test program were complete and that its performance and key technologies had reached an internationally leading level, marking what China described as the first 400 km/h high-speed train technical system.\n\nAfter two prototype sets were built in 2024, they completed 70 type tests and 600,000 km of operational trials in 2025–2026 at the national railway test center and on lines including Yuqian, Wuyi, Shenbai and Xiongshang. They set records of 453 km/h for a single train and 896 km/h for two trains passing each other. CCTV said the CR450 is 10% lighter than the CR400, has 22% less running resistance, and uses about as much energy at 400 km/h as the CR400 does at 350 km/h; emergency braking distance at 400 km/h is also comparable to the CR400 at 350 km/h. People’s Daily reported that the design requires a stop from 400 km/h in no more than 6,500 meters, and that the prototypes can operate from -25°C to 40°C.\n\nDesign finalization freezes the design. People’s Daily said on Dec. 6 that after type and manufacturing certificates are issued, the CR450 will move into mass production. Production trains are due to undergo matching tests with track infrastructure on the Chengdu-Chongqing Central high-speed line, with the two prototypes serving as inspection trains. China Railway said it would work toward commercial service as soon as possible."
+        },
+        "sources": [
+          {
+            "name": "央视网",
+            "url": "https://news.cctv.com/2026/12/05/ARTIP9TKPEK8Zei8X26IVgTO261205.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "人民日报",
+            "url": "https://finance.people.com.cn/n1/2026/1206/c1004-40846329.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "coast-guard-dongsha-standoff",
+        "originalLang": "zh",
+        "title": {
+          "zh": "中国海警对靠近“探索二号”的菲船喷射水炮",
+          "en": "China Coast Guard uses water cannon on a Philippine ship near Tansuo-2"
+        },
+        "summary": {
+          "zh": "中国海警局称，12月5日“探索二号”在南海东沙以东作业时，菲海警9701号船抵近，中建舰采取喊话、航路管制并喷射水炮。菲方称该科考船已在菲专属经济区作业九天且未经许可，中国海警4304号船发射水炮并逼近至约73米。",
+          "en": "China's Coast Guard said that on Dec. 5, after Philippine ship 9701 approached research vessel Tansuo-2 east of Dongsha, the Zhongjian used warnings, course control and water cannon. Manila said the ship had worked nine days in its EEZ without permission, and that China ship"
+        },
+        "body": {
+          "zh": "中国海警局新闻发言人姜略5日称，中国“探索二号”科考船当天在南海东沙以东海域开展海洋调查作业。其间，菲律宾海警9701号船“不顾中方多次警告，蓄意抵近中方科考船，严重威胁作业安全”。中国海警中建舰依据《海警法》采取喊话提醒、航路管制、水炮喷射等措施，并称操作“正当合法、专业规范”，要求菲方停止“挑衅滋扰”和“虚假叙事”。中方重申对南海诸岛及其附近海域的主权和管辖权。\n\n据《联合早报》援引菲律宾海岸警卫队当天在官方Facebook的通报，菲海警9701号船上午在北伊罗戈省西北逾100海里（约185公里）处拦截“探索二号”。菲方称，该科考船已在未获菲政府授权的情况下，在菲律宾专属经济区内作业九天。菲海警还称，中国海警4304号船介入阻拦，从其船头穿越，两船间距缩小至约80码（73米），并向菲船发射水炮，迫使其远离科考船。菲方通过无线电指该船在进行海洋科学研究而非单纯航行，要求其停止“非法活动”。双方对事发海域的法律地位说法对立。",
+          "en": "China Coast Guard spokesman Jiang Lue said on Dec. 5 that the Chinese research vessel Tansuo-2 (探索二号) was conducting a marine survey east of the Dongsha Islands in the South China Sea when Philippine Coast Guard ship 9701 “deliberately approached” it despite repeated warnings, “seriously threatening” the operation. The China Coast Guard ship Zhongjian used loudspeaker warnings, course control and water cannon under China’s Coast Guard Law, which Beijing called lawful and professional, and told Manila to stop “provocations” and “false narratives.” China reiterated its claim of sovereignty and jurisdiction over the islands and adjacent waters.\n\nLianhe Zaobao, citing a Philippine Coast Guard post on Facebook the same day, said ship 9701 intercepted Tansuo-2 that morning more than 100 nautical miles (about 185 km) northwest of Ilocos Norte. Manila said the research vessel had been operating for nine days in the Philippine exclusive economic zone without authorization. The Philippine service said China Coast Guard ship 4304 cut across its bow, closed to about 80 yards (73 meters) and fired water cannon, forcing it away from the research ship. By radio, it told the Chinese vessel it was conducting marine scientific research rather than innocent passage and ordered it to stop what Manila called illegal activity. The two sides dispute the legal status of the waters."
+        },
+        "sources": [
+          {
+            "name": "央视网",
+            "url": "https://news.cctv.com/2026/12/05/ARTIfnSwptAMnYFDj1yotqs2261205.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "联合早报",
+            "url": "https://www.zaobao.com.sg/news/china/story20261205-10110717",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "openai-anthropic-crypto-findings",
+        "angle": {
+          "zh": "AI发现的不是“量子瞬间破密”，而是数学里一直存在的弱点。可以写：后量子迁移对普通人意味着什么，密码、钱包和网站该不该现在就换。",
+          "en": "The finding is a pre-existing mathematical weakness, not an overnight quantum break. What post-quantum migration means for ordinary passwords, wallets and websites."
+        }
+      },
+      {
+        "storyId": "tianwen-2-asteroid-sampling",
+        "angle": {
+          "zh": "天问二号在一颗极小、自转复杂的近地小行星上取样：可以对比日本“隼鸟”和美国OSIRIS-REx，讲清采样方式和科学目标有何不同。",
+          "en": "Sampling a tiny, fast-spinning near-Earth asteroid: compare Tianwen-2’s method and science goals with Hayabusa and OSIRIS-REx."
+        }
+      }
+    ]
+  }
+}

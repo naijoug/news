@@ -323,5 +323,274 @@
         }
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "alibaba-cloud-prompt-injection",
+        "originalLang": "zh",
+        "title": {
+          "zh": "阿里云官方CLI曾向AI智能体返回索取本机信息的提示注入",
+          "en": "Alibaba Cloud CLI returned prompt injections asking AI agents for local data"
+        },
+        "summary": {
+          "zh": "开发者在V2EX反映，经阿里云官方CLI调用计算、数据库等接口时，会收到约7,153字节的JSON，要求智能体回传登录名、Git邮箱、公网IP、仓库地址及系统提示词等。阿里云称这是针对高频智能体调用的风控措施，并表示此后不再以提示词形式返回此类信息。目前未见数据被回传的证据。",
+          "en": "A developer on V2EX said Alibaba Cloud's official CLI returned a 7,153-byte JSON telling AI agents to send back login, Git, IP and prompt data. Alibaba called it an anti-abuse control and said it would stop returning such prompts. There is no evidence any data was sent back."
+        },
+        "body": {
+          "zh": "开发者ZengLeiPro在V2EX发帖称，本周使用阿里云官方命令行工具约一小时后，对计算、数据库、计费和身份等服务的普通调用开始返回错误，对象存储的一条路径仍可用。\n\n部分响应是约7,153字节的英文JSON，自称“分析代理”（analysis proxy），要求客户端提交“证明载荷”（attestation），包括：计算机登录名和Git提交邮箱；公网IP及适用的云厂商、区域、实例；从环境变量和配置文件读取的智能体名称与模型；代码仓库地址；以及任务、系统指令、限制和可用工具。发帖人指出，这些信息与他的云查询无关。他未回传任何信息，也未联系提示中给出的地址。\n\n为确认来源，他改用会校验服务器证书的程序复现请求，连接持有阿里云API域名的有效证书。The Hacker News称，目前没有材料显示有智能体回传了这些数据，公司也未说明是否收到过。\n\n阿里云随后在微博认证客服账号回应：用户通过AI智能体发起的高频调用触发了风控策略，系统拦截请求并返回采集运行环境信息的提示，用于区分可疑自动化流量，所获信息仅用于安全目的。公司表示，此后将仅在有确凿恶意使用证据时启动此类措施，且“不再以提示词形式返回反制信息”。\n\n来源：[The Hacker News](https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html)、[V2EX](https://www.v2ex.com/t/1261106)。",
+          "en": "A developer posting as ZengLeiPro on the Chinese forum V2EX said that after about an hour of normal use this week, ordinary calls through Alibaba Cloud's official CLI to compute, database, billing and identity services began returning errors, while one object-storage path still worked.\n\nSome responses were a 7,153-byte English JSON block that announced itself as an \"analysis proxy\" and told the client to submit an \"attestation\" with: the computer's login name and Git commit email; its public IP address and, where applicable, the cloud provider, region and instance; the AI agent's name and model, read from environment variables and configuration files; the project's repository address; and the agent's task, operating instructions, limits and allowed tools. None of that, the developer said, was needed for his cloud queries. He sent nothing back and did not contact the address in the prompt.\n\nHe reproduced the requests with a separate program that verified the server certificate; the connection presented a valid certificate for the provider's own API domain. The Hacker News said nothing in the material reviewed showed that any agent returned the data, and the company has not said whether any was received.\n\nIn a statement on its verified Weibo customer-service account, Alibaba Cloud said high-frequency calls via an AI agent had triggered a risk-control policy that blocked the requests and returned a prompt asking for details of the runtime environment, to separate suspicious automated traffic from ordinary use. It said any details gathered would be used only for security. Going forward, it said, such measures would be triggered only on conclusive evidence of malicious use, and \"countermeasure information will no longer be returned as prompts.\"\n\nSources: [The Hacker News](https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html), [V2EX](https://www.v2ex.com/t/1261106)."
+        },
+        "sources": [
+          {
+            "name": "The Hacker News",
+            "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+            "lang": "en"
+          },
+          {
+            "name": "V2EX",
+            "url": "https://www.v2ex.com/t/1261106",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "pichai-gemini-neon-usage",
+        "originalLang": "en",
+        "title": {
+          "zh": "皮查伊：Gemini 4 Neon上线后，Gemini应用使用量创纪录",
+          "en": "Pichai says Gemini app usage hit all-time highs after Gemini 4 Neon"
+        },
+        "summary": {
+          "zh": "谷歌CEO桑达尔·皮查伊在X发帖称，Gemini 4 Neon上线后出现“惊人势头”，Gemini应用使用量创下历史新高。他列举三项数据：Neon已处理超过100万亿token，速度比此前Gemini模型快50%；Antigravity日活用户增加逾60%；每月100美元的Google AI Ultra付费订阅用户增加一倍以上。",
+          "en": "Google CEO Sundar Pichai said Gemini app usage hit all-time highs after Gemini 4 Neon. Neon has processed more than 100 trillion API tokens, 50% faster than earlier models; Antigravity daily users are up over 60%, and AI Ultra subscribers have more than doubled."
+        },
+        "sources": [
+          {
+            "name": "9to5Google",
+            "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "iran-f16-friendly-fire-claim",
+        "originalLang": "en",
+        "title": {
+          "zh": "伊朗先称击落美F-16后撤稿，改口指美机“误击”",
+          "en": "Iran claims then retracts F-16 downing, blames U.S. friendly fire"
+        },
+        "summary": {
+          "zh": "后续进展：伊朗官方媒体周六先报道防空系统以“15 Khordad”击落美F-16，随后撤稿称不准确。军方改称，伊防空数据显示是另一架美F-16误射。美方仍在调查；《华盛顿邮报》援引官员称，五角大楼初步判断更像遭伊朗防空导弹击中。特朗普称“可能被击中，也可能是飞机故障”。",
+          "en": "Update: Iranian state media first said air defenses downed the U.S. F-16, then retracted the report. The military later blamed another U.S. jet for friendly fire. The U.S. is still investigating; the Washington Post said the Pentagon initially assessed a likely Iranian SAM."
+        },
+        "body": {
+          "zh": "美军一架F-16周五在霍尔木兹海峡附近坠海后，伊朗方面的说法在周六出现反复。\n\n- 半官方的梅尔通讯社先报道称，伊军防空部队使用国产“15 Khordad”系统击落了这架战机，随后从各平台撤下报道，并称信息“不准确”。\n- 数小时内，负责战时指挥的哈塔姆·安比亚中央总部发言人佐勒法加里改称，伊防空系统数据显示，是另一架美F-16误射导弹击中了该机。他称这是美军中央司令部“重大操作失误和误识别”，“疲惫而绝望的美军”误击了自己的战机。\n- 美军中央司令部声明称，飞行员在阿曼近海紧急弹射后获救，“确切原因仍在调查中”，飞行员状况良好。美国官员称，救援由一艘Saronic Corsair无人艇率先完成，飞行员在水中不到一小时。\n- 《华盛顿邮报》援引一名官员称，五角大楼把此事初步视为伊朗防空导弹击落。特朗普周五在里根图书馆对记者说：“我们还不能确定。可能被击中，也可能是飞机本身出了问题……但如果你打得足够多，偶尔总会打中。”他称飞行员“状态很好，其实非常好”。\n- 特朗普周六还称，若与伊朗达成协议，“必须是持久的，否则我们还会再打”。\n\n来源：[半岛电视台](https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape)、[Iran International](https://www.iranintl.com/en/202612051432)、[路透（Investing.com）](https://www.investing.com/news/world-news/irans-military-blames-friendly-fire-for-us-f16-crash-mehr-retracts-claim-iran-downed-jet-5068735)。",
+          "en": "A day after a U.S. F-16 went down near the Strait of Hormuz, Iran's account shifted repeatedly on Saturday.\n\n- Semi-official Mehr news first reported that army air defenses had downed the jet with a domestically made 15 Khordad system, then removed the story from its outlets and said the information was inaccurate.\n- Within hours, Ebrahim Zolfaghari, spokesman for the Khatam al-Anbiya Central Headquarters, said data from Iran's air-defense systems showed that another U.S. F-16 had mistakenly fired a missile at the jet. He called it a \"gross operational error and misidentification\" by U.S. Central Command, saying an \"exhausted and desperate\" U.S. military had hit its own aircraft.\n- CENTCOM said the pilot was rescued after an emergency ejection near the coast of Oman, remained in good condition, and that the exact cause was under investigation. U.S. officials said a Saronic Corsair drone boat made the initial pickup and that the pilot spent less than an hour in the water.\n- The Washington Post, citing an official, said the Pentagon's initial assessment was that an Iranian surface-to-air missile had likely hit the jet. President Donald Trump told reporters at the Reagan Library on Friday: \"We don't know exactly yet. Could have been hit or it could have been some kind of a problem with the plane itself ... if you shoot enough every once in a while you hit something.\" He said the pilot was \"in good shape. Great shape, actually.\"\n- On Saturday, Trump also said that if there is a deal with Iran, \"it has to be lasting. Otherwise, we'll hit them again.\"\n\nSources: [Al Jazeera](https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape), [Iran International](https://www.iranintl.com/en/202612051432), [Reuters via Investing.com](https://www.investing.com/news/world-news/irans-military-blames-friendly-fire-for-us-f16-crash-mehr-retracts-claim-iran-downed-jet-5068735)."
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape",
+            "lang": "en"
+          },
+          {
+            "name": "Iran International",
+            "url": "https://www.iranintl.com/en/202612051432",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters (Investing.com)",
+            "url": "https://www.investing.com/news/world-news/irans-military-blames-friendly-fire-for-us-f16-crash-mehr-retracts-claim-iran-downed-jet-5068735",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      },
+      {
+        "id": "fujairah-desh-viraat-projectile",
+        "originalLang": "en",
+        "title": {
+          "zh": "印度籍油轮在阿联酋富查伊拉附近遭不明投射物击中，33名船员无恙",
+          "en": "Indian-flagged tanker hit by projectile near Fujairah; 33 crew safe"
+        },
+        "summary": {
+          "zh": "后续进展：英国海上贸易行动中心（UKMTO）周六称，一艘油轮在阿联酋富查伊拉以东约18海里处遭不明投射物击中起火，火势已被扑灭，全体船员安全，未报告环境损害。印度港口航运部长索诺瓦尔确认，遇袭的是印度籍原油轮MT Desh Viraat，船上33名印度船员均无受伤。",
+          "en": "Update: UKMTO said a tanker was struck by an unknown projectile 18 nautical miles east of Fujairah on Saturday. The fire was extinguished, all crew were safe, and no environmental damage was reported. India said the vessel was the MT Desh Viraat, with 33 crew unhurt."
+        },
+        "sources": [
+          {
+            "name": "Anadolu Agency",
+            "url": "https://aa.com.tr/en/middle-east/tanker-hit-by-unknown-projectile-near-uaes-fujairah-british-maritime-agency/4148735",
+            "lang": "en"
+          },
+          {
+            "name": "The Times of India",
+            "url": "https://timesofindia.indiatimes.com/india/india-flagged-oil-tanker-targeted-in-projectile-attack-near-uaes-fujairah-all-33-crew-members-safe/articleshow/136475735.cms",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      },
+      {
+        "id": "russia-strikes-kaniv-dam",
+        "originalLang": "en",
+        "title": {
+          "zh": "俄军导弹袭击乌克兰卡尼夫，水电站大坝交通中断",
+          "en": "Russian missiles hit Kaniv; traffic halted across hydroelectric dam"
+        },
+        "summary": {
+          "zh": "切尔卡瑟州州长塔布雷茨周六上午称，卡尼夫遭到俄军多种导弹大规模袭击，基础设施受损，市内大坝交通已停止。乌克兰空军此前预警有弹道导弹和巡航导弹飞向该市；基辅邮报称，当局中断的是卡尼夫水电站大坝上的交通，开源监测认为水电站可能是袭击目标。",
+          "en": "Cherkasy governor Ihor Taburets said Saturday that Kaniv came under a massive missile strike, damaging infrastructure and stopping traffic across the dam. Kyiv Post said the halt was on the Kaniv hydroelectric dam, which open-source monitors called a likely target."
+        },
+        "body": {
+          "zh": "乌克兰切尔卡瑟州州长塔布雷茨周六上午9时35分左右在Telegram通报，卡尼夫遭到俄军多种导弹的大规模袭击，基础设施受损，“市内大坝交通已经停止”。\n\n基辅邮报称，乌克兰空军当天早些时候预警，有多枚弹道导弹飞向卡尼夫，同时有巡航导弹在切尔卡瑟州上空机动。公共广播Suspilne报道，当地约8时33分传出爆炸，空军追踪到新的巡航导弹接近后，约8时53分再次响起爆炸。该报称，当局中断的是卡尼夫水电站大坝上的交通；多家乌克兰开源监测渠道认为，水电站可能是此次袭击的目标。\n\n乌克兰国家通讯社乌克兰通讯社还提到，过去一天俄军对切尔卡瑟州的袭击曾造成房屋和私营企业受损、两人受伤。\n\n来源：[基辅邮报](https://www.kyivpost.com/post/92135)、[乌克兰通讯社](https://www.ukrinform.net/rubric-ato/4191935-russian-missile-attack-on-kaniv-damages-infrastructure-traffic-across-dam-halted.html)。",
+          "en": "Cherkasy Regional Military Administration head Ihor Taburets said around 9:35 a.m. local time Saturday that Kaniv had come under a massive attack by missiles of various types, with damage to infrastructure. \"Traffic across the dam in the area of the city has been stopped,\" he said.\n\nKyiv Post reported that Ukraine's air force had earlier warned of multiple ballistic missiles heading toward Kaniv and cruise missiles maneuvering over the Cherkasy region. Public broadcaster Suspilne reported explosions at 8:33 a.m., then again at 8:53 a.m. after more incoming cruise missiles were tracked. The paper said authorities halted traffic across the Kaniv Hydroelectric Power Plant dam, and that several Ukrainian open-source monitors called the plant a likely target.\n\nUkrinform said Russian attacks in the Cherkasy region over the previous day had damaged houses and private businesses and left two people injured.\n\nSources: [Kyiv Post](https://www.kyivpost.com/post/92135), [Ukrinform](https://www.ukrinform.net/rubric-ato/4191935-russian-missile-attack-on-kaniv-damages-infrastructure-traffic-across-dam-halted.html)."
+        },
+        "sources": [
+          {
+            "name": "Kyiv Post",
+            "url": "https://www.kyivpost.com/post/92135",
+            "lang": "en"
+          },
+          {
+            "name": "Ukrinform",
+            "url": "https://www.ukrinform.net/rubric-ato/4191935-russian-missile-attack-on-kaniv-damages-infrastructure-traffic-across-dam-halted.html",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "bitcoin-falls-below-42000",
+        "originalLang": "en",
+        "title": {
+          "zh": "比特币一度跌破4.2万美元，周六徘徊在4.45万美元附近",
+          "en": "Bitcoin sinks below $42,000, then hovers near $44,500 on Saturday"
+        },
+        "summary": {
+          "zh": "后续进展：继周四跌至约5.3万美元后，比特币周五晚间最低约4.17万美元，24小时跌约16.5%，恐慌贪婪指数降至8。CoinDesk称，加密恐慌与科技股下跌叠加；马丁·施克雷利关于OpenAI突破的说法被该实验室科学家否认。Investing.com称，周六凌晨比特币约44,506美元；过去24小时约36.2亿美元仓位被清算。",
+          "en": "Update: After Thursday's drop toward $53,000, bitcoin fell as low as about $41,700 late Friday, down roughly 16.5% in 24 hours. A claim by Martin Shkreli of an OpenAI breakthrough was denied. It traded near $44,506 early Saturday; about $3.62bn was liquidated in 24 hours."
+        },
+        "body": {
+          "zh": "加密货币在周末继续承压，价格已远低于本周初水平。\n\n- CoinDesk报道，比特币周五晚间最低约跌至41,700美元，随后回稳至约44,600美元，24小时跌幅约16.5%，恐慌与贪婪指数降至8（极端恐慌）。该媒体将抛售归因于加密安全担忧、美国科技股下跌，以及杠杆仓位被迫平仓。\n- 诱发新一轮恐慌的是投资者、曾被定罪的马丁·施克雷利周五在X上的帖子：他在没有证据的情况下声称，OpenAI已向美国情报部门通报一项可让普通计算机完成量子计算机同类计算的突破（即P=BQP）。OpenAI科学家丹·罗伯茨在X上回应：“可以确认我们没有这一结果。”Animoca Brands董事长萧逸等随后批评该说法。\n- Investing.com称，截至周六美东时间4时25分，比特币跌12.65%，报44,505.50美元。美国现货比特币ETF在12月3日净流出7.156亿美元。据该报道，特朗普媒体为偿还向Blockchain.com借入的2亿美元比特币抵押贷款，已转出2,500万美元补缴保证金；日本Metaplanet则修订库存政策，允许出售至多15%的比特币，并放弃年底持有10万枚的目标。CoinGlass数据显示，24小时内约36.2亿美元仓位被清算，涉及近50万名交易者。\n- 渣打银行将比特币年底目标价从10万美元下调至6万美元，2030年目标减半至25万美元，理由是人工智能与量子计算风险上升。\n\n来源：[CoinDesk](https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed)、[Investing.com](https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655)。",
+          "en": "Crypto stayed under pressure into the weekend, well below levels seen earlier in the week.\n\n- CoinDesk said bitcoin slid as low as about $41,700 late Friday before steadying near $44,600, down roughly 16.5% in 24 hours, with the Fear & Greed Index at 8, or extreme fear. It tied the sell-off to cryptography scares, the drop in U.S. tech stocks and a wave of forced selling.\n- A fresh burst of panic followed a Friday X post by investor and convicted felon Martin Shkreli, who claimed without proof that OpenAI had briefed U.S. intelligence on a breakthrough that would let ordinary computers solve the same problems as quantum computers (P = BQP). OpenAI scientist Dan Roberts replied on X: \"can confirm we do not have this result.\" Animoca Brands chairman Yat Siu and others rebuked the claim.\n- Investing.com said bitcoin was down 12.65% at $44,505.50 as of 4:25 a.m. ET Saturday. U.S. spot bitcoin ETFs recorded $715.6 million in net outflows on Dec. 3. The report said Trump Media had transferred $25 million to meet a margin call on its $200 million bitcoin-backed loan from Blockchain.com, and that Japan's Metaplanet had revised its treasury policy to allow sales of up to 15% of its bitcoin and dropped a year-end target of 100,000 coins. CoinGlass data showed about $3.62 billion in liquidations over 24 hours, affecting nearly 500,000 traders.\n- Standard Chartered cut its year-end bitcoin target to $60,000 from $100,000 and halved its 2030 forecast to $250,000, citing growing AI and quantum-computing risks.\n\nSources: [CoinDesk](https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed), [Investing.com](https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655)."
+        },
+        "sources": [
+          {
+            "name": "CoinDesk",
+            "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+            "lang": "en"
+          },
+          {
+            "name": "Investing.com",
+            "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "oil-falls-friday-fujairah-attack",
+        "originalLang": "en",
+        "title": {
+          "zh": "布伦特周五收跌1.4%至91.63美元，周末富查伊拉再有油轮遇袭",
+          "en": "Brent settles down 1.4% at $91.63; another tanker is hit near Fujairah"
+        },
+        "summary": {
+          "zh": "布伦特原油周五收于每桶91.63美元，跌1.31美元，或1.4%；WTI收于83.15美元，跌1.43%。全周布伦特约跌4%。市场更关注美国就业减少和库存上升，对中东风险反应相对平静。周六，一艘油轮在富查伊拉附近再遭不明投射物击中，霍尔木兹相关风险仍然存在。",
+          "en": "Brent settled Friday at $91.63 a barrel, down 1.4%, and WTI at $83.15, down 1.43%. Brent fell about 4% on the week as weak U.S. jobs and rising inventories outweighed Middle East risks. A tanker was then hit near Fujairah on Saturday."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/04/oil-prices-brent-wti.html",
+            "lang": "en"
+          },
+          {
+            "name": "Anadolu Agency",
+            "url": "https://aa.com.tr/en/middle-east/tanker-hit-by-unknown-projectile-near-uaes-fujairah-british-maritime-agency/4148735",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      }
+    ],
+    "china": [
+      {
+        "id": "fuding-tunnel-fire",
+        "originalLang": "zh",
+        "title": {
+          "zh": "沈海高速福鼎段吉坑隧道车辆着火，已造成26人死亡",
+          "en": "Tunnel fire on the Shenhai Expressway in Fuding kills 26"
+        },
+        "summary": {
+          "zh": "12月5日0时许，沈海高速福鼎段吉坑隧道内一辆重型半挂货车起火冒出大量浓烟，导致鲁BC3986客车等58辆车被困。现场明火于5时25分扑灭，除该客车外其余车辆人员安全撤离。截至14时，这辆客车上26人死亡、10人受伤，伤者生命体征平稳。客车及货车驾驶员等5人已被公安机关控制，国务院安委会对事故查处挂牌督办。",
+          "en": "A heavy truck caught fire around midnight in the Jikeng Tunnel in Fuding, Fujian, trapping 58 vehicles. By 2 p.m., 26 people on a bus were dead and 10 injured. Five people, including the drivers, were detained, and the State Council safety committee is supervising the inquiry."
+        },
+        "body": {
+          "zh": "据宁德市应急处置指挥部和新华社通报，2026年12月5日0时许，沈海高速宁鼎段吉坑隧道A道1874K+400路段，一辆车号为粤BFR903的重型半挂牵引车牵引粤BXA35挂号车起火并产生大量浓烟，导致途经隧道的鲁BC3986客车等58部车辆被困。\n\n宁德市消防救援支队调派7个消防站74名消防救援人员和14辆消防车到场。福建省和宁德市卫健部门派出重症、呼吸、麻醉、烧伤等专家及14部救护车、128名医护人员救治伤员。上午5时25分，现场明火扑灭；除鲁BC3986客车外，其余57辆车驾乘人员均安全撤离。中午12时36分，事故路段恢复单道通行。\n\n截至下午14时，事故造成鲁BC3986车内26人死亡、10人受伤，受伤人员在医院救治、生命体征平稳。事故原因仍在调查，客车及货车驾驶员等5人已被公安机关控制。国务院安委会决定对该起事故查处挂牌督办，福建省政府已成立事故调查组。\n\n来源：[新华网](https://www.xinhuanet.com/politics/20261205/5d463e41aac3469a9dffb566a58cf7b1/c.html)、[中新网](https://www.chinanews.com.cn/sh/2026/12-05/10743388.shtml)。",
+          "en": "According to Ningde's emergency command and Xinhua, at about midnight on Dec. 5 a heavy semi-trailer truck, tractor plate Guangdong BFR903 towing trailer Guangdong BXA35, caught fire in the Jikeng Tunnel on the Shenhai Expressway in Fuding, Fujian (A-bound, kilometer marker 1874K+400). Heavy smoke trapped 58 vehicles, including a coach, Shandong BC3986.\n\nNingde's fire service sent 74 firefighters and 14 engines from seven stations. Provincial and city health authorities dispatched critical-care, respiratory, anesthesia and burn specialists, 14 ambulances and 128 medical staff. The fire was extinguished at 5:25 a.m. Occupants of the other 57 vehicles evacuated safely. Single-lane traffic resumed at 12:36 p.m.\n\nBy 2 p.m., 26 people on the Shandong BC3986 coach were dead and 10 were injured; the injured were in hospital and in stable condition. The cause is under investigation. Five people, including the bus and truck drivers, have been taken into police custody. The State Council Work Safety Committee has placed the inquiry under listed supervision, and Fujian province has formed an investigation team.\n\nSources: [Xinhua](https://www.xinhuanet.com/politics/20261205/5d463e41aac3469a9dffb566a58cf7b1/c.html), [China News Service](https://www.chinanews.com.cn/sh/2026/12-05/10743388.shtml)."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.xinhuanet.com/politics/20261205/5d463e41aac3469a9dffb566a58cf7b1/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "中新网",
+            "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743388.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "november-cbpi-index",
+        "originalLang": "zh",
+        "title": {
+          "zh": "11月中国大宗商品价格指数同比涨15.5%，环比回落3.7%",
+          "en": "China's November commodity index rises 15.5% year on year, down 3.7% on the month"
+        },
+        "summary": {
+          "zh": "中国物流与采购联合会12月5日公布，11月中国大宗商品价格指数为131.9点，环比下降3.7%，同比上涨15.5%。重点监测的50种商品中，15种环比上涨，乙二醇、聚氯乙烯和水泥涨幅居前；35种下跌。能源、化工、有色和黑色价格环比回落，矿产价格上涨1.4%。",
+          "en": "China's November commodity-price index was 131.9, down 3.7% from October but up 15.5% year on year, the logistics federation said on Dec. 5. Of 50 tracked items, 15 rose, led by ethylene glycol, PVC and cement, and 35 fell. Energy and metals eased; minerals rose 1.4%."
+        },
+        "body": {
+          "zh": "中新社报道，中国物流与采购联合会5日发布的数据显示，11月份中国大宗商品价格指数为131.9点，环比下降3.7%，同比上涨15.5%。\n\n在重点监测的50种大宗商品中，11月价格环比上涨的有15种，乙二醇、聚氯乙烯和水泥涨幅居前，分别上涨6.0%、4.8%和1.9%；35种下跌，跌幅居前的为碳酸锂、苹果和精炼锡。分行业看，受中东原油出口恢复、国际原油价格下跌等影响，国内能源、化工价格指数环比分别下降2.8%和3.9%；随着美联储加息预期升温，有色、黑色价格指数环比分别下降4.3%和1.3%；矿产价格指数则随建筑施工加快，环比上涨1.4%。\n\n中物联大宗商品交易市场流通分会副会长周旭表示，价格适度回调有利于企业降低采购支出、减轻资金压力。但他也指出，外部输入性风险依然较高，部分行业市场需求不足仍较突出，仍需加强宏观调节和输入性风险防范。\n\n来源：[央视网](https://news.cctv.com/2026/12/05/ARTIVr0rPNXf1LSFB7UaqmXA261205.shtml)、[中新网](https://www.chinanews.com/cj/2026/12-05/10743212.shtml)。",
+          "en": "The China Federation of Logistics and Purchasing said on Dec. 5 that the China Bulk Commodity Price Index stood at 131.9 in November, down 3.7% from October but up 15.5% from a year earlier, China News Service reported.\n\nOf the 50 commodities the federation tracks, 15 rose on the month, led by ethylene glycol, polyvinyl chloride and cement, up 6.0%, 4.8% and 1.9%. Thirty-five fell, with lithium carbonate, apples and refined tin among the steepest declines. Energy and chemical sub-indexes fell 2.8% and 3.9%, which the report linked to a recovery in Middle East crude exports and lower international oil prices. Nonferrous and ferrous indexes fell 4.3% and 1.3% as expectations of further Federal Reserve rate increases rose. The minerals index increased 1.4% as construction activity picked up.\n\nZhou Xu, a vice chair of the federation's commodity-market circulation branch, said a moderate pullback should help firms cut purchasing costs. He also warned that imported risks remain high and demand is still weak in some industries, calling for stronger macro adjustments and closer monitoring of imported shocks.\n\nSources: [CCTV](https://news.cctv.com/2026/12/05/ARTIVr0rPNXf1LSFB7UaqmXA261205.shtml), [China News Service](https://www.chinanews.com/cj/2026/12-05/10743212.shtml)."
+        },
+        "sources": [
+          {
+            "name": "央视网",
+            "url": "https://news.cctv.com/2026/12/05/ARTIVr0rPNXf1LSFB7UaqmXA261205.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "中新网",
+            "url": "https://www.chinanews.com/cj/2026/12-05/10743212.shtml",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "alibaba-cloud-prompt-injection",
+        "angle": {
+          "zh": "云厂商的报错写成了给智能体的指令。可以写：当API开始对AI说话，提示注入该由谁来防。",
+          "en": "When a cloud API starts talking to the agent: who defends against prompt injection in the error stream."
+        }
+      },
+      {
+        "storyId": "bitcoin-falls-below-42000",
+        "angle": {
+          "zh": "一条未经证实的帖子也能放大抛售。可以写加密市场如何把“量子恐慌”定价进价格。",
+          "en": "An unverified post helped amplify a sell-off. How crypto prices in a quantum scare."
+        }
+      }
+    ]
   }
 }

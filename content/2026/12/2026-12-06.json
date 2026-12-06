@@ -288,5 +288,267 @@
         }
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "fbi-si-automated-attacks",
+        "originalLang": "en",
+        "title": {
+          "zh": "FBI警告攻击者用自主AI框架袭击政府与关键基础设施",
+          "en": "FBI warns hackers are using autonomous AI against governments and infrastructure"
+        },
+        "summary": {
+          "zh": "美国联邦调查局12月5日通报，至少自今年10月起，攻击者利用ARTEX等“超级智能”框架，把从侦察到窃密的多个环节自动化，目标包括政府、执法机构和关键基础设施。美国网络安全与基础设施安全局称，已在联邦及地方机构处置多起相关事件。",
+          "en": "The FBI said on Dec. 5 that since at least October, attackers have used “super intelligence” tools such as ARTEX to automate intrusions, hitting governments, law enforcement and critical infrastructure. CISA said it has already handled numerous U.S. incidents."
+        },
+        "body": {
+          "zh": "新进展：美国联邦调查局12月5日发布[公共服务公告](https://www.ic3.gov/PSA/2026/PSA261205)，将焦点从单一工具扩大到一整类自主攻击框架。公告称，攻击者已把所谓“超级智能”（SI）武器化，用ARTEX及其他框架把入侵的多个阶段串起来，从侦察直到数据窃取。此类活动至少自2026年10月起针对全球多个关键行业，包括政府和执法机构。\n\n联邦调查局11月13日已就ARTEX发布过预警。据《黑客新闻》报道，开源渗透测试工具ARTEX于7月发布，数周内被攻击者采用，并在10月8日因滥用从GitHub下架，但副本仍在传播。公告强调，目前有记录的行动中，仍由人来选定目标并督导运行。\n\n美国网络安全与基础设施安全局此前将这类工具称为“智能体进攻框架”，并点名ARTEX、Cairn、PentAGI、HexStrike和Cyber Strike AI。该局称，截至11月已在美国“观察并处置多起”涉及此类框架的事件，对象包括联邦民事机构、州和地方以及关键基础设施，但未公布具体数量。\n\n《黑客新闻》还援引企业与外国机构的说法：微软曾称其跟踪的中国关联组织Storm-0940在ConnectWise供应链入侵中使用ARTEX，智能体尝试登录超过2,250个云租户，部分行动在三小时内获得特权访问；CrowdStrike将10月一场针对200多家组织、其中九家被植入恶意软件的行动，与其所称的中国组织Vapor Panda挂钩。瑞士国家网络安全中心上周报告五起已确认的AI智能体攻击；欧洲委员会处理人事与翻译等事务的系统也曾被称遭入侵。\n\n来源：[FBI IC3](https://www.ic3.gov/PSA/2026/PSA261205)、[CISA](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks)、[The Hacker News](https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html)",
+          "en": "What is new: in a [public service announcement](https://www.ic3.gov/PSA/2026/PSA261205) on Dec. 5, the FBI widened its warning from one tool to a class of autonomous attack frameworks. It said threat actors have weaponized what it calls “super intelligence” (SI), using ARTEX and other frameworks to stitch together intrusion stages from reconnaissance through data exfiltration. Campaigns have run since at least October 2026 against organizations worldwide, including government and law enforcement.\n\nThe bureau first flagged ARTEX on Nov. 13. The Hacker News reported that the open-source penetration-testing tool was released in July, adopted by attackers within weeks, and pulled from GitHub on Oct. 8 after reports of abuse, though copies kept spreading. In the campaigns documented so far, humans still choose the targets and oversee the runs.\n\nCISA calls the tools agentic offensive frameworks and names five: ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI. It said that as of November it had “observed and responded to numerous incidents” in the United States, including at federal civilian agencies, state and local governments, and critical infrastructure, without giving a count.\n\nThe Hacker News also cited industry and foreign-agency accounts: Microsoft has said the China-aligned group it tracks as Storm-0940 used ARTEX in the ConnectWise supply-chain compromise, with AI agents trying to sign in to more than 2,250 cloud tenants and, in some cases, reaching privileged access in under three hours. CrowdStrike tied an October campaign by the China-based group Vapor Panda to the same tooling, saying more than 200 organizations were targeted and malware was planted at nine of them. Switzerland’s cyber center last week reported five confirmed attacks involving AI agents, and European Commission systems that handle staff records and translations were also reported to have been breached.\n\nSources: [FBI IC3](https://www.ic3.gov/PSA/2026/PSA261205), [CISA](https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks), [The Hacker News](https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html)"
+        },
+        "sources": [
+          {
+            "name": "FBI IC3",
+            "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+            "lang": "en"
+          },
+          {
+            "name": "CISA",
+            "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+            "lang": "en"
+          },
+          {
+            "name": "The Hacker News",
+            "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "antigravity-5m-weekly-users",
+        "originalLang": "en",
+        "title": {
+          "zh": "谷歌称Antigravity周活用户达500万，并升级远程智能体",
+          "en": "Google says Antigravity hits 5 million weekly users and upgrades remote agents"
+        },
+        "summary": {
+          "zh": "谷歌周六表示，其智能体开发环境Antigravity周活跃用户已达500万，并为所有用户重置了Gemini配额。新的远程智能体升级包括并行云端协作、云沙箱终端与Git、内置浏览器，以及定时自动任务。",
+          "en": "Google said Saturday that Antigravity, its agentic development environment, has reached 5 million weekly active users and reset Gemini quotas for all users. Remote agents gained swarm teams, a cloud terminal and Git, a built-in browser, and scheduled automations."
+        },
+        "body": {
+          "zh": "据9to5Google报道，谷歌在周六公布Gemini 4 Neon使用数据后不久又称，Antigravity周活跃用户已达500万，并在当天下午重置了所有用户的Gemini配额。该公司周五还表示，自10月推出Gemini 4系列以来，Antigravity日活用户增长超过60%，Google AI Ultra付费订阅翻倍以上，Gemini应用使用量也创下纪录。\n\n周末前推出的远程智能体更新，使云端智能体向本地智能体看齐，包括：用 /swarm 拉起一组并行云端智能体分工编码、测试和验证；在云沙箱里打开交互式终端；直接审查差异、提交并推送到GitHub；为仓库配置启动脚本；上传自定义技能；在沙箱内置浏览器中点击验证界面；以及在电脑关闭时仍可按小时、天或周运行定时任务。另外还新增80余个插件，并支持把密钥作为网络密钥注入。\n\n来源：[9to5Google](https://9to5google.com/2026/12/05/google-antigravity-5-million-users/)",
+          "en": "After sharing Gemini 4 Neon usage figures, Google said Saturday that Antigravity had reached 5 million weekly active users and reset Gemini quotas for everyone, 9to5Google reported. The company had said on Friday that, since the Gemini 4 family launched in October, Antigravity’s daily active users were up more than 60%, Google AI Ultra paid subscriptions had more than doubled, and Gemini app usage was at all-time highs.\n\nA remote-agent update just before the weekend brings cloud agents closer to local ones. Users can now /swarm a team of parallel cloud agents to split coding, testing and verification; open an interactive terminal in the cloud sandbox; review diffs, commit and push to GitHub; run repo-scoped setup scripts; upload custom skills; use a built-in browser to click through and visually check interfaces; and schedule hourly, daily or weekly tasks that keep running when a laptop is closed. The update also adds more than 80 plugins and a way to inject credentials as network secrets.\n\nSource: [9to5Google](https://9to5google.com/2026/12/05/google-antigravity-5-million-users/)"
+        },
+        "sources": [
+          {
+            "name": "9to5Google",
+            "url": "https://9to5google.com/2026/12/05/google-antigravity-5-million-users/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "eisenkot-to-notify-herzog",
+        "originalLang": "en",
+        "title": {
+          "zh": "艾森科特预计告知总统已组阁，超正统派仍未拍板",
+          "en": "Eisenkot is expected to tell the president he has a government, as UTJ still waits"
+        },
+        "summary": {
+          "zh": "新进展：从贝内特政党分裂出的六名议员周六宣布将并入艾森科特的“正直”党，该党议席增至27席，与利库德党持平。《耶路撒冷邮报》称，即便联合妥拉犹太教党尚未决定，他也预计在周日或周一上午告知赫尔佐格总统已完成组阁。组阁授权于周日午夜到期。",
+          "en": "What is new: six lawmakers who left Bennett’s party said Saturday they would join Eisenkot’s Yashar, now 27 seats, tying Likud. He is expected to tell President Herzog on Sunday or Monday morning that he has a government, even without UTJ. His mandate ends at midnight Sunday."
+        },
+        "body": {
+          "zh": "后续进展：以色列反对派领袖加迪·艾森科特的组阁授权将于当地时间12月6日23:59（格林尼治时间21:59）到期。美联社称，若他成功组阁，将取代以色列任职时间最长的总理本雅明·内塔尼亚胡。\n\n《耶路撒冷邮报》12月6日报道，艾森科特预计在周日、最迟周一上午告知总统赫尔佐格已完成组阁，即使超正统派的联合妥拉犹太教党（UTJ）尚未作出决定。该报称，一旦通知总统，他将获得额外时间完成手续；联合协议提交议会秘书处24小时后举行信任投票。半岛电视台援引以色列媒体称，他打算不再申请延长授权。\n\n周六晚，从纳夫塔利·贝内特“共同”党分裂出的六名议员宣布将尽快并入“正直”党。艾森科特在社交平台欢迎他们加入。并入后该党拥有27个议席，与看守内阁中的利库德党持平。六人的加入并不改变“变革联盟”本身的47席——仍短于过半数所需的61席。\n\nUTJ主席亚科夫·阿舍周六向拉比摩西-希勒尔·赫希和多夫·兰多汇报了最新方案，当晚未作出决定。“正直”党同意在人数上不限制对托拉学生的兵役豁免，也不在立法中设定有约束力的征兵目标；拉比方面仍担心政府法律顾问或最高法院可能阻碍落实。若无法凑够多数，艾森科特已表示将组建少数派“国家紧急政府”，需赞成票多于反对票，UTJ或阿拉伯政党弃权也可能过关。\n\n来源：[The Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230)、[Al Jazeera](https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal)、[AP](https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165)",
+          "en": "What is new: Israeli opposition leader Gadi Eisenkot’s mandate to form a government expires at 11:59 p.m. local time on Dec. 6 (21:59 GMT). If he succeeds, AP said, he would unseat Benjamin Netanyahu, Israel’s longest-serving prime minister.\n\nThe Jerusalem Post reported on Dec. 6 that Eisenkot is expected to inform President Isaac Herzog on Sunday, or by Monday morning at the latest, that he has formed a government, even if the ultra-Orthodox United Torah Judaism (UTJ) party has not yet decided. Once he notifies Herzog, the paper said, he would have more time to complete the formal steps, with a confidence vote 24 hours after coalition agreements are filed with the Knesset Secretariat. Al Jazeera, citing Israeli media, said he planned not to seek an extension.\n\nOn Saturday evening, the six lawmakers who had broken from Naftali Bennett’s B’Yachad party said they intended to merge into Eisenkot’s Yashar as soon as possible. Eisenkot welcomed them in a post on X. With the new members, Yashar holds 27 seats, level with Likud in the caretaker government. The six do not change the Change Bloc’s 47 seats in the 120-member Knesset, still short of the 61 needed for a majority.\n\nUTJ chairman Yaakov Asher presented Eisenkot’s latest proposal on Saturday to Rabbis Moshe-Hillel Hirsch and Dov Landau; no decision was reached overnight. Yashar agreed to grant military-service exemptions to Torah students without numerical caps and to forgo binding enlistment targets in legislation. The rabbis’ circles still worry that government legal advisers or the High Court could block those commitments. If he falls short of a majority, Eisenkot has promised a minority “national emergency government,” which would need more votes in favor than against, so abstentions from UTJ or Arab parties could carry it.\n\nSources: [The Jerusalem Post](https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230), [Al Jazeera](https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal), [AP](https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165)"
+        },
+        "sources": [
+          {
+            "name": "The Jerusalem Post",
+            "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230",
+            "lang": "en"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "saudi-houthi-farasan-response",
+        "originalLang": "en",
+        "title": {
+          "zh": "沙特主导联盟对胡塞发动“决定性军事回应”，法拉桑码头遭导弹击中",
+          "en": "Saudi-led coalition launches a “decisive” response after Houthis hit a Farasan pier"
+        },
+        "summary": {
+          "zh": "胡塞武装周六用弹道导弹袭击沙特红海法拉桑群岛一座浮码头，联盟称损失有限、无人伤亡，并宣布对袭击沙特民用目标作出“决定性军事回应”。胡塞威胁若萨那遭袭将打击利雅得法萨利亚塔和阿美总部，并警告航空公司沙特领空不安全。",
+          "en": "Houthis hit a Farasan Islands floating pier with a ballistic missile on Saturday. The coalition reported limited damage, no casualties, and a “decisive military response.” The Houthis threatened Riyadh’s Al Faisaliah Tower and Aramco HQ, and warned airlines over Saudi airspace."
+        },
+        "body": {
+          "zh": "沙特主导、支持也门国际承认政府的联盟周六宣布，对胡塞武装袭击沙特境内民用目标和设施作出“决定性军事回应”。\n\n据半岛电视台报道，联盟发言人图尔基·马利基称，胡塞当天稍早用弹道导弹袭击了沙特西南吉赞附近法拉桑群岛一座浮码头，造成“有限物质损失、无人伤亡”，另有针对岛上发电站的袭击被挫败。马利基还称，联盟拦截了飞往南部地区的一架无人机，以及夜间两架飞往利雅得的无人机。胡塞则宣称对群岛多处和利雅得金融区造成广泛破坏，上述说法未能独立核实。\n\n胡塞军事发言人叶海亚·萨雷阿说，如果联盟对萨那实施威胁中的打击，该组织将袭击利雅得地标法萨利亚塔和沙特阿美总部，并警告航空公司“未来数小时”沙特领空不安全，麦加和麦地那上空除外。马利基曾呼吁平民撤离萨那由也门石油公司运营的萨巴哈燃料库。安纳杜卢通讯社报道，联盟随后称摧毁了萨那一座曾用于袭击吉赞的弹道导弹发射架，以及达马尔一座曾用于袭击利雅得的发射架。\n\n胡塞关联媒体称，萨那阿扎勒区一处居民区的联盟空袭造成12人受伤；半岛电视台还转述，萨那以北一处肥皂厂遇袭造成至少1死2伤。伊朗外长阿拉格希周六在多哈论坛说，德黑兰与沙特和胡塞双方都保持密切接触，称胡塞是伊朗的朋友但“独立行动”，并表示仍在努力调解。联合国则称，自冲突加剧以来首支从亚丁前往塔伊兹的援助车队运去了373吨食品。\n\n来源：[Al Jazeera](https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition)、[Anadolu Agency](https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-strikes-2-ballistic-missile-launchers-in-yemen/4149202)",
+          "en": "The Saudi-led coalition backing Yemen’s internationally recognised government said on Saturday it had launched a “decisive military response” to Houthi attacks on civilians and civilian sites in Saudi Arabia.\n\nCoalition spokesman Turki al-Maliki said the Houthis had earlier on Saturday struck a floating pier at a Red Sea port in the Farasan Islands, off Jizan in southwestern Saudi Arabia, with a ballistic missile, causing “limited material damage and no casualties,” Al Jazeera reported. He said an attempted attack on a power station on the islands was thwarted, and that the coalition intercepted a drone heading toward the south as well as two overnight drones toward Riyadh. The Houthis claimed extensive damage across the islands and an attack on Riyadh’s financial district, claims that could not be independently verified.\n\nHouthi military spokesman Yahya Saree said the group would target Riyadh’s Al Faisaliah Tower and the headquarters of Saudi Aramco if the coalition carried out threatened attacks on Sanaa, and warned airlines that Saudi airspace would be unsafe “in the coming hours,” except over Mecca and Medina. Al-Maliki had called on civilians to evacuate the al-Sabaha fuel depot operated by the Yemen Petroleum Company in Sanaa. Anadolu Agency reported that the coalition later said it had struck a ballistic-missile launcher in Sanaa used in an attack on Jazan, and another in Dhamar used in an attack on Riyadh.\n\nHouthi-affiliated media said 12 people were injured in coalition air raids on a residential neighbourhood in Sanaa’s Azal district. Al Jazeera also cited a report that an air attack on a soap factory north of Sanaa killed at least one person and wounded two. At the Doha Forum on Saturday, Iranian Foreign Minister Abbas Araghchi said Tehran was in close contact with both Saudi and Houthi officials, described the Houthis as friends who act independently, and said Iran was still trying to make peace between the two sides. The United Nations said its first aid convoy from Aden to Taiz since the fighting intensified was carrying 373 tonnes of food.\n\nSources: [Al Jazeera](https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition), [Anadolu Agency](https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-strikes-2-ballistic-missile-launchers-in-yemen/4149202)"
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+            "lang": "en"
+          },
+          {
+            "name": "Anadolu Agency",
+            "url": "https://aa.com.tr/en/middle-east/saudi-led-coalition-says-it-strikes-2-ballistic-missile-launchers-in-yemen/4149202",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "aramco-january-osp-cuts",
+        "originalLang": "en",
+        "title": {
+          "zh": "阿美连续第三个月下调亚洲原油官价，轻质原油贴水扩大至8美元",
+          "en": "Aramco cuts Asia crude official prices for a third month; Arab Light discount widens to $8"
+        },
+        "summary": {
+          "zh": "沙特阿美周六公布2027年1月官方售价：销往亚洲的阿拉伯轻质原油较阿曼/迪拜均价贴水8美元，较12月再下调1美元，为连续第三个月下调；西北欧和地中海各降1美元，北美不变。下调幅度小于交易商预期的每桶5美元。",
+          "en": "Saudi Aramco on Saturday cut January 2027 official prices for Arab Light to Asia by $1, to an $8 Oman/Dubai discount, the third monthly cut. Europe and Mediterranean prices also fell $1; North American prices were unchanged. The cut was smaller than the $5 many traders expected."
+        },
+        "body": {
+          "zh": "据投资网站Investing.com转述的路透报道，沙特阿美周六公布的定价表显示，2027年1月销往亚洲的旗舰品种阿拉伯轻质原油官方售价再降1美元/桶，较阿曼/迪拜均价贴水8美元。这是连续第三个月下调亚洲官价。报道称，下调幅度小于交易商和炼厂预期的每桶5美元。销往西北欧和地中海的各品位也一律下调1美元/桶，北美价格维持不变。\n\n阿盖尔（Argaam）整理的官方售价显示：亚洲方面，阿拉伯轻质原油为阿曼/迪拜均价减8.00美元，超轻为减6.35美元，特轻减7.50美元，中质减9.00美元，重质减10.35美元；西北欧阿拉伯轻质原油为ICE布伦特减1.15美元，地中海为减1.35美元；北美阿拉伯轻质原油则较Argus酸油指数溢价4.60美元。\n\n路透报道说，海湾出口从与伊朗冲突相关的中断中恢复、亚洲炼油利润下滑，加剧了市场份额竞争。布伦特原油11月下跌近20%，至大约95美元/桶；随着沙特和阿联酋增加出口，全球原油市场在10月自冲突开始以来首次转入过剩。沙特还基本恢复了东西向管道运力，以支持经红海的出口。欧佩克+在11月29日的会议上，将成员核定产能和潜在产量调整的决定推迟到2027年。\n\n来源：[Reuters via Investing.com](https://www.investing.com/news/economy-news/saudi-arabia-cuts-january-oil-prices-for-asia-as-supply-recovery-weighs-5068742)、[Argaam](https://www.argaam.com/en/article/articledetail/id/1958932)",
+          "en": "According to a Reuters report carried by Investing.com, a pricing list released on Saturday showed Saudi Aramco cut the January 2027 official selling price of its flagship Arab Light crude for Asian buyers by $1 a barrel, to an $8 discount to the regional Oman/Dubai average. It was the third consecutive monthly cut for Asia. The reduction was smaller than the $5 a barrel many traders and refiners had expected. Aramco also cut prices for all crude grades to Northwest Europe and the Mediterranean by $1 a barrel, and left North American prices unchanged.\n\nFigures compiled by Argaam put Asia OSPs at $6.35, $7.50, $8.00, $9.00 and $10.35 a barrel below the Oman/Dubai average for Super Light, Extra Light, Light, Medium and Heavy, respectively. For Northwest Europe, Arab Light was set $1.15 below ICE Brent, and $1.35 below Brent for the Mediterranean. For North America, Arab Light was $4.60 a barrel above the Argus Sour Crude Index.\n\nReuters said recovering Persian Gulf exports after disruptions tied to the Iran war, and weaker refining margins in Asia, had intensified the fight for market share. Brent fell nearly 20% in November to about $95 a barrel, and with Saudi Arabia and the UAE increasing exports, global crude markets moved into surplus in October for the first time since the conflict began. Saudi Arabia has also restored much of the capacity of its East-West pipeline, supporting Red Sea exports. At their Nov. 29 meeting, OPEC+ deferred decisions on members’ recognized production capacities and potential output adjustments until 2027.\n\nSources: [Reuters via Investing.com](https://www.investing.com/news/economy-news/saudi-arabia-cuts-january-oil-prices-for-asia-as-supply-recovery-weighs-5068742), [Argaam](https://www.argaam.com/en/article/articledetail/id/1958932)"
+        },
+        "sources": [
+          {
+            "name": "Reuters (Investing.com)",
+            "url": "https://www.investing.com/news/economy-news/saudi-arabia-cuts-january-oil-prices-for-asia-as-supply-recovery-weighs-5068742",
+            "lang": "en"
+          },
+          {
+            "name": "Argaam",
+            "url": "https://www.argaam.com/en/article/articledetail/id/1958932",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "sichuan-076-to-commission",
+        "originalLang": "zh",
+        "title": {
+          "zh": "海军证实076型两栖攻击舰四川舰即将入列",
+          "en": "Navy confirms Type 076 amphibious assault ship Sichuan is about to be commissioned"
+        },
+        "summary": {
+          "zh": "海军新闻发言人董亚杰12月6日在珠海航展发布会上说，四川舰建造和入列准备非常顺利，按既定计划即将加入人民海军战斗序列，“不会让大家等太久”。四川舰是中国自主研制的076型两栖攻击舰首舰，尚未公布具体入列日期。",
+          "en": "Navy spokesman Dong Yajie said at a Zhuhai Airshow briefing on Dec. 6 that preparations for the Sichuan are going smoothly and that the Type 076 amphibious assault ship will soon join the PLA Navy as planned. He gave no date, saying the wait would not be long."
+        },
+        "body": {
+          "zh": "新华社广州12月6日电，海军当天在珠海高栏港海上装备展示区召开第十六届中国国际航空航天博览会专场新闻发布会。有记者问及四川舰入列情况。海军新闻发言人、海军政治工作部宣传局副局长董亚杰海军大校说：“四川舰的建设工作和入列准备非常顺利，按照既定计划，即将加入人民海军的战斗序列。”他对中新社记者表示，“不会让大家等太久的。”发布会未给出具体日期。\n\n新华社报道，四川舰是中国自主设计研发建造的076型两栖攻击舰首舰，首次海试以来按计划稳步开展各项海上试验，顺利完成各类装设备调试和整体运行稳定性测试。\n\n发布会还介绍，本届航展公开展示的055型驱逐舰舰名为珠海舰、舷号183。董亚杰说，福建舰入列标志着海军正式迈入“三航母”时代。本届航展是海军第二次实装参展，并首次增设高栏海上装备展示区，将展出31型57件实装和模型，075型两栖攻击舰、055型驱逐舰、歼-35舰载战斗机、空警-600等均为首次参展。\n\n来源：[新华社（中国经济网）](https://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261206_3321377.shtml)、[中新网](https://www.chinanews.com.cn/gn/2026/12-06/10743686.shtml)",
+          "en": "At a PLA Navy briefing for the 16th China International Aviation and Aerospace Exhibition, held on Dec. 6 at the Gaolan Port display area in Zhuhai, navy spokesman Senior Captain Dong Yajie was asked about the commissioning of the Sichuan. “Construction and commissioning preparations for the Sichuan have gone very smoothly, and according to the established plan it will soon join the battle sequence of the people’s navy,” he said, according to Xinhua. He told China News Service the wait would not be long. No date was given.\n\nXinhua said the Sichuan is the lead ship of the indigenously designed Type 076 amphibious assault class. Since its first sea trial it has steadily carried out planned tests and completed equipment debugging and checks of overall operational stability.\n\nThe briefing also identified the Type 055 destroyer on public display as the Zhuhai, hull number 183. Dong said the commissioning of the Fujian had marked the navy’s formal entry into a three-carrier era. It is the navy’s second time bringing real equipment to the air show, and the first with a sea-display area at Gaolan. The service will show 57 pieces of equipment and models of 31 types; the Type 075 amphibious assault ship, Type 055 destroyer, J-35 carrier fighter and KJ-600 are among those appearing for the first time.\n\nSources: [Xinhua via ce.cn](https://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261206_3321377.shtml), [China News Service](https://www.chinanews.com.cn/gn/2026/12-06/10743686.shtml)"
+        },
+        "sources": [
+          {
+            "name": "新华社（中国经济网）",
+            "url": "https://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261206_3321377.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "中新网",
+            "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743686.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "reusable-rocket-standards",
+        "originalLang": "zh",
+        "title": {
+          "zh": "国家航天局发布《重复使用运载火箭标准体系（1.0版）》",
+          "en": "CNSA releases a version 1.0 standards system for reusable launch vehicles"
+        },
+        "summary": {
+          "zh": "国家航天局12月6日正式发布《重复使用运载火箭标准体系（1.0版）》，包括10个一级板块、65个二级分支，以设计分析、试验验证、生产制造、发射与测控、回收、复用为主线，覆盖研制和任务实施全过程。",
+          "en": "China’s National Space Administration on Dec. 6 issued a Version 1.0 standards system for reusable launch vehicles, with 10 top-level sections and 65 sub-branches covering design, testing, manufacturing, launch and tracking, recovery and reuse."
+        },
+        "body": {
+          "zh": "新华社12月6日报道，国家航天局当天正式发布《重复使用运载火箭标准体系（1.0版）》，旨在发挥标准化引领作用，推动重复使用运载火箭高质量发展和高水平安全。\n\n这一标准体系包括10个一级板块、65个二级分支。一级板块以设计分析、试验验证、生产制造、发射与测控、回收、复用6个任务板块为主线，覆盖重复使用运载火箭研制和任务实施全过程。国家航天局有关负责人表示，后续将加快相关标准研制落地，推动规模化进入空间能力提升。\n\n来源：[新华社](https://www.xinhuanet.com/tech/20261206/9554190c5e934f3abb5f7c6fea831117/c.html)",
+          "en": "Xinhua reported on Dec. 6 that the China National Space Administration had that day formally released a Version 1.0 standards system for reusable launch vehicles, aimed at guiding high-quality and high-safety development through standard-setting.\n\nThe system has 10 top-level sections and 65 second-level branches. Six of the top-level sections follow the mission chain — design and analysis, test and verification, manufacturing, launch and tracking, recovery, and reuse — covering the full cycle of development and operations. A CNSA official said the agency would speed up the drafting and adoption of the underlying standards to expand the capacity to reach space at scale.\n\nSource: [Xinhua](https://www.xinhuanet.com/tech/20261206/9554190c5e934f3abb5f7c6fea831117/c.html)"
+        },
+        "sources": [
+          {
+            "name": "新华社",
+            "url": "https://www.xinhuanet.com/tech/20261206/9554190c5e934f3abb5f7c6fea831117/c.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "offshore-wind-51gw",
+        "originalLang": "zh",
+        "title": {
+          "zh": "中国海上风电累计装机达5127万千瓦，占全球一半以上",
+          "en": "China’s offshore wind reaches 51.27 GW, more than half of the world total"
+        },
+        "summary": {
+          "zh": "国家能源局12月6日发布数据，截至10月底中国海上风电累计装机5127万千瓦，新增和累计装机连续五年全球第一，累计装机占全球一半以上；年发电量突破1000亿千瓦时。“十五五”规划提出新增开工约1亿千瓦，2030年累计装机1亿千瓦以上。",
+          "en": "China’s energy regulator said on Dec. 6 that offshore wind reached 51.27 GW by end-October, first globally for five years in additions and total capacity, and more than half the world total. Annual output topped 100 billion kWh. Plans call for over 100 GW in operation by 2030."
+        },
+        "body": {
+          "zh": "新华社北京12月6日电，国家能源局当天发布数据显示，截至2026年10月底，中国海上风电累计装机容量达到5127万千瓦，新增装机和累计装机连续五年位居全球首位，累计装机已占全球比重超过一半。年发电量突破1000亿千瓦时，相当于天津市全社会用电量，可满足超3000万户家庭全年用电需求。\n\n报道称，中国已建成全球最完整的海上风电产业链，10兆瓦级机组成为市场主流，全球单机容量最大、叶轮直径最长的26兆瓦海上风电机组已成功吊装并网。《可再生能源发展“十五五”规划》明确，“十五五”期间全国海上风电新增开工规模1亿千瓦左右，2030年累计装机规模达到1亿千瓦以上。中新网援引国家能源局公众号称，这一目标将直接拉动投资7000亿元，较“十四五”末翻一番。国家能源局表示，下一步将推进深远海海上风电基地开发建设。\n\n来源：[新华社（人民网）](https://finance.people.com.cn/n1/2026/1206/c1004-40846504.html)、[国家能源局](https://www.nea.gov.cn/20261206/0b10e783d99440a9b8724cafe4be6bbf/c.html)、[中新网](https://www.chinanews.com.cn/cj/2026/12-06/10743603.shtml)",
+          "en": "Xinhua reported from Beijing on Dec. 6 that China’s National Energy Administration said offshore wind capacity had reached 51.27 million kilowatts (51.27 GW) by the end of October 2026. China has ranked first in the world for five consecutive years in both new and cumulative installations, and now accounts for more than half of global capacity. Annual generation has exceeded 100 billion kilowatt-hours, equivalent to the annual electricity use of the city of Tianjin, and enough for more than 30 million households.\n\nChina has built what the report calls the world’s most complete offshore-wind supply chain. 10-megawatt-class turbines are now the mainstream model, and a 26-megawatt machine — described as the world’s most powerful, with the longest rotor diameter — has been installed and connected to the grid. The 15th Five-Year Plan for renewable energy calls for about 100 GW of new construction starts during the period and more than 100 GW of cumulative capacity by 2030. China News Service, citing the energy administration, said that target would mobilize 700 billion yuan of investment, double the level at the end of the 14th Five-Year Plan. The agency said it would next push development of far-offshore wind bases.\n\nSources: [Xinhua via People’s Daily](https://finance.people.com.cn/n1/2026/1206/c1004-40846504.html), [National Energy Administration](https://www.nea.gov.cn/20261206/0b10e783d99440a9b8724cafe4be6bbf/c.html), [China News Service](https://www.chinanews.com.cn/cj/2026/12-06/10743603.shtml)"
+        },
+        "sources": [
+          {
+            "name": "新华社（人民网）",
+            "url": "https://finance.people.com.cn/n1/2026/1206/c1004-40846504.html",
+            "lang": "zh"
+          },
+          {
+            "name": "国家能源局",
+            "url": "https://www.nea.gov.cn/20261206/0b10e783d99440a9b8724cafe4be6bbf/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "中新网",
+            "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743603.shtml",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "fbi-si-automated-attacks",
+        "angle": {
+          "zh": "开源渗透测试框架几周内被拿去自动打穿云账号：用一个具体案例讲清“智能体攻击”快在哪里、防守该先改哪一步。",
+          "en": "An open-source pentest framework was weaponized in weeks: use one case to show why agentic attacks are faster, and which defensive step to change first."
+        }
+      },
+      {
+        "storyId": "sichuan-076-to-commission",
+        "angle": {
+          "zh": "076首舰即将入列，不只是“又多一艘两栖舰”：它和075、航母编队之间可能怎样分工，舰载无人系统会把两栖作战带向哪里。",
+          "en": "The Type 076’s commissioning is more than one more amphibious ship: how might it share the load with the Type 075 and carriers, and where do onboard drones take amphibious operations?"
+        }
+      },
+      {
+        "storyId": "aramco-january-osp-cuts",
+        "angle": {
+          "zh": "霍尔木兹仍然紧张，阿美却连续三个月下调亚洲官价：用一张贴水表讲清战争溢价正在怎样消退。",
+          "en": "Hormuz is still tense, yet Aramco has cut Asia official prices for a third month: use the discount table to show how the war premium is fading."
+        }
+      }
+    ]
   }
 }

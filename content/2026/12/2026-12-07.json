@@ -1,0 +1,378 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-07",
+  "lead": {
+    "zh": "艾森科特周日向总统通报已组阁，议会本周表决能否取代内塔尼亚胡；胡塞无人机击中利雅得法萨利亚塔；美股夜盘将于北京时间上午10时启动。",
+    "en": "Eisenkot told Israel’s president he has formed a government; a Knesset vote is due this week. A Houthi drone hit Riyadh’s Al Faisaliah Tower. U.S. overnight trading starts at 10 a.m. Beijing time."
+  },
+  "am": {
+    "tech": [
+      {
+        "id": "apple-ai-agent-app-store",
+        "originalLang": "en",
+        "title": {
+          "zh": "彭博：苹果内部讨论为AI智能体设立应用商店",
+          "en": "Bloomberg: Apple discusses an App Store for AI agents"
+        },
+        "summary": {
+          "zh": "《彭博》古尔曼报道，苹果正内部讨论为AI智能体设立应用商店。一种设想是，下载iPhone应用时同步安装配套智能体，类似今天的iMessage扩展，以保留现有应用商店模式。Siri AI的第三方整合预计2027年春接受上架审核。",
+          "en": "Bloomberg’s Mark Gurman reports Apple has discussed an App Store for AI agents. One idea would install a companion agent when a user downloads an iPhone app, like iMessage extensions, keeping the existing store model. Review of Siri AI integrations is expected in spring 2027."
+        },
+        "body": {
+          "zh": "后续报道：《彭博》马克·古尔曼12月6日披露，苹果已内部讨论为AI智能体设立应用商店。据《华尔街日报》旗下The Verge转述，一种方案是用户下载iPhone应用时，同步安装可与Siri对接的配套智能体，类似今天应用附带iMessage扩展的做法，从而在AI时代沿用现有应用商店模式。古尔曼认为，这仍是一种“传统软件思路”，未必足以让苹果追上对手。\n\niClarified援引同一报道称，苹果现有应用商店业务每年超过200亿美元，若脱离传统应用模式可能影响收入。随iOS 27.3测试版推出的Siri AI开发者预览，已允许开发者通过App Intents向助手开放特定操作和内容，例如购物应用可让Siri查找已收藏商品并分享到即时通讯应用。苹果计划在2027年春季开始接受这类整合的上架审核。\n\n苹果尚未正式宣布智能体应用商店，上述内容仍属内部讨论。\n\n来源：[The Verge](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store)、[Bloomberg](https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement)",
+          "en": "Bloomberg’s Mark Gurman reported on Dec. 6 that Apple has held internal discussions about building an App Store for AI agents. The Verge, citing Gurman, said one idea would automatically install a companion agent that Siri could use when a user downloads an iPhone app, much as apps can ship with iMessage extensions today. That would let Apple carry its existing store model into the AI era. Gurman called it a “legacy approach to software” and questioned whether it would be enough for Apple to catch up.\n\niClarified, also citing Gurman, said the App Store business is worth more than $20 billion a year and that moving away from traditional apps could put some of that revenue at risk. The Siri AI developer preview in the iOS 27.3 beta already lets developers expose specific actions and content to the assistant through App Intents—for example, a shopping app can have Siri find a saved item and share it in a messaging app. Apple plans to start accepting those integrations for App Store review in spring 2027.\n\nApple has not announced an agent store; the reports describe internal discussions, not a product launch.\n\nSources: [The Verge](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store), [Bloomberg](https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement)"
+        },
+        "sources": [
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+            "lang": "en"
+          },
+          {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
+            "lang": "en"
+          },
+          {
+            "name": "iClarified",
+            "url": "https://www.iclarified.com/104130/apple-considers-an-app-store-for-ai-agents-gurman",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "anything-shuts-app-builder",
+        "originalLang": "en",
+        "title": {
+          "zh": "估值曾达1亿美元的AI应用生成公司Anything关停产品",
+          "en": "Vibe-coding startup Anything shuts its app builder a year after a $100M valuation"
+        },
+        "summary": {
+          "zh": "旧金山公司Anything周末通知用户，将关停其用自然语言生成应用的平台：12月11日关闭编辑器，2027年1月4日停止托管，3月4日起未导出项目将被永久删除。公司建议用户迁移到Replit，未说明关停原因及下一步计划。",
+          "en": "San Francisco’s Anything told users over the weekend it is shutting its plain-English app builder: the editor closes Dec. 11, hosting ends Jan. 4, 2027, and unexported projects are deleted from March 4. It recommends moving to Replit and has not said why, or what comes next."
+        },
+        "body": {
+          "zh": "据TechCrunch报道，总部位于旧金山的“氛围编程”（vibe-coding）创业公司Anything周末向用户发邮件，宣布关停其人工智能应用生成平台。公司官网通知称，即日起停止新注册；12月11日关闭编辑器，已发布应用仍可访问；2027年1月4日停止托管，应用下线；3月4日前未导出或迁移的项目、数据库、资源和密钥将被永久删除。公司建议用户迁至竞争对手Replit，也可一次性导出为ZIP文件并转移域名。\n\nAnything由阿明（Dhruv Amin）和洛（Marcus Lowe）创立，去年以1亿美元估值融资1100万美元，投资方包括Footwork、Uncork Capital、Bessemer Venture Partners和M13。公司当时称，平台上线两周内年化收入达到200万美元，并花费200万美元购得Anything.com域名。官网称社区有150万名开发者。公司未解释关停原因，也未说明下一步方向；创始人和部分投资人未回应置评请求。其智能体产品Skydive也将于1月4日停用现有平台。\n\n来源：[TechCrunch](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/)、[Anything](https://www.anything.com/docs/closure)",
+          "en": "Anything, a San Francisco vibe-coding startup, emailed users over the weekend to say it is shutting down its AI app builder, TechCrunch reported. A notice on its site said new signups are closed. The editor will be turned off on Dec. 11, with published apps remaining live until hosting ends on Jan. 4, 2027. Projects, databases, assets and secrets that have not been exported or migrated will be permanently deleted on March 4. The company recommends moving apps to rival Replit, or exporting a ZIP file and transferring domains.\n\nFounded by Dhruv Amin and Marcus Lowe, Anything raised $11 million last year at a $100 million valuation from investors including Footwork, Uncork Capital, Bessemer Venture Partners and M13. At the time it said it had reached a $2 million revenue run rate within two weeks of launch, and it spent $2 million to buy the Anything.com domain. Its website touts a community of 1.5 million builders. The company has not said why it is closing the product or what it will do next; the founders and some investors did not respond to requests for comment. Its agent platform, Skydive, will also wind down its current service on Jan. 4.\n\nSources: [TechCrunch](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/), [Anything](https://www.anything.com/docs/closure)"
+        },
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+            "lang": "en"
+          },
+          {
+            "name": "Anything",
+            "url": "https://www.anything.com/docs/closure",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "eisenkot-forms-government",
+        "originalLang": "en",
+        "title": {
+          "zh": "艾森科特通报已组阁，以色列议会本周表决能否取代内塔尼亚胡",
+          "en": "Eisenkot says he has formed a government; Knesset vote could oust Netanyahu"
+        },
+        "summary": {
+          "zh": "新进展：以色列反对派领袖艾森科特周日在授权到期前告知总统赫尔佐格，已组建“紧急政府”，并未申请延期。他尚未与超正统派达成协议，拟先以变革联盟47席付诸信任投票，或需阿拉伯政党支持或弃权。议会须在七日内表决。",
+          "en": "Update: Just before his mandate expired Sunday, Gadi Eisenkot told President Herzog he has formed an emergency government. With no ultra-Orthodox deal yet, his 47-seat bloc may need Arab parties' votes or abstentions. A Knesset vote is due in seven days."
+        },
+        "body": {
+          "zh": "后续进展：以色列反对派领袖、前总参谋长加迪·艾森科特周日在28天组阁授权到期数小时前，告知总统赫尔佐格已组建政府，并将在未来几天寻求议会信任投票，以取代看守总理本雅明·内塔尼亚胡。Axios和安纳杜卢通讯社报道，他可以选择再申请延长14天，但决定直接付诸表决，尽管尚未与超正统派政党联合妥拉犹太教（UTJ）达成协议。\n\n艾森科特在声明中说，他曾试图与内塔尼亚胡组建联合政府，但对方“设法拖延、破坏民主，并把以色列拖向新的选举”。他指责内塔尼亚胡近期“不当且危险地使用国家机构和国家安全事务”，并表示“必须紧急刹车，首先结束本届政府任期”。他打算先以变革联盟的47名议员组成“紧急政府”，然后再设法扩大。120席议会中，绝对多数需要61席，但信任投票按实际投票计算、弃权不计，赞成票多于反对票即可通过。安纳杜卢解释称，若变革联盟全部赞成、联合名单弃权、阿拉伯统一名单（拉姆）投赞成票，即便其余议员反对，也可能以55票对54票过关；两党共19席也可选择在联盟外提供支持。部分盟友反对依赖阿拉伯政党，艾森科特本党也有议员对继续给予托拉学生兵役豁免表示不满。\n\n一旦议会批准，艾森科特及其内阁宣誓后即就任，内塔尼亚胡任期结束。若信任投票失败，内塔尼亚胡仍任看守总理；总统可在三日内再指定他人组阁，或由议会另行提名，失败则可能在法定期限内提前选举。赫尔佐格敦促他继续扩大联盟，避免再次大选。\n\n来源：[Axios](https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu)、[Anadolu Agency](https://aa.com.tr/en/middle-east/explainer-israel-s-eisenkot-says-he-has-formed-a-government-what-happens-next/4149965)、[The Washington Post](https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/)",
+          "en": "What is new: Israeli opposition leader and former military chief Gadi Eisenkot told President Isaac Herzog on Sunday, hours before his 28-day mandate expired, that he had formed a government and would seek a Knesset confidence vote in the coming days to replace caretaker Prime Minister Benjamin Netanyahu. Axios and Anadolu Agency reported that he could have asked for a 14-day extension but chose to go to a vote, even without an agreement with the ultra-Orthodox United Torah Judaism (UTJ) party.\n\nIn a statement, Eisenkot said he had tried to form a unity government with Netanyahu, who he said had “tried to stall for time and hatch schemes aimed at undermining democracy and dragging Israel into another election.” He accused Netanyahu of “improper and dangerous use of state institutions and national security matters” and said it was “time to hit the emergency brakes,” starting with replacing the outgoing government. He said he intends first to present an “emergency government” of the 47 lawmakers in his change bloc, then keep negotiating to widen it. An absolute majority in the 120-seat Knesset is 61 seats, but a confidence vote is decided by a majority of votes cast, excluding abstentions. Anadolu explained that if his bloc votes yes, Ra’am votes yes and the Joint List abstains, he could prevail 55–54 even if every other lawmaker votes no. The two Arab-led parties, which hold 19 seats, could also support the government from outside the coalition. Some of Eisenkot’s allies oppose relying on Arab parties, and some members of his own party have objected to continued military-service exemptions for yeshiva students.\n\nIf the Knesset approves the government, Eisenkot and his ministers take office after being sworn in, ending Netanyahu’s tenure. If the vote fails, Netanyahu remains caretaker prime minister. The president would then have three days to task another lawmaker or leave a further attempt to the Knesset; failure could lead to an early election within the statutory period. Herzog urged Eisenkot to keep broadening the coalition and avoid another election.\n\nSources: [Axios](https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu), [Anadolu Agency](https://aa.com.tr/en/middle-east/explainer-israel-s-eisenkot-says-he-has-formed-a-government-what-happens-next/4149965), [The Washington Post](https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/)"
+        },
+        "sources": [
+          {
+            "name": "Axios",
+            "url": "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu",
+            "lang": "en"
+          },
+          {
+            "name": "Anadolu Agency",
+            "url": "https://aa.com.tr/en/middle-east/explainer-israel-s-eisenkot-says-he-has-formed-a-government-what-happens-next/4149965",
+            "lang": "en"
+          },
+          {
+            "name": "The Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "houthi-hits-faisaliah-tower",
+        "originalLang": "en",
+        "title": {
+          "zh": "胡塞无人机击中利雅得地标法萨利亚塔，沙特称无损人员伤亡",
+          "en": "Houthi drone hits Riyadh’s Al Faisaliah Tower; Saudi officials report no injuries"
+        },
+        "summary": {
+          "zh": "新进展：也门胡塞武装周日用无人机击中利雅得地标法萨利亚塔东侧，兑现其前一日的威胁。沙特主导联盟和民防部门称初步评估无人伤亡、塔楼受损轻微。胡塞称此举是对联盟威胁或打击萨那的回应。海湾合作委员会谴责袭击。",
+          "en": "Update: Houthis struck Riyadh's Al Faisaliah Tower with a drone on Sunday, a day after threatening the landmark. The Saudi-led coalition and civil defense reported no injuries and minor damage. The Houthis called it a response to threats or strikes on Sanaa. The GCC condemned it."
+        },
+        "body": {
+          "zh": "后续进展：也门胡塞武装周日用无人机击中沙特首都利雅得地标法萨利亚塔（Al Faisaliah Tower），该组织周六曾扬言，若沙特主导联盟打击萨那，就将袭击这座塔楼和沙特阿美总部。路透社记者看到一架无人机低空飞过利雅得，在这座顶部有巨大玻璃球体的大楼东立面爆炸。联盟发言人图尔基·马利基称，初步评估显示无人伤亡；沙特民防部门称塔楼受损轻微，并在所发图片中清晰显示了该建筑。\n\n胡塞发言人叶海亚·萨雷阿在Telegram上说，这次袭击是对“沙特敌人威胁侵略首都萨那”的回应。半岛电视台称，周六联盟在呼吁平民撤离后，空袭了萨那由也门石油公司运营的萨巴哈燃料库一带。海湾合作委员会秘书长贾塞姆·布代维立即谴责对利雅得办公楼的袭击是“恐怖主义行径”。路透社未能立即确定这座集办公、豪华商场和住宅于一体的综合体的受损范围。报导还称，周四胡塞曾击中法萨利亚塔几个街区外的另一栋建筑，碎片造成四人受伤；胡塞11月还袭击过沙特主权基金和阿美总部。\n\n来源：[Al Jazeera](https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower)、[AP](https://apnews.com/article/saudi-arabia-riyadh-attack-skyscraper-houthi-7aa5e55a1a1823ea39ca9d250a9d82da)",
+          "en": "What is new: Yemen’s Houthis struck Riyadh’s landmark Al Faisaliah Tower with a drone on Sunday, a day after threatening to hit the tower and Saudi Aramco’s headquarters if the Saudi-led coalition attacked Sanaa. A Reuters reporter saw a drone fly low over Riyadh and explode against the east-facing facade of the orb-topped skyscraper. Coalition spokesman Turki al-Maliki said a preliminary assessment showed no injuries. Saudi civil defense said there was minor damage to the tower, without naming it, but clearly depicting the building in handout images.\n\nHouthi spokesman Yahya Saree said on Telegram that the strike was a response to the threat of “aggression” against the capital, Sanaa. Al Jazeera reported that, after the coalition had urged civilians to evacuate, air attacks later Saturday targeted the area of the Yemen Oil Company’s al-Sabaha fuel depot in Sanaa. Gulf Cooperation Council Secretary-General Jasem Mohamed AlBudaiwi condemned the attack on office towers in Riyadh as “an act of terrorism.” Reuters could not immediately determine the scale of the damage to the mixed-use complex, which includes offices, a luxury mall and residences. The report also said a Houthi strike on Thursday damaged another building a few blocks away, with debris injuring four people, and that the Houthis attacked the headquarters of Saudi Arabia’s sovereign wealth fund and Aramco in November.\n\nSources: [Al Jazeera](https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower), [AP](https://apnews.com/article/saudi-arabia-riyadh-attack-skyscraper-houthi-7aa5e55a1a1823ea39ca9d250a9d82da)"
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/saudi-arabia-riyadh-attack-skyscraper-houthi-7aa5e55a1a1823ea39ca9d250a9d82da",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "centcom-f16-fogas-hormuz",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "zh": "美军确认F-16系遭己方战机误击，并在阿曼湾瘫痪一艘气运船",
+          "en": "U.S. says F-16 was hit by another American aircraft; CENTCOM disables a gas carrier"
+        },
+        "summary": {
+          "zh": "新进展：美国中央司令部周日初步调查认定，12月4日霍尔木兹附近坠落的F-16是因另一架美军飞机“错误瞄准”。同日，美军在阿曼湾用精确弹药瘫痪试图闯过对伊封锁的安哥拉籍气运船“福加斯”号，称船员无伤。伊方称另有油轮触雷，未公布船名。",
+          "en": "Update: CENTCOM said Sunday the F-16 downed near Hormuz on Dec. 4 was due to incorrect targeting by another U.S. aircraft. U.S. forces also disabled M/T Fogas after it tried to break the Iran blockade, with no crew injuries reported. Iran said another tanker hit a mine."
+        },
+        "body": {
+          "zh": "后续进展：美国中央司令部周日在社交平台发布初步调查结论，称12月4日在霍尔木兹海峡附近紧急弹射的空军F-16飞行员，是因“另一架美军飞机错误瞄准”。声明说，事件发生在“高度动态的作战环境”中，此前伊斯兰革命卫队多次向商业航运和美军发射无人机和导弹。全面调查仍在进行，飞行员状况良好；此前已有报道称他由无人艇救起。五角大楼发言人肖恩·帕内尔当天表示，国防部将不再使用“友军误击”（friendly fire）一词，改为“错误瞄准”（incorrect targeting），称“所谓友军误击没有任何‘友好’之处”。此前伊朗一度宣称击落该机后又撤稿，改口指美军“误击”；中央司令部当时仍称原因在调查中。\n\n同一天，中央司令部宣布，一架美军飞机在警告无效后，用精确弹药在阿曼湾瘫痪了安哥拉籍商船“福加斯”号（M/T Fogas）。司令部称，该船此前离开伊朗港口，多次试图躲避美军、突破对伊朗港口的海上封锁，船员没有伤亡报告。美方称，自7月以来已令166艘商船改道，并瘫痪7艘拒不服从的船只，2026年严格封锁已阻止伊朗出口价值超过350亿美元的原油。另据安纳杜卢通讯社，革命卫队海军周日晚称，一艘关闭追踪、试图在美军空中掩护下沿“未授权航线”离开海峡的油轮在霍尔木兹以东触雷爆炸，但未公布船名和伤亡情况，无法独立核实。\n\n来源：[CBS News](https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/)、[Stars and Stripes](https://www.stripes.com/theaters/middle_east/2026-12-06/f16-pilot-ejection-incorrect-targeting-23682370.html)、[CENTCOM via DVIDS](https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran)、[Anadolu Agency](https://aa.com.tr/en/middle-east/iran-says-oil-tanker-exploded-after-hitting-naval-mine-east-of-strait-of-hormuz/4149943)",
+          "en": "What is new: U.S. Central Command said Sunday, in a post on X, that a preliminary assessment found the Air Force F-16 pilot who ejected near the Strait of Hormuz on Dec. 4 did so “due to incorrect targeting by another U.S. aircraft.” The incident, CENTCOM said, “occurred in a highly dynamic operating environment and followed multiple IRGC-initiated aerial drone and missile threats” toward commercial shipping and American forces. A full investigation is ongoing, and the pilot remains in good condition; he was earlier reported to have been rescued by an unmanned surface vessel. Pentagon spokesman Sean Parnell said the Defense Department will stop using the term “friendly fire” and instead say “incorrect targeting,” writing that “there is nothing ‘friendly’ about so-called friendly fire.” Iran had previously claimed, then retracted, that it downed the jet, and later blamed U.S. friendly fire; CENTCOM had until Sunday described the cause as under investigation.\n\nThe same day, CENTCOM said a U.S. military aircraft disabled the Angola-flagged commercial tanker M/T Fogas in the Gulf of Oman with precision munitions after the crew repeatedly ignored directions while trying to violate the naval blockade of Iranian ports. The command said Fogas had left an Iranian port and tried to evade U.S. forces more than once, and that there were no reported crew injuries. American forces have redirected 166 commercial vessels and disabled seven that refused to comply since July, CENTCOM said, and have prevented Iran from exporting more than $35 billion worth of crude during blockade enforcement in 2026. Separately, Anadolu Agency reported that the IRGC navy said late Sunday an unidentified tanker exploded after striking a naval mine east of the strait while sailing an “unauthorized” route and trying to leave under U.S. air cover with its tracking systems off. The statement named no ship and gave no casualty details; the claim could not be independently verified.\n\nSources: [CBS News](https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/), [Stars and Stripes](https://www.stripes.com/theaters/middle_east/2026-12-06/f16-pilot-ejection-incorrect-targeting-23682370.html), [CENTCOM via DVIDS](https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran), [Anadolu Agency](https://aa.com.tr/en/middle-east/iran-says-oil-tanker-exploded-after-hitting-naval-mine-east-of-strait-of-hormuz/4149943)"
+        },
+        "sources": [
+          {
+            "name": "CBS News",
+            "url": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/",
+            "lang": "en"
+          },
+          {
+            "name": "Stars and Stripes",
+            "url": "https://www.stripes.com/theaters/middle_east/2026-12-06/f16-pilot-ejection-incorrect-targeting-23682370.html",
+            "lang": "en"
+          },
+          {
+            "name": "CENTCOM via DVIDS",
+            "url": "https://www.dvidshub.net/news/580826/us-disables-commercial-tanker-attempting-violate-blockade-against-iran",
+            "lang": "en"
+          },
+          {
+            "name": "Anadolu Agency",
+            "url": "https://aa.com.tr/en/middle-east/iran-says-oil-tanker-exploded-after-hitting-naval-mine-east-of-strait-of-hormuz/4149943",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "nasdaq-23-5-trading",
+        "originalLang": "en",
+        "title": {
+          "zh": "美股23小时交易启动，北京时间上午10时进入夜盘",
+          "en": "U.S. stocks move to 23-hour trading, with the overnight session opening at 10:00 a.m. Beijing time"
+        },
+        "summary": {
+          "zh": "纳斯达克等交易所自美东时间12月6日21时起新增夜盘，与原有盘前、盘中、盘后衔接，形成每周五天、每天23小时交易，仅在美东20时至21时暂停维护。对北京时间而言，新时段约在上午10时开始。监管机构提醒夜盘流动性较低、价差可能扩大，通常仅接受限价单。",
+          "en": "Nasdaq and other U.S. exchanges are adding an overnight session from 9 p.m. ET on Dec. 6, creating 23-hour trading with a one-hour pause at 8-9 p.m. ET. In Beijing, the new session starts around 10 a.m. Regulators warn of thinner liquidity, wider spreads and limit-only orders."
+        },
+        "body": {
+          "zh": "美国股市交易时间迎来近百年最大调整。纳斯达克在官网介绍，自2026年12月6日起新增美东时间21:00至次日4:00的交易时段，与原有4:00至9:30的盘前、9:30至16:00的常规交易和16:00至20:00的盘后衔接，形成所谓“23/5”交易，即每周五个交易日、每天23小时连续交易。中央社报道，纽约证交所旗下全电子交易所NYSE Arca也将延长交易；格隆汇称，参与的还有Cboe EDGX、MEMX和24X National Exchange。每日仅保留美东20:00至21:00（北京时间次日9:00至10:00）一小时，用于时段切换和系统维护。对北京时间而言，新的夜盘约在12月7日上午10:00开始，覆盖亚洲白天。\n\n纳斯达克强调，16:00的收盘价和上市公司信息披露义务不变。美国金融业监管局（FINRA）及券商提醒，延长时段成交量和对手方通常远低于常规时段，买卖价差可能扩大，价格波动更明显，委托也不一定能立即或全部成交；按现行规则，盘前盘后通常只接受当日限价单。实际可交易的股票和功能仍取决于交易所和券商是否开通。\n\n来源：[Nasdaq](https://www.nasdaq.com/23-5-trading)、[中央社](https://www.cna.com.tw/news/afe/202612060018.aspx)、[格隆汇](https://www.gelonghui.com/live/2796310)",
+          "en": "U.S. equity markets are making one of their biggest trading-hours changes in decades. Nasdaq said that from Dec. 6, 2026, it is adding a session from 9:00 p.m. to 4:00 a.m. ET, which, together with existing pre-market hours of 4:00 to 9:30 a.m., regular trading from 9:30 a.m. to 4:00 p.m., and after-hours trading from 4:00 to 8:00 p.m., amounts to so-called 23/5 trading: 23 hours a day, five days a week. CNA reported that NYSE Arca, the all-electronic exchange under the New York Stock Exchange, is also extending hours. Gelonghui said Cboe EDGX, MEMX and 24X National Exchange are taking part as well. A one-hour pause from 8:00 to 9:00 p.m. ET (9:00 to 10:00 a.m. the next day in Beijing) is reserved for the session break and system maintenance. For Beijing time, the new overnight session begins around 10:00 a.m. on Dec. 7, during the Asian day.\n\nNasdaq said the 4:00 p.m. ET closing price and issuer disclosure obligations remain unchanged. FINRA and brokers have warned that overnight volume and the number of counterparties are typically far lower than in regular hours, bid-ask spreads may widen, prices can be more volatile, and orders may not fill immediately or in full. Under current rules, pre- and post-market sessions usually accept only day limit orders. Which stocks can actually be traded still depends on the exchange and the broker.\n\nSources: [Nasdaq](https://www.nasdaq.com/23-5-trading), [CNA](https://www.cna.com.tw/news/afe/202612060018.aspx), [Gelonghui](https://www.gelonghui.com/live/2796310)"
+        },
+        "sources": [
+          {
+            "name": "Nasdaq",
+            "url": "https://www.nasdaq.com/23-5-trading",
+            "lang": "en"
+          },
+          {
+            "name": "中央社",
+            "url": "https://www.cna.com.tw/news/afe/202612060018.aspx",
+            "lang": "zh"
+          },
+          {
+            "name": "格隆汇",
+            "url": "https://www.gelonghui.com/live/2796310",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "hstech-expands-to-50",
+        "originalLang": "zh",
+        "title": {
+          "zh": "恒生科技指数扩容至50只今日生效，宁德时代等20股纳入",
+          "en": "Hang Seng Tech Index expands to 50 stocks from today, adding CATL and 19 others"
+        },
+        "summary": {
+          "zh": "恒生科技指数成份股由30只增至50只的调整于12月7日起生效，为2020年推出以来首次扩容，新增20只、无剔除。界面新闻援引恒生指数公司数据，新增合计权重约10.4%，其中宁德时代约2.17%，并涵盖中际旭创、壁仞科技、优必选等。",
+          "en": "The Hang Seng Tech Index's first expansion since 2020 takes effect Dec. 7, rising from 30 to 50 stocks, with 20 additions and no deletions. Jiemian, citing Hang Seng Indexes, said the new names weigh about 10.4% combined, led by CATL at about 2.17%."
+        },
+        "body": {
+          "zh": "恒生指数公司11月20日公布的季度检讨结果于12月7日起生效：恒生科技指数成份股由30只扩容至50只，这是该指数2020年推出以来首次扩容。21世纪经济报道称，相关变动在12月4日收市后实施、7日起生效，新增20只、没有剔除。\n\n界面新闻援引恒生指数公司测算，新增20只合计权重约10.4%，原有核心资产仍占主导。权重最高的新成分股是宁德时代，约2.17%，其后包括长飞光纤光缆、建滔积层板、ASMPT、建滔集团、瑞声科技、优必选、中际旭创、壁仞科技、禾赛-W等。扩容后主题覆盖数字平台与解决方案、人工智能、先进硬件、机器人及自动化、云计算、前沿科技；选股由单一按市值排名，改为前40只按市值、后10只按过去12个月收入增长，为高成长公司留出位置。\n\n来源：[界面新闻](https://www.jiemian.com/article/15371110.html)、[21世纪经济报道](https://www.21jingji.com/article/20261206/herald/cc6430788aa11b8f8d052d906b2505b1.html)、[恒生指数公司](https://www.hsi.com.hk/content/dam/wpb/hsil/zh_cn/press_releases/content/20261120T174500.pdf)",
+          "en": "A Hang Seng Indexes quarterly review announced on Nov. 20 takes effect on Dec. 7: the Hang Seng Tech Index expands from 30 to 50 constituents, its first enlargement since the index was launched in 2020. 21st Century Business Herald said the changes were implemented after the close on Dec. 4 and become effective from the 7th, with 20 additions and no deletions.\n\nJiemian, citing Hang Seng Indexes weight estimates, said the 20 new constituents have a combined weight of about 10.4%, leaving existing core holdings still dominant. The largest new weight is CATL, at about 2.17%, followed by names including Yangtze Optical Fibre, Kingboard Laminates, ASMPT, Kingboard Holdings, AAC Technologies, UBTECH, Zhongji Innolight, Biren Technology and Hesai. The index’s themes now cover digital platforms and solutions, artificial intelligence, advanced hardware, robotics and automation, cloud computing and frontier technology. Selection has shifted from a pure market-cap ranking to a dual screen: the first 40 by market cap and the last 10 by revenue growth over the past 12 months, leaving room for faster-growing companies.\n\nSources: [Jiemian](https://www.jiemian.com/article/15371110.html), [21st Century Business Herald](https://www.21jingji.com/article/20261206/herald/cc6430788aa11b8f8d052d906b2505b1.html), [Hang Seng Indexes](https://www.hsi.com.hk/content/dam/wpb/hsil/zh_cn/press_releases/content/20261120T174500.pdf)"
+        },
+        "sources": [
+          {
+            "name": "界面新闻",
+            "url": "https://www.jiemian.com/article/15371110.html",
+            "lang": "zh"
+          },
+          {
+            "name": "21世纪经济报道",
+            "url": "https://www.21jingji.com/article/20261206/herald/cc6430788aa11b8f8d052d906b2505b1.html",
+            "lang": "zh"
+          },
+          {
+            "name": "恒生指数公司",
+            "url": "https://www.hsi.com.hk/content/dam/wpb/hsil/zh_cn/press_releases/content/20261120T174500.pdf",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "bitcoin-rebounds-above-46000",
+        "originalLang": "en",
+        "title": {
+          "zh": "比特币反弹至4.65万美元附近，24小时涨约8%",
+          "en": "Bitcoin rebounds to about $46,500, up roughly 8% in 24 hours"
+        },
+        "summary": {
+          "zh": "后续进展：上周因加密安全担忧大跌后，比特币在亚洲周一早盘反弹。CoinDesk撰稿时报价约46,538美元，24小时上涨约7.9%；朝鲜日报援引CoinMarketCap称，7日上午报价约46,249美元，较前一日涨8.51%。周日上午本刊记录的价格约在4.3万美元。",
+          "en": "Update: After last week's slide on encryption-security fears, Bitcoin bounced in early Monday Asian hours. CoinDesk quoted about $46,538, up 7.9% over 24 hours; Chosun Biz, citing CoinMarketCap, put it near $46,249, up 8.51%. Sunday morning this digest had it near $43,000."
+        },
+        "body": {
+          "zh": "后续进展：在上周人工智能与量子计算冲击加密体系的担忧引发抛售后，比特币在亚洲周一早盘明显反弹。CoinDesk价格页在撰稿时报价46,538.39美元，显示24小时上涨约7.91%。朝鲜日报经济版7日上午报道，截至当天8:20（韩国时间），CoinMarketCap报价为46,249美元，较前一日上涨8.51%；以太坊涨8.93%，报1,434美元，XRP涨5.28%。该报称，市场在比特币跌破4万美元之前出现抄底买盘，收回了上周大部分跌幅。\n\n相比本刊12月6日上午记录的约43,038美元，价格已回到4.65万美元一带。美国现货比特币ETF的资金流向以及美股夜盘开盘后的表现，仍有待观察。\n\n来源：[CoinDesk](https://www.coindesk.com/price/bitcoin)、[朝鲜日报](https://biz.chosun.com/en/en-finance/2026/12/07/FKT5ZFDB2NBKZF6QSDVS4RSL3U/)",
+          "en": "What is new: After last week’s sell-off, driven by fears that advances in AI and quantum computing could weaken cryptographic systems, Bitcoin rebounded in early Monday trading in Asia. CoinDesk’s price page quoted $46,538.39 at the time of writing, up about 7.91% over 24 hours. Chosun Biz reported that as of 8:20 a.m. on Dec. 7, Korea time, CoinMarketCap showed Bitcoin at $46,249, up 8.51% from the previous day, with ether up 8.93% at $1,434 and XRP up 5.28%. The paper said bargain hunters stepped in just before bitcoin fell below $40,000 and recouped much of last week’s losses.\n\nThat is a rebound from this digest’s Sunday morning quote of about $43,038, bringing the price back toward $46,500. Spot-bitcoin ETF flows and how the market trades once the new U.S. overnight equity session opens remain to be seen.\n\nSources: [CoinDesk](https://www.coindesk.com/price/bitcoin), [Chosun Biz](https://biz.chosun.com/en/en-finance/2026/12/07/FKT5ZFDB2NBKZF6QSDVS4RSL3U/)"
+        },
+        "sources": [
+          {
+            "name": "CoinDesk",
+            "url": "https://www.coindesk.com/price/bitcoin",
+            "lang": "en"
+          },
+          {
+            "name": "Chosun Biz",
+            "url": "https://biz.chosun.com/en/en-finance/2026/12/07/FKT5ZFDB2NBKZF6QSDVS4RSL3U/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "zhuhai-airshow-opens",
+        "originalLang": "zh",
+        "title": {
+          "zh": "第十六届中国航展开幕，歼-35A真机与珠海舰向公众亮相",
+          "en": "16th China Airshow opens, with a J-35A and the destroyer Zhuhai on public display"
+        },
+        "summary": {
+          "zh": "第十六届中国国际航空航天博览会12月7日在广东珠海开幕，展期至13日，适逢中国航展创办30年。本届首次形成航展中心、高栏海上展区和莲洲无人装备展区“一展三区”。歼-35A首次以真机静态展出，055型驱逐舰珠海舰等舰艇向公众开放。",
+          "en": "The 16th China Airshow opened in Zhuhai on Dec. 7 and runs through Dec. 13, marking 30 years of the exhibition. It has three zones for the first time, including a new sea area at Gaolan. A J-35A is on static display, and the Type 055 destroyer Zhuhai is open to the public."
+        },
+        "body": {
+          "zh": "第十六届中国国际航空航天博览会12月7日在广东珠海开幕，展期至12月13日，恰逢中国航展创办30年。《人民日报》介绍，本届创新构建航展中心主展区、高栏海上装备展示区和莲洲无人装备展示区“一展三区”格局。澎湃新闻7日报道，歼-35A首次以真机在1号馆航空工业展台中央静态展示，旁边摆放PL-15E导弹；歼-20A、运-20B、攻击-12隐身无人机、新一代预警雷达等也是首次亮相。运-20B将首次参展、首次公开飞行展示并开放货舱。空军派出33型60余件装备，八一飞行表演队将与俄罗斯“勇士”、阿联酋“骑士”同台表演；阿联酋队时隔12年再来，并换装中国研制的L-15E高级教练机。中国航发还首次公开展出名为“天山”的大推力军用涡扇发动机。\n\n海军方面，055型驱逐舰珠海舰（舷号183）、075型两栖攻击舰和054A型护卫舰等实装亮相，珠海舰等舰艇向公众开放。海军将展出31型57件实装和模型，歼-35舰载战斗机、空警-600等与舰艇同台，形成“舰艇平台+舰载航空”完整体系。需要说明的是，珠海舰命名及四川舰即将入列等安排，已在12月6日海军发布会上公布。高栏海上展区12月7日至11日开放，主展区公众日为12月11日至13日。\n\n来源：[澎湃新闻](https://www.thepaper.cn/newsDetail_forward_34641538)、[人民日报](https://paper.people.com.cn/rmrb/pc/content/202612/07/content_30194976.html)",
+          "en": "The 16th China International Aviation and Aerospace Exhibition opened in Zhuhai, Guangdong, on Dec. 7 and runs through Dec. 13, marking 30 years since the show was founded. People’s Daily said the event has a new three-zone layout: the main exhibition center, a sea-display area at Gaolan Port, and an unmanned-systems area at Lianzhou. The Paper reported on Dec. 7 that a J-35A is on static display in real form for the first time, in the center of AVIC’s hall, with a PL-15E missile beside it. The J-20A, Y-20B, GJ-12 stealth drone and a new-generation early-warning radar are also appearing at the show for the first time. The Y-20B will make its debut, fly in public and open its cargo hold. The air force is sending more than 60 pieces of equipment of 33 types. The Bayi aerobatic team will perform alongside Russia’s Knights and the United Arab Emirates’ Al Fursan; the UAE team is returning after 12 years, now flying China’s L-15E trainer. Aero Engine Corporation of China is also publicly showing a high-thrust military turbofan named Tianshan for the first time.\n\nThe navy is displaying real ships including the Type 055 destroyer Zhuhai (hull number 183), a Type 075 amphibious assault ship and a Type 054A frigate, with the Zhuhai among those open to the public. It will show 57 pieces of equipment and models of 31 types, including the carrier-borne J-35 and the KJ-600, presenting a full “ship plus carrier aviation” set. The Zhuhai’s name and the coming commissioning of the amphibious assault ship Sichuan were announced at a navy briefing on Dec. 6. The Gaolan sea area is open from Dec. 7 to 11; public days at the main venue are Dec. 11 to 13.\n\nSources: [The Paper](https://www.thepaper.cn/newsDetail_forward_34641538), [People’s Daily](https://paper.people.com.cn/rmrb/pc/content/202612/07/content_30194976.html)"
+        },
+        "sources": [
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34641538",
+            "lang": "zh"
+          },
+          {
+            "name": "人民日报",
+            "url": "https://paper.people.com.cn/rmrb/pc/content/202612/07/content_30194976.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "tusk-visit-starts",
+        "originalLang": "zh",
+        "title": {
+          "zh": "波兰总理图斯克今日起访华，8日将分别会见习近平、李强",
+          "en": "Polish PM Tusk’s China visit begins; he meets Xi and Li on Dec. 8"
+        },
+        "summary": {
+          "zh": "后续进展：应李强邀请，波兰总理图斯克于12月7日至9日对中国进行正式访问。《人民日报》7日报道访问今日开始。波兰政府公布行程：8日在人民大会堂会见赵乐际、习近平并与李强会谈、签署协议，晚间举行记者会；9日赴上海出席CEO圆桌会并访问中波合资企业。",
+          "en": "Update: Polish Prime Minister Donald Tusk is in China from Dec. 7 to 9 on an official visit, People's Daily said as the trip began. Warsaw's schedule has meetings with Zhao Leji, Xi Jinping and Li Qiang on Dec. 8, with agreements to be signed, then Shanghai events on Dec. 9."
+        },
+        "body": {
+          "zh": "后续进展：应国务院总理李强邀请，波兰总理唐纳德·图斯克于12月7日至9日对中国进行正式访问。《人民日报》12月7日报道，访问自即日起开始。今年是中波全面战略伙伴关系建立10周年，相关安排此前已由外交部公布。\n\n波兰政府同日发布新闻日程：8日下午在人民大会堂，图斯克将先会见全国人大常委会委员长赵乐际，随后会见国家主席习近平，再与李强举行正式会谈，会谈期间将签署协议和合作文件，当晚约20时举行记者会。9日他将赴上海出席CEO圆桌会，并参观中波合资企业中波轮船股份公司（Chipolbrok）。波兰政府新闻中心称，总理将在北京讨论中国与波兰及欧盟的经贸关系，波兰参与中国—中东欧合作机制，议题也包括安全和东欧局势；访华期间有波兰工商界代表随行。图斯克2008年曾以总理身份访华，担任欧洲理事会主席期间与习近平会见四次。\n\n来源：[人民日报（人民网）](https://world.people.com.cn/n1/2026/1207/c1002-40846599.html)、[波兰政府](https://www.gov.pl/web/premier/wizyta-premiera-donalda-tuska-w-chinskiej-republice-ludowej)",
+          "en": "What is new: At the invitation of Premier Li Qiang, Polish Prime Minister Donald Tusk is paying an official visit to China from Dec. 7 to 9. People’s Daily reported on Dec. 7 that the visit was starting that day. This year marks the 10th anniversary of the China–Poland comprehensive strategic partnership; the Foreign Ministry had earlier announced the arrangements.\n\nThe Polish government released a media schedule: on the afternoon of Dec. 8 at the Great Hall of the People, Tusk will first meet Zhao Leji, chairman of the National People’s Congress Standing Committee, then President Xi Jinping, and then hold official talks with Li Qiang, during which agreements and cooperation documents are to be signed, followed by a news conference at about 8:00 p.m. On Dec. 9 he will attend a CEO roundtable in Shanghai and visit Chipolbrok, a Polish–Chinese shipping joint venture. Poland’s government information center said Tusk will discuss China’s economic relations with Poland and the European Union, Poland’s participation in the China–CEEC cooperation mechanism, and security issues with a focus on eastern Europe. Polish business representatives are accompanying him. Tusk last visited China as prime minister in 2008 and met Xi four times while president of the European Council.\n\nSources: [People’s Daily](https://world.people.com.cn/n1/2026/1207/c1002-40846599.html), [Government of Poland](https://www.gov.pl/web/premier/wizyta-premiera-donalda-tuska-w-chinskiej-republice-ludowej)"
+        },
+        "sources": [
+          {
+            "name": "人民日报",
+            "url": "https://world.people.com.cn/n1/2026/1207/c1002-40846599.html",
+            "lang": "zh"
+          },
+          {
+            "name": "波兰政府",
+            "url": "https://www.gov.pl/web/premier/wizyta-premiera-donalda-tuska-w-chinskiej-republice-ludowej",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "wadephul-visits-beijing",
+        "originalLang": "en",
+        "title": {
+          "zh": "德国外长瓦德富尔抵达北京，将谈贸易失衡并吁中方促俄和谈",
+          "en": "German FM Wadephul is in Beijing to press on trade and urge China to push Russia toward peace talks"
+        },
+        "summary": {
+          "zh": "后续进展：德国外长瓦德富尔12月7日访华，与王毅共同主持第九轮中德外交与安全战略对话，并计划会见商务部长王文涛和中联部部长刘海星。德国外交部称，他将推动减少贸易失衡、讨论稀土等关键矿产，并敦促中方运用对俄影响，推动乌克兰持久公正和平。",
+          "en": "Update: German Foreign Minister Johann Wadephul is in Beijing on Dec. 7 to co-chair the ninth China-Germany strategic dialogue with Wang Yi. Berlin says he will press to cut trade imbalances, discuss rare earths, and urge China to push Russia toward peace in Ukraine."
+        },
+        "body": {
+          "zh": "后续进展：德国外长约翰·瓦德富尔于12月7日访华。中国外交部此前宣布，他将与王毅共同主持第九轮中德外交与安全战略对话，并计划会见商务部长王文涛和中共中央对外联络部部长刘海星。这是他时隔约一年再次访问中国，此前先访问了巴基斯坦。\n\n德国外交部在启程前表示，瓦德富尔将在北京“坚决代表德国和欧洲利益，尤其是在贸易政策上”，推动减少现有贸易失衡，并讨论稀土和其他关键原材料以及高技术合作，前提是公平竞争和相互市场开放。德国新闻电视一台6日报道，自2025年年中以来，德国自华进口的投资品已超过对华出口；有估计认为，自2019年以来德国因与中国的竞争压力已失去约40万个工业岗位。报道称，总理默茨已不再接受这种“单方面损害欧洲就业”的局面。瓦德富尔还将要求中方对莫斯科施加影响，“认真谈判实现乌克兰的持久公正和平”，并强调欧洲安全秩序不能没有欧洲参与。截至早间，双方会谈结果尚未公布。\n\n来源：[德国外交部](https://www.auswaertiges-amt.de/de/aussenpolitik/asien/2814258-2814258)、[tagesschau](https://www.tagesschau.de/inland/wadephul-reise-china-102.html)、[中国外交部](https://www.mfa.gov.cn/web/wjdt_674879/wsrc_674883/202612/t20261204_12073293.shtml)",
+          "en": "What is new: German Foreign Minister Johann Wadephul is in Beijing on Dec. 7. China’s Foreign Ministry had said he would co-chair the ninth round of the China–Germany Strategic Dialogue on Diplomacy and Security with Wang Yi, and would also meet Commerce Minister Wang Wentao and Liu Haixing, minister of the CPC International Department. It is his second visit to China in about a year, after a stop in Pakistan.\n\nBefore departure, the German Foreign Office said Wadephul would “resolutely represent German and European interests in Beijing, especially on trade policy,” press for a reduction in existing trade imbalances, and discuss rare earths and other critical raw materials as well as high-technology cooperation, provided there is fair competition and reciprocal market access. Tagesschau reported on Dec. 6 that since mid-2025 Germany has been buying more capital goods from China than it sells there, and that estimates put German industrial job losses since 2019 from competitive pressure with China at about 400,000. Chancellor Friedrich Merz, the report said, is no longer prepared to accept an arrangement that “goes one-sidedly to the detriment of jobs in Europe.” Wadephul will also urge Beijing to use its influence on Moscow so that Russia negotiates seriously toward a lasting and just peace in Ukraine, and will stress that Europe must have a seat in talks on the continent’s security order. Results of the meetings had not been released as of Monday morning.\n\nSources: [German Federal Foreign Office](https://www.auswaertiges-amt.de/de/aussenpolitik/asien/2814258-2814258), [tagesschau](https://www.tagesschau.de/inland/wadephul-reise-china-102.html), [Chinese Foreign Ministry](https://www.mfa.gov.cn/web/wjdt_674879/wsrc_674883/202612/t20261204_12073293.shtml)"
+        },
+        "sources": [
+          {
+            "name": "German Federal Foreign Office",
+            "url": "https://www.auswaertiges-amt.de/de/aussenpolitik/asien/2814258-2814258",
+            "lang": "en"
+          },
+          {
+            "name": "tagesschau",
+            "url": "https://www.tagesschau.de/inland/wadephul-reise-china-102.html",
+            "lang": "en"
+          },
+          {
+            "name": "中国外交部",
+            "url": "https://www.mfa.gov.cn/web/wjdt_674879/wsrc_674883/202612/t20261204_12073293.shtml",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "eisenkot-forms-government",
+        "angle": {
+          "zh": "少数派政府、阿拉伯政党弃权和征兵豁免：把这场信任投票的算术和失败后果写成一篇清楚的解释稿。",
+          "en": "Explain the arithmetic of a minority government, Arab-party abstentions and the draft exemption, and what happens if the confidence vote fails."
+        }
+      },
+      {
+        "storyId": "nasdaq-23-5-trading",
+        "angle": {
+          "zh": "给亚洲交易者讲清楚美股夜盘怎么用：各时段怎么接、为何多用限价单，以及为什么不能把夜盘价格当成收盘价。",
+          "en": "Walk Asian traders through the new overnight session: how the hours fit together, why limit orders matter, and why the 4 p.m. ET close still sets the official price."
+        }
+      }
+    ]
+  }
+}

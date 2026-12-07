@@ -374,5 +374,341 @@
         }
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "openai-exotic-four-spheres",
+        "originalLang": "en",
+        "title": {
+          "zh": "OpenAI称其模型构造出奇异四维球面，推翻光滑四维庞加莱猜想",
+          "en": "OpenAI says its model disproved the smooth 4D Poincaré conjecture"
+        },
+        "summary": {
+          "zh": "OpenAI发布六篇预印本，称AI模型构造出无穷多个与四维球面同胚但不微分同胚的“奇异球面”，核心结论已用Lean形式化验证，但尚待拓扑学家独立审查。",
+          "en": "OpenAI released six preprints claiming its model built infinitely many exotic 4-spheres, disproving the smooth 4D Poincaré conjecture; a core result is Lean-checked but awaits independent review."
+        },
+        "body": {
+          "zh": "OpenAI 在其公开的 math 仓库发布六篇预印本，称其 AI 模型构造出无穷多个“奇异四维球面”——与标准四维球面拓扑等价（同胚）、却无法光滑地变形成它（不微分同胚）。若成立，这将否定拓扑学中悬而未决的光滑四维庞加莱猜想；三维版本由佩雷尔曼在本世纪初解决。\n\n- 论文之一用 Khovanov 同调类不变量来区分这些结构，相关否定命题已在 Lean 中形式化。\n- 据报道独立的 Lean 构建与多个内核检查器均通过，但论文整体未经同行评审，也尚未获四维流形专家独立确认。\n\n来源：[The Neuron](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/)、[OpenAI 预印本](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/README.md)。",
+          "en": "OpenAI posted six preprints in its public math repository claiming its AI model constructed infinitely many exotic 4-spheres: spaces homeomorphic to the standard 4-sphere but not diffeomorphic to it. If it holds, that disproves the smooth four-dimensional Poincaré conjecture; the 3D case was settled by Grigori Perelman in the early 2000s.\n\n- One paper uses Khovanov-homology-type invariants to tell the structures apart, and the negation of the conjecture is formalized in Lean.\n- Independent Lean builds and kernel checkers reportedly pass, but the papers are not peer-reviewed and 4-manifold topologists have not yet independently confirmed them.\n\nSources: [The Neuron](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/), [OpenAI preprint](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/README.md)."
+        },
+        "sources": [
+          {
+            "name": "The Neuron",
+            "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-7-2026/",
+            "lang": "en"
+          },
+          {
+            "name": "OpenAI math (GitHub)",
+            "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/README.md",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "youtube-ai-music-payouts",
+        "originalLang": "en",
+        "title": {
+          "zh": "YouTube将纯AI生成音乐排除出订阅分成，并推出人声克隆检测工具",
+          "en": "YouTube cuts fully AI tracks from subscription payouts"
+        },
+        "summary": {
+          "zh": "YouTube宣布订阅收入不再分给“完全由AI生成”的曲目，这类歌曲仍可赚广告收入；同时推出工具，帮助歌手识别并申请下架模仿其嗓音的AI内容。",
+          "en": "YouTube will exclude fully AI-generated tracks from music subscription payouts, though they can still earn ad revenue, and is launching a tool for artists to find and remove AI clones of their voices."
+        },
+        "body": {
+          "zh": "YouTube 全球唱片业务发展负责人 Waleed Diab 在官方博客中表示，粉丝付费订阅的钱“应当惠及创作音乐的人”，平台正在推行调整，把“完全由 AI 生成”的曲目排除出订阅分成。\n\n- 只含部分 AI 元素的作品（如真人演唱配 AI 伴奏）不受影响；纯 AI 曲目仍可从广告收入中获益。\n- 推荐系统将优先人类创作、压低低质 AI 内容，但官方未说明如何判定“完全 AI”。\n- 艺人将获得检测 AI 仿声的工具，可申请删除。\n\n来源：[Music Business Worldwide](https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/)、[YouTube 博客](https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/)。",
+          "en": "In a YouTube blog post, Waleed Diab, global head of recorded music business development, said subscription money \"should benefit the people who make the music\" and that YouTube is rolling out changes to exclude fully AI tracks from subscription payouts.\n\n- Tracks with only AI elements, such as a human vocal over an AI instrumental, are not excluded; fully AI songs can still earn ad revenue.\n- Recommendations will favor human-made music and limit low-quality AI tracks, though YouTube has not said how it decides what is \"fully AI\".\n- Artists get a tool to detect AI clones of their singing voices and request removal.\n\nSources: [Music Business Worldwide](https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/), [YouTube Blog](https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/)."
+        },
+        "sources": [
+          {
+            "name": "Music Business Worldwide",
+            "url": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
+            "lang": "en"
+          },
+          {
+            "name": "YouTube Blog",
+            "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "arc-agi-2-grand-prize",
+        "originalLang": "en",
+        "title": {
+          "zh": "ARC Prize首次颁出大奖：Yi-Chia Chen以91.25%拿下ARC-AGI-2",
+          "en": "ARC Prize awards its first ARC-AGI-2 grand prize at 91.25%"
+        },
+        "summary": {
+          "zh": "ARC Prize 2026公布结果，四支队伍在算力受限、离线条件下的ARC-AGI-2私有测试中超过85%，Fields Model Initiative的Yi-Chia Chen以91.25%获27.5万美元大奖。",
+          "en": "ARC Prize 2026 results: four teams topped 85% on the private ARC-AGI-2 test under compute limits and offline; Yi-Chia Chen of the Fields Model Initiative won the $275,000 grand prize with 91.25%."
+        },
+        "body": {
+          "zh": "ARC Prize 基金会公布 2026 年比赛结果，首次颁出大奖。四支队伍在 Kaggle 算力限制、无联网条件下，于 ARC-AGI-2 私有评测中超过 85% 门槛。\n\n- 冠军为 Fields Model Initiative 的 Yi-Chia Chen，得分 91.25%，奖金 27.5 万美元。\n- 其开源离线系统由两个独立求解器编写并测试变换程序，再由“精修器”挑选最终答案。\n- 基金会联合创始人 Mike Knoop 称，三个前沿模型已在 ARC-AGI-1、2、3 上接近满分，并认为“符号建模”是今年的关键转折。\n\n来源：[ARC Prize](https://arcprize.org/blog/arc-prize-2026-results-analysis)。",
+          "en": "The ARC Prize Foundation published its 2026 results and awarded its first grand prize. Four teams cleared the 85% threshold on the private ARC-AGI-2 evaluation under Kaggle compute limits with no internet access.\n\n- Yi-Chia Chen of the Fields Model Initiative won with 91.25% and the $275,000 prize.\n- The open-source offline system uses two independent solvers that write and test transformation programs, then a refiner that picks final answers.\n- Co-founder Mike Knoop wrote that three frontier models are near-perfect on ARC-AGI-1, 2 and 3, calling 2026 the year of symbolic modeling.\n\nSource: [ARC Prize](https://arcprize.org/blog/arc-prize-2026-results-analysis)."
+        },
+        "sources": [
+          {
+            "name": "ARC Prize",
+            "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+            "lang": "en"
+          },
+          {
+            "name": "Fields Model Initiative",
+            "url": "https://fieldsmodel.org/arc-prize",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "eisenkot-vote-delayed",
+        "originalLang": "en",
+        "title": {
+          "zh": "艾森科特政府宣誓最早推至周四，仍在争取犹太教联合阵线",
+          "en": "Eisenkot government swearing-in pushed to Thursday at the earliest"
+        },
+        "summary": {
+          "zh": "进展：以色列媒体称艾森科特阵营推迟议会信任投票，最早周四宣誓，以继续与犹太教联合阵线谈判；两个阿拉伯政党承诺支持，他只需赞成票多于反对票。",
+          "en": "Update: Israeli media say Eisenkot's bloc is delaying the Knesset confidence vote to Thursday at the earliest while it negotiates with United Torah Judaism; both Arab-majority parties have pledged support."
+        },
+        "body": {
+          "zh": "**新进展**：早间艾森科特已通报总统赫尔佐格组成“第38届政府”。据以色列第12频道等多家希伯来语媒体，新政府最早周四才会宣誓，艾森科特阵营在继续争取犹太教联合阵线（UTJ）支持期间推迟议会表决；Ynet 称这也给 Yashar 党内不愿依靠阿拉伯或极端正统派选票的议员留出辞职时间。\n\n- 议长卡哈纳正式向全会通报组阁后，议会须在一周内举行信任投票。\n- 信任投票不需绝对多数，赞成多于反对即可；两个阿拉伯政党共19席已承诺支持，艾森科特自身阵营有47席。\n- 艾森科特称先组“紧急政府”，再“从稳定和实力出发”扩大联盟。\n\n来源：[The Times of Israel](https://www.timesofisrael.com/liveblog_entry/eisenkot-government-wont-be-sworn-in-before-thursday-reports-say/)、[The National](https://www.thenationalnews.com/news/mena/2026/12/07/what-happens-now-that-eisenkot-says-he-formed-an-israeli-government/)。",
+          "en": "**What's new**: Eisenkot told President Herzog this morning that he had formed the 38th government. Channel 12 and other Hebrew outlets now say it will not be sworn in before Thursday, as his bloc delays the Knesset vote while negotiating with United Torah Judaism; Ynet says the delay also lets Yashar lawmakers who oppose relying on Arab or Haredi votes resign first.\n\n- Once Speaker Matan Kahana notifies the plenum, the Knesset has a week to hold the confidence vote.\n- No outright majority is needed, only more yes than no votes; the two Arab-majority parties (19 seats) have pledged support to Eisenkot's 47-seat bloc.\n- Eisenkot calls it an \"emergency government\" he aims to broaden later.\n\nSources: [The Times of Israel](https://www.timesofisrael.com/liveblog_entry/eisenkot-government-wont-be-sworn-in-before-thursday-reports-say/), [The National](https://www.thenationalnews.com/news/mena/2026/12/07/what-happens-now-that-eisenkot-says-he-formed-an-israeli-government/)."
+        },
+        "sources": [
+          {
+            "name": "The Times of Israel",
+            "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-government-wont-be-sworn-in-before-thursday-reports-say/",
+            "lang": "en"
+          },
+          {
+            "name": "The National",
+            "url": "https://www.thenationalnews.com/news/mena/2026/12/07/what-happens-now-that-eisenkot-says-he-formed-an-israeli-government/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "irgc-tanker-mine-araghchi",
+        "originalLang": "en",
+        "title": {
+          "zh": "伊朗称一艘油轮在霍尔木兹以东触雷爆炸，阿拉格齐称“球在美国一边”",
+          "en": "Iran says tanker hit a mine east of Hormuz; Araghchi says ball is in US court"
+        },
+        "summary": {
+          "zh": "伊斯兰革命卫队海军称一艘关闭定位、走“未经授权航线”的油轮触雷爆炸，未披露船名与伤亡；外长阿拉格齐重申美方满足七项要求后两天内可重开海峡。",
+          "en": "The IRGC Navy says a tanker that switched off tracking on an \"unauthorized\" route struck a mine east of Hormuz; FM Araghchi repeated that Iran could reopen the strait within two days if the US meets seven demands."
+        },
+        "body": {
+          "zh": "伊斯兰革命卫队海军周日深夜声明，一艘油轮在霍尔木兹海峡以东沿“未经授权”航线航行时触雷爆炸，称该船关闭跟踪系统、试图在美军空中掩护下秘密驶离。声明未说明船名及伤亡，并警告船东违规后果严重。\n\n- 伊朗外长阿拉格齐表示“球在美国一边”，重申若美方满足七项要求——据报道包括停止攻击、解除制裁与港口封锁、解冻资产及赔偿——伊方可在两天内重开海峡。\n- 美方此前称已瘫痪一艘试图突破对伊港口封锁的油轮；五角大楼表示今后不再使用“误击”一词描述F-16坠毁。\n\n来源：[Anadolu](https://aa.com.tr/en/middle-east/iran-says-oil-tanker-exploded-after-hitting-naval-mine-east-of-strait-of-hormuz/4149943)、[Hindustan Times](https://www.hindustantimes.com/world-news/iran-offers-to-reopen-strait-of-hormuz-in-2-days-if-us-meets-7-demands-101796621226730.html)、[The Times of Israel](https://www.timesofisrael.com/liveblog_entry/eisenkot-government-wont-be-sworn-in-before-thursday-reports-say/)。",
+          "en": "Iran's IRGC Navy said late Sunday that an oil tanker exploded after striking a naval mine on an \"unauthorized\" route east of the Strait of Hormuz, alleging it had switched off tracking to slip out under US air cover. It did not name the ship or give casualties, and warned shipowners of serious consequences.\n\n- Foreign Minister Abbas Araghchi said the ball is in America's court, repeating that Iran could reopen the strait within two days if the US meets seven demands, reportedly including an end to attacks, lifting sanctions and the blockade, releasing frozen assets and compensation.\n- The US earlier said it disabled a tanker trying to run its blockade of Iranian ports; the Pentagon said it would stop using the term \"friendly fire\" for the F-16 loss.\n\nSources: [Anadolu](https://aa.com.tr/en/middle-east/iran-says-oil-tanker-exploded-after-hitting-naval-mine-east-of-strait-of-hormuz/4149943), [Hindustan Times](https://www.hindustantimes.com/world-news/iran-offers-to-reopen-strait-of-hormuz-in-2-days-if-us-meets-7-demands-101796621226730.html), [The Times of Israel](https://www.timesofisrael.com/liveblog_entry/eisenkot-government-wont-be-sworn-in-before-thursday-reports-say/)."
+        },
+        "sources": [
+          {
+            "name": "Anadolu Agency",
+            "url": "https://aa.com.tr/en/middle-east/iran-says-oil-tanker-exploded-after-hitting-naval-mine-east-of-strait-of-hormuz/4149943",
+            "lang": "en"
+          },
+          {
+            "name": "Hindustan Times",
+            "url": "https://www.hindustantimes.com/world-news/iran-offers-to-reopen-strait-of-hormuz-in-2-days-if-us-meets-7-demands-101796621226730.html",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      },
+      {
+        "id": "gambia-barrow-third-term",
+        "originalLang": "en",
+        "title": {
+          "zh": "冈比亚总统巴罗以39.3%得票赢得第三个任期",
+          "en": "Gambia's Barrow wins a third term with 39.3% of the vote"
+        },
+        "summary": {
+          "zh": "冈比亚选举委员会宣布巴罗以309,774票（39.3%）击败达尔博等六名对手连任；该国实行简单多数制，反对派分裂助其胜出，此前他曾承诺推动两届任期限制。",
+          "en": "Gambia's electoral commission declared Adama Barrow re-elected with 309,774 votes (39.3%), ahead of Ousainou Darboe's 34.5%; a split opposition helped him, despite his 2016 pledge of a two-term limit."
+        },
+        "body": {
+          "zh": "冈比亚独立选举委员会主席科利周日晚宣布，现任总统阿达马·巴罗在周六选举中获得309,774票（39.3%），当选第三个五年任期。\n\n- 联合民主党的乌塞努·达尔博得272,222票（34.5%），前卡尼芬市长塔利卜·本苏达得13.2%；投票率近七成。\n- 冈比亚实行得票最多者当选，无需过半；反对派未能联合推举候选人。\n- 巴罗2016年曾承诺引入两届任期限制，但两次修宪均未在议会通过；生活成本、失业与电力短缺是本次选举焦点。\n\n来源：[Premium Times](https://www.premiumtimesng.com/news/headlines/930529-president-adama-barrow-re-elected-for-third-term-in-the-gambia.html)、[Reuters](https://www.reuters.com/5f374b32b07b/world/africa/gambias-barrow-holds-off-six-challengers-win-third-term-president-2026-12-06/)。",
+          "en": "Electoral commission chair Joseph Colley announced on Sunday evening that President Adama Barrow won Saturday's election with 309,774 votes (39.3%), securing a third five-year term.\n\n- The UDP's Ousainou Darboe took 272,222 votes (34.5%) and former Kanifing mayor Talib Bensouda 13.2%; turnout was nearly 70%.\n- The Gambia uses first-past-the-post, and the opposition failed to unite.\n- Barrow pledged a two-term limit in 2016, but two constitutional attempts failed in parliament; living costs, jobs and power cuts dominated the race.\n\nSources: [Premium Times](https://www.premiumtimesng.com/news/headlines/930529-president-adama-barrow-re-elected-for-third-term-in-the-gambia.html), [Reuters](https://www.reuters.com/5f374b32b07b/world/africa/gambias-barrow-holds-off-six-challengers-win-third-term-president-2026-12-06/)."
+        },
+        "sources": [
+          {
+            "name": "Premium Times",
+            "url": "https://www.premiumtimesng.com/news/headlines/930529-president-adama-barrow-re-elected-for-third-term-in-the-gambia.html",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/5f374b32b07b/world/africa/gambias-barrow-holds-off-six-challengers-win-third-term-president-2026-12-06/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "oil-rises-monday-tankers",
+        "originalLang": "en",
+        "title": {
+          "zh": "油轮遇袭推升油价，布伦特周一涨近2%至93美元上方",
+          "en": "Oil climbs nearly 2% as tanker attacks tighten supply"
+        },
+        "summary": {
+          "zh": "布伦特原油周一一度涨1.8%至93.29美元，WTI涨至84.67美元；海事情报称阿联酋东岸48小时内或发生六起油轮袭击，12月中东装船预期明显下调。",
+          "en": "Brent rose 1.8% to $93.29 on Monday and WTI to $84.67, after maritime intelligence flagged up to six tanker attacks off the UAE's east coast in 48 hours and December Middle East loadings looked lower."
+        },
+        "body": {
+          "zh": "周五因美国意外公布11月就业减少而下跌1.4%后，油价周一先抑后扬。截至格林尼治时间08:55，布伦特原油期货涨1.66美元（1.8%）至每桶93.29美元，WTI涨1.52美元至84.67美元。\n\n- 海事情报机构 Marisks 称，约48小时内阿联酋东部海岸外可能发生六起油轮袭击；胡塞武装周日还袭击了沙特法拉桑岛一座电厂。\n- X Analysts 分析师 Sahdev 称，12月中东装船预测较几天前明显下调；即便月中霍尔木兹以西日发船量达900万桶，仍比战前低约一半。\n- 另一面，Vortexa 初步数据显示11月中东装船仍在战前八成以上，国际能源署预计本季度全球将重回过剩。\n\n来源：[CNBC](https://www.cnbc.com/2026/12/07/wti-brent-oil-prices.html)。",
+          "en": "Oil reversed early losses on Monday after Friday's 1.4% drop on a surprise US November jobs decline. By 0855 GMT, Brent futures were up $1.66 (1.8%) at $93.29 and WTI up $1.52 at $84.67.\n\n- Marisks said six tanker attacks may have occurred off the UAE's eastern coast within about 48 hours; the Houthis also hit a power plant on Saudi Arabia's Farasan Island on Sunday.\n- X Analysts' Mukesh Sahdev said December Middle East loading projections were markedly lower than days earlier; even 9 million bpd west of Hormuz by mid-month would be about 50% below prewar.\n- On the other side, Vortexa data show November loadings above 80% of prewar levels, and the IEA expects a surplus this quarter.\n\nSource: [CNBC](https://www.cnbc.com/2026/12/07/wti-brent-oil-prices.html)."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/07/wti-brent-oil-prices.html",
+            "lang": "en"
+          },
+          {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/business/oil-rises-1-tanker-attacks-add-supply-concerns-6608471",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      },
+      {
+        "id": "asia-stocks-ai-caution",
+        "originalLang": "en",
+        "title": {
+          "zh": "AI股余波未平，亚太股市周一多数收跌，恒指逆势微涨",
+          "en": "Asian stocks mostly fall on AI caution; Hang Seng edges up"
+        },
+        "summary": {
+          "zh": "日经225跌0.5%至59,623点，韩国综指跌0.3%，上证综指跌0.5%至3,600.62点；恒生指数在地产股带动下涨0.4%至22,351.86点。",
+          "en": "The Nikkei 225 fell 0.5% to 59,623, the Kospi 0.3% and the Shanghai Composite 0.5% to 3,600.62, while the Hang Seng rose 0.4% to 22,351.86 on property gains."
+        },
+        "body": {
+          "zh": "美联社报道，上周五英伟达拖累美股大跌后，投资者对AI相关股票仍保持谨慎，亚太股市周一多数下跌。\n\n- 日经225指数跌0.5%收于59,623.36点；韩国综指跌0.3%至5,223.94点；澳洲ASX 200跌0.2%。\n- 上证综指跌0.5%至3,600.62点；恒生指数逆势涨0.4%至22,351.86点，香港电台称政策支持提振了地产板块。\n- 市场同时关注美联储利率前景，台股表现落后。\n\n来源：[AP](https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4)、[RTHK](https://news.rthk.hk/rthk/en/component/k2/1880607-20261207.htm)。",
+          "en": "AP reported that Asian shares mostly declined on Monday as investors stayed cautious on AI-related stocks after Friday's Nvidia-led US selloff.\n\n- The Nikkei 225 shed 0.5% to 59,623.36, the Kospi 0.3% to 5,223.94 and the ASX 200 0.2%.\n- The Shanghai Composite slipped 0.5% to 3,600.62; the Hang Seng added 0.4% to 22,351.86, with RTHK citing policy support for property stocks.\n- Fed rate expectations also weighed, and Taiwan underperformed.\n\nSources: [AP](https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4), [RTHK](https://news.rthk.hk/rthk/en/component/k2/1880607-20261207.htm)."
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+            "lang": "en"
+          },
+          {
+            "name": "RTHK",
+            "url": "https://news.rthk.hk/rthk/en/component/k2/1880607-20261207.htm",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "politburo-2027-economy",
+        "originalLang": "zh",
+        "title": {
+          "zh": "中央政治局会议部署2027年经济工作：更积极财政、适度宽松货币",
+          "en": "Politburo sets 2027 economic tone: more proactive fiscal, moderately loose monetary policy"
+        },
+        "summary": {
+          "zh": "中共中央政治局12月7日开会分析研究2027年经济工作，提出实施更加积极有效的财政政策和适度宽松的货币政策，扩大内需、促进投资止跌回稳、努力稳住房地产市场。",
+          "en": "The Politburo met on Dec 7 to plan 2027 economic work, calling for more proactive fiscal policy, moderately loose monetary policy, stronger domestic demand, halting the investment decline and stabilizing property."
+        },
+        "body": {
+          "zh": "据新华社，中共中央政治局12月7日召开会议，分析研究2027年经济工作，并研究部署2027年党风廉政建设和反腐败工作，习近平主持会议。按惯例，这次会议为随后召开的中央经济工作会议定调。\n\n- 宏观政策：坚持稳中求进、以进促稳，实施更加积极有效的财政政策和适度宽松的货币政策，强化就业优先政策。\n- 内需与投资：把扩大内需战略和就业优先战略摆在突出位置，推动消费扩容提质，“促进投资止跌回稳”。\n- 地产与资本市场：推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场；完善资本市场稳市机制。\n- 会议称今年实现“十五五”良好开局，并提出“以实际行动迎接党的二十一大胜利召开”。\n\n来源：[新华网](https://www.news.cn/politics/20261207/926182fb39e54137b7fe30bed5f37653/c.html)。",
+          "en": "Xinhua reported that the Communist Party Politburo, chaired by Xi Jinping, met on Dec 7 to analyze 2027 economic work and plan next year's anti-corruption work. The meeting usually sets the tone for the Central Economic Work Conference that follows.\n\n- Macro policy: seek progress while ensuring stability, with more proactive and effective fiscal policy, moderately loose monetary policy and an employment-first policy.\n- Demand and investment: put expanding domestic demand and jobs front and center, upgrade consumption and \"halt the decline in investment\".\n- Property and markets: roll out the basic institutions of a new property development model, stabilize the housing market, and improve mechanisms to steady the capital market.\n- It called this year a good start to the 15th Five-Year Plan and pointed to the 21st Party Congress.\n\nSource: [Xinhua](https://www.news.cn/politics/20261207/926182fb39e54137b7fe30bed5f37653/c.html)."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/politics/20261207/926182fb39e54137b7fe30bed5f37653/c.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "comac-250-orders-airshow",
+        "originalLang": "zh",
+        "title": {
+          "zh": "中国航展首日：C919与C909共签250架订单",
+          "en": "Airshow day one: COMAC signs orders for 250 C919 and C909 jets"
+        },
+        "summary": {
+          "zh": "进展：第十六届中国航展开幕首日，中国商飞签下210架C919、40架C909订单，国航、川航各订20架C919高原型，浦银金租签100架，成为首家签C919买卖协议的金融租赁公司。",
+          "en": "Update: on the Zhuhai Airshow's opening day COMAC signed orders for 210 C919s and 40 C909s; Air China and Sichuan Airlines each ordered 20 high-altitude C919s, and SPDB Financial Leasing signed for 100."
+        },
+        "body": {
+          "zh": "**新进展**：早间已报道第十六届中国航展开幕。据中新网，开幕当天国产大型客机C919与支线客机C909分别签下210架、40架订单。\n\n- 国航、四川航空各订20架C919高原型飞机，用于扩充高原航线。\n- 东海集团订20架C919；中银金租首次订购国产客机，共60架（50架C919、10架C909）。\n- 浦银金租签署100架C919买卖协议，成为国内首家签C919买卖协议的金融租赁公司。\n- 华夏航空确认30架C909机型意向；南航与中国商飞签署战略合作框架协议。\n\n来源：[中新网](https://www.chinanews.com.cn/cj/2026/12-07/10744382.shtml)、[界面新闻](https://www.jiemian.com/article/15417059.html)。",
+          "en": "**What's new**: following this morning's report on the Zhuhai Airshow opening, China News Service said COMAC signed orders on day one for 210 C919 narrowbodies and 40 C909 regional jets.\n\n- Air China and Sichuan Airlines each ordered 20 high-altitude C919s.\n- Donghai Group ordered 20 C919s; BOC Financial Leasing placed its first domestic-jet order, 60 aircraft (50 C919, 10 C909).\n- SPDB Financial Leasing signed for 100 C919s, the first financial leasing company in China to sign a C919 purchase agreement.\n- China Express Airlines confirmed 30 C909s, and China Southern signed a strategic framework with COMAC.\n\nSources: [China News Service](https://www.chinanews.com.cn/cj/2026/12-07/10744382.shtml), [Jiemian](https://www.jiemian.com/article/15417059.html)."
+        },
+        "sources": [
+          {
+            "name": "中新网",
+            "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744382.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "界面新闻",
+            "url": "https://www.jiemian.com/article/15417059.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "wadephul-strategic-dialogue",
+        "originalLang": "en",
+        "title": {
+          "zh": "瓦德富尔在京会谈：吁中国对俄施加影响，并谈稀土与贸易失衡",
+          "en": "Wadephul in Beijing urges China to use its sway over Russia"
+        },
+        "summary": {
+          "zh": "进展：德国外长瓦德富尔与王毅主持第九轮中德外交与安全战略对话，此前会见中联部部长刘海星，称“中国对俄罗斯有影响力，必须用于和平”；稀土和贸易失衡亦在议程上。",
+          "en": "Update: Wadephul co-chaired the ninth China-Germany strategic dialogue with Wang Yi after meeting party official Liu Haixing, saying China \"has influence on Russia and must use it for peace\"; rare earths and trade were also on the agenda."
+        },
+        "body": {
+          "zh": "**新进展**：早间已报道瓦德富尔抵京。据德国电视一台（tagesschau），他7日先会见中联部部长刘海星，称国际形势要求双方“最紧密地协调”；他在X上写道：“中国对俄罗斯有影响力，必须将其用于和平。”他还希望在伊朗战争的外交解决上与中方加强合作，并强调航道自由与供应链安全。\n\n- 当天他与王毅共同主持第九轮中德外交与安全战略对话，并会见商务部长王文涛，议题包括贸易失衡、市场准入及稀土等关键原材料。\n- 背景：德国在台协会处长日前称“台湾有事也是欧洲有事”，中国驻德使馆12月5日表示已提出严正抗议（自由亚洲电台）。截至发稿，双方尚未公布会谈是否涉台。\n\n来源：[tagesschau](https://www.tagesschau.de/ausland/asien/wadephul-fordert-mehr-einsatz-fuer-ukraine-von-china-100.html)、[自由亚洲电台](https://www.rfa.org/mandarin/zhengzhi/waijiao/2026/12/07/chinese-and-german-foreign-ministers-wang-yi-situation-regarding-taiwan/)、[外交部](https://www.mfa.gov.cn/web/wjdt%5F674879/wsrc_674883/202612/t20261204_12073293.shtml)。",
+          "en": "**What's new**: after this morning's arrival report, tagesschau said Wadephul first met Liu Haixing, head of the party's International Department, saying the situation demands the closest coordination. On X he wrote that \"China has influence on Russia and must use it for peace,\" and he sought closer cooperation on a diplomatic end to the Iran war, stressing free sea lanes and secure supply chains.\n\n- He co-chaired the ninth China-Germany diplomatic and security strategic dialogue with Wang Yi and was to meet Commerce Minister Wang Wentao, with trade imbalances, market access and rare earths on the agenda.\n- Backdrop: Germany's top envoy in Taipei recently said a Taiwan contingency is a European one, and China's embassy in Berlin said on Dec 5 it lodged a protest (RFA). Neither side had said by press time whether Taiwan came up.\n\nSources: [tagesschau](https://www.tagesschau.de/ausland/asien/wadephul-fordert-mehr-einsatz-fuer-ukraine-von-china-100.html), [RFA](https://www.rfa.org/mandarin/zhengzhi/waijiao/2026/12/07/chinese-and-german-foreign-ministers-wang-yi-situation-regarding-taiwan/), [MFA](https://www.mfa.gov.cn/web/wjdt%5F674879/wsrc_674883/202612/t20261204_12073293.shtml)."
+        },
+        "sources": [
+          {
+            "name": "tagesschau",
+            "url": "https://www.tagesschau.de/ausland/asien/wadephul-fordert-mehr-einsatz-fuer-ukraine-von-china-100.html"
+          },
+          {
+            "name": "自由亚洲电台",
+            "url": "https://www.rfa.org/mandarin/zhengzhi/waijiao/2026/12/07/chinese-and-german-foreign-ministers-wang-yi-situation-regarding-taiwan/",
+            "lang": "zh"
+          },
+          {
+            "name": "中华人民共和国外交部",
+            "url": "https://www.mfa.gov.cn/web/wjdt%5F674879/wsrc_674883/202612/t20261204_12073293.shtml",
+            "lang": "zh"
+          }
+        ],
+        "thread": "ukraine-talks"
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "openai-exotic-four-spheres",
+        "angle": {
+          "zh": "从佩雷尔曼到AI：用通俗语言讲清“奇异球面”，以及为什么Lean验证仍不等于数学界认可。",
+          "en": "From Perelman to AI: explain exotic spheres simply, and why a Lean check is not yet the field's acceptance."
+        }
+      },
+      {
+        "storyId": "youtube-ai-music-payouts",
+        "angle": {
+          "zh": "平台开始给AI内容“定价”：创作者该如何看待“部分AI”与“完全AI”的界线？",
+          "en": "Platforms start pricing AI content: where should creators draw the line between partly and fully AI?"
+        }
+      }
+    ]
   }
 }

@@ -1,0 +1,421 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-10",
+  "am": {
+    "tech": [
+      {
+        "id": "nvidia-files-delayed-10q",
+        "originalLang": "en",
+        "title": {
+          "zh": "英伟达终于提交延迟季报：营收1158亿美元，披露遭SEC、司法部和商务部调查",
+          "en": "Nvidia files delayed 10-Q, discloses SEC, DOJ and Commerce probes"
+        },
+        "summary": {
+          "zh": "英伟达于美东时间9日赶在最新期限前提交10-Q：截至10月25日的季度营收1158.4亿美元、同比增103%，但承认内部控制存在重大缺陷，并披露SEC、司法部、商务部正在调查Megaspeed相关事项等。黄仁勋复职后年薪改为1美元。",
+          "en": "Nvidia filed its delayed 10-Q on Dec 9: quarterly revenue of $115.8B, up 103%, but it reported material weaknesses in internal controls and disclosed SEC, DOJ and Commerce probes, including matters related to Megaspeed. Reinstated CEO Jensen Huang will take a $1 salary."
+        },
+        "body": {
+          "zh": "**新进展**：昨天（9日）是延迟季报的到期日，英伟达赶在期限内提交。\n\n- 截至2026年10月25日的季度营收1158.44亿美元，同比增长103%；净利润652.87亿美元，摊薄每股2.70美元（SEC文件）。\n- 文件承认内部控制存在重大缺陷、披露控制无效，但称这些缺陷未导致已报财务数据错报。\n- 据CNBC，SEC、司法部和商务部正在调查与客户关系、出口管制合规以及黄仁勋个人关系和行为相关的事项，包括“与Megaspeed有关的事项”。\n- 另一份8-K显示，黄仁勋复职后年薪为1美元；首席财务官Colette Kress、总法律顾问Tim Teter等四名高管各获1500万美元股权奖励。\n- 文件还新增风险提示：投资者对AI基础设施支出可持续性和客户回报能力的担忧“可能持续或加剧”。英伟达股价较10月高点已跌约44%，盘后涨约1%。",
+          "en": "**What's new**: the deadline for Nvidia's delayed quarterly report was Dec 9, and the company filed on time.\n\n- Revenue for the quarter ended Oct 25, 2026 was $115.844B, up 103% year over year; net income was $65.287B, or $2.70 per diluted share (SEC filing).\n- The company reported material weaknesses in internal controls and concluded disclosure controls were ineffective, while saying no misstatements resulted.\n- Per CNBC, the SEC, DOJ and Commerce Department are investigating ties to customers, export-control compliance and Jensen Huang's relationships and actions, including \"matters related to Megaspeed.\"\n- A separate 8-K says Huang will take a $1 salary; four executives including CFO Colette Kress and general counsel Tim Teter each get $15M in equity awards.\n- New risk language warns that investor concerns about AI infrastructure spending \"may persist or intensify.\" The stock is down about 44% from its October record; it rose about 1% after hours."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+            "lang": "en"
+          },
+          {
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/0001045810-26-000101-index.htm",
+            "lang": "en"
+          },
+          {
+            "name": "Axios",
+            "url": "https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed",
+            "lang": "en"
+          }
+        ],
+        "thread": "nvidia-chips"
+      },
+      {
+        "id": "claude-dwarf-planet-candidate",
+        "originalLang": "en",
+        "title": {
+          "zh": "Claude协助在公开望远镜数据中发现海王星外矮行星候选体",
+          "en": "Claude helps find a dwarf planet candidate in public telescope data"
+        },
+        "summary": {
+          "zh": "多伦多大学博士生Nolan Koblischke让Claude在公开观测数据中搜寻天体，Claude自写程序沿2.5万条可能轨道叠加图像，不到5小时找到一颗直径约数百公里的海外天体TESS TNO-2；MIT团队也独立发现了同一天体。",
+          "en": "University of Toronto PhD student Nolan Koblischke had Claude search public telescope data; it wrote its own code to stack images along up to 25,000 orbits per patch and found TESS TNO-2 in under five hours. An MIT team independently found the same object."
+        },
+        "body": {
+          "en": "Anthropic said Claude wrote software to align and combine archival images along candidate orbits, making faint moving objects visible. The object, designated TESS TNO-2, was then found in multiple archival datasets and checked against a Subaru telescope image. MIT researchers had identified it in a separate, broader search; combining the two teams' data improved the orbit estimate about fourfold.\n\nThe arXiv paper puts it about 62.65 au from the Sun, with an estimated diameter of 520–1,300 km depending on albedo (about 910 km at albedo 0.08). It is a dwarf planet candidate, not a recognized dwarf planet, and it is not Planet Nine. ([Anthropic](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data), [The Guardian](https://www.theguardian.com/science/2026/dec/09/dwarf-planet-discovered-tess-tno-2-ai), [arXiv](https://arxiv.org/abs/2611.18452))"
+        },
+        "sources": [
+          {
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+            "lang": "en"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/science/2026/dec/09/dwarf-planet-discovered-tess-tno-2-ai",
+            "lang": "en"
+          },
+          {
+            "name": "arXiv",
+            "url": "https://arxiv.org/abs/2611.18452",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "google-nano-banana-3-gemini-agent",
+        "originalLang": "en",
+        "title": {
+          "zh": "谷歌连发Nano Banana 3图像模型，Gemini企业智能体全球铺开",
+          "en": "Google ships Nano Banana 3 and takes its Gemini business agent global"
+        },
+        "summary": {
+          "zh": "谷歌推出图像模型Nano Banana 3，支持对象级精确编辑、透明背景、图层拆分和最高8K输出；同时将企业版Gemini智能体扩展至全球，并在Workspace中推出可执行多步任务的专用智能体“minis”。",
+          "en": "Google launched Nano Banana 3, an image model with object-level editing, transparent backgrounds, layer decomposition and up to 8K output, and expanded its Gemini business agent globally, adding task-specific \"minis\" agents inside Workspace."
+        },
+        "sources": [
+          {
+            "name": "Google Blog",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+            "lang": "en"
+          },
+          {
+            "name": "Google Workspace Blog",
+            "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "hormuz-two-tankers-ablaze",
+        "originalLang": "en",
+        "title": {
+          "zh": "伊朗革命卫队称两艘油轮在霍尔木兹以东过驳时爆炸起火",
+          "en": "IRGC says two tankers caught fire during a covert transfer east of Hormuz"
+        },
+        "summary": {
+          "zh": "伊朗革命卫队海军称，两艘关闭导航系统、试图“走未经授权航线”的油轮在海峡东部进行船对船原油过驳时爆炸起火；伊朗海军另称一艘“违规”油轮当天触雷起火。船名、伤亡和起火原因均未公布。",
+          "en": "The IRGC Navy said two tankers that had switched off navigation systems exploded and caught fire during a ship-to-ship crude transfer east of Hormuz; Iran's navy said another non-compliant tanker hit a mine the same day. Ship names, casualties and cause were not disclosed."
+        },
+        "body": {
+          "zh": "**新进展**：继此前连日油轮触雷后，9日又出现新的油轮受损事件。\n\n- 据伊朗官方通讯社IRNA，伊朗革命卫队海军9日晚称，两艘“违规”油轮为隐蔽通行关闭了导航系统，在霍尔木兹海峡东部过驳原油时爆炸起火。\n- 当天早些时候，伊朗海军称一艘关闭应答器、闯入限制区的油轮触雷起火。\n- 船只身份、船员情况、货量与起火原因均未披露（土耳其阿纳多卢通讯社）。\n- 据X平台新闻汇总，伊朗革命卫队宣称对海峡实施“永久控制”；美方则表示其在保护运送逾20亿桶原油的油轮。美伊谈判仍陷僵局：伊方要求先放松海上封锁、解冻资产，美国国务卿鲁比奥称施压将“在可预见的未来”持续。",
+          "en": "**What's new**: another round of tanker damage on Dec 9, after days of mine strikes.\n\n- Per IRNA, the IRGC Navy said Wednesday evening that two \"violating\" tankers, which had turned off navigation systems to transit covertly, exploded and caught fire while transferring crude ship-to-ship in the eastern strait.\n- Earlier in the day, Iran's navy said a tanker that entered a restricted area with transponders off hit a naval mine and caught fire.\n- Vessel identities, crew status and cause were not disclosed (Anadolu).\n- Per an X news summary, the IRGC declared \"permanent control\" of the strait, while the US military said it is protecting tankers carrying more than 2 billion barrels. Talks remain stalled: Tehran wants the blockade eased and assets unfrozen first; Secretary of State Rubio said pressure will continue \"for the foreseeable future.\""
+        },
+        "sources": [
+          {
+            "name": "IRNA",
+            "url": "https://irna.com/en/news/86345766/",
+            "lang": "en"
+          },
+          {
+            "name": "Anadolu Agency",
+            "url": "https://www.aa.com.tr/en/middle-east/iran-says-2-oil-tankers-catch-fire-after-explosions-east-of-strait-of-hormuz/4153418",
+            "lang": "en"
+          },
+          {
+            "name": "Anadolu Agency",
+            "url": "https://www.aa.com.tr/en/americas/us-pressure-campaign-against-iran-to-continue-for-foreseeable-future-rubio/4153635",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      },
+      {
+        "id": "eisenkot-confidence-vote-today",
+        "originalLang": "en",
+        "title": {
+          "zh": "艾森科特少数派政府今日接受以色列议会信任投票",
+          "en": "Eisenkot's minority government faces a Knesset confidence vote today"
+        },
+        "summary": {
+          "zh": "以色列议会将于当地时间10日17:30（北京时间23:30）就艾森科特政府举行信任投票。他只需赞成票多于反对票，无需61席；该政府依赖阿拉伯政党支持，结果可能取决于一两票。",
+          "en": "The Knesset will vote on Gadi Eisenkot's government at 5:30pm local time on Thursday, Dec 10. He needs more yes than no votes, not 61 seats; the minority government relies on Arab parties and the vote may come down to one or two ballots."
+        },
+        "body": {
+          "en": "**What's new**: the session time is now set. Per Al Jazeera, the Knesset's arrangements committee moved the start to 5:30pm local time (15:30 GMT). Eisenkot will first present policy guidelines and his cabinet; it would be Israel's 38th government. Coalition agreements have been filed with the Knesset secretariat. Because abstentions do not count, he needs only more yes votes than no votes (Indian Express). JNS reports the minority government relies on Arab parties' support, and Ynet says four votes remain uncertain. The vote comes four days before Monday's deadline."
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
+            "lang": "en"
+          },
+          {
+            "name": "The Indian Express",
+            "url": "https://indianexpress.com/article/world/israel-knesset-confidence-vote-gadi-eisenkot-unseat-benjamin-netanyahu-numbers-explained-10998923/",
+            "lang": "en"
+          },
+          {
+            "name": "Ynetnews",
+            "url": "https://www.ynetnews.com/article/h10annixxe",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "putin-zaporizhzhia-taganrog",
+        "originalLang": "en",
+        "title": {
+          "zh": "普京称将拿下整个扎波罗热州，乌无人机袭击塔甘罗格致8死",
+          "en": "Putin vows to take all of Zaporizhzhia; Ukrainian drones kill 8 in Taganrog"
+        },
+        "summary": {
+          "zh": "俄总参谋长格拉西莫夫称俄军已逼近扎波罗热市并准备强攻，普京表示将拿下整个扎波罗热州；乌克兰无人机袭击俄罗斯罗斯托夫州塔甘罗格，致至少8死77伤。",
+          "en": "Russia's army chief said troops are near Zaporizhzhia city and preparing to storm it, and Putin said Russia will take the whole region. A Ukrainian drone attack on Taganrog in Russia's Rostov region killed at least 8 and injured 77."
+        },
+        "body": {
+          "en": "In a televised meeting Wednesday, Valery Gerasimov told Putin that Ukraine controls about 8% of Donetsk and that Russia has taken more than 8,000 sq km this year. Britain's MI6 chief put Russian gains at about 1,811 sq km. On diplomacy, Ukraine, the US and European partners agreed on next steps on peace talks, security guarantees and reconstruction, with technical work planned in Brussels, and a large prisoner exchange is hoped for by Christmas. ([Al Jazeera](https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions), [AP](https://apnews.com/article/russia-ukraine-war-kushner-nato-prisoners-missiles-693b65b84ecc5608107fc0de20ac6197))"
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/russia-ukraine-war-kushner-nato-prisoners-missiles-693b65b84ecc5608107fc0de20ac6197",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "house-passes-stopgap",
+        "originalLang": "en",
+        "title": {
+          "zh": "美众议院通过临时拨款案，停摆风险仍看参议院",
+          "en": "US House passes a stopgap; shutdown risk now rests with the Senate"
+        },
+        "summary": {
+          "zh": "美国联邦资金将于美东时间12日（周五）午夜到期。众议院以344比74通过临时拨款案，为大部分机构拨款至2027年3月19日；参议院仍在推动含农业、国防等条款的更大方案，短暂停摆仍有可能。",
+          "en": "Federal funding runs out at 11:59pm ET Friday, Dec 12. The House passed a stopgap 344–74 funding most agencies through March 19, 2027, but the Senate is pursuing a larger package, so a brief shutdown is still possible."
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/house-senate-government-shutdown-deadline-funding-5d2a74b96dc631f635f292c504b1c45b",
+            "lang": "en"
+          },
+          {
+            "name": "NBC News",
+            "url": "https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "fed-hikes-to-4-25",
+        "originalLang": "en",
+        "title": {
+          "zh": "美联储一致加息25个基点至4.00%–4.25%，暗示明年还将加息",
+          "en": "Fed raises rates a quarter point to 4.00%–4.25%, signals more hikes in 2027"
+        },
+        "summary": {
+          "zh": "美联储以12比0一致决定加息25个基点，利率升至2025年10月以来最高。点阵图显示2027年底中位数4.6%，意味着明年至少再加息两次。特朗普在Truth Social上批评称美联储在“扼杀”经济。",
+          "en": "The Fed voted 12–0 to raise rates by a quarter point, to the highest since October 2025. Projections put the median end-2027 rate at 4.6%, implying at least two more hikes. Trump attacked the move on Truth Social."
+        },
+        "body": {
+          "zh": "- 声明称经济活动“以强劲步伐扩张”、通胀“仍然偏高”，此次加息将有助于通胀及时回到2%目标（美联储声明）。\n- 据CNBC，点阵图中9人预计明年加息两次、8人预计三次。\n- 主席沃什（Kevin Warsh）在记者会上称通胀“仍然太高”，是“最具累退性、最不公平的负担”。\n- 据CBS，通胀上升源于伊朗战争推高油气价格、关税和强劲增长；市场预计周四公布的11月CPI同比为3.7%。\n- 此前特朗普曾直接致信美联储官员要求降息；决议公布后他发文称美联储“正在尽一切可能扼杀”美国经济。",
+          "en": "- The statement said activity is \"expanding at a strong pace\" and inflation \"remains elevated\"; the hike supports a timely return to 2% (Fed statement).\n- Per CNBC, nine officials projected two hikes next year and eight projected three.\n- Chair Kevin Warsh said inflation \"has remained too high\" and called it among the \"most regressive and unfair burdens.\"\n- Per CBS, inflation has been pushed up by Iran-war oil and gas prices, tariffs and strong growth; economists expect Thursday's November CPI at 3.7%.\n- Trump, who had written directly to Fed officials urging cuts, posted that the Fed \"is doing everything possible to kill\" the economy."
+        },
+        "sources": [
+          {
+            "name": "Federal Reserve",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+            "lang": "en"
+          },
+          {
+            "name": "CBS News",
+            "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "us-stocks-flat-after-fed",
+        "originalLang": "en",
+        "title": {
+          "zh": "美联储决议后美股剧烈波动，三大指数收盘几乎持平",
+          "en": "US stocks swing after the Fed, close nearly flat"
+        },
+        "summary": {
+          "zh": "9日美股在美联储决议后震荡，标普500收于7258.07点、涨0.01%，道指收于50735.17点、跌0.01%，纳指收于24063.38点、涨0.16%。",
+          "en": "US stocks whipsawed after the Fed decision: the S&P 500 closed at 7,258.07 (+0.01%), the Dow at 50,735.17 (-0.01%) and the Nasdaq at 24,063.38 (+0.16%)."
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-462bbf048c25bf89daa57e629a7ef3ca",
+            "lang": "en"
+          },
+          {
+            "name": "RTTNews",
+            "url": "https://www.rttnews.com/3721909/u-s-stocks-close-little-changed-following-post-fed-volatility.aspx",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "brent-falls-on-us-stock-build",
+        "originalLang": "en",
+        "title": {
+          "zh": "美国库存大增，布伦特跌回89.70美元、创两周多新低",
+          "en": "Brent drops to $89.70, a two-week-plus low, on a big US stock build"
+        },
+        "summary": {
+          "zh": "布伦特原油收跌1.05美元至每桶89.70美元，为两周多来最低收盘；WTI跌0.28美元至82.01美元。美国原油、汽油和馏分油库存均超预期增加，美联储加息推高美元，压过霍尔木兹油轮遇袭的支撑。",
+          "en": "Brent settled down $1.05 at $89.70, its lowest close in over two weeks; WTI fell 28 cents to $82.01. Bigger-than-expected US crude, gasoline and distillate builds and a stronger dollar after the Fed hike outweighed Hormuz tanker attacks."
+        },
+        "body": {
+          "en": "**What's new**: Brent fell back below $90 a day after climbing above it. Per CNBC, EIA data showed US crude stocks up 2.4M barrels to 424.6M (vs. 1.3M expected), gasoline up 4.4M and distillates up 5.9M. Goldman Sachs data showing shippers had largely adapted to Hormuz disruptions added to the bearish mood."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/09/oil-wti-brent-prices-hormuz.html",
+            "lang": "en"
+          },
+          {
+            "name": "Investing.com",
+            "url": "https://www.investing.com/news/commodities-news/oil-steadies-as-traders-weigh-tanker-attacks-against-supply-glut-concerns-5075212",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      }
+    ],
+    "china": [
+      {
+        "id": "mfa-opposes-ndaa-china",
+        "originalLang": "zh",
+        "title": {
+          "zh": "外交部：坚决反对美国会借国防授权法案夹带涉华消极内容",
+          "en": "China opposes China-related provisions in the US defense bill"
+        },
+        "summary": {
+          "zh": "外交部发言人毛宁9日表示，坚决反对美国国会借国防授权法案夹带涉华消极内容，将经贸、科技问题政治化、工具化、武器化；美方应落实两国元首重要共识。",
+          "en": "Foreign Ministry spokesperson Mao Ning said on Dec 9 that China firmly opposes Congress using the NDAA to add negative China content and to politicize and weaponize trade and tech issues, urging the US to honor the leaders' consensus."
+        },
+        "body": {
+          "zh": "据中新网，毛宁称此举“干扰破坏正常的科技交流合作，不符合任何一方的利益”，中方将坚决维护国家主权、安全和发展利益。同场记者会上，她还批评欧盟拟议的贸易工具具有保护主义色彩，并反对美国情报机构协助AI企业对华谋求优势；对于中国7月的洲际导弹试射，她称属例行训练，不针对任何国家（外交部记者会实录）。"
+        },
+        "sources": [
+          {
+            "name": "中国新闻网",
+            "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745538.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "外交部",
+            "url": "https://www.fmprc.gov.cn/gjhdq_676201/gjhdqzz_681964/zgzyjz_148218/fyrth_688966/202612/t20261209_12076019.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "barrot-arrives-ukraine-ai",
+        "originalLang": "en",
+        "title": {
+          "zh": "法国外长巴罗今起访华，乌克兰、缅甸与AI治理是议题",
+          "en": "French FM Barrot begins China visit with Ukraine, Myanmar and AI on the agenda"
+        },
+        "summary": {
+          "zh": "巴罗10日至11日应王毅邀请访华。据法新社，议题包括乌克兰、缅甸、人工智能治理及中法关系，他还计划会见在华法国AI企业。这是他一年多来首次访华。",
+          "en": "Barrot visits China Dec 10–11 at Wang Yi's invitation. Per AFP, Ukraine, Myanmar, AI governance and bilateral ties are on the agenda, and he plans to meet French AI firms in China. It is his first visit in more than a year."
+        },
+        "sources": [
+          {
+            "name": "外交部",
+            "url": "https://www.fmprc.gov.cn/mfa%5feng/xw/wsrc/202612/t20261207_12074546.html",
+            "lang": "en"
+          },
+          {
+            "name": "Lianhe Zaobao",
+            "url": "https://www.zaobao.com.sg/en/news/china/french-foreign-minister-jean-noel-barrot-visit-china-again-after-more-year",
+            "lang": "en"
+          },
+          {
+            "name": "TradingView / AFP",
+            "url": "https://fr.tradingview.com/news/afp:2ba111d4c9ef9:0/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "hiaf-accelerator-online",
+        "originalLang": "zh",
+        "title": {
+          "zh": "强流重离子加速器HIAF通过国家验收，正式投入运行",
+          "en": "China's HIAF heavy-ion accelerator passes acceptance and enters operation"
+        },
+        "summary": {
+          "zh": "国家重大科技基础设施强流重离子加速器装置（HIAF）9日通过国家验收、正式运行。它是世界上脉冲流强最高的大型全离子加速器，将用于核科学前沿和重离子束应用研究。",
+          "en": "China's High Intensity heavy-ion Accelerator Facility (HIAF) passed national acceptance on Dec 9 and entered operation. It is described as the large all-ion accelerator with the world's highest pulsed beam intensity, built for frontier nuclear science and heavy-ion applications."
+        },
+        "sources": [
+          {
+            "name": "经济日报（澎湃号）",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34665058",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "twin-city-forum-taiwan-ao",
+        "originalLang": "en",
+        "title": {
+          "zh": "台湾批准上海副市长赴台出席双城论坛，但拒绝沪台办官员入境",
+          "en": "Taiwan clears Shanghai vice mayor for Twin-City Forum but bars Taiwan Affairs officials"
+        },
+        "summary": {
+          "zh": "台湾批准上海副市长率团出席12月16日的台北—上海双城论坛，但拒绝上海市台办主任和副主任入境；大陆方面指责台方阻挠两岸交流，台方予以驳斥。",
+          "en": "Taiwan approved a Shanghai delegation led by a vice mayor for the Dec 16 Taipei–Shanghai Twin-City Forum but denied entry to the Shanghai Taiwan Affairs Office director and deputy; Beijing accused Taipei of obstructing exchanges, which Taipei rejected."
+        },
+        "sources": [
+          {
+            "name": "Focus Taiwan",
+            "url": "https://focustaiwan.tw/politics/202612090004",
+            "lang": "en"
+          },
+          {
+            "name": "Focus Taiwan",
+            "url": "https://focustaiwan.tw/politics/202612090022",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "claude-dwarf-planet-candidate",
+        "angle": {
+          "zh": "一个博士生加一个AI，在十年前的公开数据里找到新天体：可以写“老数据里还藏着什么”，以及普通人怎么用AI做真正的发现。",
+          "en": "A PhD student plus an AI found a new world in decade-old public data: what else is hiding in open archives, and how ordinary people can use AI for real discovery."
+        }
+      },
+      {
+        "storyId": "fed-hikes-to-4-25",
+        "angle": {
+          "zh": "总统公开施压降息，美联储反而加息：用通俗语言讲清楚加息对房贷、存款和美股的影响，适合中文平台科普。",
+          "en": "The president demands cuts and the Fed hikes anyway: a plain-language explainer on what it means for mortgages, savings and stocks."
+        }
+      }
+    ]
+  }
+}

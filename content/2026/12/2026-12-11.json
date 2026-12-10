@@ -1,0 +1,426 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-11",
+  "am": {
+    "tech": [
+      {
+        "id": "nscale-pauses-anthropic-campus",
+        "originalLang": "en",
+        "title": {
+          "zh": "Nscale因融资未到位暂停为Anthropic建设的西弗吉尼亚数据中心",
+          "en": "Nscale pauses Anthropic-linked West Virginia data center as financing stalls"
+        },
+        "summary": {
+          "zh": "英国数据中心公司Nscale暂停西弗吉尼亚州Monarch算力园区施工，原因是项目融资尚未完全落实。该园区与Anthropic六年最高450亿美元的算力采购协议挂钩，消息加剧了市场对AI基建资金的担忧。",
+          "en": "UK data-center firm Nscale has paused construction at its West Virginia Monarch campus because financing is not in place. The site is tied to Anthropic's deal to spend up to $45 billion over six years on compute, adding to AI-funding worries."
+        },
+        "body": {
+          "en": "Nscale said it is temporarily pausing work at the sprawling Monarch Compute Campus in Mason County, West Virginia, while it finalizes financing. According to [WV MetroNews](https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/), the company expects financing to close in the first quarter of 2027, when work should resume; the shutdown is staged, and safety and compliance crews stay on site.\n\nThe campus is linked to Anthropic's agreement to spend up to $45 billion over six years on computing capacity ([The Guardian](https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing)).\n\nThe news fed Thursday's sell-off: [CNBC](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html) reported Caterpillar fell almost 8% and neocloud leader CoreWeave about 6%.",
+          "zh": "据[WV MetroNews](https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/)报道，Nscale表示将在敲定融资期间暂停西弗吉尼亚州梅森县Monarch算力园区的施工，预计融资在2027年第一季度完成后复工；停工分阶段进行，安全与合规人员留守现场。\n\n该园区与Anthropic的算力协议挂钩：Anthropic同意在六年内最多投入450亿美元购买算力（[《卫报》](https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing)）。\n\n这一消息成为周四美股暴跌的导火索之一：据[CNBC](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html)，卡特彼勒跌近8%，“新云”龙头CoreWeave跌约6%。"
+        },
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
+            "lang": "en"
+          },
+          {
+            "name": "WV MetroNews",
+            "url": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "huang-hearing-nvidia-retains-ownership",
+        "originalLang": "en",
+        "title": {
+          "zh": "黄仁勋在众议院听证会上宣布：英伟达将保留区域云AI系统所有权以防走私",
+          "en": "Huang tells House panel Nvidia will retain ownership of AI systems at regional clouds"
+        },
+        "summary": {
+          "zh": "在众议院情报委员会听证会上，黄仁勋表示英伟达将向区域云服务商提供整机AI系统，并在整个使用寿命内保留所有权，以阻止转售并追踪位置和最终用户。措施立即适用于Vera Rubin系统。",
+          "en": "At a House Intelligence Committee hearing, Jensen Huang said Nvidia will supply complete AI systems to regional cloud providers and keep ownership for their full useful life, blocking resale and enabling location and end-user tracking. It applies at once to Vera Rubin systems."
+        },
+        "body": {
+          "en": "The update to the Nvidia chip-diversion story: a day after the company's delayed 10-Q warned of possibly material export-control fines tied to deliveries to one Taiwan customer, Huang laid out a new sales model before Congress.\n\n- Nvidia will deliver integrated AI systems to regional cloud providers and **retain ownership** for their entire useful life, so the hardware cannot be resold.\n- The plan applies immediately to Vera Rubin systems and adds physical inspections, Fleet Intelligence tracking, end-user disclosure and required U.S. Commerce licenses ([Axios](https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion), [The Verge](https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing)).\n\n[NPR](https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing) described it as an overhaul of how Nvidia sells chips outside the U.S.",
+          "zh": "英伟达芯片转运风波的新进展：在延迟提交的季报警示可能因一家台湾客户的出货面临“重大”出口管制罚款后一天，黄仁勋在国会提出了新的销售模式。\n\n- 英伟达将向区域云服务商交付整机AI系统，并在其整个使用寿命内**保留所有权**，使硬件无法被转售。\n- 措施立即适用于Vera Rubin系统，并包括实地检查、Fleet Intelligence追踪、最终用户披露以及必须取得美国商务部许可（[Axios](https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion)、[The Verge](https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing)）。\n\n[NPR](https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing)称，这是英伟达对美国境外芯片销售方式的一次全面改造。"
+        },
+        "sources": [
+          {
+            "name": "Axios",
+            "url": "https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion",
+            "lang": "en"
+          },
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+            "lang": "en"
+          },
+          {
+            "name": "NPR",
+            "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+            "lang": "en"
+          }
+        ],
+        "thread": "nvidia-chips"
+      },
+      {
+        "id": "claude-duet-general-availability",
+        "originalLang": "en",
+        "title": {
+          "zh": "Anthropic工作智能体Claude Duet结束研究预览，取消候补名单",
+          "en": "Anthropic's Claude Duet leaves research preview and drops its waitlist"
+        },
+        "summary": {
+          "zh": "Anthropic的主动式工作智能体Claude Duet结束研究预览、取消候补，向Pro、Max、Ultra和Team订阅用户开放，覆盖iOS、安卓、Mac和网页；Team版12月17日起默认开启，暂不在欧洲经济区、英国和瑞士提供。",
+          "en": "Anthropic's proactive work agent Claude Duet is out of research preview with no waitlist, open to Pro, Max, Ultra and Team subscribers on iOS, Android, Mac and web. Team access turns on by default Dec 17; not yet offered in the EEA, UK or Switzerland."
+        },
+        "sources": [
+          {
+            "name": "Claude changelog",
+            "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+            "lang": "en"
+          },
+          {
+            "name": "SiliconANGLE",
+            "url": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "eisenkot-sworn-in-pm",
+        "originalLang": "en",
+        "title": {
+          "zh": "艾森科特以58比50赢得信任投票，接替内塔尼亚胡出任以色列总理",
+          "en": "Eisenkot wins confidence vote 58-50, replacing Netanyahu as Israel's prime minister"
+        },
+        "summary": {
+          "zh": "以色列议会以58票赞成、50票反对通过艾森科特政府的信任投票，11人弃权、1人缺席。退役将领艾森科特成为以色列第15任总理，领导少数派政府；内塔尼亚胡转入反对派。",
+          "en": "The Knesset backed Gadi Eisenkot's government 58-50, with 11 abstentions and one absent. The retired general becomes Israel's 15th prime minister at the head of a minority government, sending Benjamin Netanyahu into opposition."
+        },
+        "body": {
+          "en": "What's new: the vote previewed in recent editions has happened, and Eisenkot won.\n\nLawmakers approved his government 58 to 50, with 11 abstentions and one member absent ([AP](https://apnews.com/article/israel-eisenkot-government-knesset-vote-netanyahu-8058feabbbbea403437d9d1872545ffa)). [Ynetnews](https://www.ynetnews.com/article/9se7xsqfv) counts him as Israel's 15th prime minister. The new government has been sworn in.\n\nEisenkot told a sometimes raucous Knesset he would \"heal the wounds\" at home and abroad. AP notes he leads a minority government in a divided country that is embroiled in several conflicts and increasingly isolated over the wars that followed the Oct. 7, 2023 Hamas attack. Netanyahu's departure also ends what AP called the most nationalist government in Israel's history.",
+          "zh": "新进展：此前几期预告的信任投票已经举行，艾森科特胜出。\n\n议员以58票赞成、50票反对批准其政府，11人弃权、1人缺席（[美联社](https://apnews.com/article/israel-eisenkot-government-knesset-vote-netanyahu-8058feabbbbea403437d9d1872545ffa)）。[Ynetnews](https://www.ynetnews.com/article/9se7xsqfv)称他是以色列第15任总理。新政府已宣誓就职。\n\n艾森科特在一度喧闹的议会中表示，要“治愈”国内外的创伤。美联社指出，他领导的是少数派政府，面对的是一个内部分裂、深陷多场冲突、并因2023年10月7日哈马斯袭击后的战争而日益孤立的国家。内塔尼亚胡下台，也意味着美联社所说的以色列史上最民族主义的政府解散。"
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/israel-eisenkot-government-knesset-vote-netanyahu-8058feabbbbea403437d9d1872545ffa",
+            "lang": "en"
+          },
+          {
+            "name": "Ynetnews",
+            "url": "https://www.ynetnews.com/article/9se7xsqfv",
+            "lang": "en"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "senate-stopgap-friday-vote",
+        "originalLang": "en",
+        "title": {
+          "zh": "美参议院将于周五表决众议院临时拨款案，停摆风险下降",
+          "en": "Senate to vote Friday on House stopgap as shutdown risk ebbs"
+        },
+        "summary": {
+          "zh": "参议院多数党领袖图恩表示，将在周五午夜截止前对众议院以344比74通过的临时拨款案进行最终表决。该案为多数机构拨款至3月19日；此前参院更大的方案被民主党以45比50挡下。",
+          "en": "Majority Leader John Thune says the Senate will hold final votes Friday, before the midnight deadline, on the House-passed stopgap (344-74) funding most agencies through March 19. The Senate's broader package failed 45-50 after Democrats blocked it."
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/shutdown-spending-bill-house-senate-ca5c089ce4addfb8ec981a7be23ebddd",
+            "lang": "en"
+          },
+          {
+            "name": "Roll Call",
+            "url": "https://rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "moscow-stalls-next-ukraine-talks",
+        "originalLang": "en",
+        "title": {
+          "zh": "乌外交部：俄方拒定日期，成为下一轮含欧洲和谈的唯一障碍",
+          "en": "Kyiv says Moscow's refusal to set a date is the only obstacle to the next peace meeting"
+        },
+        "summary": {
+          "zh": "乌克兰外交部称，俄罗斯既未提出日期也未正式同意下一轮三方或有欧洲参与的会谈。乌、美、欧已商定下一步立场，正起草安全保障与重建方案；美国务卿鲁比奥认为战争不会很快结束。",
+          "en": "Ukraine's foreign ministry says Russia has neither proposed a date nor agreed to the next trilateral or Europe-inclusive meeting. Ukraine, the US and Europe have aligned positions and are drafting security-guarantee and reconstruction plans; Rubio sees no quick end."
+        },
+        "sources": [
+          {
+            "name": "Interfax-Ukraine",
+            "url": "https://en.interfax.com.ua/news/general/1250515.html",
+            "lang": "en"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia",
+            "lang": "en"
+          },
+          {
+            "name": "IntelliNews",
+            "url": "https://www.intellinews.com/ukraine-allies-agree-positions-for-next-peace-talks-as-rubio-sees-no-quick-end/",
+            "lang": "en"
+          }
+        ],
+        "thread": "ukraine-talks"
+      },
+      {
+        "id": "iran-schools-go-online-energy",
+        "originalLang": "en",
+        "title": {
+          "zh": "能源短缺叠加流感，伊朗多省学校和大学改为线上教学",
+          "en": "Iran moves schools and universities online in many provinces amid energy shortage"
+        },
+        "summary": {
+          "zh": "在封锁与战争导致燃气紧张之际，伊朗多个省份宣布中小学和大学暂停线下授课、改为线上，部分地区持续到伊历阿扎尔月底（约12月21日），官方同时提到流感蔓延。",
+          "en": "With war and blockade squeezing gas supplies, many Iranian provinces have suspended in-person classes at schools and universities, some through the end of the Iranian month of Azar (around Dec. 21), citing energy shortages and a flu outbreak."
+        },
+        "sources": [
+          {
+            "name": "Iran International",
+            "url": "https://www.iranintl.com/en/202612102205",
+            "lang": "en"
+          },
+          {
+            "name": "Radio Farda",
+            "url": "https://www.radiofarda.com/a/iran-schools-universities-closures-27-provinces-energy-flu/33917285.html"
+          }
+        ],
+        "thread": "hormuz"
+      }
+    ],
+    "business": [
+      {
+        "id": "dow-plunges-1586-ai-inflation",
+        "originalLang": "en",
+        "title": {
+          "zh": "道指暴跌1586点创11月初以来最差单日，AI基建与通胀担忧共振",
+          "en": "Dow sinks 1,586 points in worst day since early November on AI-buildout and inflation fears"
+        },
+        "summary": {
+          "zh": "周四道指跌3.13%收于49148.59点，标普500跌2.91%至7046.57点，纳指跌3.03%至23334.34点，VIX升破26。Nscale暂停数据中心施工、英伟达逼近年内新低，叠加美联储鹰派与顽固通胀。",
+          "en": "The Dow fell 3.13% to 49,148.59 Thursday, the S&P 500 lost 2.91% to 7,046.57 and the Nasdaq 3.03% to 23,334.34, with the VIX above 26. Nscale's data-center pause, Nvidia nearing a 2026 low, a hawkish Fed and sticky inflation all weighed."
+        },
+        "body": {
+          "en": "After a flat close on Fed day, Wall Street broke lower. Per [CNBC](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html):\n\n- **Dow** -1,586.58 points (-3.13%) to 49,148.59, its worst day since Nov. 5\n- **S&P 500** -2.91% to 7,046.57\n- **Nasdaq** -3.03% to 23,334.34\n- **VIX** above 26\n\nThe trigger was a mix of AI-funding fears and sticky inflation. Nscale halted construction on its Anthropic-linked West Virginia campus, sending Caterpillar down almost 8% and CoreWeave about 6%, while Nvidia moved toward a new 2026 low. November CPI matched forecasts, but the Fed's signal of further hikes kept pressure on ([MarketWatch](https://www.marketwatch.com/story/u-s-stocks-slide-on-inflation-nvidia-ai-funding-fears-4af39941)).\n\nThe sell-off spread: [Kitco](https://www.kitco.com/news/article/2026-12-10/gold-plunges-nearly-4-silver-drops-8-amid-fed-fears-and-equity-selloff) reported gold down nearly 4% and silver 8% as the dollar rallied.",
+          "zh": "美联储决议当天收平之后，美股周四大幅下挫。据[CNBC](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html)：\n\n- **道指**跌1586.58点（-3.13%）至49148.59点，为11月5日以来最差单日\n- **标普500**跌2.91%至7046.57点\n- **纳指**跌3.03%至23334.34点\n- **VIX**升破26\n\n导火索是AI融资担忧与顽固通胀叠加：Nscale暂停与Anthropic相关的西弗吉尼亚园区施工，卡特彼勒跌近8%，CoreWeave跌约6%；英伟达逼近2026年新低。11月CPI符合预期，但美联储继续加息的信号仍压制市场（[MarketWatch](https://www.marketwatch.com/story/u-s-stocks-slide-on-inflation-nvidia-ai-funding-fears-4af39941)）。\n\n抛售蔓延至贵金属：据[Kitco](https://www.kitco.com/news/article/2026-12-10/gold-plunges-nearly-4-silver-drops-8-amid-fed-fears-and-equity-selloff)，美元走强之下，金价跌近4%，银价跌8%。"
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e236400c210bfe20ab0fd642a35c89a8",
+            "lang": "en"
+          },
+          {
+            "name": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/u-s-stocks-slide-on-inflation-nvidia-ai-funding-fears-4af39941",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "us-november-cpi-3-7",
+        "originalLang": "en",
+        "title": {
+          "zh": "美国11月CPI环比降0.1%，同比3.7%；核心CPI同比2.9%",
+          "en": "US November CPI dips 0.1% on the month; annual rate 3.7%, core 2.9%"
+        },
+        "summary": {
+          "zh": "美国劳工统计局数据：11月CPI环比下降0.1%，同比上涨3.7%；核心CPI环比涨0.2%、同比2.9%，均符合预期。汽油价格下跌8.6%是主因，食品涨0.5%、住房涨0.4%。",
+          "en": "BLS data: November CPI fell 0.1% on the month and rose 3.7% from a year earlier; core CPI rose 0.2% and 2.9%, all in line with forecasts. An 8.6% drop in gasoline drove the decline, while food rose 0.5% and shelter 0.4%."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+            "lang": "en"
+          },
+          {
+            "name": "Axios",
+            "url": "https://www.axios.com/2026/12/10/cpi-inflation-november-fed",
+            "lang": "en"
+          },
+          {
+            "name": "BLS",
+            "url": "https://www.bls.gov/news.release/cpi.t02.htm",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "gold-silver-plunge-strong-dollar",
+        "originalLang": "en",
+        "title": {
+          "zh": "美元走强、鹰派美联储压顶，金价跌近4%、银价跌8%",
+          "en": "Gold drops nearly 4% and silver 8% as hawkish Fed lifts the dollar"
+        },
+        "summary": {
+          "zh": "美联储暗示明年继续加息，美元指数逼近105，叠加股市抛售引发的平仓，现货黄金当日跌近4%，白银跌约8%。分析认为白银跌幅更大还与工业需求预期转弱有关。",
+          "en": "With the Fed signaling more hikes into 2027 and the dollar index near 105, plus liquidation from the equity sell-off, spot gold fell nearly 4% and silver about 8%. Silver's steeper drop also reflected weaker industrial-demand expectations."
+        },
+        "sources": [
+          {
+            "name": "Kitco",
+            "url": "https://www.kitco.com/news/article/2026-12-10/gold-plunges-nearly-4-silver-drops-8-amid-fed-fears-and-equity-selloff",
+            "lang": "en"
+          },
+          {
+            "name": "FXStreet",
+            "url": "https://www.fxstreet.com/news/gold-plunges-as-hawkish-fed-propels-us-dollar-higher-202612101852",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "wang-yi-barrot-talks",
+        "originalLang": "zh",
+        "title": {
+          "zh": "王毅同法国外长巴罗会谈：深化经贸航空合作，中方反对经贸问题泛安全化",
+          "en": "Wang Yi meets French FM Barrot; China warns against securitizing trade"
+        },
+        "summary": {
+          "zh": "12月10日，王毅在北京同法国外长巴罗会谈。双方同意加强战略沟通，深化经贸投资、航空航天、金融和人文合作；中方主张中欧开放合作、避免经贸问题泛安全化，法方表示不愿打贸易战，双方还就乌克兰危机交换意见。",
+          "en": "On Dec. 10 in Beijing, Wang Yi met French Foreign Minister Barrot. They agreed to deepen strategic communication and trade, aerospace and finance ties. China urged China-EU openness without securitizing trade; France said it wants no trade war. Ukraine was also discussed."
+        },
+        "sources": [
+          {
+            "name": "外交部",
+            "url": "https://www.mfa.gov.cn/web/wjdt_674879/gjldrhd_674881/202612/t20261210_12077154.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "新华网",
+            "url": "https://www.xinhuanet.com/20261211/653d169cb66143498fe17f72d1db49db/c.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "us-house-china-car-ban-mfa",
+        "originalLang": "zh",
+        "title": {
+          "zh": "美众议院通过法案禁止进口中国汽车，外交部：保护主义只会破坏产供链稳定",
+          "en": "US House passes ban on Chinese car imports; Beijing calls it protectionism"
+        },
+        "summary": {
+          "zh": "美国众议院通过全面禁止进口中国汽车的法案。外交部发言人毛宁回应称，这是保护主义做法，损害美国消费者利益；将经贸问题政治化、泛安全化无助于美国产业发展，只会破坏全球产供链稳定。",
+          "en": "The US House passed a bill banning imports of all Chinese cars. Foreign ministry spokesperson Mao Ning called it protectionism that hurts American consumers, saying politicizing trade will not help US industry and will only destabilize global supply chains."
+        },
+        "sources": [
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34668564",
+            "lang": "zh"
+          },
+          {
+            "name": "联合早报",
+            "url": "https://www.zaobao.com.sg/news/china/story20261210-10134832",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-car-exports-top-10m",
+        "originalLang": "zh",
+        "title": {
+          "zh": "中汽协：1—11月汽车出口首破千万辆，新能源占比首次过半",
+          "en": "China's car exports top 10 million in Jan-Nov for the first time; NEVs over half"
+        },
+        "summary": {
+          "zh": "中汽协数据：1—11月中国汽车出口1030.3万辆，同比增长62.4%，首次突破千万辆；其中新能源汽车出口517.4万辆，同比增长1.2倍，占出口总量50.2%，占比首次过半。11月新能源车出口56.2万辆。",
+          "en": "CAAM: China exported 10.303 million vehicles in January-November, up 62.4% and above 10 million for the first time. NEV exports were 5.174 million, up 1.2 times, or 50.2% of the total, the first time above half. November NEV exports were 562,000."
+        },
+        "sources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2558431",
+            "lang": "zh"
+          },
+          {
+            "name": "工信部",
+            "url": "https://www.miit.gov.cn/jgsj/zbys/qcgy/art/2026/art_cb0183be256840ac9bcbba97ece8c751.html",
+            "lang": "zh"
+          },
+          {
+            "name": "新浪财经",
+            "url": "https://finance.sina.com.cn/roll/2026-12-10/doc-inkcrwsc6010933.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "deepseek-ipo-250b",
+        "originalLang": "en",
+        "title": {
+          "zh": "路透：DeepSeek考虑以约2500亿美元估值IPO，最早明年2月初递表",
+          "en": "Reuters: DeepSeek weighs about $250 billion IPO valuation, filing by early February"
+        },
+        "summary": {
+          "zh": "路透社援引知情人士称，DeepSeek计划最早在2027年2月6日前提交科创板上市申请，目标估值约2500亿美元，最快明年年中上市；递表时间和估值均未最终确定。",
+          "en": "Reuters, citing people familiar, says DeepSeek plans to file for a Shanghai STAR Market listing by Feb. 6, 2027, targeting a valuation of about $250 billion, with a debut possible around mid-2027. Timing and valuation are not final."
+        },
+        "sources": [
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/exclusivedeepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-5078482",
+            "lang": "en"
+          },
+          {
+            "name": "The Straits Times",
+            "url": "https://www.straitstimes.com/asia/east-asia/deepseek-weighs-us250-billion-ipo-valuation-filing-by-early-february-people-say",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "nscale-pauses-anthropic-campus",
+        "angle": {
+          "zh": "AI基建的钱从哪来？从一个停工的工地看算力泡沫与融资链条。",
+          "en": "Where does AI-buildout money come from? One paused site as a lens on compute financing."
+        }
+      },
+      {
+        "storyId": "china-car-exports-top-10m",
+        "angle": {
+          "zh": "一边是千万辆出口，一边是美国全面禁售：中国车出海的两张面孔。",
+          "en": "Ten million exports versus a US ban: the two faces of Chinese cars going global."
+        }
+      },
+      {
+        "storyId": "deepseek-ipo-250b",
+        "angle": {
+          "zh": "2500亿美元估值的DeepSeek值不值？对比OpenAI、Anthropic的估值逻辑。",
+          "en": "Is DeepSeek worth $250B? Compare it with how OpenAI and Anthropic are valued."
+        }
+      }
+    ]
+  }
+}

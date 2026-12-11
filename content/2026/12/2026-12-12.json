@@ -1,0 +1,333 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-12",
+  "am": {
+    "tech": [
+      {
+        "id": "gpt-6-3-astra",
+        "originalLang": "en",
+        "title": {
+          "zh": "OpenAI发布GPT-6.3 Astra：首次直接理解声音与动作，可连续工作超一天",
+          "en": "OpenAI launches GPT-6.3 Astra, its first model to perceive sound and motion directly"
+        },
+        "summary": {
+          "zh": "上一代GPT-6.2 Astra口碑平平仅一个月后，OpenAI推出新旗舰，主打编程、专业工作和视觉设计，新增可持续工作超过一天的“持久模式”，Plus等付费用户用量提高至3倍。",
+          "en": "A month after the lukewarm GPT-6.2 Astra, OpenAI's new flagship targets coding, professional work and visual design, adds a persistent mode that can work on a task for more than a day, and triples usage for paid ChatGPT plans."
+        },
+        "body": {
+          "zh": "据CNBC，OpenAI周五（美东时间12月11日）发布 **GPT-6.3 Astra**。公司称它在编程、专业工作和视觉设计上创下新高，并首次能直接感知声音和动作，把音频、语音和画面放在一起理解。新的持久模式可以让模型围绕一个任务工作超过一天。\n\nOpenAI博客称，在Terminal-Bench 4.1上它的得分高于Gemini 4 Neon和Claude Fable 5.2，单任务成本约为后者的十分之一；ChatGPT Plus、Pro和Business用户的用量提高到GPT-6.2 Astra的3倍，API标准和快速模式提速25%。模型即日起在ChatGPT、Codex和API（gpt-6.3-astra）中可用。\n\n奥特曼在吹风会上承认“6.2有些地方用户不喜欢”：它有“尖锐的聪明”，但不够好用、写作不够清楚、对意图理解不够。CNBC指出，这次发布正值OpenAI准备明年IPO，而对手Anthropic上月刚完成史上最大IPO。\n\n来源：[CNBC](https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html)、[OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/)。",
+          "en": "OpenAI on Friday (Dec. 11, ET) released **GPT-6.3 Astra**, which it says sets a new frontier in coding, professional work and visual design, CNBC reported. For the first time a model can perceive sound and motion directly, making sense of audio, speech and action together. A new persistent mode lets it work on one task for more than a day.\n\nOpenAI's blog says it beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at about one-tenth of Fable's cost per task. Usage for ChatGPT Plus, Pro and Business rises 3x over GPT-6.2 Astra, and API serving speeds rise 25%. It is live in ChatGPT, Codex and the API as gpt-6.3-astra.\n\n\"Clearly, there was stuff people didn't like about 6.2,\" Sam Altman told reporters, citing writing clarity and intent understanding. The launch comes as OpenAI prepares for an expected IPO next year, after rival Anthropic completed the largest IPO on record last month.\n\nSources: [CNBC](https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html), [OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/)."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+            "lang": "en"
+          },
+          {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "openai-shanghai-subsidiary",
+        "originalLang": "zh",
+        "title": {
+          "zh": "OpenAI在中国内地设立首家子公司，专注供应链而非大模型",
+          "en": "OpenAI sets up its first mainland China subsidiary, focused on supply chains rather than models"
+        },
+        "summary": {
+          "zh": "工商信息显示，OpenAI全资设立“奥链（上海）供应链管理有限公司”，注册资本50万元，经营范围含供应链管理、进出口、采购和电子产品销售，用于支持硬件供应链，不在中国提供ChatGPT服务。",
+          "en": "Registry records show OpenAI's wholly owned Shanghai unit, with 500,000 yuan in capital, covers supply-chain management, import-export, procurement and electronics sales to support its hardware push; it does not bring ChatGPT to China."
+        },
+        "sources": [
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34677657",
+            "lang": "zh"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "amodei-time-person-of-year",
+        "originalLang": "en",
+        "title": {
+          "zh": "《时代》周刊评选Anthropic CEO达里奥·阿莫代伊为2026年度人物",
+          "en": "TIME names Anthropic CEO Dario Amodei its 2026 Person of the Year"
+        },
+        "summary": {
+          "zh": "《时代》称，阿莫代伊推动了前沿AI的发展，也塑造了行业的安全辩论；他将在周日播出的《60分钟》采访中批评部分芯片和软件业领袖把AI安全当成简单的修bug。",
+          "en": "TIME cited Amodei's role in advancing frontier AI and shaping the industry's safety debate; in a 60 Minutes interview airing Sunday he says some chip and software leaders treat AI safety as simple bug fixing."
+        },
+        "sources": [
+          {
+            "name": "TIME",
+            "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+            "lang": "en"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "trump-putin-holiday-ceasefires",
+        "originalLang": "en",
+        "title": {
+          "zh": "特朗普与普京通话：俄乌将实行两段节日停火，3404人大换俘敲定",
+          "en": "Trump says Putin agreed to two holiday ceasefires in Ukraine and a 3,404-person prisoner swap"
+        },
+        "summary": {
+          "zh": "特朗普称，普京同意12月31日至1月2日、1月6日至8日两段停火，12月24日至26日的停火仍在考虑；双方各放1702人的换俘下周进行。泽连斯基表示支持。",
+          "en": "Trump said Putin agreed to ceasefires from Dec. 31 to Jan. 2 and Jan. 6 to 8, with Dec. 24 to 26 still under consideration, and a finalized exchange of 1,702 prisoners per side next week. Zelensky voiced support."
+        },
+        "body": {
+          "zh": "**新进展**：前一天特使威特科夫和库什纳在莫斯科会见普京，周五美俄总统随即通话约45分钟。据克里姆林宫助理乌沙科夫，通话由俄方发起。\n\n特朗普在社交媒体上说，普京同意在乌克兰实行两段节日停火：12月31日至1月2日、1月6日至1月8日（东正教圣诞节），均从零点过一分开始；12月24日至26日的圣诞停火仍在考虑。特朗普还说，双方已敲定换俘，各释放1702人、共3404人，下周回家过节。中新网援引乌沙科夫称，停火由普京提议，换俘定于12月15日至16日在阿布扎比进行。\n\n据Kyiv Post，泽连斯基表示乌方支持节日停火，并确认正在准备冲突以来最大规模的换俘。需要注意的是，普京前一天在年度记者会上仍拒绝临时停火，这次停火只限节日窗口，不等于全面停火。\n\n来源：[美联社](https://apnews.com/article/trump-putin-ukraine-ceasefie-a9045cb613a418bbf6c25db995bc9abc)、[中新网](https://www.chinanews.com.cn/gj/2026/12-12/10747277.shtml)。",
+          "en": "**What's new**: a day after envoys Witkoff and Kushner met Putin in Moscow, the two presidents spoke for about 45 minutes on Friday; Kremlin aide Yury Ushakov said Moscow initiated the call.\n\nTrump wrote that Putin agreed to two holiday ceasefires in Ukraine, Dec. 31 to Jan. 2 and Jan. 6 to 8 (Orthodox Christmas), each starting one minute after midnight, while a Dec. 24 to 26 truce is still under consideration. He said a finalized prisoner exchange will send 3,404 people, 1,702 from each side, home next week. China News Service, citing Ushakov, said Putin proposed the truces and the swap is set for Dec. 15 to 16 in Abu Dhabi.\n\nZelensky said Ukraine supports the holiday truces and confirmed the largest exchange of the war is being prepared, per the Kyiv Post. Putin rejected a temporary ceasefire at his year-end press conference only a day earlier; these are holiday windows, not a general ceasefire.\n\nSources: [AP](https://apnews.com/article/trump-putin-ukraine-ceasefie-a9045cb613a418bbf6c25db995bc9abc), [Anadolu](https://aa.com.tr/en/world/trump-says-putin-agrees-to-holiday-ceasefires-prisoner-swap-with-ukraine/4156215)."
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/trump-putin-ukraine-ceasefie-a9045cb613a418bbf6c25db995bc9abc",
+            "lang": "en"
+          },
+          {
+            "name": "Anadolu Agency",
+            "url": "https://aa.com.tr/en/world/trump-says-putin-agrees-to-holiday-ceasefires-prisoner-swap-with-ukraine/4156215",
+            "lang": "en"
+          },
+          {
+            "name": "中新网",
+            "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747277.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "Kyiv Post",
+            "url": "https://www.kyivpost.com/post/92758",
+            "lang": "en"
+          }
+        ],
+        "thread": "ukraine-talks"
+      },
+      {
+        "id": "senate-advances-stopgap-85-14",
+        "originalLang": "en",
+        "title": {
+          "zh": "美参议院以85比14推进临时拨款案，斯科特撤回阻挠，停摆有望避免",
+          "en": "Senate advances stopgap 85-14 as Rick Scott lifts his hold, likely averting a shutdown"
+        },
+        "summary": {
+          "zh": "更新：程序性投票通过，拨款将维持到明年3月19日。共和党参议员斯科特此前因夏令时提案卡住表决，在特朗普表态后同意放行；最终表决需在美东午夜前完成。",
+          "en": "Update: the procedural vote passed on a bill funding most agencies through March 19. Sen. Rick Scott, who had stalled it over a daylight-saving proposal, agreed to let it proceed after Trump weighed in; final passage was due before midnight ET."
+        },
+        "body": {
+          "zh": "**新进展**：周五美参议院以85比14通过程序性投票，开始审议众议院已通过的临时拨款案（CR），为大部分联邦机构提供资金至3月19日。\n\n据CNBC，佛罗里达州共和党参议员里克·斯科特此前因夏令时提案阻挠最终表决。特朗普在Truth Social上表示支持斯科特的法案，但说不应妨碍政府拨款；斯科特随后同意周五晚放行。参议院需要绕过程序规则，在美东时间午夜（北京时间周六13:00）资金到期前完成最终表决。截至本期发稿，最终表决结果尚未公布。\n\n另据The Hill，民主党参议员达克沃斯提出削减对伊朗进攻行动经费的修正案，被共和党阻止强制表决。\n\n来源：[CNBC](https://www.cnbc.com/2026/12/11/government-shutdown-senate.html)、[NBC News](https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838)。",
+          "en": "**What's new**: on Friday the Senate voted 85-14 to take up the House-passed continuing resolution, which funds most federal agencies through March 19.\n\nSen. Rick Scott (R-Fla.) had held up a final vote over a daylight-saving-time proposal, CNBC reported. Trump backed Scott's bill on Truth Social but said it should not get in the way of funding the government, and Scott agreed to let the vote go ahead Friday evening. Senators still had to waive rules to pass the bill before funding lapsed at midnight ET. The final result had not been reported when this edition went out.\n\nSeparately, Republicans blocked a forced vote on Sen. Tammy Duckworth's amendment to cut funding for offensive operations against Iran, The Hill reported.\n\nSources: [CNBC](https://www.cnbc.com/2026/12/11/government-shutdown-senate.html), [NBC News](https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838)."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+            "lang": "en"
+          },
+          {
+            "name": "NBC News",
+            "url": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838",
+            "lang": "en"
+          },
+          {
+            "name": "The Hill",
+            "url": "https://thehill.com/homenews/senate/6275003-duckworth-fails-iran-funding-vote/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "hormuz-ban-israel-port-calls",
+        "originalLang": "en",
+        "title": {
+          "zh": "伊朗宣布：明年起停靠以色列港口的船只，两年内禁过霍尔木兹",
+          "en": "Iran says ships calling at Israeli ports from Jan. 1 will be barred from Hormuz for two years"
+        },
+        "summary": {
+          "zh": "伊朗“波斯湾海峡管理局”称，2027年1月1日起停靠以色列港口的船只24个月内不得通过霍尔木兹海峡，与以色列有所有权、始发地、目的地或租船关联的船只继续禁行。",
+          "en": "Iran's Persian Gulf Strait Authority said vessels calling at Israeli ports from Jan. 1, 2027 will be barred from the strait for 24 months, and ships tied to Israel by ownership, origin, destination or charter remain banned."
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+            "lang": "en"
+          },
+          {
+            "name": "Iran International",
+            "url": "https://www.iranintl.com/en/202612107460",
+            "lang": "en"
+          },
+          {
+            "name": "Seatrade Maritime",
+            "url": "https://www.seatrade-maritime.com/security/iran-closes-hormuz-to-vessels-calling-israeli-ports",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      }
+    ],
+    "business": [
+      {
+        "id": "oil-plunges-6pct-deescalation-hopes",
+        "originalLang": "en",
+        "title": {
+          "zh": "伊朗战事降温预期升温，布伦特原油单日暴跌6%至84.77美元",
+          "en": "Brent plunges 6% to $84.77 as US and Israeli politics raise hopes of Iran de-escalation"
+        },
+        "summary": {
+          "zh": "美众议院通过要求停止对伊军事行动的决议、以色列新总理艾森科特上任，市场押注战事降温；布伦特收于84.77美元，WTI跌5.8%至77.20美元。",
+          "en": "A House resolution to halt military action against Iran and Gadi Eisenkot replacing Netanyahu fed bets on de-escalation; Brent settled at $84.77 and WTI fell 5.8% to $77.20."
+        },
+        "body": {
+          "zh": "据CNBC，周五布伦特2月期货下跌6%，收于每桶84.77美元；WTI 1月期货跌5.8%，收于77.20美元。两者六周里第五周下跌。\n\n推动因素有两个：美众议院周四以微弱多数通过决议，要求未经国会授权停止对伊朗的军事行动（这是无约束力的共同决议，但民主党将于1月3日掌控两院，并承诺把结束战争列为优先事项）；以色列议会批准前总参谋长艾森科特组成少数派政府，结束内塔尼亚胡任期。大西洋理事会人士认为，艾森科特不太可能把对抗伊朗作为施政首要议题。\n\n不过运输成本仍高：高盛称11月全球原油运费平均约每桶15美元，是2025年均值的5倍。周四布伦特一度重回90美元上方，一天之内回落逾5美元。\n\n来源：[CNBC](https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html)。",
+          "en": "Brent February futures fell 6% to settle at $84.77 a barrel on Friday and WTI January futures lost 5.8% to $77.20, CNBC reported. Both were on pace for a fifth losing week in six.\n\nTwo drivers: the House narrowly passed a non-binding concurrent resolution on Thursday seeking to halt military action against Iran without congressional approval, ahead of Democrats taking both chambers on Jan. 3 with a pledge to end the war; and Israel's parliament approved a minority government under former military chief Gadi Eisenkot, ending Netanyahu's tenure. The Atlantic Council's Nate Swanson said Eisenkot is unlikely to make countering Iran his leading issue.\n\nShipping stays costly: Goldman Sachs said crude freight averaged about $15 a barrel in November, five times the 2025 average.\n\nSource: [CNBC](https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html)."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+            "lang": "en"
+          },
+          {
+            "name": "Investing.com / Reuters",
+            "url": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      },
+      {
+        "id": "nasdaq-rebounds-dec11",
+        "originalLang": "en",
+        "title": {
+          "zh": "科技股反弹，纳指周五涨1.09%，但三大指数本周均收跌",
+          "en": "Nasdaq rises 1.09% Friday as tech rebounds, but major indexes post a losing week"
+        },
+        "summary": {
+          "zh": "前一日因AI融资担忧大跌后，美光涨6%带动芯片股回升；纳指收于23587.96点，标普500涨0.28%至7066.17点，道指跌0.31%至48993.88点。",
+          "en": "After Thursday's sell-off over how the AI build-out will be financed, Micron jumped 6%; the Nasdaq closed at 23,587.96, the S&P 500 rose 0.28% to 7,066.17 and the Dow fell 0.31% to 48,993.88."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-33be69a04075b597a0b49321d8698ea1",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "state-council-cewc-followup",
+        "originalLang": "zh",
+        "title": {
+          "zh": "李强主持国常会，部署落实中央经济工作会议，废止《建设项目环境保护管理条例》",
+          "en": "Li Qiang's State Council meeting maps out follow-through on the economic work conference"
+        },
+        "summary": {
+          "zh": "12月11日国务院常务会议对落实中央经济工作会议作出安排，听取要素市场化配置综合改革试点进展，决定修改12部行政法规部分条款，废止《建设项目环境保护管理条例》。",
+          "en": "The Dec. 11 executive meeting set out how to implement the Central Economic Work Conference, reviewed factor-market reform pilots, amended parts of 12 regulations and repealed the rules on environmental protection for construction projects."
+        },
+        "sources": [
+          {
+            "name": "中国政府网",
+            "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088454.htm",
+            "lang": "zh"
+          },
+          {
+            "name": "新华网",
+            "url": "https://www.xinhuanet.com/politics/20261211/e0bff8480ddd4155947d66e6bad6dec3/c.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "caac-power-bank-ban-draft",
+        "originalLang": "zh",
+        "title": {
+          "zh": "民航局拟禁止在飞机上使用充电宝，公开征求意见至12月24日",
+          "en": "China's aviation regulator proposes banning power-bank use on flights, comments open until Dec. 24"
+        },
+        "summary": {
+          "zh": "征求意见稿规定，充电宝只能随身或放在手提行李中携带，不得托运；机上不得使用，有开关的须全程关闭。目前仍是拟议规定，尚未生效。",
+          "en": "Under the draft, power banks may only be carried on the person or in cabin bags, never checked, and may not be used in flight; those with switches must stay off. It is a proposal and not yet in force."
+        },
+        "sources": [
+          {
+            "name": "每经网",
+            "url": "https://www.nbd.com.cn/articles/2026-12-11/4675895.html",
+            "lang": "zh"
+          },
+          {
+            "name": "界面新闻",
+            "url": "https://m.jiemian.com/article/15436920.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "bilibili-summoned-anti-fraud",
+        "originalLang": "zh",
+        "title": {
+          "zh": "防范电信网络诈骗不力，哔哩哔哩被上海通信管理局约谈并限期整改",
+          "en": "Shanghai regulators summon Bilibili over anti-fraud failures and order fixes"
+        },
+        "summary": {
+          "zh": "上海市通信管理局会同市公安局反诈中心约谈B站，指其反诈主体责任落实不力、涉诈风险持续外溢，要求强化涉诈监测处置、核验APP和小程序运营主体身份。",
+          "en": "Shanghai's telecom regulator and police anti-fraud center said Bilibili failed its anti-fraud duties as fraud risks kept spreading, and ordered stronger monitoring and identity checks on app and mini-program operators."
+        },
+        "sources": [
+          {
+            "name": "工业和信息化部",
+            "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_b972ba700f854700918204c0544100a5.html",
+            "lang": "zh"
+          },
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34677413",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "gpt-6-3-astra",
+        "angle": {
+          "zh": "“用户不喜欢6.2”——从奥特曼的公开认错聊AI模型的“好用”比“聪明”更难",
+          "en": "Altman admitting users disliked 6.2: why being easy to work with is harder than being smart"
+        }
+      },
+      {
+        "storyId": "caac-power-bank-ban-draft",
+        "angle": {
+          "zh": "中美对比：两国航司对充电宝的规定有何不同，出行前该注意什么",
+          "en": "China vs. US airline power-bank rules: what travelers should check before flying"
+        }
+      }
+    ]
+  }
+}

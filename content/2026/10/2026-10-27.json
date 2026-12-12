@@ -86,7 +86,8 @@
             "url": "https://www.npr.org/2026/10/27/g-s1-150037/russia-ukraine-war",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "ukraine-talks"
       }
     ],
     "business": [
@@ -197,7 +198,8 @@
             "url": "https://www.axios.com/2026/10/27/nvidia-meta-muse-investment",
             "lang": "en"
           }
-        ]
+        ],
+        "thread": "nvidia-chips"
       }
     ],
     "world": [

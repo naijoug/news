@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://naijoug.github.io/news/schemas/threads.schema.json",
+  "title": "Zhaoxi event threads",
+  "description": "Registry of ongoing stories. A story opts in with its thread slug. Titles are bilingual.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["threads"],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Optional pointer to this schema, for editors. Ignored by the site."
+    },
+    "threads": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 40,
+      "items": { "$ref": "#/$defs/thread" }
+    }
+  },
+  "$defs": {
+    "thread": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["slug", "title"],
+      "properties": {
+        "slug": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 40,
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+          "description": "Stable slug. Used in the thread URL and in a story's thread field."
+        },
+        "title": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["zh", "en"],
+          "properties": {
+            "zh": { "type": "string", "minLength": 1, "maxLength": 40 },
+            "en": { "type": "string", "minLength": 1, "maxLength": 40 }
+          }
+        }
+      }
+    }
+  }
+}

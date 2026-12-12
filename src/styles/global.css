@@ -308,7 +308,7 @@ a:hover {
   align-items: center;
 }
 
-.nav-list li + li::before {
+.nav-list li:not(:last-child)::after {
   content: "·";
   color: var(--muted);
   margin: 0 0.72rem;
@@ -603,6 +603,18 @@ main .wrap {
   font-size: 0.8rem;
 }
 
+.day time .ui-en {
+  display: none;
+}
+
+html[data-ui="en"] .day time .ui-zh {
+  display: none;
+}
+
+html[data-ui="en"] .day time .ui-en {
+  display: block;
+}
+
 .day-links {
   display: flex;
   flex-wrap: wrap;
@@ -709,7 +721,8 @@ main .wrap {
   .skip,
   .site-footer,
   .toc,
-  .permalink {
+  .permalink,
+  .search-form {
     display: none;
   }
 
@@ -736,6 +749,11 @@ main .wrap {
 
 .ui-en {
   display: none;
+  font-family: "Fira Code", "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif;
+}
+
+.t-en {
+  font-family: "Fira Code", "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif;
 }
 
 html[data-ui="en"] .ui-zh {
@@ -1263,6 +1281,253 @@ html[data-ui="en"] .day-en {
   text-decoration: none;
 }
 
+.line-icon {
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.thread-link {
+  margin: 0.15rem 0 0;
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+}
+
+.thread-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--muted);
+  text-decoration: none;
+  min-height: 44px;
+}
+
+.thread-link a:hover {
+  color: var(--ink);
+}
+
+.picks {
+  margin-top: 2.6rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.picks h2 {
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: var(--muted);
+}
+
+.picks ol {
+  list-style: none;
+  padding: 0;
+  margin: 0.85rem 0 0;
+}
+
+.picks li + li {
+  margin-top: 0.95rem;
+}
+
+.picks a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.picks a:hover {
+  color: var(--accent);
+}
+
+.pick-angle {
+  margin-top: 0.2rem;
+  line-height: 1.7;
+}
+
+.thread-index {
+  list-style: none;
+  padding: 0;
+  margin: 0.4rem 0 0;
+}
+
+.thread-index li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.35rem 1rem;
+  align-items: baseline;
+  padding: 0.95rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.thread-index a {
+  color: inherit;
+  text-decoration: none;
+  font-size: 1.15rem;
+  letter-spacing: 0.08em;
+}
+
+.thread-index a:hover {
+  color: var(--accent);
+}
+
+.thread-index span {
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 0.8rem;
+}
+
+.week-index .day {
+  grid-template-columns: minmax(14rem, 18rem) 1fr;
+}
+
+.week-index .day time a {
+  color: var(--ink);
+  font-size: 1.05rem;
+  text-decoration: none;
+}
+
+.week-index .day time a span {
+  color: inherit;
+  font-size: inherit;
+}
+
+.week-index .day-links {
+  align-items: baseline;
+}
+
+.week-mark {
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+}
+
+.search-form {
+  margin-top: 0.4rem;
+}
+
+.search-label {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--muted);
+}
+
+.search-input {
+  width: 100%;
+  margin: 0;
+  padding: 0.65rem 0;
+  appearance: none;
+  border: 0;
+  border-bottom: 1px solid var(--ink);
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-family: "Fira Code", "Noto Serif SC", "Source Han Serif SC", "Songti SC", serif;
+  font-size: 1rem;
+}
+
+.search-input::-webkit-search-cancel-button,
+.search-input::-webkit-search-decoration {
+  appearance: none;
+}
+
+.search-input:focus,
+.search-input:focus-visible {
+  outline: none;
+  border-bottom-width: 2px;
+}
+
+.search-input::placeholder {
+  color: var(--muted);
+}
+
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 0.85rem;
+  align-items: center;
+  margin-top: 0.85rem;
+  font-family: var(--sans);
+  font-size: 0.92rem;
+}
+
+.filter-row button {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid transparent;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+
+.filter-row button[aria-pressed='true'] {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+
+.search-status {
+  margin-top: 1.1rem;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+}
+
+.search-hits {
+  list-style: none;
+  padding: 0;
+  margin: 0.4rem 0 0;
+}
+
+.search-hit {
+  padding: 0.95rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.search-hit a {
+  display: block;
+  margin-top: 0.2rem;
+  color: inherit;
+  text-decoration: none;
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.search-hit a:hover {
+  color: var(--accent);
+}
+
+.search-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.35rem;
+  align-items: baseline;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+}
+
+.search-summary {
+  margin-top: 0.25rem;
+  color: var(--ink);
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
 @media print {
   .version-summary,
   #ui-toggle {
@@ -1290,7 +1555,7 @@ html[data-ui="en"] .day-en {
     letter-spacing: 0.12em;
   }
 
-  .nav-list li + li::before {
+  .nav-list li:not(:last-child)::after {
     margin: 0 0.4rem;
   }
 
@@ -1302,5 +1567,9 @@ html[data-ui="en"] .day-en {
   .logo-word {
     letter-spacing: 0.28em;
     padding-left: 0.28em;
+  }
+
+  .week-index .day {
+    grid-template-columns: 1fr;
   }
 }

@@ -1,0 +1,719 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-12",
+  "am": {
+    "tech": [
+      {
+        "id": "gpt-6-3-astra",
+        "originalLang": "en",
+        "title": {
+          "zh": "OpenAI发布GPT-6.3 Astra：首次直接理解声音与动作，可连续工作超一天",
+          "en": "OpenAI launches GPT-6.3 Astra, its first model to perceive sound and motion directly"
+        },
+        "summary": {
+          "zh": "上一代GPT-6.2 Astra口碑平平仅一个月后，OpenAI推出新旗舰，主打编程、专业工作和视觉设计，新增可持续工作超过一天的“持久模式”，Plus等付费用户用量提高至3倍。",
+          "en": "A month after the lukewarm GPT-6.2 Astra, OpenAI's new flagship targets coding, professional work and visual design, adds a persistent mode that can work on a task for more than a day, and triples usage for paid ChatGPT plans."
+        },
+        "body": {
+          "zh": "据CNBC，OpenAI周五（美东时间12月11日）发布 **GPT-6.3 Astra**。公司称它在编程、专业工作和视觉设计上创下新高，并首次能直接感知声音和动作，把音频、语音和画面放在一起理解。新的持久模式可以让模型围绕一个任务工作超过一天。\n\nOpenAI博客称，在Terminal-Bench 4.1上它的得分高于Gemini 4 Neon和Claude Fable 5.2，单任务成本约为后者的十分之一；ChatGPT Plus、Pro和Business用户的用量提高到GPT-6.2 Astra的3倍，API标准和快速模式提速25%。模型即日起在ChatGPT、Codex和API（gpt-6.3-astra）中可用。\n\n奥特曼在吹风会上承认“6.2有些地方用户不喜欢”：它有“尖锐的聪明”，但不够好用、写作不够清楚、对意图理解不够。CNBC指出，这次发布正值OpenAI准备明年IPO，而对手Anthropic上月刚完成史上最大IPO。\n\n来源：[CNBC](https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html)、[OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/)。",
+          "en": "OpenAI on Friday (Dec. 11, ET) released **GPT-6.3 Astra**, which it says sets a new frontier in coding, professional work and visual design, CNBC reported. For the first time a model can perceive sound and motion directly, making sense of audio, speech and action together. A new persistent mode lets it work on one task for more than a day.\n\nOpenAI's blog says it beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at about one-tenth of Fable's cost per task. Usage for ChatGPT Plus, Pro and Business rises 3x over GPT-6.2 Astra, and API serving speeds rise 25%. It is live in ChatGPT, Codex and the API as gpt-6.3-astra.\n\n\"Clearly, there was stuff people didn't like about 6.2,\" Sam Altman told reporters, citing writing clarity and intent understanding. The launch comes as OpenAI prepares for an expected IPO next year, after rival Anthropic completed the largest IPO on record last month.\n\nSources: [CNBC](https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html), [OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/)."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+            "lang": "en"
+          },
+          {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "openai-shanghai-subsidiary",
+        "originalLang": "zh",
+        "title": {
+          "zh": "OpenAI在中国内地设立首家子公司，专注供应链而非大模型",
+          "en": "OpenAI sets up its first mainland China subsidiary, focused on supply chains rather than models"
+        },
+        "summary": {
+          "zh": "工商信息显示，OpenAI全资设立“奥链（上海）供应链管理有限公司”，注册资本50万元，经营范围含供应链管理、进出口、采购和电子产品销售，用于支持硬件供应链，不在中国提供ChatGPT服务。",
+          "en": "Registry records show OpenAI's wholly owned Shanghai unit, with 500,000 yuan in capital, covers supply-chain management, import-export, procurement and electronics sales to support its hardware push; it does not bring ChatGPT to China."
+        },
+        "sources": [
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34677657",
+            "lang": "zh"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/tech/tech-trends/article/3377772/openai-sets-first-mainland-china-subsidiary-focused-hardware-and-supply-chains",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "amodei-time-person-of-year",
+        "originalLang": "en",
+        "title": {
+          "zh": "《时代》周刊评选Anthropic CEO达里奥·阿莫代伊为2026年度人物",
+          "en": "TIME names Anthropic CEO Dario Amodei its 2026 Person of the Year"
+        },
+        "summary": {
+          "zh": "《时代》称，阿莫代伊推动了前沿AI的发展，也塑造了行业的安全辩论；他将在周日播出的《60分钟》采访中批评部分芯片和软件业领袖把AI安全当成简单的修bug。",
+          "en": "TIME cited Amodei's role in advancing frontier AI and shaping the industry's safety debate; in a 60 Minutes interview airing Sunday he says some chip and software leaders treat AI safety as simple bug fixing."
+        },
+        "sources": [
+          {
+            "name": "TIME",
+            "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/",
+            "lang": "en"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "trump-putin-holiday-ceasefires",
+        "originalLang": "en",
+        "title": {
+          "zh": "特朗普与普京通话：俄乌将实行两段节日停火，3404人大换俘敲定",
+          "en": "Trump says Putin agreed to two holiday ceasefires in Ukraine and a 3,404-person prisoner swap"
+        },
+        "summary": {
+          "zh": "特朗普称，普京同意12月31日至1月2日、1月6日至8日两段停火，12月24日至26日的停火仍在考虑；双方各放1702人的换俘下周进行。泽连斯基表示支持。",
+          "en": "Trump said Putin agreed to ceasefires from Dec. 31 to Jan. 2 and Jan. 6 to 8, with Dec. 24 to 26 still under consideration, and a finalized exchange of 1,702 prisoners per side next week. Zelensky voiced support."
+        },
+        "body": {
+          "zh": "**新进展**：前一天特使威特科夫和库什纳在莫斯科会见普京，周五美俄总统随即通话约45分钟。据克里姆林宫助理乌沙科夫，通话由俄方发起。\n\n特朗普在社交媒体上说，普京同意在乌克兰实行两段节日停火：12月31日至1月2日、1月6日至1月8日（东正教圣诞节），均从零点过一分开始；12月24日至26日的圣诞停火仍在考虑。特朗普还说，双方已敲定换俘，各释放1702人、共3404人，下周回家过节。中新网援引乌沙科夫称，停火由普京提议，换俘定于12月15日至16日在阿布扎比进行。\n\n据Kyiv Post，泽连斯基表示乌方支持节日停火，并确认正在准备冲突以来最大规模的换俘。需要注意的是，普京前一天在年度记者会上仍拒绝临时停火，这次停火只限节日窗口，不等于全面停火。\n\n来源：[美联社](https://apnews.com/article/trump-putin-ukraine-ceasefie-a9045cb613a418bbf6c25db995bc9abc)、[中新网](https://www.chinanews.com.cn/gj/2026/12-12/10747277.shtml)。",
+          "en": "**What's new**: a day after envoys Witkoff and Kushner met Putin in Moscow, the two presidents spoke for about 45 minutes on Friday; Kremlin aide Yury Ushakov said Moscow initiated the call.\n\nTrump wrote that Putin agreed to two holiday ceasefires in Ukraine, Dec. 31 to Jan. 2 and Jan. 6 to 8 (Orthodox Christmas), each starting one minute after midnight, while a Dec. 24 to 26 truce is still under consideration. He said a finalized prisoner exchange will send 3,404 people, 1,702 from each side, home next week. China News Service, citing Ushakov, said Putin proposed the truces and the swap is set for Dec. 15 to 16 in Abu Dhabi.\n\nZelensky said Ukraine supports the holiday truces and confirmed the largest exchange of the war is being prepared, per the Kyiv Post. Putin rejected a temporary ceasefire at his year-end press conference only a day earlier; these are holiday windows, not a general ceasefire.\n\nSources: [AP](https://apnews.com/article/trump-putin-ukraine-ceasefie-a9045cb613a418bbf6c25db995bc9abc), [Anadolu](https://aa.com.tr/en/world/trump-says-putin-agrees-to-holiday-ceasefires-prisoner-swap-with-ukraine/4156215)."
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/trump-putin-ukraine-ceasefie-a9045cb613a418bbf6c25db995bc9abc",
+            "lang": "en"
+          },
+          {
+            "name": "Anadolu Agency",
+            "url": "https://aa.com.tr/en/world/trump-says-putin-agrees-to-holiday-ceasefires-prisoner-swap-with-ukraine/4156215",
+            "lang": "en"
+          },
+          {
+            "name": "中新网",
+            "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747277.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "Kyiv Post",
+            "url": "https://www.kyivpost.com/post/92758",
+            "lang": "en"
+          }
+        ],
+        "thread": "ukraine-talks"
+      },
+      {
+        "id": "senate-advances-stopgap-85-14",
+        "originalLang": "en",
+        "title": {
+          "zh": "美参议院以85比14推进临时拨款案，斯科特撤回阻挠，停摆有望避免",
+          "en": "Senate advances stopgap 85-14 as Rick Scott lifts his hold, likely averting a shutdown"
+        },
+        "summary": {
+          "zh": "更新：程序性投票通过，拨款将维持到明年3月19日。共和党参议员斯科特此前因夏令时提案卡住表决，在特朗普表态后同意放行；最终表决需在美东午夜前完成。",
+          "en": "Update: the procedural vote passed on a bill funding most agencies through March 19. Sen. Rick Scott, who had stalled it over a daylight-saving proposal, agreed to let it proceed after Trump weighed in; final passage was due before midnight ET."
+        },
+        "body": {
+          "zh": "**新进展**：周五美参议院以85比14通过程序性投票，开始审议众议院已通过的临时拨款案（CR），为大部分联邦机构提供资金至3月19日。\n\n据CNBC，佛罗里达州共和党参议员里克·斯科特此前因夏令时提案阻挠最终表决。特朗普在Truth Social上表示支持斯科特的法案，但说不应妨碍政府拨款；斯科特随后同意周五晚放行。参议院需要绕过程序规则，在美东时间午夜（北京时间周六13:00）资金到期前完成最终表决。截至本期发稿，最终表决结果尚未公布。\n\n另据The Hill，民主党参议员达克沃斯提出削减对伊朗进攻行动经费的修正案，被共和党阻止强制表决。\n\n来源：[CNBC](https://www.cnbc.com/2026/12/11/government-shutdown-senate.html)、[NBC News](https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838)。",
+          "en": "**What's new**: on Friday the Senate voted 85-14 to take up the House-passed continuing resolution, which funds most federal agencies through March 19.\n\nSen. Rick Scott (R-Fla.) had held up a final vote over a daylight-saving-time proposal, CNBC reported. Trump backed Scott's bill on Truth Social but said it should not get in the way of funding the government, and Scott agreed to let the vote go ahead Friday evening. Senators still had to waive rules to pass the bill before funding lapsed at midnight ET. The final result had not been reported when this edition went out.\n\nSeparately, Republicans blocked a forced vote on Sen. Tammy Duckworth's amendment to cut funding for offensive operations against Iran, The Hill reported.\n\nSources: [CNBC](https://www.cnbc.com/2026/12/11/government-shutdown-senate.html), [NBC News](https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838)."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+            "lang": "en"
+          },
+          {
+            "name": "NBC News",
+            "url": "https://www.nbcnews.com/politics/congress/senate-votes-short-term-funding-bill-avert-shutdown-weekend-rcna613838",
+            "lang": "en"
+          },
+          {
+            "name": "The Hill",
+            "url": "https://thehill.com/homenews/senate/6275003-duckworth-fails-iran-funding-vote/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "hormuz-ban-israel-port-calls",
+        "originalLang": "en",
+        "title": {
+          "zh": "伊朗宣布：明年起停靠以色列港口的船只，两年内禁过霍尔木兹",
+          "en": "Iran says ships calling at Israeli ports from Jan. 1 will be barred from Hormuz for two years"
+        },
+        "summary": {
+          "zh": "伊朗“波斯湾海峡管理局”称，2027年1月1日起停靠以色列港口的船只24个月内不得通过霍尔木兹海峡，与以色列有所有权、始发地、目的地或租船关联的船只继续禁行。",
+          "en": "Iran's Persian Gulf Strait Authority said vessels calling at Israeli ports from Jan. 1, 2027 will be barred from the strait for 24 months, and ships tied to Israel by ownership, origin, destination or charter remain banned."
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know",
+            "lang": "en"
+          },
+          {
+            "name": "Iran International",
+            "url": "https://www.iranintl.com/en/202612107460",
+            "lang": "en"
+          },
+          {
+            "name": "Seatrade Maritime",
+            "url": "https://www.seatrade-maritime.com/security/iran-closes-hormuz-to-vessels-calling-israeli-ports",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      }
+    ],
+    "business": [
+      {
+        "id": "oil-plunges-6pct-deescalation-hopes",
+        "originalLang": "en",
+        "title": {
+          "zh": "伊朗战事降温预期升温，布伦特原油单日暴跌6%至84.77美元",
+          "en": "Brent plunges 6% to $84.77 as US and Israeli politics raise hopes of Iran de-escalation"
+        },
+        "summary": {
+          "zh": "美众议院通过要求停止对伊军事行动的决议、以色列新总理艾森科特上任，市场押注战事降温；布伦特收于84.77美元，WTI跌5.8%至77.20美元。",
+          "en": "A House resolution to halt military action against Iran and Gadi Eisenkot replacing Netanyahu fed bets on de-escalation; Brent settled at $84.77 and WTI fell 5.8% to $77.20."
+        },
+        "body": {
+          "zh": "据CNBC，周五布伦特2月期货下跌6%，收于每桶84.77美元；WTI 1月期货跌5.8%，收于77.20美元。两者六周里第五周下跌。\n\n推动因素有两个：美众议院周四以微弱多数通过决议，要求未经国会授权停止对伊朗的军事行动（这是无约束力的共同决议，但民主党将于1月3日掌控两院，并承诺把结束战争列为优先事项）；以色列议会批准前总参谋长艾森科特组成少数派政府，结束内塔尼亚胡任期。大西洋理事会人士认为，艾森科特不太可能把对抗伊朗作为施政首要议题。\n\n不过运输成本仍高：高盛称11月全球原油运费平均约每桶15美元，是2025年均值的5倍。周四布伦特一度重回90美元上方，一天之内回落逾5美元。\n\n来源：[CNBC](https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html)。",
+          "en": "Brent February futures fell 6% to settle at $84.77 a barrel on Friday and WTI January futures lost 5.8% to $77.20, CNBC reported. Both were on pace for a fifth losing week in six.\n\nTwo drivers: the House narrowly passed a non-binding concurrent resolution on Thursday seeking to halt military action against Iran without congressional approval, ahead of Democrats taking both chambers on Jan. 3 with a pledge to end the war; and Israel's parliament approved a minority government under former military chief Gadi Eisenkot, ending Netanyahu's tenure. The Atlantic Council's Nate Swanson said Eisenkot is unlikely to make countering Iran his leading issue.\n\nShipping stays costly: Goldman Sachs said crude freight averaged about $15 a barrel in November, five times the 2025 average.\n\nSource: [CNBC](https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html)."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+            "lang": "en"
+          },
+          {
+            "name": "Investing.com / Reuters",
+            "url": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      },
+      {
+        "id": "nasdaq-rebounds-dec11",
+        "originalLang": "en",
+        "title": {
+          "zh": "科技股反弹，纳指周五涨1.09%，但三大指数本周均收跌",
+          "en": "Nasdaq rises 1.09% Friday as tech rebounds, but major indexes post a losing week"
+        },
+        "summary": {
+          "zh": "前一日因AI融资担忧大跌后，美光涨6%带动芯片股回升；纳指收于23587.96点，标普500涨0.28%至7066.17点，道指跌0.31%至48993.88点。",
+          "en": "After Thursday's sell-off over how the AI build-out will be financed, Micron jumped 6%; the Nasdaq closed at 23,587.96, the S&P 500 rose 0.28% to 7,066.17 and the Dow fell 0.31% to 48,993.88."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-33be69a04075b597a0b49321d8698ea1",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "state-council-cewc-followup",
+        "originalLang": "zh",
+        "title": {
+          "zh": "李强主持国常会，部署落实中央经济工作会议，废止《建设项目环境保护管理条例》",
+          "en": "Li Qiang's State Council meeting maps out follow-through on the economic work conference"
+        },
+        "summary": {
+          "zh": "12月11日国务院常务会议对落实中央经济工作会议作出安排，听取要素市场化配置综合改革试点进展，决定修改12部行政法规部分条款，废止《建设项目环境保护管理条例》。",
+          "en": "The Dec. 11 executive meeting set out how to implement the Central Economic Work Conference, reviewed factor-market reform pilots, amended parts of 12 regulations and repealed the rules on environmental protection for construction projects."
+        },
+        "sources": [
+          {
+            "name": "中国政府网",
+            "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088454.htm",
+            "lang": "zh"
+          },
+          {
+            "name": "新华网",
+            "url": "https://www.xinhuanet.com/politics/20261211/e0bff8480ddd4155947d66e6bad6dec3/c.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "caac-power-bank-ban-draft",
+        "originalLang": "zh",
+        "title": {
+          "zh": "民航局拟禁止在飞机上使用充电宝，公开征求意见至12月24日",
+          "en": "China's aviation regulator proposes banning power-bank use on flights, comments open until Dec. 24"
+        },
+        "summary": {
+          "zh": "征求意见稿规定，充电宝只能随身或放在手提行李中携带，不得托运；机上不得使用，有开关的须全程关闭。目前仍是拟议规定，尚未生效。",
+          "en": "Under the draft, power banks may only be carried on the person or in cabin bags, never checked, and may not be used in flight; those with switches must stay off. It is a proposal and not yet in force."
+        },
+        "sources": [
+          {
+            "name": "每经网",
+            "url": "https://www.nbd.com.cn/articles/2026-12-11/4675895.html",
+            "lang": "zh"
+          },
+          {
+            "name": "界面新闻",
+            "url": "https://m.jiemian.com/article/15436920.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "bilibili-summoned-anti-fraud",
+        "originalLang": "zh",
+        "title": {
+          "zh": "防范电信网络诈骗不力，哔哩哔哩被上海通信管理局约谈并限期整改",
+          "en": "Shanghai regulators summon Bilibili over anti-fraud failures and order fixes"
+        },
+        "summary": {
+          "zh": "上海市通信管理局会同市公安局反诈中心约谈B站，指其反诈主体责任落实不力、涉诈风险持续外溢，要求强化涉诈监测处置、核验APP和小程序运营主体身份。",
+          "en": "Shanghai's telecom regulator and police anti-fraud center said Bilibili failed its anti-fraud duties as fraud risks kept spreading, and ordered stronger monitoring and identity checks on app and mini-program operators."
+        },
+        "sources": [
+          {
+            "name": "工业和信息化部",
+            "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_b972ba700f854700918204c0544100a5.html",
+            "lang": "zh"
+          },
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34677413",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "gpt-6-3-astra",
+        "angle": {
+          "zh": "“用户不喜欢6.2”——从奥特曼的公开认错聊AI模型的“好用”比“聪明”更难",
+          "en": "Altman admitting users disliked 6.2: why being easy to work with is harder than being smart"
+        }
+      },
+      {
+        "storyId": "caac-power-bank-ban-draft",
+        "angle": {
+          "zh": "中美对比：两国航司对充电宝的规定有何不同，出行前该注意什么",
+          "en": "China vs. US airline power-bank rules: what travelers should check before flying"
+        }
+      }
+    ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "meta-blocks-ai-agents-whatsapp",
+        "originalLang": "en",
+        "title": {
+          "en": "Meta will block general-purpose AI agents on WhatsApp from Monday, Dec. 14",
+          "zh": "Meta将从12月14日（周一）起禁止通用AI智能体接入WhatsApp"
+        },
+        "summary": {
+          "en": "Meta says general-purpose AI assistants may not use the WhatsApp Business API, and the ban covers its own Muse agent. Rival agent Instinct is moving users to calls, SMS, Signal and Telegram, and the UK's CMA is investigating the block.",
+          "zh": "Meta表示，通用AI助手不得使用WhatsApp Business API，禁令也适用于自家的Muse智能体。竞争对手Instinct正把用户迁移到电话、短信、Signal和Telegram，英国竞争与市场管理局已就这一禁令展开调查。"
+        },
+        "body": {
+          "en": "Starting Monday, Dec. 14, people who use AI agents inside WhatsApp for tasks such as restaurant bookings, flights or paying bills will have to reach those agents another way, CNET reported. A Meta spokesperson told CNET: \"General purpose AI assistants are not permitted to use the WhatsApp Business API.\" The restriction applies to Meta's own agent, Muse, as well.\n\n- **Instinct**, a popular agent that works through WhatsApp, says users can already reach it by phone call, text, RCS, Signal and Telegram, and that ongoing tasks will move to the channel users choose. It will remain on WhatsApp in Europe, Brazil and Turkey, and its CEO Noah Shinn has confirmed plans for a standalone app.\n- The UK **Competition and Markets Authority** is investigating whether Meta is abusing its market power with the block, which could force it to restore access for third-party agents in some places.\n\nSources: [CNET](https://www.cnet.com/tech/services-and-software/meta-is-blocking-ai-agents-from-whatsapp/), [Engadget](https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/).",
+          "zh": "据CNET报道，从12月14日（周一）起，在WhatsApp里用AI智能体订餐厅、订机票或缴账单的用户，将不得不改用其他渠道联系这些智能体。Meta发言人告诉CNET：“通用AI助手不得使用WhatsApp Business API。”这一限制同样适用于Meta自家的智能体Muse。\n\n- 通过WhatsApp提供服务的热门智能体**Instinct**表示，用户已经可以通过电话、短信、RCS、Signal和Telegram联系它，进行中的任务会迁移到用户选择的渠道。它在欧洲、巴西和土耳其仍可在WhatsApp上使用，首席执行官Noah Shinn也确认计划推出独立应用。\n- 英国**竞争与市场管理局（CMA）**正在调查Meta是否借此滥用市场支配地位，结果可能迫使Meta在部分地区恢复第三方智能体的接入。\n\n来源：[CNET](https://www.cnet.com/tech/services-and-software/meta-is-blocking-ai-agents-from-whatsapp/)、[Engadget](https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/)。"
+        },
+        "sources": [
+          {
+            "name": "CNET",
+            "url": "https://www.cnet.com/tech/services-and-software/meta-is-blocking-ai-agents-from-whatsapp/",
+            "lang": "en"
+          },
+          {
+            "name": "Engadget",
+            "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "thinking-machines-inkling-2-mini-base",
+        "originalLang": "en",
+        "title": {
+          "en": "Thinking Machines releases Inkling 2 Mini Base, a 26.4B open-weight base model",
+          "zh": "Thinking Machines发布Inkling 2 Mini Base：264亿参数的开放权重基础模型"
+        },
+        "summary": {
+          "en": "The lab released the pretrained checkpoint behind Inkling 2 Mini under Apache 2.0, on Hugging Face and Tinker, so researchers can study model character and alignment before assistant post-training.",
+          "zh": "该实验室以Apache 2.0许可在Hugging Face和Tinker上公开了Inkling 2 Mini的预训练检查点，供研究者在助手化后训练之前研究模型的性格与对齐问题。"
+        },
+        "body": {
+          "en": "Thinking Machines Lab said on Dec. 11 that it is releasing **Inkling 2 Mini Base**, the base checkpoint from which Inkling 2 Mini was post-trained, \"to facilitate open research into model character and alignment.\"\n\nUnlike assistant models, a base model does not answer like a chatbot; it continues the text it is given. The company says this lets researchers study what models are like without assistant training, including how character training shapes the personas models adopt. The weights are open and available on Hugging Face and through Tinker.\n\nSource: [Thinking Machines Lab](https://thinkingmachines.ai/news/inkling-2-mini-base/).",
+          "zh": "Thinking Machines Lab于12月11日宣布发布**Inkling 2 Mini Base**，即Inkling 2 Mini后训练之前的基础检查点，目的是“促进关于模型性格与对齐的开放研究”。\n\n与助手模型不同，基础模型不会像聊天机器人那样回答问题，而是续写给定的文本。公司表示，这让研究者可以在不受助手训练影响的情况下研究模型本身，包括性格训练如何塑造模型所呈现的人格。模型权重开放，可在Hugging Face和Tinker上获取。\n\n来源：[Thinking Machines Lab](https://thinkingmachines.ai/news/inkling-2-mini-base/)。"
+        },
+        "sources": [
+          {
+            "name": "Thinking Machines Lab",
+            "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+            "lang": "en"
+          },
+          {
+            "name": "Hugging Face",
+            "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "maryland-emergency-ai-cyberattacks",
+        "originalLang": "en",
+        "title": {
+          "en": "Maryland declares a state of emergency over AI-driven cyberattacks, a first for a US state",
+          "zh": "马里兰州因AI驱动的网络攻击宣布紧急状态，为美国各州首次"
+        },
+        "summary": {
+          "en": "Gov. Wes Moore declared the emergency on Dec. 11 after attacks that knocked the state's BEACON unemployment-insurance portal offline, pausing new claims and weekly certifications.",
+          "zh": "州长韦斯·摩尔于12月11日宣布紧急状态，此前一系列攻击导致该州BEACON失业保险门户下线，新申领和每周认证暂停。"
+        },
+        "body": {
+          "en": "Maryland Gov. Wes Moore declared a state of emergency to protect residents against recent AI-driven cyber incidents, making Maryland the first US state to do so, according to AP. One of the attacks knocked the BEACON unemployment insurance portal offline.\n\nThe shutdown pauses new claims and weekly certifications. About 90% of current claimants had already certified and are expected to be paid this week. No restoration date has been announced, and the state is developing alternative filing options.\n\nSources: [Office of Governor Wes Moore](https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc), [Maryland Department of Labor](https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml).",
+          "zh": "马里兰州州长韦斯·摩尔宣布进入紧急状态，以应对近期由AI驱动的网络攻击。据美联社报道，马里兰是美国首个因此宣布紧急状态的州。其中一次攻击导致BEACON失业保险门户下线。\n\n门户关闭期间，新申领和每周认证暂停。约90%的现有申领人此前已完成认证，预计本周可以领到款项。官方尚未公布恢复时间，州政府正在准备替代的申领方式。\n\n来源：[马里兰州州长办公室](https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc)、[马里兰州劳工部](https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml)。"
+        },
+        "sources": [
+          {
+            "name": "Office of Governor Wes Moore",
+            "url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292",
+            "lang": "en"
+          },
+          {
+            "name": "Maryland Department of Labor",
+            "url": "https://labor.maryland.gov/unemployment-insurance/beacon-cybersecurity-faqs.shtml",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "serbia-baric-explosives-factory-blast",
+        "originalLang": "en",
+        "title": {
+          "en": "Blast at Serbian explosives factory near Belgrade injures about 700; deaths reported",
+          "zh": "贝尔格莱德附近塞尔维亚军工炸药厂爆炸，约700人受伤、多人死亡"
+        },
+        "summary": {
+          "en": "A blast around 3 a.m. local time Saturday at the Prva Iskra plant in Barič set off a chain of explosions, damaged homes across the town and forced an evacuation. Authorities confirmed deaths, including a firefighter, but had not released a full toll.",
+          "zh": "当地时间周六凌晨3时左右，巴里奇镇的Prva Iskra工厂发生爆炸并引发连环爆炸，全镇房屋普遍受损，居民被疏散。当局确认有人死亡，其中包括一名消防员，但尚未公布完整死亡人数。"
+        },
+        "body": {
+          "en": "A powerful blast early Saturday at the Prva Iskra defence-industry factory, which produces TNT and other high explosives in Barič, a town of about 6,600 near Belgrade, injured at least 700 people and left an unknown number dead, The Guardian reported. The explosion could be heard for several kilometres and triggered several smaller explosions; Serbia's seismological institute recorded a 2.8-magnitude tremor.\n\n- Emergency services chief Luka Causic said the blast began in a facility for drying explosives and caused a chain reaction. Firefighters stopped the fire from spreading to a part of the factory holding far more explosives.\n- Nearly every house in the area was damaged. Barič was evacuated, displaced residents were housed in schools, and officials warned that local drinking water was contaminated.\n- Prosecutors have opened an investigation into the cause and possible responsibility.\n\nSources: [The Guardian](https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area), [AP](https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d).",
+          "zh": "据《卫报》报道，当地时间周六清晨，贝尔格莱德附近、人口约6600人的巴里奇镇发生剧烈爆炸，事发地是生产TNT等烈性炸药的国防工业企业Prva Iskra。爆炸造成至少700人受伤，死亡人数尚不清楚。爆炸声传到数公里外，并引发多次较小的爆炸；塞尔维亚地震研究所记录到当地2.8级震动。\n\n- 应急部门负责人卢卡·乔西奇说，爆炸始于一处炸药烘干设施，并引发连锁反应。消防员阻止了火势蔓延到存放更多炸药的厂区。\n- 当地几乎所有房屋都受损。巴里奇镇被疏散，无家可归的居民被安置在学校，官员警告当地饮用水受到污染。\n- 检方已就事故原因和可能的责任展开调查。\n\n来源：[卫报](https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area)、[美联社](https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d)。"
+        },
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/serbia-explosion-arms-factory-baric-e6940789caa2282d1989085cf315694d",
+            "lang": "en"
+          },
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.com/news/live/cv5y1kekj08jt",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "milwaukee-islamic-center-shooting",
+        "originalLang": "en",
+        "title": {
+          "en": "Police call Milwaukee mosque shooting a targeted attack on the Muslim community",
+          "zh": "密尔沃基清真寺枪击案：警方称是针对穆斯林社区的蓄意袭击"
+        },
+        "summary": {
+          "en": "A 19-year-old opened fire outside the Islamic Da'wa Center during Friday prayers, killing volunteer security guard David Alston, 21, and wounding another person before an armed bystander shot him.",
+          "zh": "周五礼拜期间，一名19岁男子在伊斯兰宣教中心外开枪，打死21岁的志愿安保人员戴维·阿尔斯顿，另有一人受伤，随后被一名持枪旁观者击毙。调查人员正在审查一份据信出自枪手的白人民族主义宣言。"
+        },
+        "body": {
+          "en": "Milwaukee police were called to the mosque at 1:18 p.m. local time Friday. According to police, the gunman opened fire as soon as he got out of a vehicle and shot his first victim as he walked toward the mosque; an armed person who saw the shooting engaged him before he could enter. Worshippers inside were about 15 minutes into the Friday prayer service.\n\n\"Based on our preliminary investigation, we believe this was a targeted attack on the Muslim community,\" Police Chief Jeffrey Norman said. Police found multiple firearms, ammunition magazines and ballistic armor bearing a swastika at the scene. The Milwaukee County Medical Examiner's office confirmed the man killed was David Alston, 21, who volunteered on the mosque's security team on weekends.\n\nSources: [NBC News](https://www.nbcnews.com/news/us-news/know-deadly-milwaukee-islamic-dawa-center-shooting-rcna614164), [AP](https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d).",
+          "zh": "当地时间周五下午1时18分，密尔沃基警方接到报警。警方称，枪手一下车就开枪，走向清真寺途中击中第一名受害者；一名目睹枪击的持枪者在他进入清真寺前将其击倒。当时寺内信众的周五礼拜已进行约15分钟。\n\n警察局长杰弗里·诺曼说：“根据初步调查，我们认为这是一起针对穆斯林社区的蓄意袭击。”警方在现场发现多支枪械、弹匣和带有纳粹标志的防弹装备。密尔沃基县法医办公室确认，遇难者是21岁的戴维·阿尔斯顿，他周末在清真寺安保团队做志愿者。\n\n来源：[NBC新闻](https://www.nbcnews.com/news/us-news/know-deadly-milwaukee-islamic-dawa-center-shooting-rcna614164)、[美联社](https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d)。"
+        },
+        "sources": [
+          {
+            "name": "NBC News",
+            "url": "https://www.nbcnews.com/news/us-news/know-deadly-milwaukee-islamic-dawa-center-shooting-rcna614164",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/milwaukee-islamic-center-shooting-9e6ad45982e6f4b4946b11d5bf33ec0d",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "senate-passes-stopgap-82-14",
+        "originalLang": "en",
+        "title": {
+          "en": "Update: Senate passes stopgap 82-14, sending it to Trump and averting a shutdown",
+          "zh": "更新：美参议院以82比14通过临时拨款案，送交特朗普签署，停摆得以避免"
+        },
+        "summary": {
+          "en": "New since this morning's procedural vote: the Senate gave final approval hours before the midnight deadline. The bill funds most federal agencies through March 19, 2027, and now goes to President Trump.",
+          "zh": "相比今早的程序性投票有新进展：参议院在午夜截止前数小时完成最终表决。法案为大多数联邦机构提供资金至2027年3月19日，现已送交特朗普总统。"
+        },
+        "body": {
+          "en": "The Senate passed legislation Friday to fund most federal agencies through March 19, 2027, averting a partial government shutdown and sending the measure to President Trump for his signature, Anadolu reported. The final vote was 82-14, after the 85-14 procedural vote covered in this morning's edition. The House passed the amended bill Wednesday by 344-74. The extension gives lawmakers about three more months to negotiate longer-term spending.\n\nSources: [AP](https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74), [Anadolu](https://www.aa.com.tr/en/americas/us-senate-passes-government-funding-bill-sends-it-to-trump-for-signature/4156442).",
+          "zh": "据阿纳多卢通讯社报道，美国参议院周五通过法案，为大多数联邦机构提供资金至2027年3月19日，避免了部分政府停摆，法案已送交特朗普总统签署。最终表决结果为82比14，此前今早刊已报道85比14的程序性投票。众议院周三以344比74通过了修改后的法案。这次延期让国会多出约三个月时间谈判更长期的拨款安排。\n\n来源：[美联社](https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74)、[阿纳多卢通讯社](https://www.aa.com.tr/en/americas/us-senate-passes-government-funding-bill-sends-it-to-trump-for-signature/4156442)。"
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74",
+            "lang": "en"
+          },
+          {
+            "name": "Anadolu Agency",
+            "url": "https://www.aa.com.tr/en/americas/us-senate-passes-government-funding-bill-sends-it-to-trump-for-signature/4156442",
+            "lang": "en"
+          },
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.com/news/articles/cwj0538ngd21o",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "hormuz-tanker-hit-unknown-projectile",
+        "thread": "hormuz",
+        "originalLang": "en",
+        "title": {
+          "en": "Update: UKMTO says an outbound tanker was hit by an unknown projectile near Hormuz",
+          "zh": "更新：英国海事机构称一艘驶出霍尔木兹海峡的油轮被不明发射物击中"
+        },
+        "summary": {
+          "en": "New incident: UKMTO said a tanker was struck on its port side about 15 nautical miles northeast of Khasab, Oman, at 1535 UTC on Dec. 11. All crew were safe; the vessel and the projectile's origin were not disclosed.",
+          "zh": "新事件：英国海上贸易行动办公室称，12月11日23时35分（北京时间），一艘油轮在阿曼哈萨布东北约15海里处左舷被击中。全体船员安全，船名和发射物来源未公布。"
+        },
+        "sources": [
+          {
+            "name": "Anadolu Agency",
+            "url": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency/4156437",
+            "lang": "en"
+          },
+          {
+            "name": "Al Arabiya English",
+            "url": "https://english.alarabiya.net/News/gulf/2026/12/12/tanker-struck-by-unknown-projectile-near-strait-of-hormuz-ukmto-says",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "netflix-world-cup-us-rights",
+        "originalLang": "en",
+        "title": {
+          "en": "Netflix outbids Amazon and Fox-Univision for US rights to the 2030 and 2034 World Cups",
+          "zh": "Netflix击败亚马逊和福克斯-Univision，拿下2030、2034年世界杯美国转播权"
+        },
+        "summary": {
+          "en": "People familiar with the matter told CNBC that Netflix bid about $3.8 billion for both men's tournaments, significantly more than rivals. All matches will be on every Netflix tier; Fox, the US rights holder for the last three World Cups, said it will not retain them.",
+          "zh": "知情人士告诉CNBC，Netflix为两届男足世界杯出价约38亿美元，明显高于竞争对手。所有比赛将在Netflix各档订阅中播出；连续三届持有美国转播权的福克斯表示将失去这一权利。"
+        },
+        "body": {
+          "en": "Netflix secured the US broadcast rights for both the 2030 and 2034 men's World Cups, outbidding Amazon and a combined bid from Fox and Univision, CNBC reported, citing people familiar with the matter. Netflix bid about $3.8 billion for both tournaments. It will acquire English- and Spanish-language rights, adding to its existing US rights for the 2027 and 2031 Women's World Cups.\n\nFox said in a statement that FIFA had told it it would not retain the rights, warning that putting the tournament \"behind an exclusive paywall\" reduces accessibility. All matches will be available across all Netflix subscriber tiers, and Netflix plans partnerships with bars, restaurants and other public viewing places, one person said. Whether some matches, such as US team games, might be sublicensed to a broadcast network has not been decided.\n\nSources: [CNBC](https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html), [Axios](https://www.axios.com/2026/12/11/netflix-mens-fifa-world-cup-rights-2030-2034).",
+          "zh": "据CNBC援引知情人士报道，Netflix获得2030年和2034年两届男足世界杯的美国转播权，击败了亚马逊以及福克斯与Univision的联合报价。Netflix为两届赛事出价约38亿美元，将获得英语和西班牙语转播权，并与其已持有的2027年和2031年女足世界杯美国转播权形成补充。\n\n福克斯发表声明称，国际足联已告知它将不再保留转播权，并警告把这项赛事“藏在独家付费墙之后”会降低可及性。一名知情人士说，所有比赛都将在Netflix各档订阅中提供，Netflix还计划与酒吧、餐厅等公共观赛场所合作。美国队比赛等部分场次是否会转授权给广播电视网，目前尚未决定。\n\n来源：[CNBC](https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html)、[Axios](https://www.axios.com/2026/12/11/netflix-mens-fifa-world-cup-rights-2030-2034)。"
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+            "lang": "en"
+          },
+          {
+            "name": "Axios",
+            "url": "https://www.axios.com/2026/12/11/netflix-mens-fifa-world-cup-rights-2030-2034",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/netflix-world-cup-a6b8a97a87f50a16f09a32ae26b90735",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "kirkbi-full-control-merlin",
+        "originalLang": "en",
+        "title": {
+          "en": "Lego owner Kirkbi to buy the remaining 52.5% of Legoland operator Merlin Entertainments",
+          "zh": "乐高母公司Kirkbi将收购乐高乐园运营商默林娱乐剩余52.5%股权"
+        },
+        "summary": {
+          "en": "Kirkbi agreed to buy out Blackstone and CPP Investments, taking full ownership of Merlin, which runs Legoland, Alton Towers and other attractions for more than 60 million visitors a year. The price was not disclosed; completion is expected in the first half of 2027.",
+          "zh": "Kirkbi同意收购黑石和加拿大养老金计划投资委员会持有的股权，从而全资拥有默林娱乐。默林运营乐高乐园、奥尔顿塔等景点，每年接待游客超过6000万人次。交易价格未披露，预计2027年上半年完成。"
+        },
+        "body": {
+          "en": "The firm that owns Lego Holding has been a Merlin shareholder since 2005 and said on Friday it would acquire the 52.5% of shares it did not already own, the BBC reported. Merlin operates attractions in 20 countries. The deal is subject to merger control and foreign investment clearances.\n\nFourth-generation Lego owner and chair Thomas Kirk Kristiansen said the Legoland resorts \"have always been particularly close to our hearts.\" LEGO Holding CEO Niels B. Christiansen said the company looks forward to accelerating the transformation of the business and bringing the Legoland and Lego brands closer together.\n\nSource: [BBC News](https://www.bbc.com/news/articles/cmn50nrwykewo).",
+          "zh": "据BBC报道，持有乐高控股的Kirkbi自2005年起就是默林的股东，周五宣布将收购其尚未持有的52.5%股权。默林在20个国家运营景点。交易尚需通过反垄断和外资审查。\n\n乐高家族第四代成员、董事长托马斯·柯克·克里斯蒂安森说，乐高乐园度假区“一直是我们心头所爱”。乐高控股首席执行官尼尔斯·克里斯蒂安森表示，期待加快业务转型，让乐高乐园和乐高品牌走得更近。\n\n来源：[BBC新闻](https://www.bbc.com/news/articles/cmn50nrwykewo)。"
+        },
+        "sources": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.com/news/articles/cmn50nrwykewo",
+            "lang": "en"
+          },
+          {
+            "name": "KIRKBI",
+            "url": "https://www.kirkbi.com/press-releases/2026/lego-brand-owner-announces-agreement-to-acquire-merlin-entertainments/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "mofcom-summons-gm-us-automakers",
+        "originalLang": "zh",
+        "title": {
+          "zh": "商务部确认约谈通用汽车等美国车企，反对美方推动《2026年网联汽车安全法案》",
+          "en": "China's commerce ministry confirms it summoned GM and other US automakers"
+        },
+        "summary": {
+          "zh": "商务部12日表示，近日约谈通用汽车等美国车企，了解《2026年网联汽车安全法案》具体情况，提醒有关企业不要做有损中美经贸关系稳定的事，必要时将采取措施维护中国企业合法权益。",
+          "en": "The ministry said on Dec. 12 that it recently summoned General Motors and other US automakers to learn about the 2026 Connected Vehicle Security Act, warned them not to harm stable China-US economic ties, and said it will act if needed to protect Chinese companies."
+        },
+        "body": {
+          "zh": "商务部新闻发言人12月12日答记者问时说，美方近年来对中国汽车加征高额关税、限制参加政府采购、出台歧视性补贴政策、限制网联车软硬件及整车在美使用，现在又以所谓安全风险为由加快推动《2026年网联汽车安全法案》，拟限制中国网联汽车及相关软硬件在美进口、生产和销售，“中方对此高度关注，坚决反对”。\n\n发言人说，部分企业既在中美汽车合作中受益，又作出不利于汽车领域合作的表态。近日，商务部约谈了通用汽车等美国车企，了解相关法案具体情况，提醒有关企业不要做有损中美经贸关系稳定的事，共同维护全球汽车产业链供应链稳定。中方将密切关注事态后续发展，必要时将采取措施坚决维护中国企业正当合法权益。\n\n来源：[商务部](https://www.mofcom.gov.cn/syxwfb/art/2026/art_1998f95b49884b6f8e31d710b0ac46aa.html)。",
+          "en": "Answering reporters on Dec. 12, a Ministry of Commerce spokesperson said the US has in recent years imposed high tariffs on Chinese cars, restricted their participation in government procurement, introduced discriminatory subsidies and limited the use of connected-vehicle software, hardware and whole vehicles in the US. Now, citing so-called security risks, it is speeding up the 2026 Connected Vehicle Security Act, which would restrict the import, production and sale of Chinese connected vehicles and related software and hardware. \"China is highly concerned and firmly opposed,\" the spokesperson said.\n\nThe spokesperson said some companies that benefit from China-US auto cooperation have made statements unhelpful to cooperation in the sector. The ministry recently summoned General Motors and other US automakers to learn about the bill and reminded them not to do anything that harms stable China-US economic and trade relations, so as to jointly safeguard global auto supply chains. China will follow developments closely and, if necessary, take measures to protect the legitimate rights of Chinese companies.\n\nSource: [Ministry of Commerce](https://www.mofcom.gov.cn/syxwfb/art/2026/art_1998f95b49884b6f8e31d710b0ac46aa.html)."
+        },
+        "sources": [
+          {
+            "name": "商务部",
+            "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_1998f95b49884b6f8e31d710b0ac46aa.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "huawei-revenue-trillion-ascend-million",
+        "originalLang": "zh",
+        "title": {
+          "zh": "华为徐直军：今年营收有望突破万亿元，昇腾发货量突破百万",
+          "en": "Huawei expects 2026 revenue above 1 trillion yuan as Ascend shipments top 1 million"
+        },
+        "summary": {
+          "zh": "华为轮值董事长徐直军在2026全球核心供应伙伴大会上说，公司今年经营稳健，营收有望超过历史最高值、突破万亿元人民币；昇腾发货大幅增长、超出年初预期，未来5年有望取得10倍增长。",
+          "en": "Rotating chairman Xu Zhijun said 2026 revenue is expected to beat Huawei's record and exceed 1 trillion yuan, and that Ascend shipments grew beyond the year's forecast, with tenfold growth seen over five years."
+        },
+        "body": {
+          "zh": "华为“心声社区”12日公布了徐直军的致辞。他表示，华为经受住了最严峻的考验，今年整体表现好于预期。他还说，昇腾芯片将以几乎一年一代、每代算力翻倍的速度持续演进。中国日报按约1497亿美元换算了万亿元营收。\n\n来源：[中国日报](https://www.chinadaily.com.cn/a/202612/12/WS6b1ce565e4b03ebf851a1d20.html)、[新浪财经](https://finance.sina.com.cn/stock/roll/2026-12-12/doc-inkcvtyq5494248.shtml)。",
+          "en": "Huawei's internal community published Xu's remarks on Dec. 12. He said Huawei had weathered its most severe test and performed better than expected this year, and that Ascend chips will keep evolving at nearly one generation a year, with computing power doubling each generation. China Daily put the 1 trillion yuan revenue figure at about $149.7 billion.\n\nSources: [China Daily](https://www.chinadaily.com.cn/a/202612/12/WS6b1ce565e4b03ebf851a1d20.html), [Sina Finance](https://finance.sina.com.cn/stock/roll/2026-12-12/doc-inkcvtyq5494248.shtml)."
+        },
+        "sources": [
+          {
+            "name": "China Daily",
+            "url": "https://www.chinadaily.com.cn/a/202612/12/WS6b1ce565e4b03ebf851a1d20.html",
+            "lang": "en"
+          },
+          {
+            "name": "新浪财经",
+            "url": "https://finance.sina.com.cn/stock/roll/2026-12-12/doc-inkcvtyq5494248.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "harbin-sick-pig-pork-probe",
+        "originalLang": "zh",
+        "title": {
+          "zh": "哈尔滨通报“企业宰销濒死猪肉”事件：已控制相关责任人，查封现场",
+          "en": "Harbin says suspects detained and sites sealed in probe of firms slaughtering and selling sick pigs"
+        },
+        "summary": {
+          "zh": "媒体12月11日报道哈尔滨有关企业宰销濒死猪肉后，当地成立联合调查组连夜调查取证。山东临沂、莒县也表示，已对报道涉及的关联企业开展调查。",
+          "en": "After media reports on Dec. 11 that local companies slaughtered and sold dying, diseased pigs, Harbin set up a joint investigation team that worked overnight. Linyi and Ju county in Shandong also said they are investigating linked companies named in the reports."
+        },
+        "body": {
+          "zh": "据中国新闻网，哈尔滨市联合调查组12日通报称，案件正在深入调查中，将根据调查结果依法依规严肃处理。澎湃新闻报道，山东临沂市有关部门表示，报道提及临沂两家企业后，当地迅速成立联合调查组，对库存产品进行封存、抽样检测和溯源排查；山东莒县有关部门也表示，报道称莒县一企业与省外一涉嫌宰销濒死猪肉企业存在供销关系后，当地连夜成立联合调查组。\n\n来源：[中国新闻网](https://www.chinanews.com/sh/2026/12-12/10747353.shtml)、[澎湃新闻](https://www.thepaper.cn/expressNews/2026-12-12)。",
+          "en": "According to China News Service, Harbin's joint investigation team said on Dec. 12 that the case is still under investigation and will be dealt with strictly under the law. The Paper reported that Linyi authorities in Shandong said two local companies were named in the reports; a joint team sealed inventory, took samples and traced sources. Ju county authorities said they set up a joint team overnight after a report linked a local company to a firm outside the province suspected of slaughtering and selling dying pigs.\n\nSources: [China News Service](https://www.chinanews.com/sh/2026/12-12/10747353.shtml), [The Paper](https://www.thepaper.cn/expressNews/2026-12-12)."
+        },
+        "sources": [
+          {
+            "name": "中国新闻网",
+            "url": "https://www.chinanews.com/sh/2026/12-12/10747353.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/expressNews/2026-12-12",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "meta-blocks-ai-agents-whatsapp",
+        "angle": {
+          "zh": "平台与智能体之争：当用户习惯在聊天软件里使唤AI，平台封禁第三方智能体是在保护生态，还是在为自己的产品清场？可以对比不同聊天平台对外部智能体的态度。",
+          "en": "Platforms vs. agents: is blocking third-party agents on WhatsApp protecting the ecosystem or clearing the field for Meta's own agent?"
+        }
+      },
+      {
+        "storyId": "netflix-world-cup-us-rights",
+        "angle": {
+          "zh": "世界杯从免费电视走向付费流媒体：用约38亿美元的出价，讲清体育版权如何改变观赛习惯。",
+          "en": "The World Cup moves from free TV to paid streaming: use the roughly $3.8 billion bid to explain how sports rights change viewing habits."
+        }
+      },
+      {
+        "storyId": "mofcom-summons-gm-us-automakers",
+        "angle": {
+          "zh": "在华美企的两难：一边是中国市场，一边是美国立法，跨国车企如何在中美汽车政策夹缝中表态。",
+          "en": "US automakers in China face a bind between the Chinese market and US legislation: how multinationals position themselves between the two auto policies."
+        }
+      }
+    ]
+  }
+}

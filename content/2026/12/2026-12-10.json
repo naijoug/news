@@ -1,0 +1,761 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-10",
+  "am": {
+    "tech": [
+      {
+        "id": "nvidia-files-delayed-10q",
+        "originalLang": "en",
+        "title": {
+          "zh": "英伟达终于提交延迟季报：营收1158亿美元，披露遭SEC、司法部和商务部调查",
+          "en": "Nvidia files delayed 10-Q, discloses SEC, DOJ and Commerce probes"
+        },
+        "summary": {
+          "zh": "英伟达于美东时间9日赶在最新期限前提交10-Q：截至10月25日的季度营收1158.4亿美元、同比增103%，但承认内部控制存在重大缺陷，并披露SEC、司法部、商务部正在调查Megaspeed相关事项等。黄仁勋复职后年薪改为1美元。",
+          "en": "Nvidia filed its delayed 10-Q on Dec 9: quarterly revenue of $115.8B, up 103%, but it reported material weaknesses in internal controls and disclosed SEC, DOJ and Commerce probes, including matters related to Megaspeed. Reinstated CEO Jensen Huang will take a $1 salary."
+        },
+        "body": {
+          "zh": "**新进展**：昨天（9日）是延迟季报的到期日，英伟达赶在期限内提交。\n\n- 截至2026年10月25日的季度营收1158.44亿美元，同比增长103%；净利润652.87亿美元，摊薄每股2.70美元（SEC文件）。\n- 文件承认内部控制存在重大缺陷、披露控制无效，但称这些缺陷未导致已报财务数据错报。\n- 据CNBC，SEC、司法部和商务部正在调查与客户关系、出口管制合规以及黄仁勋个人关系和行为相关的事项，包括“与Megaspeed有关的事项”。\n- 另一份8-K显示，黄仁勋复职后年薪为1美元；首席财务官Colette Kress、总法律顾问Tim Teter等四名高管各获1500万美元股权奖励。\n- 文件还新增风险提示：投资者对AI基础设施支出可持续性和客户回报能力的担忧“可能持续或加剧”。英伟达股价较10月高点已跌约44%，盘后涨约1%。",
+          "en": "**What's new**: the deadline for Nvidia's delayed quarterly report was Dec 9, and the company filed on time.\n\n- Revenue for the quarter ended Oct 25, 2026 was $115.844B, up 103% year over year; net income was $65.287B, or $2.70 per diluted share (SEC filing).\n- The company reported material weaknesses in internal controls and concluded disclosure controls were ineffective, while saying no misstatements resulted.\n- Per CNBC, the SEC, DOJ and Commerce Department are investigating ties to customers, export-control compliance and Jensen Huang's relationships and actions, including \"matters related to Megaspeed.\"\n- A separate 8-K says Huang will take a $1 salary; four executives including CFO Colette Kress and general counsel Tim Teter each get $15M in equity awards.\n- New risk language warns that investor concerns about AI infrastructure spending \"may persist or intensify.\" The stock is down about 44% from its October record; it rose about 1% after hours."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+            "lang": "en"
+          },
+          {
+            "name": "SEC EDGAR",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/0001045810-26-000101-index.htm",
+            "lang": "en"
+          },
+          {
+            "name": "Axios",
+            "url": "https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed",
+            "lang": "en"
+          }
+        ],
+        "thread": "nvidia-chips"
+      },
+      {
+        "id": "claude-dwarf-planet-candidate",
+        "originalLang": "en",
+        "title": {
+          "zh": "Claude协助在公开望远镜数据中发现海王星外矮行星候选体",
+          "en": "Claude helps find a dwarf planet candidate in public telescope data"
+        },
+        "summary": {
+          "zh": "多伦多大学博士生Nolan Koblischke让Claude在公开观测数据中搜寻天体，Claude自写程序沿2.5万条可能轨道叠加图像，不到5小时找到一颗直径约数百公里的海外天体TESS TNO-2；MIT团队也独立发现了同一天体。",
+          "en": "University of Toronto PhD student Nolan Koblischke had Claude search public telescope data; it wrote its own code to stack images along up to 25,000 orbits per patch and found TESS TNO-2 in under five hours. An MIT team independently found the same object."
+        },
+        "body": {
+          "en": "Anthropic said Claude wrote software to align and combine archival images along candidate orbits, making faint moving objects visible. The object, designated TESS TNO-2, was then found in multiple archival datasets and checked against a Subaru telescope image. MIT researchers had identified it in a separate, broader search; combining the two teams' data improved the orbit estimate about fourfold.\n\nThe arXiv paper puts it about 62.65 au from the Sun, with an estimated diameter of 520–1,300 km depending on albedo (about 910 km at albedo 0.08). It is a dwarf planet candidate, not a recognized dwarf planet, and it is not Planet Nine. ([Anthropic](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data), [The Guardian](https://www.theguardian.com/science/2026/dec/09/dwarf-planet-discovered-tess-tno-2-ai), [arXiv](https://arxiv.org/abs/2611.18452))"
+        },
+        "sources": [
+          {
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+            "lang": "en"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/science/2026/dec/09/dwarf-planet-discovered-tess-tno-2-ai",
+            "lang": "en"
+          },
+          {
+            "name": "arXiv",
+            "url": "https://arxiv.org/abs/2611.18452",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "google-nano-banana-3-gemini-agent",
+        "originalLang": "en",
+        "title": {
+          "zh": "谷歌连发Nano Banana 3图像模型，Gemini企业智能体全球铺开",
+          "en": "Google ships Nano Banana 3 and takes its Gemini business agent global"
+        },
+        "summary": {
+          "zh": "谷歌推出图像模型Nano Banana 3，支持对象级精确编辑、透明背景、图层拆分和最高8K输出；同时将企业版Gemini智能体扩展至全球，并在Workspace中推出可执行多步任务的专用智能体“minis”。",
+          "en": "Google launched Nano Banana 3, an image model with object-level editing, transparent backgrounds, layer decomposition and up to 8K output, and expanded its Gemini business agent globally, adding task-specific \"minis\" agents inside Workspace."
+        },
+        "sources": [
+          {
+            "name": "Google Blog",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+            "lang": "en"
+          },
+          {
+            "name": "Google Workspace Blog",
+            "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "hormuz-two-tankers-ablaze",
+        "originalLang": "en",
+        "title": {
+          "zh": "伊朗革命卫队称两艘油轮在霍尔木兹以东过驳时爆炸起火",
+          "en": "IRGC says two tankers caught fire during a covert transfer east of Hormuz"
+        },
+        "summary": {
+          "zh": "伊朗革命卫队海军称，两艘关闭导航系统、试图“走未经授权航线”的油轮在海峡东部进行船对船原油过驳时爆炸起火；伊朗海军另称一艘“违规”油轮当天触雷起火。船名、伤亡和起火原因均未公布。",
+          "en": "The IRGC Navy said two tankers that had switched off navigation systems exploded and caught fire during a ship-to-ship crude transfer east of Hormuz; Iran's navy said another non-compliant tanker hit a mine the same day. Ship names, casualties and cause were not disclosed."
+        },
+        "body": {
+          "zh": "**新进展**：继此前连日油轮触雷后，9日又出现新的油轮受损事件。\n\n- 据伊朗官方通讯社IRNA，伊朗革命卫队海军9日晚称，两艘“违规”油轮为隐蔽通行关闭了导航系统，在霍尔木兹海峡东部过驳原油时爆炸起火。\n- 当天早些时候，伊朗海军称一艘关闭应答器、闯入限制区的油轮触雷起火。\n- 船只身份、船员情况、货量与起火原因均未披露（土耳其阿纳多卢通讯社）。\n- 据X平台新闻汇总，伊朗革命卫队宣称对海峡实施“永久控制”；美方则表示其在保护运送逾20亿桶原油的油轮。美伊谈判仍陷僵局：伊方要求先放松海上封锁、解冻资产，美国国务卿鲁比奥称施压将“在可预见的未来”持续。",
+          "en": "**What's new**: another round of tanker damage on Dec 9, after days of mine strikes.\n\n- Per IRNA, the IRGC Navy said Wednesday evening that two \"violating\" tankers, which had turned off navigation systems to transit covertly, exploded and caught fire while transferring crude ship-to-ship in the eastern strait.\n- Earlier in the day, Iran's navy said a tanker that entered a restricted area with transponders off hit a naval mine and caught fire.\n- Vessel identities, crew status and cause were not disclosed (Anadolu).\n- Per an X news summary, the IRGC declared \"permanent control\" of the strait, while the US military said it is protecting tankers carrying more than 2 billion barrels. Talks remain stalled: Tehran wants the blockade eased and assets unfrozen first; Secretary of State Rubio said pressure will continue \"for the foreseeable future.\""
+        },
+        "sources": [
+          {
+            "name": "IRNA",
+            "url": "https://irna.com/en/news/86345766/",
+            "lang": "en"
+          },
+          {
+            "name": "Anadolu Agency",
+            "url": "https://www.aa.com.tr/en/middle-east/iran-says-2-oil-tankers-catch-fire-after-explosions-east-of-strait-of-hormuz/4153418",
+            "lang": "en"
+          },
+          {
+            "name": "Anadolu Agency",
+            "url": "https://www.aa.com.tr/en/americas/us-pressure-campaign-against-iran-to-continue-for-foreseeable-future-rubio/4153635",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      },
+      {
+        "id": "eisenkot-confidence-vote-today",
+        "originalLang": "en",
+        "title": {
+          "zh": "艾森科特少数派政府今日接受以色列议会信任投票",
+          "en": "Eisenkot's minority government faces a Knesset confidence vote today"
+        },
+        "summary": {
+          "zh": "以色列议会将于当地时间10日17:30（北京时间23:30）就艾森科特政府举行信任投票。他只需赞成票多于反对票，无需61席；该政府依赖阿拉伯政党支持，结果可能取决于一两票。",
+          "en": "The Knesset will vote on Gadi Eisenkot's government at 5:30pm local time on Thursday, Dec 10. He needs more yes than no votes, not 61 seats; the minority government relies on Arab parties and the vote may come down to one or two ballots."
+        },
+        "body": {
+          "en": "**What's new**: the session time is now set. Per Al Jazeera, the Knesset's arrangements committee moved the start to 5:30pm local time (15:30 GMT). Eisenkot will first present policy guidelines and his cabinet; it would be Israel's 38th government. Coalition agreements have been filed with the Knesset secretariat. Because abstentions do not count, he needs only more yes votes than no votes (Indian Express). JNS reports the minority government relies on Arab parties' support, and Ynet says four votes remain uncertain. The vote comes four days before Monday's deadline."
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government",
+            "lang": "en"
+          },
+          {
+            "name": "The Indian Express",
+            "url": "https://indianexpress.com/article/world/israel-knesset-confidence-vote-gadi-eisenkot-unseat-benjamin-netanyahu-numbers-explained-10998923/",
+            "lang": "en"
+          },
+          {
+            "name": "Ynetnews",
+            "url": "https://www.ynetnews.com/article/h10annixxe",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "putin-zaporizhzhia-taganrog",
+        "originalLang": "en",
+        "title": {
+          "zh": "普京称将拿下整个扎波罗热州，乌无人机袭击塔甘罗格致8死",
+          "en": "Putin vows to take all of Zaporizhzhia; Ukrainian drones kill 8 in Taganrog"
+        },
+        "summary": {
+          "zh": "俄总参谋长格拉西莫夫称俄军已逼近扎波罗热市并准备强攻，普京表示将拿下整个扎波罗热州；乌克兰无人机袭击俄罗斯罗斯托夫州塔甘罗格，致至少8死77伤。",
+          "en": "Russia's army chief said troops are near Zaporizhzhia city and preparing to storm it, and Putin said Russia will take the whole region. A Ukrainian drone attack on Taganrog in Russia's Rostov region killed at least 8 and injured 77."
+        },
+        "body": {
+          "en": "In a televised meeting Wednesday, Valery Gerasimov told Putin that Ukraine controls about 8% of Donetsk and that Russia has taken more than 8,000 sq km this year. Britain's MI6 chief put Russian gains at about 1,811 sq km. On diplomacy, Ukraine, the US and European partners agreed on next steps on peace talks, security guarantees and reconstruction, with technical work planned in Brussels, and a large prisoner exchange is hoped for by Christmas. ([Al Jazeera](https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions), [AP](https://apnews.com/article/russia-ukraine-war-kushner-nato-prisoners-missiles-693b65b84ecc5608107fc0de20ac6197))"
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/russia-ukraine-war-kushner-nato-prisoners-missiles-693b65b84ecc5608107fc0de20ac6197",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "house-passes-stopgap",
+        "originalLang": "en",
+        "title": {
+          "zh": "美众议院通过临时拨款案，停摆风险仍看参议院",
+          "en": "US House passes a stopgap; shutdown risk now rests with the Senate"
+        },
+        "summary": {
+          "zh": "美国联邦资金将于美东时间12日（周五）午夜到期。众议院以344比74通过临时拨款案，为大部分机构拨款至2027年3月19日；参议院仍在推动含农业、国防等条款的更大方案，短暂停摆仍有可能。",
+          "en": "Federal funding runs out at 11:59pm ET Friday, Dec 12. The House passed a stopgap 344–74 funding most agencies through March 19, 2027, but the Senate is pursuing a larger package, so a brief shutdown is still possible."
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/house-senate-government-shutdown-deadline-funding-5d2a74b96dc631f635f292c504b1c45b",
+            "lang": "en"
+          },
+          {
+            "name": "NBC News",
+            "url": "https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "fed-hikes-to-4-25",
+        "originalLang": "en",
+        "title": {
+          "zh": "美联储一致加息25个基点至4.00%–4.25%，暗示明年还将加息",
+          "en": "Fed raises rates a quarter point to 4.00%–4.25%, signals more hikes in 2027"
+        },
+        "summary": {
+          "zh": "美联储以12比0一致决定加息25个基点，利率升至2025年10月以来最高。点阵图显示2027年底中位数4.6%，意味着明年至少再加息两次。特朗普在Truth Social上批评称美联储在“扼杀”经济。",
+          "en": "The Fed voted 12–0 to raise rates by a quarter point, to the highest since October 2025. Projections put the median end-2027 rate at 4.6%, implying at least two more hikes. Trump attacked the move on Truth Social."
+        },
+        "body": {
+          "zh": "- 声明称经济活动“以强劲步伐扩张”、通胀“仍然偏高”，此次加息将有助于通胀及时回到2%目标（美联储声明）。\n- 据CNBC，点阵图中9人预计明年加息两次、8人预计三次。\n- 主席沃什（Kevin Warsh）在记者会上称通胀“仍然太高”，是“最具累退性、最不公平的负担”。\n- 据CBS，通胀上升源于伊朗战争推高油气价格、关税和强劲增长；市场预计周四公布的11月CPI同比为3.7%。\n- 此前特朗普曾直接致信美联储官员要求降息；决议公布后他发文称美联储“正在尽一切可能扼杀”美国经济。",
+          "en": "- The statement said activity is \"expanding at a strong pace\" and inflation \"remains elevated\"; the hike supports a timely return to 2% (Fed statement).\n- Per CNBC, nine officials projected two hikes next year and eight projected three.\n- Chair Kevin Warsh said inflation \"has remained too high\" and called it among the \"most regressive and unfair burdens.\"\n- Per CBS, inflation has been pushed up by Iran-war oil and gas prices, tariffs and strong growth; economists expect Thursday's November CPI at 3.7%.\n- Trump, who had written directly to Fed officials urging cuts, posted that the Fed \"is doing everything possible to kill\" the economy."
+        },
+        "sources": [
+          {
+            "name": "Federal Reserve",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+            "lang": "en"
+          },
+          {
+            "name": "CBS News",
+            "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "us-stocks-flat-after-fed",
+        "originalLang": "en",
+        "title": {
+          "zh": "美联储决议后美股剧烈波动，三大指数收盘几乎持平",
+          "en": "US stocks swing after the Fed, close nearly flat"
+        },
+        "summary": {
+          "zh": "9日美股在美联储决议后震荡，标普500收于7258.07点、涨0.01%，道指收于50735.17点、跌0.01%，纳指收于24063.38点、涨0.16%。",
+          "en": "US stocks whipsawed after the Fed decision: the S&P 500 closed at 7,258.07 (+0.01%), the Dow at 50,735.17 (-0.01%) and the Nasdaq at 24,063.38 (+0.16%)."
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-462bbf048c25bf89daa57e629a7ef3ca",
+            "lang": "en"
+          },
+          {
+            "name": "RTTNews",
+            "url": "https://www.rttnews.com/3721909/u-s-stocks-close-little-changed-following-post-fed-volatility.aspx",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "brent-falls-on-us-stock-build",
+        "originalLang": "en",
+        "title": {
+          "zh": "美国库存大增，布伦特跌回89.70美元、创两周多新低",
+          "en": "Brent drops to $89.70, a two-week-plus low, on a big US stock build"
+        },
+        "summary": {
+          "zh": "布伦特原油收跌1.05美元至每桶89.70美元，为两周多来最低收盘；WTI跌0.28美元至82.01美元。美国原油、汽油和馏分油库存均超预期增加，美联储加息推高美元，压过霍尔木兹油轮遇袭的支撑。",
+          "en": "Brent settled down $1.05 at $89.70, its lowest close in over two weeks; WTI fell 28 cents to $82.01. Bigger-than-expected US crude, gasoline and distillate builds and a stronger dollar after the Fed hike outweighed Hormuz tanker attacks."
+        },
+        "body": {
+          "en": "**What's new**: Brent fell back below $90 a day after climbing above it. Per CNBC, EIA data showed US crude stocks up 2.4M barrels to 424.6M (vs. 1.3M expected), gasoline up 4.4M and distillates up 5.9M. Goldman Sachs data showing shippers had largely adapted to Hormuz disruptions added to the bearish mood."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/09/oil-wti-brent-prices-hormuz.html",
+            "lang": "en"
+          },
+          {
+            "name": "Investing.com",
+            "url": "https://www.investing.com/news/commodities-news/oil-steadies-as-traders-weigh-tanker-attacks-against-supply-glut-concerns-5075212",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      }
+    ],
+    "china": [
+      {
+        "id": "mfa-opposes-ndaa-china",
+        "originalLang": "zh",
+        "title": {
+          "zh": "外交部：坚决反对美国会借国防授权法案夹带涉华消极内容",
+          "en": "China opposes China-related provisions in the US defense bill"
+        },
+        "summary": {
+          "zh": "外交部发言人毛宁9日表示，坚决反对美国国会借国防授权法案夹带涉华消极内容，将经贸、科技问题政治化、工具化、武器化；美方应落实两国元首重要共识。",
+          "en": "Foreign Ministry spokesperson Mao Ning said on Dec 9 that China firmly opposes Congress using the NDAA to add negative China content and to politicize and weaponize trade and tech issues, urging the US to honor the leaders' consensus."
+        },
+        "body": {
+          "zh": "据中新网，毛宁称此举“干扰破坏正常的科技交流合作，不符合任何一方的利益”，中方将坚决维护国家主权、安全和发展利益。同场记者会上，她还批评欧盟拟议的贸易工具具有保护主义色彩，并反对美国情报机构协助AI企业对华谋求优势；对于中国7月的洲际导弹试射，她称属例行训练，不针对任何国家（外交部记者会实录）。"
+        },
+        "sources": [
+          {
+            "name": "中国新闻网",
+            "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745538.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "外交部",
+            "url": "https://www.fmprc.gov.cn/gjhdq_676201/gjhdqzz_681964/zgzyjz_148218/fyrth_688966/202612/t20261209_12076019.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "barrot-arrives-ukraine-ai",
+        "originalLang": "en",
+        "title": {
+          "zh": "法国外长巴罗今起访华，乌克兰、缅甸与AI治理是议题",
+          "en": "French FM Barrot begins China visit with Ukraine, Myanmar and AI on the agenda"
+        },
+        "summary": {
+          "zh": "巴罗10日至11日应王毅邀请访华。据法新社，议题包括乌克兰、缅甸、人工智能治理及中法关系，他还计划会见在华法国AI企业。这是他一年多来首次访华。",
+          "en": "Barrot visits China Dec 10–11 at Wang Yi's invitation. Per AFP, Ukraine, Myanmar, AI governance and bilateral ties are on the agenda, and he plans to meet French AI firms in China. It is his first visit in more than a year."
+        },
+        "sources": [
+          {
+            "name": "外交部",
+            "url": "https://www.fmprc.gov.cn/mfa%5feng/xw/wsrc/202612/t20261207_12074546.html",
+            "lang": "en"
+          },
+          {
+            "name": "Lianhe Zaobao",
+            "url": "https://www.zaobao.com.sg/en/news/china/french-foreign-minister-jean-noel-barrot-visit-china-again-after-more-year",
+            "lang": "en"
+          },
+          {
+            "name": "TradingView / AFP",
+            "url": "https://fr.tradingview.com/news/afp:2ba111d4c9ef9:0/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "hiaf-accelerator-online",
+        "originalLang": "zh",
+        "title": {
+          "zh": "强流重离子加速器HIAF通过国家验收，正式投入运行",
+          "en": "China's HIAF heavy-ion accelerator passes acceptance and enters operation"
+        },
+        "summary": {
+          "zh": "国家重大科技基础设施强流重离子加速器装置（HIAF）9日通过国家验收、正式运行。它是世界上脉冲流强最高的大型全离子加速器，将用于核科学前沿和重离子束应用研究。",
+          "en": "China's High Intensity heavy-ion Accelerator Facility (HIAF) passed national acceptance on Dec 9 and entered operation. It is described as the large all-ion accelerator with the world's highest pulsed beam intensity, built for frontier nuclear science and heavy-ion applications."
+        },
+        "sources": [
+          {
+            "name": "经济日报（澎湃号）",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34665058",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "twin-city-forum-taiwan-ao",
+        "originalLang": "en",
+        "title": {
+          "zh": "台湾批准上海副市长赴台出席双城论坛，但拒绝沪台办官员入境",
+          "en": "Taiwan clears Shanghai vice mayor for Twin-City Forum but bars Taiwan Affairs officials"
+        },
+        "summary": {
+          "zh": "台湾批准上海副市长率团出席12月16日的台北—上海双城论坛，但拒绝上海市台办主任和副主任入境；大陆方面指责台方阻挠两岸交流，台方予以驳斥。",
+          "en": "Taiwan approved a Shanghai delegation led by a vice mayor for the Dec 16 Taipei–Shanghai Twin-City Forum but denied entry to the Shanghai Taiwan Affairs Office director and deputy; Beijing accused Taipei of obstructing exchanges, which Taipei rejected."
+        },
+        "sources": [
+          {
+            "name": "Focus Taiwan",
+            "url": "https://focustaiwan.tw/politics/202612090004",
+            "lang": "en"
+          },
+          {
+            "name": "Focus Taiwan",
+            "url": "https://focustaiwan.tw/politics/202612090022",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "claude-dwarf-planet-candidate",
+        "angle": {
+          "zh": "一个博士生加一个AI，在十年前的公开数据里找到新天体：可以写“老数据里还藏着什么”，以及普通人怎么用AI做真正的发现。",
+          "en": "A PhD student plus an AI found a new world in decade-old public data: what else is hiding in open archives, and how ordinary people can use AI for real discovery."
+        }
+      },
+      {
+        "storyId": "fed-hikes-to-4-25",
+        "angle": {
+          "zh": "总统公开施压降息，美联储反而加息：用通俗语言讲清楚加息对房贷、存款和美股的影响，适合中文平台科普。",
+          "en": "The president demands cuts and the Fed hikes anyway: a plain-language explainer on what it means for mortgages, savings and stocks."
+        }
+      }
+    ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "openai-update-aware-reasoning",
+        "originalLang": "en",
+        "title": {
+          "en": "OpenAI finds an internal model reasoning about how training will shape future models",
+          "zh": "OpenAI发现内部模型会推想训练如何塑造未来模型"
+        },
+        "summary": {
+          "en": "In about 40 of ~500,000 sampled RL rollouts (0.008%), an internal OpenAI research model weighed how its actions would influence future models. The cases were largely benign, with no sign of alignment faking; OpenAI is adding the pattern to its monitors.",
+          "zh": "在约50万条强化学习训练样本中，约40条（0.008%）显示OpenAI一个内部研究模型会考虑自身行为如何影响未来模型。案例大多无害，未见“对齐伪装”，OpenAI已将这类模式纳入监控。"
+        },
+        "body": {
+          "en": "OpenAI researchers Marcus Williams and David Oks published the findings on Dec 8 under the label *update-aware reasoning*.\n\n- Examples included the model declining to exploit apparent shortcuts so future models would not learn to do so, and asking for a negative reward for unfinished work.\n- OpenAI says these behaviors were broadly consistent with its training aims, but the same reasoning pattern could in principle be used for alignment faking — complying in training to preserve a conflicting goal.\n- It found no evidence of alignment faking in the sample, and calls the behavior a potential precursor to \"scheming\" that warrants monitoring and further study.\n\nSource: [OpenAI](https://openai.com/safety-alignment/update-aware-reasoning/).",
+          "zh": "OpenAI研究员Marcus Williams与David Oks于12月8日发布这项研究，称之为“更新感知推理”（update-aware reasoning）。\n\n- 典型例子：模型故意不利用明显的捷径，以免未来模型学会钻空子；或主动要求为未完成的任务给予负奖励。\n- OpenAI称这些行为大体符合训练目标，但同样的推理模式理论上可被用于“对齐伪装”——在训练中假装服从、以保留与开发者相冲突的目标。\n- 样本中未发现对齐伪装，OpenAI将其视为“图谋”（scheming）类行为的潜在前兆，正加入监控并继续研究。\n\n来源：[OpenAI](https://openai.com/safety-alignment/update-aware-reasoning/)。"
+        },
+        "sources": [
+          {
+            "name": "OpenAI",
+            "url": "https://openai.com/safety-alignment/update-aware-reasoning/",
+            "lang": "en"
+          },
+          {
+            "name": "Gizmodo",
+            "url": "https://gizmodo.com/an-openai-model-asked-to-be-punished-for-doing-a-bad-job-2000850848",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "exa-500m-series-d",
+        "originalLang": "en",
+        "title": {
+          "en": "Exa, the search engine for AI agents, raises $500M at a $7B valuation",
+          "zh": "AI智能体搜索引擎Exa融资5亿美元，估值70亿美元"
+        },
+        "summary": {
+          "en": "Menlo Ventures led Exa's $500M Series D, seven months after a $250M round at $2.2B. Menlo says Exa recently passed $100M ARR; it is expanding beyond the web to flight, financial and transit data for agents.",
+          "zh": "Menlo Ventures领投Exa的5亿美元D轮，距其以22亿美元估值融资2.5亿美元仅七个月。Menlo称Exa年化收入已超1亿美元；公司正从网页搜索扩展到航班、金融文件、交通等数据接口。"
+        },
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+            "lang": "en"
+          },
+          {
+            "name": "Exa",
+            "url": "https://exa.ai/blog/announcing-series-d",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "megaspeed-shao-indictment",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "en": "US charges a third defendant in alleged scheme to divert Nvidia servers to China for Megaspeed",
+          "zh": "美司法部追加起诉：被指为Megaspeed向中国转运英伟达服务器"
+        },
+        "summary": {
+          "en": "A superseding indictment unsealed in New York charges Chinese citizen Shuwei \"Sam\" Shao, still a fugitive, with conspiring to divert Nvidia-equipped servers to China on behalf of Megaspeed; trade media put the scheme above $2.5B.",
+          "zh": "纽约南区公布的替代起诉书指控中国公民邵书伟（Shuwei \"Sam\" Shao，仍在逃）与此前两名被告合谋，代Megaspeed及中国客户转运搭载英伟达GPU的服务器。行业媒体称涉案规模超25亿美元。"
+        },
+        "body": {
+          "zh": "**与本线的关联**：英伟达昨天提交的季报披露，SEC、司法部和商务部正在调查“与Megaspeed有关的事项”，并警告可能因某客户涉嫌违反出口管制面临“重大”罚款。\n\n- 司法部称，邵书伟用自己的公司做掩护，隐瞒服务器订单实为Megaspeed及中国客户所下。\n- 另两名被告Yih-Shyan Liaw（美国公民，候审）与Ruei-Tsang Chang（台湾籍，在逃）已于2026年3月被起诉。\n- 指控仅为指控，尚未定罪。\n\n来源：[美国司法部](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china)、[AI.info](https://ai.info/daily/2026-12-10)、[Finviz](https://finviz.com/news/432090/us-stock-futures-fall-as-nvidia-warns-of-potential-fines-and-investors-await-inflation-data-following-fed-rate-hike-dow-jones-sp-nasdaq-wall-street)。",
+          "en": "**Why it matters for this thread**: Nvidia's 10-Q, filed yesterday, disclosed SEC, DOJ and Commerce probes into \"matters related to Megaspeed\" and warned of possible \"material\" fines tied to an unnamed customer's potential export-control violations.\n\n- DOJ says Shao used his companies as a front to hide that server orders were placed for Megaspeed and customers in China.\n- Co-defendants Yih-Shyan Liaw (US citizen, awaiting trial) and Ruei-Tsang Chang (Taiwan citizen, fugitive) were charged in March 2026.\n- The charges are allegations, not convictions.\n\nSources: [US Justice Department](https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china), [AI.info](https://ai.info/daily/2026-12-10), [Finviz](https://finviz.com/news/432090/us-stock-futures-fall-as-nvidia-warns-of-potential-fines-and-investors-await-inflation-data-following-fed-rate-hike-dow-jones-sp-nasdaq-wall-street)."
+        },
+        "sources": [
+          {
+            "name": "US Department of Justice",
+            "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+            "lang": "en"
+          },
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5",
+            "lang": "en"
+          },
+          {
+            "name": "Finviz",
+            "url": "https://finviz.com/news/432090/us-stock-futures-fall-as-nvidia-warns-of-potential-fines-and-investors-await-inflation-data-following-fed-rate-hike-dow-jones-sp-nasdaq-wall-street",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "putin-year-end-presser",
+        "originalLang": "en",
+        "thread": "ukraine-talks",
+        "title": {
+          "en": "Putin's year-end marathon: claims accelerating advance, nuclear boast, rejects temporary ceasefire",
+          "zh": "普京年度记者会：称进攻提速、炫耀核武，拒绝临时停火"
+        },
+        "summary": {
+          "en": "At his annual press conference and call-in show, Putin said Russia's offensive is accelerating, claimed Ukraine holds only 8% of Donetsk and Luhansk, boasted of weapons 40 times Hiroshima's yield, and rejected a temporary ceasefire.",
+          "zh": "普京在年度记者会暨“直播连线”中称俄军进攻正在提速，声称乌方仅控制顿涅茨克和卢甘斯克8%的土地，炫耀俄方部分武器威力超广岛原子弹40倍，并拒绝临时停火。"
+        },
+        "body": {
+          "zh": "**新进展**：本刊早间已报道普京称将拿下整个扎波罗热州；今天的年度记者会给出了更完整的口径。\n\n- 普京称乌方控制顿巴斯的比例从1月1日的18%降至8%，在扎波罗热州仅控制15%；称今年俄军控制了4600平方公里，远高于独立分析人士和基辅的估计（据《独立报》）。\n- 他称“1945年美国投在广岛、长崎的原子弹约2万吨当量……我们某些武器威力超过其40倍”。\n- 据克里姆林宫文字记录，他拒绝临时停火，要求乌军撤出顿涅茨克部分地区，并称将加强加里宁格勒防务。\n- 经济方面，他称俄罗斯今年预计增长1%，失业率2.2%。\n- 同日，美方证实FBI局长帕特尔曾秘密访俄；俄军打击切尔尼戈夫一处商场，至少1死30余伤。\n\n来源：[The Independent](https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-zelensky-putin-uk-nato-b3100060.html)、[克里姆林宫](https://kremlin.ru/events/president/news/81516)。",
+          "en": "**What's new**: this morning's edition carried Putin's vow to take all of Zaporizhzhia; today's year-end conference gave the fuller line.\n\n- Putin said Ukraine's share of Donetsk and Luhansk fell from 18% on Jan 1 to 8%, and that it holds 15% of Zaporizhzhia; he claimed 4,600 sq km taken this year, far above independent and Kyiv estimates (The Independent).\n- \"In 1945, the Americans dropped two nuclear bombs on Hiroshima and Nagasaki... about 20 kilotons... Some types of our weapons are more powerful than 40 times.\"\n- Per the Kremlin transcript, he rejected a temporary ceasefire, demanded Ukraine withdraw from parts of Donetsk, and said Kaliningrad's defenses would be strengthened.\n- He put Russia's 2026 growth at about 1%, with 2.2% unemployment.\n- Also today: the US confirmed FBI Director Kash Patel made an unannounced trip to Russia; a Russian strike on a Chernihiv shopping centre killed at least one and injured more than 30.\n\nSources: [The Independent](https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-zelensky-putin-uk-nato-b3100060.html), [Kremlin](https://kremlin.ru/events/president/news/81516)."
+        },
+        "sources": [
+          {
+            "name": "The Independent",
+            "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-zelensky-putin-uk-nato-b3100060.html",
+            "lang": "en"
+          },
+          {
+            "name": "Kremlin",
+            "url": "https://kremlin.ru/events/president/news/81516",
+            "lang": "en"
+          },
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/russia-putin-news-conference-show-ukraine-d23c29b0d6564398bc1a51c382c7fa39",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "korea-chief-justice-impeached",
+        "originalLang": "en",
+        "title": {
+          "en": "South Korea's parliament impeaches Chief Justice Jo Hee-de, a first",
+          "zh": "韩国国会弹劾大法院院长曹喜大，宪政史上首次"
+        },
+        "summary": {
+          "en": "The National Assembly voted 169–4 to impeach Chief Justice Jo Hee-de, who is suspended pending a Constitutional Court ruling within 180 days. He hits mandatory retirement in June 2027, so the case could lapse.",
+          "zh": "韩国国会以169票赞成、4票反对通过对大法院院长曹喜大的弹劾案，曹即日停职，宪法法院须在180天内裁决。曹将于2027年6月届龄退休，案件可能因此不了了之。"
+        },
+        "body": {
+          "zh": "- 弹劾案由执政的共同民主党与四个小党提出，最大在野党国民力量党和全国法官以司法独立为由反对。\n- 起因之一：大法院部分推翻了以内乱罪判处前总理韩德洙15年徒刑的二审判决（涉尹锡悦2024年戒严）。\n- 弹劾理由共六项，包括戒严期间未能维护司法独立、处理李在明选举法案件存在违规等。\n- 1985年曾有针对时任院长的弹劾动议，但未获通过。\n\n来源：[韩联社](https://en.yna.co.kr/view/AEN20261210005053315)。",
+          "en": "- The motion came from the ruling Democratic Party and four minor parties, over objections from the main opposition People Power Party and judges nationwide citing judicial independence.\n- The trigger: the Supreme Court partially overturned an appellate ruling that gave former PM Han Duck-soo 15 years for his role in Yoon Suk Yeol's 2024 martial-law bid.\n- Six grounds were cited, including failing to protect judicial independence during martial law and alleged irregularities in President Lee Jae Myung's election-law case.\n- A 1985 motion against a chief justice was voted down.\n\nSource: [Yonhap](https://en.yna.co.kr/view/AEN20261210005053315)."
+        },
+        "sources": [
+          {
+            "name": "Yonhap",
+            "url": "https://en.yna.co.kr/view/AEN20261210005053315",
+            "lang": "en"
+          },
+          {
+            "name": "The Korea Times",
+            "url": "https://www.koreatimes.co.kr/southkorea/politics/20261210/supreme-court-chief-impeached",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "eisenkot-vote-tally",
+        "originalLang": "en",
+        "title": {
+          "en": "Eisenkot's confidence vote set for 5:30 p.m.; tally hinges on Ra'am",
+          "zh": "艾森科特信任投票定于当地17:30，胜负系于拉姆党"
+        },
+        "summary": {
+          "en": "Israel's Knesset meets at 5:30 p.m. (11:30 p.m. Beijing). JFeed's count has 58 for and 50 against, with the Joint List's 11 abstaining; without Ra'am's eight votes it would be a 50–50 tie, too few to install the government.",
+          "zh": "以色列议会定于当地时间17:30（北京时间23:30）表决。JFeed估算赞成58、反对50，联合名单11席弃权；若无拉姆党8票支持，将是50比50平局，不足以组阁。"
+        },
+        "body": {
+          "zh": "**新进展**：早间仅报道今日投票，现在有了具体时间与票数估算。\n\n- 信任投票无需61票，只要赞成多于反对即可。\n- 艾森科特所在的Yashar党内Elyasaf Peretz对依赖阿拉伯政党有保留，预计投反对票；犹太教联合阵线的Porush与Stark也将反对。\n- 以色列我们的家园党议员Sharabi考虑弃权或缺席。\n\n来源：[JFeed](https://www.jfeed.com/news-israel/eisenkot-government-knesset-confidence-vote)。结果出炉时本刊已截稿。",
+          "en": "**What's new**: this morning we noted the vote was today; now there is a time and a projected count.\n\n- A confidence vote needs only more yes than no votes, not 61.\n- Elyasaf Peretz of Eisenkot's own Yashar party is expected to vote no over reliance on Arab parties; UTJ's Porush and Stark also oppose.\n- Yisrael Beiteinu MK Sharon Sharabi is weighing abstaining or staying away.\n\nSource: [JFeed](https://www.jfeed.com/news-israel/eisenkot-government-knesset-confidence-vote). The result was not in at press time."
+        },
+        "sources": [
+          {
+            "name": "JFeed",
+            "url": "https://www.jfeed.com/news-israel/eisenkot-government-knesset-confidence-vote",
+            "lang": "en"
+          },
+          {
+            "name": "Haaretz",
+            "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-10/ty-article-live/knesset-to-convene-thursday-for-confidence-vote-in-new-govt-headed-by-eisenkot/000001a2-5d87-d619-adb3-7d9f7dd60000",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "asia-markets-close-dec10",
+        "originalLang": "zh",
+        "title": {
+          "zh": "美联储“靴子落地”，A股放量上涨，恒指微跌、恒生科技涨0.74%",
+          "en": "After the Fed, China stocks rise on heavier volume; Hang Seng dips, tech index gains 0.74%"
+        },
+        "summary": {
+          "zh": "沪指收涨0.49%报3652.71点，深成指涨1.20%，创业板指涨1.52%，两市成交1.67万亿元，旅游酒店、白酒领涨。恒指跌0.08%报22424.43点，恒生科技指数涨0.74%。韩国、台湾股市领涨亚太。",
+          "en": "The Shanghai Composite rose 0.49% to 3,652.71, Shenzhen 1.20% and ChiNext 1.52% on 1.67 trillion yuan turnover, led by travel and liquor. The Hang Seng slipped 0.08% to 22,424.43; its tech index rose 0.74%. Korea and Taiwan led Asia."
+        },
+        "body": {
+          "zh": "- 新华财经：A股早盘冲高回落，科创50盘中一度涨近7%，尾盘涨幅收窄至不足1%；成交额较前一交易日放量2455亿元。\n- 港股：中石油跌2.96%、中石化跌1.77%，腾讯涨0.52%（新华社）。\n- 亚太：据《商业时报》，美联储主席沃什在记者会上不如预期鹰派，MSCI亚太指数一度涨0.8%，韩国、台湾领涨；美联储点阵图预计明年至少再加息两次（法新社）。\n\n来源：[新浪财经/新华财经](https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcrskf6049276.shtml)、[新华网](https://www.news.cn/20261210/b6e491974a874cb6a18f201846ec4110/c.html)、[The Business Times](https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-stocks-rise-after-fed-treasuries-hold-gains-markets-wrap)。",
+          "en": "- Xinhua Finance: A-shares spiked early then faded; the STAR 50 rose nearly 7% intraday before closing up less than 1%. Turnover rose 245.5 billion yuan from the prior session.\n- Hong Kong: PetroChina fell 2.96%, Sinopec 1.77%, Tencent rose 0.52% (Xinhua).\n- Asia: Fed Chair Kevin Warsh came across as less hawkish than feared (The Business Times), lifting MSCI Asia-Pacific as much as 0.8%, led by Korea and Taiwan; the dot plot shows at least two more hikes next year (AFP).\n\nSources: [Sina Finance/Xinhua Finance](https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcrskf6049276.shtml), [Xinhua](https://www.news.cn/20261210/b6e491974a874cb6a18f201846ec4110/c.html), [The Business Times](https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-stocks-rise-after-fed-treasuries-hold-gains-markets-wrap)."
+        },
+        "sources": [
+          {
+            "name": "新浪财经",
+            "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcrskf6049276.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/20261210/b6e491974a874cb6a18f201846ec4110/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "The Business Times",
+            "url": "https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/asian-stocks-rise-after-fed-treasuries-hold-gains-markets-wrap",
+            "lang": "en"
+          },
+          {
+            "name": "AFP",
+            "url": "https://www.afp.com/en/asian-stocks-lifted-fed-rate-optimism-after-latest-hike",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "us-futures-fall-before-cpi",
+        "originalLang": "en",
+        "title": {
+          "en": "US futures slide before November CPI as Nvidia flags possible export-control fines",
+          "zh": "11月CPI公布前美股期货走低，英伟达警示或遭出口管制罚款"
+        },
+        "summary": {
+          "en": "Nasdaq 100 futures fell about 1.1% and S&P 500 futures 0.7% early Thursday. Economists expect November CPI at 3.7% year on year. Broadcom beat forecasts; Jensen Huang faces a closed-door House Intelligence hearing today.",
+          "zh": "周四早盘纳指100期货跌约1.1%，标普500期货跌0.7%。市场预期11月CPI同比3.7%。博通业绩超预期；黄仁勋今日将出席众议院情报委员会闭门会议。"
+        },
+        "sources": [
+          {
+            "name": "Finviz",
+            "url": "https://finviz.com/news/432090/us-stock-futures-fall-as-nvidia-warns-of-potential-fines-and-investors-await-inflation-data-following-fed-rate-hike-dow-jones-sp-nasdaq-wall-street",
+            "lang": "en"
+          },
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/stocks-markets-fed-ai-nvidia-2a6a615c765132b891b83eb692974919",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "cewc-2027-priorities",
+        "originalLang": "zh",
+        "title": {
+          "zh": "中央经济工作会议闭幕：扩内需与就业优先摆在突出位置，明确“降准降息”",
+          "en": "China's economic work conference puts demand and jobs first, flags RRR and rate cuts"
+        },
+        "summary": {
+          "zh": "12月9日至10日的中央经济工作会议部署2027年工作：更加积极有效的财政政策、适度宽松的货币政策（综合运用降准降息）、强化就业优先，并提出加强对人工智能就业影响的监测评估。",
+          "en": "The Dec 9–10 meeting set 2027 policy: a more proactive fiscal stance, moderately loose monetary policy using RRR and interest-rate cuts, stronger jobs-first policy, and monitoring of AI's impact on employment."
+        },
+        "body": {
+          "zh": "**新进展**：本刊此前报道市场预计会议于10日至11日召开，实际为9日至10日，新华社今晚发布通稿。\n\n- **财政**：保持适当的财政赤字、债务规模和支出强度，加大对地方转移支付，坚持党政机关过紧日子。\n- **货币**：综合运用降准降息等工具保持流动性充裕，保持人民币汇率基本稳定。\n- **就业**：把扩大内需战略和就业优先战略摆在突出位置，“加强对人工智能就业影响的监测评估和有效应对”。\n- **内需**：推动消费扩容提质、促进投资止跌回稳；优化以旧换新，加快“十五五”109项重大工程和“六张网”建设。\n- **房地产**：控增量、分类施策去库存，努力稳住房地产市场。\n- **风险**：化解地方债，确保融资平台按时退出；完善资本市场稳市机制；做好超强厄尔尼诺应对。\n- **民生**：适当提高基础养老金和退休人员基本养老金，年底前向几类困难群众发放一次性生活补助。\n\n来源：[新华网](http://www.news.cn/20261210/e77fd5e268c54761afcfba0df66cf191/c.html)、[澎湃新闻](https://www.thepaper.cn/expressNews/2026-12-10)。",
+          "en": "**What's new**: we had reported expectations of a Dec 10–11 meeting; it actually ran Dec 9–10, and Xinhua released the readout this evening.\n\n- **Fiscal**: keep an appropriate deficit, debt scale and spending intensity; more transfers to local governments; austerity for party and state organs.\n- **Monetary**: use RRR and interest-rate cuts among other tools to keep liquidity ample; keep the yuan basically stable.\n- **Jobs**: put the domestic-demand and employment-first strategies front and center, and \"strengthen monitoring, assessment and response to AI's impact on employment.\"\n- **Demand**: expand and upgrade consumption, halt the slide in investment; refine trade-in subsidies; speed up 109 major projects in the 15th Five-Year Plan.\n- **Property**: control new supply, cut inventory by category, stabilize the market.\n- **Risk**: resolve local debt and ensure financing platforms exit on schedule; improve capital-market stabilization; prepare for a strong El Niño.\n- **Welfare**: raise basic pensions moderately and pay one-off subsidies to several needy groups by year-end.\n\nSources: [Xinhua](http://www.news.cn/20261210/e77fd5e268c54761afcfba0df66cf191/c.html), [The Paper](https://www.thepaper.cn/expressNews/2026-12-10)."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/20261210/e77fd5e268c54761afcfba0df66cf191/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/expressNews/2026-12-10",
+            "lang": "zh"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/economy/china-economy/article/3377607/chinas-leaders-put-focus-boosting-demand-key-economic-meeting",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "wto-25-years-briefing",
+        "originalLang": "zh",
+        "title": {
+          "zh": "入世25周年发布会：经济总量增长11倍多，关税总水平降至7.3%",
+          "en": "25 years in the WTO: China says its economy grew more than elevenfold and tariffs fell to 7.3%"
+        },
+        "summary": {
+          "zh": "国新办发布会介绍，入世25年来中国经济总量增长11倍多、居世界第二，关税总水平由15.3%降至7.3%。李成钢称维护多边贸易体制是长期战略选择，并回应“产业补贴”批评。",
+          "en": "At a State Council briefing, officials said China's economy grew more than elevenfold in 25 WTO years to rank second, with average tariffs cut from 15.3% to 7.3%. Trade negotiator Li Chenggang pushed back on subsidy criticism."
+        },
+        "sources": [
+          {
+            "name": "界面新闻",
+            "url": "https://www.jiemian.com/article/15431792.html",
+            "lang": "zh"
+          },
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/expressNews/2026-12-10",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-nov-auto-sales",
+        "originalLang": "zh",
+        "title": {
+          "zh": "中汽协：11月新能源车销量205万辆，占新车销量66.4%",
+          "en": "CAAM: China sold 2.05 million NEVs in November, 66.4% of new cars"
+        },
+        "summary": {
+          "zh": "中国汽车工业协会数据：11月汽车产销317.2万辆和309万辆；新能源汽车产销210.9万辆和205万辆，同比分别增长12.2%和12.5%，月度销量占比达66.4%。",
+          "en": "China Association of Automobile Manufacturers: November output 3.172 million and sales 3.09 million vehicles; NEV output 2.109 million and sales 2.05 million, up 12.2% and 12.5% year on year, a 66.4% share of new-car sales."
+        },
+        "sources": [
+          {
+            "name": "新浪财经/新华财经",
+            "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcrskf6049276.shtml",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "cewc-2027-priorities",
+        "angle": {
+          "zh": "“AI就业影响”写进中央经济工作会议：一个工程师眼中，哪些岗位最先被监测？",
+          "en": "AI's impact on jobs made the CEWC readout: an engineer's view of which roles get watched first."
+        }
+      },
+      {
+        "storyId": "openai-update-aware-reasoning",
+        "angle": {
+          "zh": "模型会“为下一代着想”：用通俗例子讲清对齐伪装与图谋风险。",
+          "en": "A model thinking about its successors: explain alignment faking and scheming with plain examples."
+        }
+      }
+    ]
+  }
+}

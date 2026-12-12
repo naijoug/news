@@ -25,7 +25,7 @@ If Pages is already set to GitHub Actions, publishing a new day does not need an
 
 ## Why Astro
 
-The site is [Astro](https://astro.build/). It turns a handful of page types — the latest day, day archives, story pages, section indexes, RSS, sitemap — into static HTML and ships no client-side framework. Day files stay plain JSON outside the app, so a writer adds a day by creating one file, or appends the afternoon by editing that file. The build runs only in GitHub Actions.
+The site is [Astro](https://astro.build/). It turns a handful of page types — the latest day, day archives, story pages, section indexes, weekly reviews, event threads, search, RSS, Atom, sitemap — into static HTML. Search is a small script over a JSON file built with the site. There is no client-side framework. Day files stay plain JSON outside the app, so a writer adds a day by creating one file, or appends the afternoon by editing that file. The build runs only in GitHub Actions.
 
 Latin text uses self-hosted Fira Code. Chinese text uses self-hosted Noto Serif SC, then the system songti stack. There is no separate i18n framework: the page renders both languages, and a small script plus CSS chooses which one is visible.
 
@@ -61,7 +61,7 @@ Rules:
 - `YYYY-MM-DD` in the filename, the directory, and the `date` field are the same real calendar date.
 - The directory is `YYYY/MM` with a zero-padded month (`09`, not `9`).
 - UTF-8 JSON, no BOM. Two-space indentation is recommended. Minified JSON is accepted.
-- Do not put anything else under `content/`.
+- Besides day files, `content/` may hold `threads.json` and `content/weekly/YYYY-Www.json`. Do not put anything else there.
 
 Creating or updating that file on branch `main` is enough. The GitHub contents API path is that exact path (slashes included). No local `npm run build` is required.
 
@@ -105,7 +105,7 @@ From a file in `content/YYYY/MM/`, the schema pointer is `../../../schemas/editi
 | Field | Required | Rule |
 | --- | --- | --- |
 | `date` | yes | `YYYY-MM-DD`, a real calendar date, identical to the path |
-| `am` | yes | Morning block. Object with **exactly** `tech`, `world`, `business`, `china` |
+| `am` | yes | Morning block. Required keys: `tech`, `world`, `business`, `china`. Optional `picks` |
 | `pm` | no | Afternoon block, same shape as `am`. Omit the key until afternoon stories exist |
 | `lead` | no | `{ "zh"?, "en"? }`, each 1–200 characters. Omit the key when unused |
 | `sample` | no | `true` only for placeholders. Omit or `false` for a real day |
@@ -122,7 +122,7 @@ Section keys:
 | `business` | 商业 | Business |
 | `china` | 中国 | China |
 
-All four keys are required inside `am`, and inside `pm` when `pm` is present. Use `[]` when that section has no stories. The file needs at least one story in total. `pm`, if present, needs at least one story of its own. At most 8 stories per section. The site prints morning, then afternoon, and sections in the order above.
+All four keys are required inside `am`, and inside `pm` when `pm` is present. Use `[]` when that section has no stories. The file needs at least one story in total. `pm`, if present, needs at least one story of its own. At most 8 stories per section. The site prints morning, then afternoon, and sections in the order above. `picks`, when present, is printed after both blocks.
 
 ### Adding the afternoon later
 
@@ -148,6 +148,7 @@ An agent appending the afternoon should:
 | `summary` | Same languages as `title`, 8–280 characters. A translation must include both title and summary |
 | `body` | Optional. Same shape, up to 6000 characters per language. Markdown, not raw HTML |
 | `sources` | 1–5 items |
+| `thread` | Optional. A slug from `content/threads.json`. Omit the key when the story is not on an event thread |
 
 `body` may be omitted for a short item. The detail page then shows the summary and the sources. A language used in `body` must also have `title` and `summary` in that language.
 
@@ -161,7 +162,75 @@ Each source:
 | `url` | `https://` URL with a host name, max 2000 characters |
 | `lang` | Optional `zh` or `en`, the language of that source page |
 
-No other fields. Section labels such as `"科技"` are not keys.
+No other story fields. Section labels such as `"科技"` are not keys.
+
+### Event threads（事件线）
+
+`content/threads.json` is the registry. Each entry has a `slug` and a `title` with both `zh` and `en` (1–40 characters). The slug is 2–40 characters: lowercase letters, digits, and hyphens. It is the thread URL.
+
+```json
+{
+  "threads": [
+    {
+      "slug": "hormuz",
+      "title": { "zh": "美伊与霍尔木兹", "en": "Iran and Hormuz" }
+    }
+  ]
+}
+```
+
+On a story, set `"thread": "hormuz"` only when that story is clearly the same ongoing event. The slug must exist in the registry. A story with no thread omits the key. The site links the title from the story, and lists every tagged story on `/threads/hormuz/` from earliest to latest.
+
+### Topic picks（选题）
+
+Optional, on `am` or `pm`, not on the story. Use it for a content-creation angle. Omit the key when the block has none. Do not send `"picks": []`.
+
+```json
+"picks": [
+  {
+    "storyId": "model-eval",
+    "angle": {
+      "zh": "可以顺着写的一个角度。",
+      "en": "One angle worth developing."
+    }
+  }
+]
+```
+
+`storyId` is a story `id` in **that same** `am` or `pm` block. `angle` is `{ "zh"?, "en"? }`, at least one language, 2–200 characters each. One story may be picked once per block. At most 8 picks. The day page prints them in a short list at the end.
+
+`schemas/edition.example.json` shows `thread` and `picks` so the shape is visible. Replace `sample-thread` with a real slug, or delete `thread`. Delete `picks` when there is no angle.
+
+### Weekly review（周览）
+
+Each ISO week (Monday–Sunday) that has a day file gets `/weeks/YYYY-Www/`. With no curated file, the page lists that week's headlines grouped by section.
+
+To curate a week, add `content/weekly/YYYY-Www.json`:
+
+```json
+{
+  "week": "2026-W49",
+  "lead": {
+    "zh": "这一周可以怎么读。",
+    "en": "How to read this week."
+  },
+  "picks": [
+    { "date": "2026-12-02", "id": "model-eval" }
+  ]
+}
+```
+
+| Field | Rule |
+| --- | --- |
+| `week` | Required. `YYYY-Www`, a real ISO week, identical to the filename |
+| `lead` | Optional. Same shape as a day's `lead`: `{ "zh"?, "en"? }`, 1–200 characters. Omit when unused |
+| `picks` | Required, 1–16 items, in reading order. `date` is a day in that week; `id` is a story in that day's file |
+
+Story `id`s repeat across days, so a weekly pick always names the date. If the file is absent, the page falls back to the section list. The index is `/weeks/`, linked in the nav as 周览.
+
+### Search
+
+`/search/` filters by section (科技 / 国际 / 商业 / 中国, following the UI language) and searches titles and summaries in both languages. The build writes `search-index.json`. The page reads that file in the browser. There is no external search service.
 
 ### Sample days
 
@@ -195,9 +264,15 @@ See README.md (“Authoring spec”) and schemas/edition.schema.json.
 | 国际 | https://naijoug.github.io/news/sections/world/ |
 | 商业 | https://naijoug.github.io/news/sections/business/ |
 | 中国 | https://naijoug.github.io/news/sections/china/ |
+| 周览 | https://naijoug.github.io/news/weeks/ |
+| 一周 | https://naijoug.github.io/news/weeks/2026-W49/ |
+| 事件线 | https://naijoug.github.io/news/threads/ |
+| 一条事件线 | https://naijoug.github.io/news/threads/hormuz/ |
+| 检索 | https://naijoug.github.io/news/search/ |
 | RSS | https://naijoug.github.io/news/rss.xml |
+| Atom | https://naijoug.github.io/news/atom.xml |
 
-RSS items are individual non-sample stories. `pubDate` is a nominal time: 08:00 Asia/Shanghai for `am`, 16:00 for `pm`. The feed prefers the Chinese title when it exists.
+RSS and Atom list every non-sample story. There is no item cap. `pubDate` is a nominal time: 08:00 Asia/Shanghai for `am`, 16:00 for `pm`. The feed prefers the Chinese title when it exists. The header 订阅 link points at the RSS feed, Atom sits beside it, and both are `link rel="alternate"` in `<head>`.
 
 ## Local preview
 

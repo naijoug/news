@@ -1,0 +1,661 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-11-26",
+  "am": {
+    "tech": [
+      {
+        "id": "openai-matrix-exponent-nine-fourths",
+        "originalLang": "en",
+        "title": {
+          "en": "OpenAI preprint claims the matrix multiplication exponent is exactly 9/4",
+          "zh": "OpenAI预印本称矩阵乘法指数恰为9/4"
+        },
+        "summary": {
+          "en": "A Nov. 24 OpenAI preprint claims a matching lower bound showing the exponent of square matrix multiplication is 9/4 over every field, with a Lean formalization of part of the proof.",
+          "zh": "OpenAI于11月24日发布预印本，称给出了与已知上界相匹配的下界，证明方阵乘法指数在任意域上都恰为9/4，并附上部分证明的Lean形式化。"
+        },
+        "body": {
+          "en": "According to the [preprint](https://raw.githubusercontent.com/openai/math/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf) posted in OpenAI's [math repository](https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026), the upper bound of 9/4 was already known; the new work supplies the lower bound for formal arithmetic circuits.\n\n- The argument shows that a circuit with exponent below 9/4 would compress tensor networks enough to break a known lower bound for testing distinctness across independent lists.\n- The repository includes a Lean formalization of the division-free, polynomial-identity version.\n- The question has been open since Strassen's 1969 algorithm beat the textbook n³ method. The result is a preprint and has not yet been peer reviewed.",
+          "zh": "据OpenAI在其[数学仓库](https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026)发布的预印本，9/4这一上界此前已知，新工作补上了形式算术电路的下界。\n\n- 论证思路是：若存在指数低于9/4的电路，就能把张量网络压缩到违反“独立列表互异性检测”已知下界的程度。\n- 仓库附有无除法、多项式恒等式版本的Lean形式化证明。\n- 这一问题自1969年Strassen算法突破教科书n³方法以来一直悬而未决。目前仍是预印本，尚未经同行评审。"
+        },
+        "sources": [
+          {
+            "name": "OpenAI (preprint PDF)",
+            "url": "https://raw.githubusercontent.com/openai/math/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+            "lang": "en"
+          },
+          {
+            "name": "alphaXiv",
+            "url": "https://www.alphaxiv.org/abs/2611.matrix-multiplication-exponent-lower-bound",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "openai-private-inference-alpha",
+        "originalLang": "en",
+        "title": {
+          "en": "OpenAI starts testing Private Inference to shield business prompts",
+          "zh": "OpenAI开始测试“私密推理”，保护企业提示词"
+        },
+        "summary": {
+          "en": "OpenAI has begun an alpha test of Private Inference, which uses confidential computing to protect business prompts and replies while models process them, with a small group of customers.",
+          "zh": "OpenAI已与一小批企业客户开始alpha测试“私密推理”（Private Inference），借助机密计算在模型处理期间保护企业的提示词和回复。"
+        },
+        "body": {
+          "en": "Sam Altman announced the trial on X on Wednesday, [The Next Web reports](https://thenextweb.com/news/openai-private-inference-testing-customers).\n\n- It joins Private Safety Processing, which began rolling out in September, in OpenAI's [Private Intelligence](https://openai.com/business/private-intelligence/) package.\n- Altman: \"Stronger privacy protections will make frontier AI useful for a lot more work.\"\n- OpenAI says it is lining up more compute for a wider rollout but gave no date. Anthropic opened Enterprise Frontier Safeguards to all business users in beta on Monday.",
+          "zh": "据[The Next Web](https://thenextweb.com/news/openai-private-inference-testing-customers)报道，Sam Altman周三在X上宣布了这项测试。\n\n- 它与9月开始推出的“私密安全处理”同属OpenAI的[Private Intelligence](https://openai.com/business/private-intelligence/)产品组合。\n- Altman称，更强的隐私保护能让前沿AI胜任更多工作。\n- OpenAI表示正在准备更多算力以扩大推出，但未给出时间。Anthropic周一已向所有企业用户开放Enterprise Frontier Safeguards测试版。"
+        },
+        "sources": [
+          {
+            "name": "The Next Web",
+            "url": "https://thenextweb.com/news/openai-private-inference-testing-customers",
+            "lang": "en"
+          },
+          {
+            "name": "OpenAI",
+            "url": "https://openai.com/business/private-intelligence/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "nvidia-290m-crypto-settlement",
+        "originalLang": "en",
+        "title": {
+          "en": "Nvidia agrees to pay $290 million to settle crypto-mining investor suit",
+          "zh": "英伟达同意支付2.9亿美元和解加密挖矿投资者诉讼"
+        },
+        "summary": {
+          "en": "Nvidia will pay $290 million to settle a class action alleging it understated how much 2017–18 gaming GPU sales came from crypto miners. It denies wrongdoing; the deal needs court approval.",
+          "zh": "英伟达将支付2.9亿美元，和解一起集体诉讼。原告称公司低估了2017至2018年游戏显卡销售中来自加密矿工的比例。英伟达否认不当行为，和解仍需法院批准。"
+        },
+        "sources": [
+          {
+            "name": "Bernstein Litowitz Berger & Grossmann",
+            "url": "https://www.blbglaw.com/news/updates/2026-11-25-blbg-achieves-290-million-settlement-for-nvidia-investors-after-prevailing-at-us-supreme-court",
+            "lang": "en"
+          },
+          {
+            "name": "Law360",
+            "url": "https://www.law360.com/corporate/articles/2559852/nvidia-to-exit-investors-crypto-chips-case-for-290m",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "ukraine-hits-refineries-savasleyka",
+        "originalLang": "en",
+        "title": {
+          "en": "Ukraine hits two Rosneft refineries and five jets; Russian drones kill seven",
+          "zh": "乌克兰袭击两座俄石油炼厂和五架战机，俄无人机袭击致7死"
+        },
+        "summary": {
+          "en": "Ukraine says it struck Rosneft's Syzran and Kuibyshev refineries and hit three MiG-31s and two Su-34s at Savasleyka airfield. Overnight Russian drone strikes killed at least seven people in six regions.",
+          "zh": "乌方称袭击了俄罗斯石油公司旗下的瑟兹兰和古比雪夫炼油厂，并击中萨瓦斯列伊卡机场的3架米格-31和2架苏-34。俄方夜间无人机袭击在乌克兰六个州造成至少7人死亡。"
+        },
+        "body": {
+          "en": "Ukraine's General Staff said the strikes damaged processing units and storage tanks at both Samara-region refineries, [Kyiv Post reports](https://www.kyivpost.com/post/91162).\n\n- Russia launched 112 drones overnight, 88 of which were downed, [Euronews reports](https://www.euronews.com/2026/11/25/russian-strikes-kill-seven-in-ukraine-as-kyiv-hits-three-refineries). Deaths were reported in the Kyiv, Kharkiv, Sumy, Odesa and Zhytomyr regions.\n- A Naftogaz gas production site in Poltava region was hit and suspended operations.\n- Putin has vowed retaliation for the refinery strikes; Kyiv mayor Vitali Klitschko reported three people injured in a later missile attack on the capital.",
+          "zh": "据[Kyiv Post](https://www.kyivpost.com/post/91162)，乌军总参谋部称两座位于萨马拉州的炼油厂的加工装置和储罐受损。\n\n- 据[欧洲新闻台](https://www.euronews.com/2026/11/25/russian-strikes-kill-seven-in-ukraine-as-kyiv-hits-three-refineries)，俄军夜间发射112架无人机，其中88架被击落或压制；基辅州、哈尔科夫州、苏梅州、敖德萨州和日托米尔州均有人员死亡。\n- 波尔塔瓦州一处乌克兰石油天然气公司（Naftogaz）采气设施被击中后停产。\n- 普京已誓言报复炼油厂遇袭；基辅市长克利钦科称，随后对首都的导弹袭击造成3人受伤。"
+        },
+        "sources": [
+          {
+            "name": "Kyiv Post",
+            "url": "https://www.kyivpost.com/post/91162",
+            "lang": "en"
+          },
+          {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/2026/11/25/russian-strikes-kill-seven-in-ukraine-as-kyiv-hits-three-refineries",
+            "lang": "en"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/articles/ck9q8xp5r5pgo",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "lavrov-europe-role-in-talks",
+        "originalLang": "en",
+        "title": {
+          "en": "Lavrov says Europe must explain its role before joining Ukraine talks",
+          "zh": "拉夫罗夫：欧洲须先说明立场才能加入乌克兰谈判"
+        },
+        "summary": {
+          "en": "Lavrov said Moscow will not accept a proposed European team joining the Abu Dhabi Russia-U.S.-Ukraine talks until Europe explains what role it wants. The team includes France, Germany, the UK, Italy and Poland.",
+          "zh": "拉夫罗夫表示，在欧洲说明其想扮演何种角色之前，莫斯科不会接受欧洲团队加入阿布扎比的俄美乌谈判。该团队包括法、德、英、意、波五国以及欧盟和北约代表。"
+        },
+        "sources": [
+          {
+            "name": "TASS",
+            "url": "https://tass.com/politics/2224711",
+            "lang": "en"
+          },
+          {
+            "name": "Anadolu Agency",
+            "url": "https://haberintelifi.aa.com.tr/en/eurasia/lavrov-questions-europes-seriousness-in-pursuing-settlement-in-ukraine/4137390",
+            "lang": "en"
+          }
+        ],
+        "thread": "ukraine-talks"
+      },
+      {
+        "id": "japan-type25-hypersonic-hokkaido",
+        "originalLang": "en",
+        "title": {
+          "en": "Japan to deploy Type 25 hypersonic glide missiles to Hokkaido in December",
+          "zh": "日本12月将在北海道部署25式高超音速滑翔导弹"
+        },
+        "summary": {
+          "en": "Japan's Ground Self-Defense Force will move Type 25 hypersonic glide missile launchers to Camp Kamifurano in Hokkaido in early December, its second site after Camp Fuji, for remote-island defense.",
+          "zh": "日本陆上自卫队将于12月初把25式高超音速滑翔导弹发射装置运抵北海道上富良野驻地。这是继富士驻地之后第二处部署点，用于离岛防卫。"
+        },
+        "sources": [
+          {
+            "name": "Nikkei",
+            "url": "https://www.nikkei.com/article/DGXZQOUA25AGZ0V21C26A1000000/"
+          },
+          {
+            "name": "Yonhap",
+            "url": "https://www.yna.co.kr/view/AKR20261125181400073"
+          },
+          {
+            "name": "Taiwan Defence",
+            "url": "https://taiwandefence.com/article/japan-will-station-its-type-25-hypersonic-glide-missiles-in-hokkaido-for-the-first-time-in-december",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "us-new-tariffs-14-economies",
+        "originalLang": "en",
+        "title": {
+          "en": "US proposes new tariffs on 14 economies, up to 40% on China",
+          "zh": "美国拟对14个经济体加征新关税，对华最高40%"
+        },
+        "summary": {
+          "en": "The US proposed new tariffs over \"excess capacity\" on China, the EU and 12 other economies: up to 40% for China, 35% for Vietnam and 20–25% for others. They are not expected to take effect until next year.",
+          "zh": "美国以“产能过剩”为由，拟对中国、欧盟等14个经济体加征新关税：中国最高40%，越南35%，其余20%至25%。新关税预计明年才生效。"
+        },
+        "body": {
+          "en": "The move follows a White House investigation launched in March after the Supreme Court ruled the earlier \"Liberation Day\" tariffs illegal, [BBC reports](https://www.bbc.com/news/articles/c893r9ke5p97o).\n\n- Affected: China, the EU, Singapore, Switzerland, Indonesia, Malaysia, Cambodia, Thailand, Korea, Vietnam, Taiwan, Bangladesh, Japan and India.\n- Caps agreed in earlier trade deals will lower some effective rates; the proposals face a hearing before taking effect.\n- USTR Jamieson Greer said the duties would \"level the playing field for American workers.\" Economists warn they could feed inflation.\n- China's foreign ministry called \"overcapacity\" a false premise (see the China section).",
+          "zh": "据[BBC](https://www.bbc.com/news/articles/c893r9ke5p97o)，此前最高法院裁定“解放日”关税违法，白宫随后于3月启动调查，此次措施即是调查结果。\n\n- 涉及：中国、欧盟、新加坡、瑞士、印尼、马来西亚、柬埔寨、泰国、韩国、越南、台湾、孟加拉国、日本和印度。\n- 此前贸易协议中商定的税率上限会让部分实际税率降低；提案生效前还要经过听证。\n- 美国贸易代表格里尔称新关税将“为美国工人创造公平竞争环境”，经济学家则警告可能推高通胀。\n- 中国外交部称“产能过剩”是伪命题（见“中国”栏目）。"
+        },
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/articles/c893r9ke5p97o",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/3fec1b0a85a0/world/china/us-proposes-new-tariffs-14-trading-partners-fight-excess-factory-capacity-2026-11-25/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "dow-erases-1100-point-drop",
+        "originalLang": "en",
+        "title": {
+          "en": "Dow erases 1,100-point drop as Q3 GDP is revised up to 4.3%",
+          "zh": "道指收复1100点跌幅，三季度GDP上修至4.3%"
+        },
+        "summary": {
+          "en": "The Dow rose 0.33% to 50,182.95 after falling more than 1,100 points; the S&P 500 slipped 0.25% to 7,182.78 and the Nasdaq 0.62% to 23,585.80. Q3 GDP was revised up to 4.3%, while PCE inflation hit 3.8%.",
+          "zh": "道指盘中一度跌超1100点，收盘涨0.33%，报50182.95点；标普500跌0.25%，报7182.78点；纳指跌0.62%，报23585.80点。三季度GDP年化增速上修至4.3%，PCE通胀为3.8%。"
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-10044b4fb55d3ff20fde9ba9e9acaab1",
+            "lang": "en"
+          },
+          {
+            "name": "Interactive Brokers",
+            "url": "https://www.interactivebrokers.com/campus/traders-insight/feds-preferred-inflation-gauge-hits-3-8-as-expected-q3-gdp-growth-revised-up-to-4-3-updated/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "pboc-mlf-net-drain",
+        "originalLang": "zh",
+        "title": {
+          "zh": "央行8000亿MLF加5000亿逆回购，中期流动性连续两月净回笼",
+          "en": "PBOC pairs 800bn yuan MLF with 500bn reverse repo, net-draining for a second month"
+        },
+        "summary": {
+          "zh": "11月25日，央行开展8000亿元1年期MLF和5000亿元7天期逆回购。因当月MLF到期1万亿元，MLF净回笼2000亿元，为连续第二个月净回笼。",
+          "en": "On Nov. 25 the PBOC ran 800 billion yuan of one-year MLF and 500 billion yuan of 7-day reverse repos. With 1 trillion yuan of MLF maturing, it net-drained 200 billion yuan, the second straight month."
+        },
+        "sources": [
+          {
+            "name": "人民网",
+            "url": "https://finance.people.com.cn/n1/2026/1125/c1004-40840463.html",
+            "lang": "zh"
+          },
+          {
+            "name": "中国金融信息网",
+            "url": "https://www.cnfin.com/yw-lb/detail/20261125/4500293_1.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "shenzhou-24-crew-enters-tiangong",
+        "originalLang": "zh",
+        "title": {
+          "zh": "神舟二十四号乘组进驻“天宫”，中外航天员首次“太空握手”",
+          "en": "Shenzhou-24 crew enters Tiangong in first space handshake with a foreign astronaut"
+        },
+        "summary": {
+          "zh": "更新：神舟二十四号于11月25日11时56分完成自主快速交会对接，约3.5小时。14时35分，乘组进驻空间站，巴基斯坦航天员阿里成为首位进入“天宫”的外籍航天员。",
+          "en": "Update: Shenzhou-24 docked at 11:56 a.m. Beijing time on Nov. 25 after about 3.5 hours. At 2:35 p.m. the crew entered the station, making Pakistan's Muhammad Zeeshan Ali the first foreign astronaut aboard Tiangong."
+        },
+        "body": {
+          "zh": "据[新华网](https://www.news.cn/20261125/2e93763e2a264c24bbc49b313df5dbe1/c.html)，对接后神舟二十四号乘组从返回舱进入轨道舱，神舟二十三号乘组打开舱门迎接。\n\n- 这是中国航天史上第9次“太空会师”，也是“天宫”首次迎来外籍航天员。\n- 6名航天员合影留念，之后将进行在轨轮换。\n- 外交部发言人郭嘉昆称，这是中国载人航天工程国际合作新的里程碑。",
+          "en": "According to [Xinhua](https://www.news.cn/20261125/2e93763e2a264c24bbc49b313df5dbe1/c.html), the Shenzhou-24 crew moved from the return capsule into the orbital module after docking, and the Shenzhou-23 crew opened the hatch to welcome them.\n\n- It is China's ninth in-orbit crew meeting and Tiangong's first foreign visitor.\n- The six astronauts posed for a group photo and will carry out an in-orbit crew rotation.\n- Foreign ministry spokesperson Guo Jiakun called it a new milestone for international cooperation in China's crewed space program."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/20261125/2e93763e2a264c24bbc49b313df5dbe1/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/20261125/ec4374c29e704b698f211c48bd23bc04/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "中新网",
+            "url": "https://www.chinanews.com.cn/gn/2026/11-25/10737539.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "mfa-overcapacity-false-premise",
+        "originalLang": "zh",
+        "title": {
+          "zh": "外交部回应美国新关税：“产能过剩”是伪命题",
+          "en": "China's foreign ministry: \"overcapacity\" is a false premise for new US tariffs"
+        },
+        "summary": {
+          "zh": "外交部发言人郭嘉昆11月25日表示，关税战、贸易战不符合任何一方利益，所谓“产能过剩”是伪命题，中方反对以此为借口进行政治操弄，中美应落实两国元首共识。",
+          "en": "Spokesperson Guo Jiakun said on Nov. 25 that tariff and trade wars serve no one, that \"overcapacity\" is a false premise China opposes as a pretext for political manipulation, and that both sides should implement their leaders' consensus."
+        },
+        "sources": [
+          {
+            "name": "外交部",
+            "url": "https://www.fmprc.gov.cn/web/wjdt_674879/fyrbt_674889/202611/t20261125_12066982.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "Ministry of Foreign Affairs",
+            "url": "https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202611/t20261125_12067121.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "banned-nvidia-chips-shenzhen",
+        "originalLang": "en",
+        "title": {
+          "en": "Banned Nvidia servers still quoted in Shenzhen, Washington Post finds",
+          "zh": "《华盛顿邮报》：深圳华强北仍有禁售英伟达服务器报价"
+        },
+        "summary": {
+          "en": "Vendors at Shenzhen's Huaqiangbei market quoted $3 million to $3.4 million for an eight-GPU Nvidia B300 server despite U.S. export bans, saying hardware sits in Hong Kong or overseas warehouses.",
+          "zh": "《华盛顿邮报》报道，尽管美国实施出口禁令，深圳华强北商家仍对8卡英伟达B300服务器报价300万至340万美元，称货物存放在香港或海外仓库。"
+        },
+        "body": {
+          "en": "Black-market prices have surged amid the turmoil around Nvidia CEO Jensen Huang, [The Washington Post reports](https://www.washingtonpost.com/world/2026/11/25/top-nvidia-chips-are-still-offer-china-despite-us-ban/).\n\n- Separately, a Commerce Department [rule effective Nov. 19](https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors) requires overseas data centers giving China-headquartered firms significant remote compute to obtain a U.S. license within 90 days.\n- The threshold is about 12 million aggregate TPP, roughly 750 H100/H200-class GPUs, according to TechCrunch.",
+          "zh": "据[《华盛顿邮报》](https://www.washingtonpost.com/world/2026/11/25/top-nvidia-chips-are-still-offer-china-despite-us-ban/)，围绕英伟达CEO黄仁勋的风波期间，黑市价格大幅上涨。\n\n- 另外，美国商务部一项[11月19日生效的规定](https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors)要求：向总部在中国的企业提供大量远程算力的海外数据中心，须在90天内申请美国许可证。\n- 据TechCrunch，门槛约为1200万总TPP，大致相当于750块H100/H200级GPU。"
+        },
+        "sources": [
+          {
+            "name": "The Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/11/25/top-nvidia-chips-are-still-offer-china-despite-us-ban/",
+            "lang": "en"
+          },
+          {
+            "name": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+            "lang": "en"
+          },
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/",
+            "lang": "en"
+          }
+        ],
+        "thread": "nvidia-chips"
+      }
+    ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "spacex-fcc-orbital-ai-satellites",
+        "originalLang": "en",
+        "title": {
+          "en": "FCC clears SpaceX for up to one million orbital AI-computing satellites",
+          "zh": "FCC批准SpaceX部署至多100万颗太空AI算力卫星"
+        },
+        "summary": {
+          "en": "The FCC authorized SpaceX to deploy up to one million satellites for Starmind, a proposed network of solar-powered computing stations in low Earth orbit that would process AI workloads and send results back to Earth.",
+          "zh": "美国联邦通信委员会（FCC）批准SpaceX为Starmind项目部署至多100万颗卫星。该项目设想在近地轨道建设靠太阳能供电的计算节点，在太空处理AI任务后把结果传回地面。"
+        },
+        "body": {
+          "en": "According to [The Neuron](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-26-2026/), the authorization covers a potential network: the satellites have not been deployed at anything like that scale, and SpaceX still has to show that computing at this scale works in orbit.\n\n- The pitch is abundant solar power in space, which could ease the energy limits facing ground data centers.\n- The approval adds a new front to the race for AI infrastructure.",
+          "zh": "据[The Neuron](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-26-2026/)报道，这次批准针对的是一个规划中的网络：卫星远未按这一规模部署，SpaceX仍需证明如此规模的计算能在轨道上跑通。\n\n- 卖点是太空中充足的太阳能，可缓解地面数据中心面临的能源瓶颈。\n- 这让AI基础设施竞赛多了一条太空战线。"
+        },
+        "sources": [
+          {
+            "name": "The Neuron",
+            "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-26-2026/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "china-ai-labs-distillation-chip-curbs",
+        "originalLang": "en",
+        "title": {
+          "en": "Reuters: chip curbs and anti-distillation push delay Chinese AI models",
+          "zh": "路透：芯片管制与反蒸馏措施拖慢中国AI大模型研发"
+        },
+        "summary": {
+          "en": "Z.AI's ~3-trillion-parameter GLM-5.5 has slipped past its November target, and Moonshot AI fears the gap between major releases could double to a year, as US labs block distillation and a new US rule limits overseas computing access.",
+          "zh": "据路透社独家报道，智谱约3万亿参数的GLM-5.5未能按计划在11月发布；月之暗面担心大版本间隔可能从半年翻倍至一年以上。原因包括美国AI公司加强反蒸馏，以及美方限制中企使用海外算力的新规。"
+        },
+        "body": {
+          "en": "[Reuters](https://www.investing.com/news/stock-market-news/exclusiveus-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say-5052154), citing people familiar with the matter, reported:\n\n- **Z.AI (Zhipu)** planned to release GLM-5.5 this month but has not; it is held up partly by more effective safeguards against distillation, and the launch could slip into Q1 2027 or later. On Monday it released GLM-5.4, built on an existing 750-billion-parameter model.\n- **Moonshot AI** expects the interval between major releases could double from six months to a year or longer if it loses access to overseas computing power.\n- A US Commerce Department rule that took effect on Nov. 19 requires licenses for Chinese companies seeking large amounts of advanced-chip compute in overseas data centers.\n\nOpenAI and Anthropic have stepped up efforts to stop distillation, in which a model is trained on answers from a more capable one. That has been a key way Chinese labs built competitive models at lower cost. Z.AI did not immediately comment.",
+          "zh": "[路透社](https://www.investing.com/news/stock-market-news/exclusiveus-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say-5052154)援引知情人士报道：\n\n- **智谱（Z.AI）**原计划本月发布GLM-5.5，至今未发，部分原因是反蒸馏防护越来越有效；新算力限制可能把发布推迟到2027年一季度或更晚。智谱本周一发布了基于现有7500亿参数模型的GLM-5.4。\n- **月之暗面**预计，若失去海外算力，大版本发布间隔可能从六个月翻倍到一年甚至更久。\n- 美国商务部一项11月19日生效的规定，要求中国企业在海外数据中心大量使用先进芯片算力须申请许可。\n\nOpenAI和Anthropic近来加大力度阻止“蒸馏”，即用更强模型的回答来训练自家模型。这一直是中国实验室以较低成本做出有竞争力模型的重要手段。智谱未立即回应置评请求。"
+        },
+        "sources": [
+          {
+            "name": "Reuters (via Investing.com)",
+            "url": "https://www.investing.com/news/stock-market-news/exclusiveus-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say-5052154",
+            "lang": "en"
+          }
+        ],
+        "thread": "nvidia-chips"
+      },
+      {
+        "id": "eu-sovereign-tech-equity-fund",
+        "originalLang": "en",
+        "title": {
+          "en": "EU proposes €50bn Sovereign Tech Equity Fund alongside a Quantum Act",
+          "zh": "欧盟提议设立500亿欧元主权科技股权基金，并推出《量子法案》"
+        },
+        "summary": {
+          "en": "The European Commission proposed a €50 billion Sovereign Tech Equity Fund to take stakes in European firms in quantum, AI, chips, cloud and cybersecurity, with the Quantum Act as its legal basis. It still needs approval and money in the 2028–2034 budget.",
+          "zh": "欧盟委员会提议设立规模500亿欧元的“主权科技股权基金”，入股量子、AI、芯片、云和网络安全等领域的欧洲企业，法律依据是同时提出的《量子法案》。该基金仍需获批，并要在2028—2034年预算中落实资金。"
+        },
+        "body": {
+          "en": "Per [POLITICO](https://www.politico.eu/article/commission-wants-e50-billion-fund-to-keep-tech-european/), public money from the EU, member states and partners such as the European Investment Bank would aim to crowd in private capital, with direct stakes worth hundreds of millions of euros to keep homegrown tech companies European. The Commission estimates the broader investment plan would need about €500 billion. See the Commission's [announcement](https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial).",
+          "zh": "据[POLITICO](https://www.politico.eu/article/commission-wants-e50-billion-fund-to-keep-tech-european/)报道，基金将以欧盟、成员国及欧洲投资银行等伙伴的公共资金撬动私人资本，以数亿欧元级别的直接持股把本土科技企业留在欧洲。欧委会估计，更大范围的投资计划约需5000亿欧元。详见欧委会[公告](https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial)。"
+        },
+        "sources": [
+          {
+            "name": "POLITICO Europe",
+            "url": "https://www.politico.eu/article/commission-wants-e50-billion-fund-to-keep-tech-european/",
+            "lang": "en"
+          },
+          {
+            "name": "European Commission",
+            "url": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "houthis-hit-ras-tanura-refinery",
+        "originalLang": "en",
+        "title": {
+          "en": "Houthis attack Ras Tanura, Saudi Arabia's largest oil refinery",
+          "zh": "胡塞武装袭击沙特最大炼油厂拉斯坦努拉"
+        },
+        "summary": {
+          "en": "The Houthis said their strike on Ras Tanura caused fires, and satellite images showed thick smoke. Saudi officials said four drones were intercepted and falling debris caused a limited fire, quickly contained, with no injuries or impact on supplies.",
+          "zh": "胡塞武装称袭击拉斯坦努拉炼油厂并引发火灾，卫星图像显示浓烟。沙特方面称拦截了4架无人机，残骸引发的局部火情已被控制，无人受伤，供应未受影响。"
+        },
+        "body": {
+          "en": "According to [Reuters via NBC News](https://www.nbcnews.com/world/saudi-arabia/yemen-houthi-rebels-attack-saudi-arabia-largest-oil-refinery-rcna611319), Ras Tanura has 550,000 barrels a day of refining capacity and sits beside one of the world's largest crude export terminals. NASA and Planet Labs imagery showed thick black smoke.\n\n- Saudi Arabia's [energy ministry](https://www.spa.gov.sa/en/w2526213) said debris from intercepted drones caused a limited fire that was brought under control.\n- Houthi spokesman Yahya Saree also claimed attacks on Riyadh's financial district. The PIF tower there was hit on Tuesday, wounding 11, the second strike on it in under a week.\n- Since Yemen's civil war reignited in July as a spillover from the US-Iran war, Houthi strikes have disrupted some Aramco operations and forced Saudi Arabia to cancel events including the AFC Asian Cup and FII.",
+          "zh": "据[NBC新闻转路透社](https://www.nbcnews.com/world/saudi-arabia/yemen-houthi-rebels-attack-saudi-arabia-largest-oil-refinery-rcna611319)报道，拉斯坦努拉炼油厂日炼油能力55万桶，紧邻全球最大的原油出口码头之一。NASA和Planet Labs的卫星图像显示有浓重黑烟。\n\n- 沙特[能源部](https://www.spa.gov.sa/en/w2526213)称，被拦截无人机的残骸引发局部火情，已被控制。\n- 胡塞武装发言人萨雷亚还称袭击了利雅得金融区。那里的PIF大楼周二遇袭，11人受伤，是不到一周内第二次被击中。\n- 自7月也门内战受美伊战争外溢影响重燃以来，胡塞武装的袭击已一度扰乱阿美部分运营，并迫使沙特取消亚洲杯和FII投资大会等活动。"
+        },
+        "sources": [
+          {
+            "name": "NBC News / Reuters",
+            "url": "https://www.nbcnews.com/world/saudi-arabia/yemen-houthi-rebels-attack-saudi-arabia-largest-oil-refinery-rcna611319",
+            "lang": "en"
+          },
+          {
+            "name": "Saudi Press Agency",
+            "url": "https://www.spa.gov.sa/en/w2526213",
+            "lang": "en"
+          },
+          {
+            "name": "The Defense Post",
+            "url": "https://thedefensepost.com/2026/11/26/houthis-attack-saudi-ras-tanura/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "iraq-court-backs-kurdish-oil-takeover",
+        "originalLang": "en",
+        "title": {
+          "en": "Iraq's top court backs Baghdad's takeover of Kurdish borders and oil fields",
+          "zh": "伊拉克最高法院支持中央政府接管库尔德地区边境和油田"
+        },
+        "summary": {
+          "en": "A day after PM Ali al-Zaidi ordered federal control of Kurdish-run border crossings and oil fields to curb smuggling, the Federal Supreme Court ruled Baghdad can deploy to international borders and audit oil and gas fields. Erbil called the move an assault.",
+          "zh": "伊拉克总理扎伊迪下令由联邦接管库尔德方面控制的边境口岸和油田、以打击走私，次日联邦最高法院裁定，中央可向国际边境部署部队，并有权监督审计油气田。库尔德地区政府称此举是对其宪法权利的“攻击”。"
+        },
+        "body": {
+          "en": "[Al Jazeera](https://www.aljazeera.com/news/2026/11/25/iraqs-top-court-rules-government-can-take-over-kurdish-borders-oil-fields) reports the court said Baghdad shares responsibility for managing output with regional governments and producing provinces and must coordinate on customs. The orders cover oil fields in Kirkuk, Nineveh, Diyala and Salahuddin. The government has not said how or when it will act. [Arab News](https://www.arabnews.com/middle-east/al-zaidis-crackdown-gains-legal-backing-no-plans-to-send-troops-to-kurdistan-3014095) says Baghdad has no plans to send troops into Kurdistan.",
+          "zh": "据[半岛电视台](https://www.aljazeera.com/news/2026/11/25/iraqs-top-court-rules-government-can-take-over-kurdish-borders-oil-fields)报道，法院认定中央与地区政府及产油省份共同负责油气管理，海关事务须相互协调。命令涉及基尔库克、尼尼微、迪亚拉和萨拉赫丁的油田。政府未说明何时、如何执行。[阿拉伯新闻](https://www.arabnews.com/middle-east/al-zaidis-crackdown-gains-legal-backing-no-plans-to-send-troops-to-kurdistan-3014095)称，巴格达没有向库尔德地区派兵的计划。"
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/11/25/iraqs-top-court-rules-government-can-take-over-kurdish-borders-oil-fields",
+            "lang": "en"
+          },
+          {
+            "name": "Arab News",
+            "url": "https://www.arabnews.com/middle-east/al-zaidis-crackdown-gains-legal-backing-no-plans-to-send-troops-to-kurdistan-3014095",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "ukraine-laser-downs-jet-drone",
+        "originalLang": "en",
+        "title": {
+          "en": "Ukrainian laser shoots down a Russian jet-powered drone in combat for the first time",
+          "zh": "乌克兰激光武器首次在实战中击落俄喷气式无人机"
+        },
+        "summary": {
+          "en": "Ukraine's 4-kW Blysk laser, deployed by Carmine Sky to guard a critical facility, intercepted a jet-powered Geran drone, presidential adviser Serhii Beskrestnov said, adding it is too early to talk about serial production.",
+          "zh": "乌克兰总统顾问别斯克列斯特诺夫称，Carmine Sky公司部署的4千瓦“Blysk”激光系统在保护关键设施时击落一架喷气式“天竺葵”无人机，但现在谈量产还为时过早。"
+        },
+        "sources": [
+          {
+            "name": "Kyiv Independent",
+            "url": "https://kyivindependent.com/ukrainian-combat-lasers-intercept-russian-jet-powered-drone-for-first-time/",
+            "lang": "en"
+          },
+          {
+            "name": "Ukrinform",
+            "url": "https://www.ukrinform.net/rubric-defense/4188627-ukraines-blysk-laser-makes-world-first-shooting-down-russian-jetpowered-drone.html",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "global-stocks-rebound-thanksgiving",
+        "originalLang": "en",
+        "title": {
+          "en": "Global stocks rebound as investors shrug off new US tariffs",
+          "zh": "全球股市反弹，投资者暂时无视美国新关税"
+        },
+        "summary": {
+          "en": "European shares jumped on Thursday, with the Stoxx 600 up 1.6% and Germany's DAX up 2% in early trade, as chip stocks recovered from an AI-driven sell-off. Asia-Pacific markets also rose. US markets are closed for Thanksgiving.",
+          "zh": "周四欧股大涨，早盘斯托克600指数涨1.6%，德国DAX指数涨2%，芯片股从AI抛售中反弹，亚太股市也走高。美股周四因感恩节休市，周五半日交易。"
+        },
+        "body": {
+          "en": "Per [CNBC](https://www.cnbc.com/2026/11/26/stock-markets-today-.html), the Stoxx 600 Technology index rose 2.4% after losing about 12% this month on AI-bubble jitters and the ouster and return of Nvidia CEO Jensen Huang. Infineon gained more than 4%, ASML and ASMI 2.8%, and BE Semiconductor 3%. Japanese chip-related stocks led a rebound in Asia. On Wednesday the Dow rose 0.33% while the Nasdaq fell 0.62%.",
+          "zh": "据[CNBC](https://www.cnbc.com/2026/11/26/stock-markets-today-.html)报道，斯托克600科技指数涨2.4%；受AI泡沫担忧及英伟达CEO黄仁勋被撤换又回归影响，该指数本月已累计下跌约12%。英飞凌涨超4%，ASML和ASMI各涨2.8%，BE半导体涨3%。亚洲方面由日本芯片相关股领涨。周三道指涨0.33%，纳指跌0.62%。"
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/11/26/stock-markets-today-.html",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/stocks-markets-ai-oil-bonds-320cd8c9c286a7773797bf2f478ef314",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "bok-hikes-to-3-25",
+        "originalLang": "en",
+        "title": {
+          "en": "Bank of Korea raises rate to 3.25% and lifts 2027 growth forecast to 4.1%",
+          "zh": "韩国央行加息至3.25%，上调明年增长预期至4.1%"
+        },
+        "summary": {
+          "en": "The BOK raised its base rate 25 basis points to 3.25%, its third hike this year, with two of seven board members dissenting. It raised its 2026 growth forecast to 3.9% and 2027 to 4.1%, citing a chip-led export boom.",
+          "zh": "韩国央行将基准利率上调25个基点至3.25%，为今年第三次加息，7名委员中2人反对。受芯片出口热潮带动，央行将今年增长预期上调至3.9%，明年上调至4.1%。"
+        },
+        "body": {
+          "en": "Governor Shin Hyun-song called the move \"both a preemptive move and a response to mounting inflationary pressures,\" citing household debt and housing-price expectations, [JoongAng Daily](https://www.koreajoongangdaily.com/business/bok-lifts-rate-to-325-as-it-sharply-upgrades-growth-forecasts-through-next-year/12991322) reported. The bank kept its 2026 inflation forecast at 2.7% and cut its private-consumption growth forecast to 1.8%, partly because of the AI-driven stock slump. Shin said chipmakers' operating profits could approach 700 trillion won.",
+          "zh": "据[韩国中央日报](https://www.koreajoongangdaily.com/business/bok-lifts-rate-to-325-as-it-sharply-upgrades-growth-forecasts-through-next-year/12991322)报道，行长申铉松称此举“既是先发制人，也是对通胀压力上升的回应”，并提到家庭债务和房价预期。央行维持今年2.7%的通胀预测，并因AI引发的股市下跌等因素，将今年民间消费增速预期下调至1.8%。申铉松说，芯片企业营业利润可能接近700万亿韩元。"
+        },
+        "sources": [
+          {
+            "name": "Korea JoongAng Daily",
+            "url": "https://www.koreajoongangdaily.com/business/bok-lifts-rate-to-325-as-it-sharply-upgrades-growth-forecasts-through-next-year/12991322",
+            "lang": "en"
+          },
+          {
+            "name": "Bank of Korea",
+            "url": "https://www.bok.or.kr/eng/bbs/E0000634/view.do?menuNo=400423&nttId=11067086",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "mofcom-301-necessary-measures",
+        "originalLang": "zh",
+        "title": {
+          "zh": "商务部回应美301关税：保留采取必要措施的权利",
+          "en": "Commerce ministry on US Section 301 tariffs: China reserves right to respond"
+        },
+        "summary": {
+          "zh": "商务部发言人何亚东称，美方“产能过剩”301调查是典型的单边主义行为，中方坚决反对，敦促美方回到对话协商轨道，并将保留采取必要措施的权利。美方拟对华加征20%关税，最高可翻倍至40%。",
+          "en": "MOFCOM spokesman He Yadong called the US \"overcapacity\" Section 301 probe typical unilateralism, urged a return to dialogue, and said China reserves the right to take necessary measures. The US proposed a 20% rate for China that could double to 40%."
+        },
+        "body": {
+          "zh": "据[商务部例行新闻发布会](https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n11y26r/index.html)实录，何亚东称个别国家“以‘产能过剩’为名，行保护主义之实”，会抬高全球通胀、损害企业和消费者利益。[法新社](https://www.france24.com/en/live-news/20261126-china-warns-of-necessary-measures-after-new-us-tariffs)指出，中美贸易休战将于1月10日到期，两国元首预计12月举行今年第四次会晤。\n\n同场发布会还谈到：\n\n- 欧盟拟自12月1日起对混动汽车采取为期200天的临时保障措施，期间中国对欧出口混动车份额约19.2万辆；中方希望欧方遵守磋商共识。\n- 中墨高层工作组同意成立工作组，就降低关税开展对话。\n- 1—10月全国实际使用外资6069.3亿元，其中高技术产业2528.3亿元，同比增长31.3%。",
+          "en": "At the [MOFCOM briefing](https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n11y26r/index.html), He said some countries were \"practicing protectionism in the name of overcapacity,\" which would raise global inflation and hurt companies and consumers. [AFP](https://www.france24.com/en/live-news/20261126-china-warns-of-necessary-measures-after-new-us-tariffs) notes the US-China trade truce expires on Jan. 10 and the two leaders are due to meet for the fourth time this year in December.\n\nAlso at the briefing:\n\n- The EU plans 200-day provisional safeguards on hybrid cars from Dec. 1, with a quota of about 192,000 vehicles for Chinese exports; China asked the EU to honor the consultation consensus.\n- China and Mexico agreed to set up a working group on lowering tariffs.\n- Paid-in FDI was 606.93 billion yuan in January–October, with high-tech industries at 252.83 billion yuan, up 31.3%."
+        },
+        "sources": [
+          {
+            "name": "商务部",
+            "url": "https://www.mofcom.gov.cn/xwfbzt/2026/swbzklxxwfbh2026n11y26r/index.html",
+            "lang": "zh"
+          },
+          {
+            "name": "France 24 / AFP",
+            "url": "https://www.france24.com/en/live-news/20261126-china-warns-of-necessary-measures-after-new-us-tariffs",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "kangbao-cabbage-formaldehyde",
+        "originalLang": "zh",
+        "title": {
+          "zh": "河北康保“白菜蘸甲醛”事件，三部门指导从严从快处置",
+          "en": "Beijing orders swift crackdown after cabbages dipped in formaldehyde in Hebei"
+        },
+        "summary": {
+          "zh": "针对河北张家口康保县“白菜收购环节蘸取甲醛溶液”问题，国务院食安办、农业农村部、市场监管总局指导当地调查处置，追查涉事白菜流向，并在各地开展白菜等易腐蔬菜专项抽检和市场排查。",
+          "en": "After reports that cabbages were dipped in formaldehyde at purchase in Kangbao county, Hebei, three national food-safety authorities ordered a probe, tracing of the produce, and nationwide spot checks of cabbage and other perishable vegetables."
+        },
+        "sources": [
+          {
+            "name": "国务院食安办（转载）",
+            "url": "https://h.mffb.com.cn/a/571924.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "cai-fuchao-expelled-from-party",
+        "originalLang": "zh",
+        "title": {
+          "zh": "原国家新闻出版广电总局局长蔡赴朝被开除党籍",
+          "en": "Ex-media regulator chief Cai Fuchao expelled from the Communist Party"
+        },
+        "summary": {
+          "zh": "经中共中央批准，中央纪委国家监委通报，中宣部原副部长、原国家新闻出版广电总局局长蔡赴朝被开除党籍，通报称其利用职务便利在影视作品审批等方面为他人谋利。同日通报的还有江西省委原常委李伟、中国华能原总会计师王益华。",
+          "en": "The CCDI said former propaganda deputy chief and ex-head of the press and broadcasting regulator Cai Fuchao was expelled from the party, accused of using his post to benefit others in film and TV approvals. Jiangxi's Li Wei and Huaneng's Wang Yihua were also expelled."
+        },
+        "sources": [
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/expressNews/2026-11-26",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "next-gen-communication-network-plan",
+        "originalLang": "zh",
+        "title": {
+          "zh": "三部门印发新一代通信网建设方案：2030年前适时建设6G",
+          "en": "China plans next-generation network, with 6G rollout by 2030"
+        },
+        "summary": {
+          "zh": "经国务院同意，工信部、国家网信办、国家发改委印发《新一代通信网建设实施方案》，提出到2030年建成覆盖完善、性能领先的新一代通信网，适时开展6G网络建设，低轨卫星互联网系统基本建成。",
+          "en": "With State Council approval, MIIT, the CAC and the NDRC issued a plan to build a leading next-generation communications network by 2030, start 6G construction in due course, and largely complete a low-orbit satellite internet system."
+        },
+        "body": {
+          "zh": "据[新华社](https://www.gov.cn/lianbo/202611/content_7087372.htm)，方案还提出：\n\n- 推进5G-A规模覆盖，统筹部署“北斗+5G”基础设施；\n- 推动通信网架构向以支持人工智能应用为中心演进，建设全国统一的算力监测调度平台；\n- 推动制定电信法、无线电频谱资源法，鼓励民营企业依法参与建设。",
+          "en": "Per [Xinhua](https://www.gov.cn/lianbo/202611/content_7087372.htm), the plan also calls for:\n\n- large-scale 5G-Advanced coverage and joint BeiDou-plus-5G infrastructure;\n- evolving network architecture around AI applications, with a national platform to monitor and schedule computing power;\n- drafting a telecom law and a radio spectrum law, and encouraging private companies to take part."
+        },
+        "sources": [
+          {
+            "name": "中国政府网 / 新华社",
+            "url": "https://www.gov.cn/lianbo/202611/content_7087372.htm",
+            "lang": "zh"
+          }
+        ]
+      }
+    ]
+  }
+}

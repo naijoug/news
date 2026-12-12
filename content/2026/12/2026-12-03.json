@@ -1,0 +1,661 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-03",
+  "am": {
+    "tech": [
+      {
+        "id": "aws-claude-on-prem-ai-factories",
+        "originalLang": "en",
+        "title": {
+          "zh": "AWS把Claude搬进客户自有机房",
+          "en": "AWS brings Claude on-premises through AI Factories"
+        },
+        "summary": {
+          "zh": "AWS在re:Invent宣布与Anthropic合作，让政府和受监管行业在自己的数据中心里运行前沿Claude模型，由AWS部署和运维硬件。",
+          "en": "At re:Invent, AWS said governments and regulated industries can run frontier Claude models inside their own data centers through AWS AI Factories, with AWS deploying and operating the hardware."
+        },
+        "body": {
+          "zh": "据SiliconANGLE报道，AWS在拉斯维加斯re:Invent大会第二天宣布，与Anthropic合作在“AWS AI Factories”中提供前沿Claude模型：硬件放在客户自己的数据中心，由AWS按公有云同等标准部署、运营和管理，面向银行、医疗和政府等受监管客户。AWS首席执行官Matt Garman称“连亚马逊员工也无法访问你的数据”。\n\n同日AWS还发布了一批面向AI智能体的数据库功能：Aurora PostgreSQL数据库分支（预览）、由DuckDB驱动的Athena（预览），以及正式上线的AWS Context。昨日本刊已报道亚马逊开放权重模型Ergo，这次的新进展是把第三方前沿模型也带进了本地部署。",
+          "en": "SiliconANGLE reports that on the second day of re:Invent in Las Vegas, AWS and Anthropic announced frontier Claude models in AWS AI Factories: hardware sits in the customer's own data center, while AWS deploys, operates and manages it to its public-cloud standards. The pitch targets banks, healthcare and governments. AWS CEO Matt Garman said \"not even Amazon employees can access your data.\"\n\nAWS also shipped agent-oriented data features the same day: database branching for Aurora PostgreSQL (preview), Amazon Athena powered by DuckDB (preview), and general availability of AWS Context. Yesterday's edition covered Amazon's Ergo open-weight model; what's new is third-party frontier models running on-premises."
+        },
+        "sources": [
+          {
+            "name": "SiliconANGLE",
+            "url": "https://siliconangle.com/2026/12/02/databases-and-on-prem-models-aws-builds-out-ai-strategy-with-data-management-context-and-anthropic/",
+            "lang": "en"
+          },
+          {
+            "name": "Quartz",
+            "url": "https://qz.com/aws-re-invent-2026-roundup-ergo-model-trainium3sr-chip-claude-on-premises-and-more",
+            "lang": "en"
+          },
+          {
+            "name": "AWS News Blog",
+            "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "google-gemini-4-live",
+        "originalLang": "en",
+        "title": {
+          "zh": "谷歌发布Gemini 4 Live与实时翻译模型",
+          "en": "Google launches Gemini 4 Live and Live Translate"
+        },
+        "summary": {
+          "zh": "谷歌推出新一代实时语音模型：首个音频响应速度比上一代快3倍以上，提供2000多种音色；翻译版覆盖70多种语言，起译时间缩短近一半。",
+          "en": "Google's new real-time voice models cut time to first audio by over 3x, add 2,000+ preset voices, and the translate model halves start time across 70+ languages."
+        },
+        "body": {
+          "zh": "谷歌官方博客称，Gemini 4 Live相比Gemini 3.8 Live把首段音频时间缩短三倍以上，可选“高思考”档位提升多步任务可靠性，并为开发者增加自定义声音复刻、主动视频与实时视觉回应。Gemini 4 Live Translate支持70多种语言，起译时间缩短近一半，并带自动回声消除，适合扬声器和可穿戴设备。\n\n两款模型已在Google AI Studio和Gemini Live API上线；Gemini 4 Live已进入Gemini应用和Antigravity，并正在接入搜索；翻译模型正在进入Google翻译和Google Meet，之后还将用于谷歌新发布的内置Gemini的智能眼镜。",
+          "en": "Google says Gemini 4 Live cuts time to first audio by more than 3x versus Gemini 3.8 Live, adds an optional high thinking level for multi-step tasks, plus custom voice replication, proactive video and real-time visual responses for developers. Gemini 4 Live Translate covers 70+ languages, nearly halves translation start time and adds automatic echo reduction.\n\nBoth are rolling out in Google AI Studio and the Gemini Live API. Gemini 4 Live is in the Gemini app and Antigravity and rolling out in Search; Live Translate is coming to Google Translate and Meet, and later to Google's new Gemini eyewear."
+        },
+        "sources": [
+          {
+            "name": "Google Blog",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "openai-dots-chatgpt-plus",
+        "originalLang": "en",
+        "title": {
+          "zh": "OpenAI把智能体Dots开放给ChatGPT Plus用户",
+          "en": "OpenAI opens its Dots agent to ChatGPT Plus"
+        },
+        "summary": {
+          "zh": "OpenAI的主动式助手Dots扩展到全球Plus订阅用户，并覆盖欧洲经济区、英国和瑞士；新增任务活动视图、密码管理器登录和美国用户代购功能。",
+          "en": "OpenAI's proactive Dots agent now reaches ChatGPT Plus subscribers worldwide, including the EEA, UK and Switzerland, with a task activity view, password-manager sign-in and Wallet purchases in the US."
+        },
+        "body": {
+          "en": "Per TechCrunch, Dots runs on its own virtual computer, remembers preferences from ChatGPT and Codex history and can use 10,000+ plug-ins (Slack, Gmail, OpenTable, Instacart and more) to book tables, order groceries or watch for price drops. New: an activity view to monitor and stop tasks, sign-in via password managers like 1Password, and US Plus users can let Dots buy things through ChatGPT Wallet. OpenAI says Dots will soon get their own email addresses and join meetings."
+        },
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+            "lang": "en"
+          },
+          {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "russia-strikes-kill-25-german-embassy-kyiv",
+        "originalLang": "en",
+        "title": {
+          "zh": "俄军大规模空袭乌克兰至少25死，德国驻基辅使馆受损",
+          "en": "Russian strikes kill at least 25 across Ukraine; German embassy in Kyiv damaged"
+        },
+        "summary": {
+          "zh": "12月2日俄军空袭基辅至少10死，德国使馆外墙受损；哈尔科夫汽车站遭导弹袭击6死34伤。乌方称全国90多人受伤。",
+          "en": "Russian strikes on Dec. 2 killed at least 10 in Kyiv and damaged the German embassy's facade; a missile on Kharkiv's main bus terminal killed six. More than 90 were injured nationwide."
+        },
+        "body": {
+          "zh": "这是继前一日英国大使官邸受损后，又一处欧洲外交建筑在基辅遭殃。据BBC报道，无人机残骸在基辅历史中心引发火灾，乌克兰国家歌剧院与德国使馆之间的街道上多辆汽车起火；德方称使馆外墙受损、无人受伤。歌剧院当时正在排练圣诞演出，窗户被震碎、舞台充满浓烟。\n\n当天上午约10时，哈尔科夫中央汽车站遭导弹击中，6人死亡。扎波罗热州另有4人、敖德萨州3人遇难，波尔塔瓦和斯拉维扬斯克各1人死亡。泽连斯基称这是“蓄意、公然、卑鄙的俄罗斯恐怖”。",
+          "en": "A day after the UK ambassador's residence was hit, another European diplomatic building in Kyiv was damaged. BBC reports drone debris set cars ablaze on the street between the National Opera House and the German embassy; Germany said the facade was damaged and no one was hurt. Opera staff were rehearsing a Christmas show when windows blew out and smoke filled the stage.\n\nAround 10 a.m., a missile struck Kharkiv's main bus terminal, killing six. Four died in Zaporizhzhia region, three in Odesa region, and one each in Poltava region and Sloviansk. Zelensky called it \"absolutely deliberate, brazen and vile Russian terror.\""
+        },
+        "sources": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.com/news/articles/cx7v2m90p87qo",
+            "lang": "en"
+          },
+          {
+            "name": "Kyiv Independent",
+            "url": "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/",
+            "lang": "en"
+          },
+          {
+            "name": "Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/02/russian-strike-central-kyiv-kills-8-damages-german-embassy/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "iran-threatens-gulf-oil-over-blockade",
+        "originalLang": "en",
+        "title": {
+          "zh": "伊朗威胁：美国不解除封锁，海湾石油谁也别想出口",
+          "en": "Iran threatens Gulf oil exports unless US lifts its blockade"
+        },
+        "summary": {
+          "zh": "伊朗议长卡利巴夫称若美国继续封锁伊朗港口，海湾各国石油都无法出口；总参谋长警告将打击地区能源设施。特朗普称不再寻求与伊朗达成协议。",
+          "en": "Iran's speaker Ghalibaf said no one could export Gulf oil if the US blockade of Iranian ports continues; the armed forces chief threatened regional energy sites. Trump said he is no longer seeking a deal."
+        },
+        "body": {
+          "zh": "霍尔木兹局势在油轮触雷后继续升级。新进展：伊朗议长兼首席谈判代表卡利巴夫称美国海上封锁是“一种战争形式”，“如果我们不能在波斯湾出口石油，其他人也不能”，无论目标是油轮、码头还是管道。伊朗武装部队总参谋长阿卜杜拉希周三表示，若伊朗能源设施遭袭，将打击整个地区的能源基础设施，包括石油码头；伊朗海军司令称反制封锁的计划已就绪。\n\n美国中央司令部则称已准备好应对伊朗突破封锁的企图，并已放行约115艘人道物资船。美国财政部称孤立伊朗经济的措施正在奏效，还会追加制裁。布伦特原油周三收于每桶95.33美元。",
+          "en": "The Hormuz crisis kept escalating after this week's mine strikes. New: Iran's parliament speaker and chief negotiator Ghalibaf called the US naval blockade \"a form of war\" and said \"if we are not going to export oil in the Persian Gulf, nobody else can,\" whether by ship, dock or pipeline. Armed forces chief Ali Abdollahi said Wednesday Iran would hit energy infrastructure across the region, including oil terminals, if its own were attacked; the navy chief said counter-blockade plans are ready.\n\nCENTCOM said it is ready to confront attempts to break the blockade and has let about 115 humanitarian vessels through. The US Treasury said its isolation campaign is working and more measures are coming. Brent settled at $95.33 on Wednesday."
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
+            "lang": "en"
+          },
+          {
+            "name": "Iran International",
+            "url": "https://www.iranintl.com/en/202612024833",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      },
+      {
+        "id": "israel-demolishes-settler-outposts",
+        "originalLang": "en",
+        "title": {
+          "zh": "以军罕见清拆六处定居者前哨站",
+          "en": "Israeli troops demolish six settler outposts in rare crackdown"
+        },
+        "summary": {
+          "zh": "以色列军方称在拉姆安拉附近拆除六处未经授权的定居者前哨站，逮捕13名定居者，以遏制针对巴勒斯坦人的暴力。",
+          "en": "Israel's military said it demolished six unauthorized settler outposts near Ramallah used to launch violence against Palestinians, arresting 13 settlers in a rare large-scale operation."
+        },
+        "sources": [
+          {
+            "name": "Reuters via Devdiscourse",
+            "url": "https://www.devdiscourse.com/article/international/4015295-reuters-world-news-summary",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "dow-seven-day-streak-nvidia-slides",
+        "originalLang": "en",
+        "title": {
+          "zh": "道指七连涨创去年5月以来最长，英伟达拖累纳指",
+          "en": "Dow logs longest win streak since May 2025 as Nvidia drags Nasdaq"
+        },
+        "summary": {
+          "zh": "道指涨0.63%至51257点，七连涨；标普500微跌0.04%，纳指跌0.45%。英伟达跌3%，芯片股走弱；ADP显示11月私营部门新增7.6万个就业岗位。",
+          "en": "The Dow rose 0.63% to 51,257 for a seventh straight gain; the S&P 500 slipped 0.04% and the Nasdaq fell 0.45% as Nvidia lost 3%. ADP said private employers added 76,000 jobs in November."
+        },
+        "body": {
+          "zh": "据CNBC，资金从科技股转向医疗和金融股：安进涨3%、联合健康涨2%、Visa涨近2%。英伟达在黄仁勋国会闭门问询后续跌3%，高通、英特尔、闪迪和甲骨文同步走低。\n\nADP数据显示11月私营部门新增7.6万个岗位，略高于预期。美债收益率继续上行，CME FedWatch显示市场约九成押注美联储下周（12月9日）加息25个基点。市场同时在消化巴菲特去世的消息。",
+          "en": "Per CNBC, money rotated from tech into healthcare and financials: Amgen rose 3%, UnitedHealth 2% and Visa nearly 2%. Nvidia fell another 3% after Jensen Huang's closed-door congressional interview, with Qualcomm, Intel, Sandisk and Oracle also lower.\n\nADP said private payrolls grew 76,000 in November, slightly above expectations. Treasury yields kept climbing; CME FedWatch shows about 90% odds of a 25-basis-point Fed hike at next week's Dec. 9 meeting. Markets were also digesting Warren Buffett's death."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
+            "lang": "en"
+          },
+          {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "marvell-q3-record-lumentum-worries",
+        "originalLang": "en",
+        "title": {
+          "zh": "Marvell季度营收创新高，但收购Lumentum的担忧令股价跌约7%",
+          "en": "Marvell posts record quarter, but Lumentum deal worries sink shares"
+        },
+        "summary": {
+          "zh": "Marvell三季度营收31.55亿美元，同比增52%，数据中心业务增75%，并上调2028财年营收指引至220亿美元以上；但投资者担心收购Lumentum的稀释，股价周三下跌。",
+          "en": "Marvell's Q3 revenue hit a record $3.155B, up 52%, with data center up 75%, and it raised fiscal 2028 guidance above $22B. Shares fell Wednesday on dilution worries over the Lumentum deal."
+        },
+        "sources": [
+          {
+            "name": "Marvell",
+            "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction",
+            "lang": "en"
+          },
+          {
+            "name": "Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/marvell-beats-q3-estimates-q4-revenue-outlook-tops-consensus-5059616",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "kim-jong-un-ends-china-visit",
+        "originalLang": "zh",
+        "title": {
+          "zh": "金正恩结束首次对华国事访问，从天津乘专列返朝",
+          "en": "Kim Jong Un ends first state visit to China, leaves by train from Tianjin"
+        },
+        "summary": {
+          "zh": "据韩联社，金正恩12月2日晚在天津登上专列回国，结束其第七次访华、也是首次正式国事访问；外界预计他3日经丹东进入新义州。",
+          "en": "Kim boarded his train in Tianjin on the night of Dec. 2, ending his seventh China trip and first full state visit, Yonhap reported. He is expected to cross into Sinuiju via Dandong on Dec. 3."
+        },
+        "body": {
+          "zh": "这是前两日习金会谈的后续。据联合早报援引法新社，金正恩此行获红毯、礼炮和国宴等高规格接待，他对习近平表示，把朝中关系发展成“最为特殊、真诚和持久”的关系是朝鲜外交首要战略任务。\n\n分析人士认为，平壤意在争取实质性经济支持；访问时机也让习近平在本月迈阿密二十国集团峰会与特朗普会面时，掌握金正恩的最新立场。有学者指出，北京近年在政治声明中少提无核化，此次高规格接待被部分韩国学者视为事实上默认朝鲜拥核地位。",
+          "en": "A follow-up to this week's Xi–Kim talks. Citing AFP, Lianhe Zaobao says Kim received a red carpet, gun salute and state banquet, and told Xi that making ties \"the most special, sincere and lasting\" is Pyongyang's top diplomatic priority.\n\nAnalysts say Pyongyang wants real economic support, and the timing lets Xi carry Kim's latest position to his meeting with Trump at the G20 in Miami this month. Some South Korean scholars read the lavish reception as de facto acceptance of North Korea's nuclear status, as Beijing has mentioned denuclearization less often."
+        },
+        "sources": [
+          {
+            "name": "联合早报",
+            "url": "https://www.zaobao.com.sg/news/world/story20261203-10096364",
+            "lang": "zh"
+          },
+          {
+            "name": "香港01",
+            "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60417575/",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "ai-plus-urban-governance-plan",
+        "originalLang": "zh",
+        "title": {
+          "zh": "九部门印发“人工智能+城市治理”行动意见",
+          "en": "Nine agencies launch an 'AI+ urban governance' action plan"
+        },
+        "summary": {
+          "zh": "住房城乡建设部等9部门发文，提出到2030年打造一批自主可控的“城市治理智能体”，建设城市更新、工程监管等高质量数据集，并开展试点城市建设。",
+          "en": "China's housing ministry and eight other agencies aim to build self-reliant 'urban governance agents' by 2030, with high-quality datasets for urban renewal and construction oversight, plus pilot cities."
+        },
+        "body": {
+          "zh": "据央视新闻，《关于实施“人工智能+城市治理”行动的意见》要求加快建设城市更新、工程监管、房屋建筑和市政设施管理等高质量数据集，创新应用一批自主可控的行业大模型和智能体。到2030年建成一批标志性创新工程，形成“人工智能+城市治理”生态体系。\n\n支持机制上，将开展试点城市建设，引导创投基金和社会资本参与场景开发运营，建设智能社会治理实验基地和联合实验室；鼓励京津冀、长三角、粤港澳大湾区率先探索协同治理。"
+        },
+        "sources": [
+          {
+            "name": "央视网",
+            "url": "https://news.cctv.cn/2026/12/02/ARTIjX96olvBB3nrbj3mxlzj261202.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "中国政府网",
+            "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7087865.htm",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "openai-dots-chatgpt-plus",
+        "angle": {
+          "zh": "AI助手开始替人登录、下单、开会：写一篇“把钱包交给智能体之前要想清楚的五件事”。",
+          "en": "Agents now sign in, shop and join meetings for you: five questions to ask before handing one your wallet."
+        }
+      }
+    ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "nsa-post-quantum-ai-crypto-warning",
+        "originalLang": "en",
+        "title": {
+          "zh": "NSA警告AI公司新发现威胁现行加密，科技巨头联名呼吁加速后量子迁移",
+          "en": "NSA warns AI discoveries threaten some encryption; Big Tech urges post-quantum shift"
+        },
+        "summary": {
+          "zh": "美国国家安全局12月2日称，前沿AI公司已向政府披露影响部分现用密码系统安全的新发现，要求国家安全系统立即加速向后量子密码迁移。亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI、甲骨文随后发表联合声明表示支持。",
+          "en": "The NSA said on Dec. 2 that frontier AI firms had disclosed discoveries affecting some cryptography in use and urged a faster move to post-quantum cryptography. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed it in a joint statement."
+        },
+        "body": {
+          "zh": "美国国家安全局（NSA）12月2日发布公告，称前沿AI公司已与美国政府接触，负责任地披露了“影响部分现用密码系统安全”的新发现；这一威胁叠加量子计算的既有隐患，对保护敏感信息的密码系统构成重大威胁。NSA要求国家安全系统的所有者、运营方和供应商立即加速向后量子密码（PQC）迁移，优先落实CNSA 2.0，盘点密码依赖，尤其是难以更新的固件签名和硬件信任根。\n\n- NSA、CISA与白宫的联合声明称，这些进展“不构成即时、大范围的威胁”，但仍敦促尽快升级。官方未说明具体发现了什么、涉及哪类算法。\n- 据CNBC，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和甲骨文发表联合声明，支持政府指引，呼吁各机构采用NIST后量子密码标准并“尽快加速迁移”。\n- Cloudflare CEO马修·普林斯在X上写道：“我们确实听过简报，这确实是大事，细节暂时不能透露……但这不再是演习。”\n- Anthropic本周一曾宣布内部Claude模型在一个与后量子密码相关的数学难题上取得突破，但称对现有系统没有即时威胁；目前不清楚NSA所指是否就是这项发现。\n\n来源：[NSA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)、[CISA](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)、[CNBC](https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html)",
+          "en": "On Dec. 2 the NSA said frontier AI companies had engaged with the U.S. government to responsibly disclose \"recent discoveries that impact the security of some cryptographic systems currently in use,\" which, alongside quantum computing, present \"a significant threat.\" It told national security system owners, operators and vendors to immediately accelerate the transition to post-quantum cryptography, prioritise CNSA 2.0, and inventory cryptographic dependencies, especially firmware signatures and hardware roots of trust.\n\n- A joint NSA, CISA and White House statement said the advances do not present an immediate and widespread threat, but urged rapid upgrades. Officials have not said what was found or which algorithms are affected.\n- According to CNBC, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement backing the guidance and urging organisations to adopt NIST PQC standards and \"accelerate the migration as soon as possible.\"\n- Cloudflare CEO Matthew Prince wrote on X: \"Yes, we were briefed on something. Yes, it's a big deal... this is no longer a drill.\"\n- Anthropic said on Monday an internal Claude model had cracked a decades-old maths problem relevant to post-quantum cryptography, with no immediate threat to today's systems; it is unclear whether that is the discovery the NSA referred to.\n\nSources: [NSA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/), [CISA](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities), [CNBC](https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html)"
+        },
+        "sources": [
+          {
+            "name": "NSA",
+            "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+            "lang": "en"
+          },
+          {
+            "name": "CISA",
+            "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "huang-senate-written-testimony-megaspeed",
+        "originalLang": "en",
+        "title": {
+          "zh": "黄仁勋参院书面证词：不认为Megaspeed把芯片转运到中国",
+          "en": "Huang's Senate testimony: he did not believe Megaspeed diverted chips to China"
+        },
+        "summary": {
+          "zh": "后续进展：在周四参议院银行委员会公开听证前，黄仁勋提交书面证词，称“不认为Megaspeed在把芯片转运到中国”，但承认看到媒体提出新疑问，英伟达将继续调查并配合政府。众议院外委会主席马斯特称他“又改了开场陈述”。",
+          "en": "Update: In written testimony for Thursday's public Senate Banking hearing, Jensen Huang said he \"did not believe Megaspeed was diverting chips to China\" but pledged to look into new media reports. House Foreign Affairs chair Brian Mast said Huang had adjusted his statement again."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
+            "lang": "en"
+          },
+          {
+            "name": "US Senate Banking Committee",
+            "url": "https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf",
+            "lang": "en"
+          }
+        ],
+        "thread": "nvidia-chips"
+      },
+      {
+        "id": "salesforce-openai-chatgptforce",
+        "originalLang": "en",
+        "title": {
+          "zh": "Salesforce与OpenAI推出ChatGPTforce，把CRM搬进ChatGPT",
+          "en": "Salesforce and OpenAI launch ChatGPTforce, bringing CRM into ChatGPT"
+        },
+        "summary": {
+          "zh": "双方扩大合作：增强版Salesforce插件通过新的MCP服务器接入ChatGPT，员工可用语音查看销售管线、准备客户会议、更新记录；OpenAI的主动式智能体dots可持续跟进客户。Salesforce还向OpenAI广告平台开放转化数据。",
+          "en": "An expanded partnership puts Salesforce inside ChatGPT via a new MCP server: staff can review pipeline, prep meetings and update records by voice, while OpenAI's proactive dots agents keep work moving. Salesforce is also sharing conversion data with OpenAI's ads platform."
+        },
+        "sources": [
+          {
+            "name": "Salesforce",
+            "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+            "lang": "en"
+          },
+          {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "irgc-another-tanker-mine-hormuz",
+        "originalLang": "en",
+        "title": {
+          "zh": "革命卫队称又一艘油轮在霍尔木兹海峡触雷起火",
+          "en": "IRGC says another tanker hit a mine in Hormuz"
+        },
+        "summary": {
+          "zh": "后续进展：伊朗革命卫队海军周四称，一艘油轮试图在美军飞机掩护下经伊方认定的“未授权南线”秘密驶离海峡时触雷爆炸起火，未公布船名。此前周二晚已有两艘油轮触雷。布伦特原油周四早盘约每桶91美元，较周三高点回落。",
+          "en": "Update: Iran's IRGC navy said on Thursday an unnamed tanker exploded and caught fire after hitting a mine while trying to leave under U.S. air cover via what Iran calls an unauthorised southern route. Two tankers were hit on Tuesday night. Brent traded near $91 on Thursday."
+        },
+        "sources": [
+          {
+            "name": "Al Arabiya (Reuters)",
+            "url": "https://english.alarabiya.net/News/middle-east/2026/12/03/iran-s-irgc-says-tanker-hit-sea-mine-in-strait-of-hormuz-iranian-media",
+            "lang": "en"
+          },
+          {
+            "name": "Iran International",
+            "url": "https://www.iranintl.com/en/202612033459",
+            "lang": "en"
+          },
+          {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      },
+      {
+        "id": "nato-split-intercepting-missiles-ukraine",
+        "originalLang": "en",
+        "title": {
+          "zh": "北约外长会：援乌需加码，但击落乌克兰上空导弹无共识",
+          "en": "NATO ministers: more Ukraine aid, but no consensus on downing missiles over Ukraine"
+        },
+        "summary": {
+          "zh": "北约外长12月2日在布鲁塞尔开会。吕特称今年700亿美元援乌承诺已兑现约670亿，明年再承诺700亿；波兰提议在乌克兰上空拦截飞向北约领土的俄导弹和无人机，立陶宛、加拿大表示认真考虑，但吕特称“目前没有共识”。",
+          "en": "NATO foreign ministers met in Brussels on Dec. 2. Rutte said allies had delivered about $67bn of this year's $70bn Ukraine pledge, with $70bn more for 2027. Poland's idea of downing Russian missiles over Ukraine drew interest, but Rutte said there was \"no consensus.\""
+        },
+        "body": {
+          "zh": "北约外长12月2日在布鲁塞尔举行年终会议，议题集中在援乌、威慑与防务。\n\n- 北约秘书长吕特称，盟国今年对乌克兰700亿美元的援助承诺已兑现约670亿，缺口约30亿，2027年再承诺700亿；他说“钱是有的”，可以“年复一年”支持乌克兰。冬季防空、无人机和炮弹是乌方最急需的。\n- 上周三枚俄制Kh-101巡航导弹坠入波兰境内后，波兰提议盟国在乌克兰上空拦截飞向北约领土的导弹和无人机。立陶宛外长称这是“很好的提议”，加拿大称“认真对待”；瑞典、比利时、法国则强调法律复杂、需避免升级。吕特会后表示“目前没有共识”。\n- 罗马尼亚外长称，如北约无法集体回应，至少应由遭受混合攻击的成员国协调行动。德国宣布再向乌克兰追加3300万欧元援助。\n\n来源：[北约](https://www.nato.int/en/news-and-events/articles/news/2026/12/02/nato-foreign-ministers-address-security-challenges-and-strong-support-for-ukraine)、[POLITICO Europe](https://www.politico.eu/article/nato-allies-split-over-proposal-to-shoot-down-missiles-over-ukraine/)、[DW](https://www.dw.com/en/nato-no-consensus-on-shooting-down-russian-missiles-over-ukraine/live-80113178)",
+          "en": "NATO foreign ministers held their year-end meeting in Brussels on Dec. 2, focused on Ukraine, deterrence and defence.\n\n- Secretary General Mark Rutte said allies had delivered about $67 billion of this year's $70 billion Ukraine pledge, roughly $3 billion short, with another $70 billion pledged for 2027. He said allies could sustain Ukraine \"year after year after year.\" Air defence, drones and artillery ammunition are Kyiv's most urgent winter needs.\n- After three Russian Kh-101 cruise missiles crashed in Poland last week, Warsaw proposed that allies shoot down projectiles over Ukraine heading for NATO territory. Lithuania called it \"a very good proposal\" and Canada said it took it \"very seriously\"; Sweden, Belgium and France stressed legal complexity and escalation risks. Rutte said: \"At the moment there is no consensus on that.\"\n- Romania argued for coordinated action by targeted states if NATO cannot agree a collective response. Germany announced another €33 million for Ukraine.\n\nSources: [NATO](https://www.nato.int/en/news-and-events/articles/news/2026/12/02/nato-foreign-ministers-address-security-challenges-and-strong-support-for-ukraine), [POLITICO Europe](https://www.politico.eu/article/nato-allies-split-over-proposal-to-shoot-down-missiles-over-ukraine/), [DW](https://www.dw.com/en/nato-no-consensus-on-shooting-down-russian-missiles-over-ukraine/live-80113178)"
+        },
+        "sources": [
+          {
+            "name": "NATO",
+            "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/02/nato-foreign-ministers-address-security-challenges-and-strong-support-for-ukraine",
+            "lang": "en"
+          },
+          {
+            "name": "POLITICO Europe",
+            "url": "https://www.politico.eu/article/nato-allies-split-over-proposal-to-shoot-down-missiles-over-ukraine/",
+            "lang": "en"
+          },
+          {
+            "name": "DW",
+            "url": "https://www.dw.com/en/nato-no-consensus-on-shooting-down-russian-missiles-over-ukraine/live-80113178",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "bennett-faction-revolt-eisenkot-talks",
+        "originalLang": "en",
+        "title": {
+          "zh": "贝内特拒绝依赖阿拉伯政党组阁，其党内六名议员“倒戈”续谈",
+          "en": "Bennett rules out Arab-backed government; his six MPs break away to keep talking to Eisenkot"
+        },
+        "summary": {
+          "zh": "后续进展：前总理贝内特表示不支持依靠阿拉伯政党“联合名单”外部支持的艾森科特政府，令组阁受挫；但其党内其余六名议员周四宣布独立与艾森科特谈判。艾森科特阵营仅48席，组阁期限为周日，外界预计他将申请延期两周。",
+          "en": "Update: Naftali Bennett said he would not back an Eisenkot government relying on the Arab-majority Joint List, but the six other MPs in his party said on Thursday they would keep negotiating with Eisenkot. His bloc has 48 seats and faces a Sunday deadline; an extension is likely."
+        },
+        "sources": [
+          {
+            "name": "RTÉ (AFP)",
+            "url": "https://www.rte.ie/news/world/2026/1203/1601536-eisenkot-coalition-in-doubt-israel/",
+            "lang": "en"
+          },
+          {
+            "name": "The National",
+            "url": "https://www.thenationalnews.com/news/mena/2026/12/03/naftali-bennett-faces-revolt-after-ruling-out-support-for-israeli-government-backed-by-arab-majority-parties/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "houthi-missile-debris-riyadh-tower",
+        "originalLang": "en",
+        "title": {
+          "zh": "胡塞武装巡航导弹被拦截，残骸击中利雅得写字楼致4伤",
+          "en": "Houthi missile debris hits Riyadh office tower, injuring four"
+        },
+        "summary": {
+          "zh": "后续进展：沙特民防部门周四称，防空系统拦截一枚胡塞武装巡航导弹后，残骸落在利雅得奥莱亚区一座写字楼，2名沙特人和2名埃及人轻至中度受伤。沙特联军称周三还拦截了射向西部和吉赞的导弹及3架无人机。",
+          "en": "Update: Saudi Civil Defence said on Thursday debris from an intercepted Houthi cruise missile fell on a Riyadh office tower, injuring two Saudis and two Egyptians. The coalition said it also downed missiles aimed at the west and Jazan, plus three drones, on Wednesday."
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower",
+            "lang": "en"
+          },
+          {
+            "name": "Saudi Press Agency",
+            "url": "https://www.spa.gov.sa/en/w2742007",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "bitcoin-plunges-quantum-fears",
+        "originalLang": "en",
+        "title": {
+          "zh": "加密警告引发抛售：比特币一度跌11%至约5.3万美元，网安股走高",
+          "en": "Bitcoin plunges up to 11% to about $53,000 on encryption fears; cyber stocks jump"
+        },
+        "summary": {
+          "zh": "NSA与科技巨头的加密警告叠加市场脆弱情绪，比特币周四跌破5.3万美元，创2024年9月以来新低，以太币、XRP、Solana同步大跌，24小时内逾14亿美元杠杆仓位被清算。CrowdStrike、Palo Alto、IBM、IonQ等网安和量子股盘前涨6%至10%。",
+          "en": "After the NSA and Big Tech encryption warnings, bitcoin fell below $53,000 on Thursday, its lowest since September 2024; ether, XRP and solana also slid and over $1.4bn of leveraged bets were liquidated. CrowdStrike, Palo Alto, IBM and IonQ rose 6-10% premarket."
+        },
+        "body": {
+          "zh": "12月3日，加密货币大幅下跌。据CNBC，美东时间凌晨5点35分比特币下跌11%，报约53,034美元；路透称其跌至2024年9月以来最低，有望录得2月以来最大单日跌幅。以太币跌约7%至1,533美元左右，Solana、狗狗币跌6%至8%。CoinGecko数据显示，加密市场24小时蒸发约1000亿美元市值，总市值约2.03万亿美元。\n\n- 诱因：NSA称AI公司的新发现威胁部分现用密码系统，科技巨头联名呼吁加速后量子迁移。大多数区块链依赖椭圆曲线密码生成密钥和签名，交易不可逆。CoinShares研究主管巴特菲尔称，抛售“相当程度上”由密码安全担忧驱动。\n- CoinDesk称，四个约2010年以来未动过的钱包各转出50枚比特币，加剧恐慌；24小时逾14亿美元杠杆仓位被清算，九成是多头。抗量子代币逆势上涨，ALGO涨约17%。\n- 另一面，CrowdStrike、Palo Alto Networks、IBM、IonQ盘前涨6%至10%，Cloudflare涨约10%。\n- 利率背景也不利：市场重提美联储加息50个基点，10年期美债收益率重回5%上方。\n\n来源：[CNBC](https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html)、[路透（Investing.com）](https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609)、[CoinDesk](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)",
+          "en": "Crypto sold off hard on Dec. 3. CNBC said bitcoin was down 11% at about $53,034 at 5:35 a.m. ET; Reuters said it hit its lowest since September 2024 and was heading for its biggest one-day slide since February. Ether fell about 7% to around $1,533, and solana and dogecoin fell 6-8%. The crypto market lost about $100 billion in 24 hours to roughly $2.03 trillion, per CoinGecko.\n\n- Trigger: the NSA said AI companies' discoveries threaten some cryptography in use, and Big Tech urged a fast post-quantum migration. Most blockchains rely on elliptic-curve cryptography for keys and signatures, and transactions cannot be reversed. CoinShares' James Butterfill said selling was driven \"in significant part\" by cryptographic security fears.\n- CoinDesk said four wallets untouched since around 2010 each moved 50 BTC, adding to the panic; more than $1.4 billion in leveraged positions were liquidated in 24 hours, 90% of them longs. Quantum-resistant tokens such as ALGO rose about 17%.\n- On the other side, CrowdStrike, Palo Alto Networks, IBM and IonQ rose 6-10% premarket and Cloudflare about 10%.\n- Rates are not helping: talk of a half-point Fed hike has resurfaced and the 10-year Treasury yield is back above 5%.\n\nSources: [CNBC](https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html), [Reuters via Investing.com](https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609), [CoinDesk](https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto)"
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters (Investing.com)",
+            "url": "https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609",
+            "lang": "en"
+          },
+          {
+            "name": "CoinDesk",
+            "url": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "asia-chips-rally-china-stocks-dip",
+        "originalLang": "en",
+        "title": {
+          "zh": "日韩芯片股大涨：日经涨1.61%，韩国综指涨3.17%；港股A股小跌",
+          "en": "Chip stocks lift Tokyo and Seoul; Hong Kong and mainland shares dip"
+        },
+        "summary": {
+          "zh": "周四日经225涨1.61%至61,609.90点，六连涨，软银涨8.74%、东京电子涨4.48%；韩国综指涨3.17%至5,518点。恒指跌0.56%至22,536.62点，沪指跌0.10%至3,664.02点，两市成交1.63万亿元，化工股领涨、传媒股走低。",
+          "en": "On Thursday the Nikkei 225 rose 1.61% to 61,609.90, a sixth straight gain, with SoftBank up 8.74% and Tokyo Electron 4.48%; the Kospi gained 3.17% to 5,518. The Hang Seng fell 0.56% to 22,536.62 and the Shanghai Composite 0.10% to 3,664.02, as chemicals led and media stocks fell."
+        },
+        "body": {
+          "zh": "12月3日亚太股市分化，AI与芯片股继续反弹。\n\n- **日本**：日经225收涨1.61%至61,609.90点，六连涨；东证指数涨1.74%。爱德万测试涨6.53%，东京电子涨4.48%，软银集团涨8.74%。日本11月服务业PMI降至50.9，为六个月低点，优衣库母公司迅销11月销售不及预期拖累零售股。\n- **韩国**：韩国综指涨3.17%至5,518点，三星电子涨2.81%，SK海力士涨3.56%。\n- **香港**：恒指跌0.56%至22,536.62点，成交1742.5亿港元；RTHK称，投资者转而关注明年内地增长放缓和美国利率走高的影响。高盛预计中国经济增速将从2026年的4.6%放缓至2027年的4.2%，并预计美联储还将加息两次。\n- **A股**：沪指跌0.10%至3,664.02点，深成指跌0.25%，创业板指跌0.80%，两市成交1.63万亿元，较前一日缩量1900亿元。化工板块大涨，十余只个股涨停；量子科技、网络安全概念活跃；影视传媒走低，芒果超媒跌11.21%。RTHK称，英伟达在华业务受审查升温，带动国产芯片设备和材料股走强。\n\n来源：[RTHK](https://news.rthk.hk/rthk/en/component/k2/1880197-20261203.htm)、[Radiocor](https://www.borsaitaliana.it/borsa/notizie/radiocor/finance/dettaglio/japan-shares-close-higher-as-ai-and-chip-stocks-rebound-nRC_03122026_0820_137132819.html?lang=en)、[第一财经](https://www.yicai.com/news/103466365.html)、[新华财经](https://www.cnfin.com/yw-lb/detail/20261203/4503918_1.html)",
+          "en": "Asia-Pacific markets split on Dec. 3 as AI and chip stocks kept rebounding.\n\n- **Japan**: The Nikkei 225 closed up 1.61% at 61,609.90, a sixth straight gain; the Topix rose 1.74%. Advantest gained 6.53%, Tokyo Electron 4.48% and SoftBank Group 8.74%. November services PMI fell to a six-month low of 50.9, and weak November sales at Fast Retailing weighed on retailers.\n- **South Korea**: The Kospi rose 3.17% to 5,518, with Samsung Electronics up 2.81% and SK Hynix 3.56%.\n- **Hong Kong**: The Hang Seng fell 0.56% to 22,536.62. RTHK said investors turned to slower mainland growth next year and higher U.S. rates. Goldman Sachs expects China's growth to slow from 4.6% in 2026 to 4.2% in 2027 and sees two more U.S. rate hikes.\n- **Mainland**: The Shanghai Composite slipped 0.10% to 3,664.02, Shenzhen 0.25% and ChiNext 0.80%, on turnover of 1.63 trillion yuan, down 190 billion from the day before. Chemicals surged and quantum and cybersecurity names were active; media fell, with Mango Excellent Media down 11.21%. RTHK said tighter U.S. scrutiny of Nvidia's China business lifted local chip-equipment makers.\n\nSources: [RTHK](https://news.rthk.hk/rthk/en/component/k2/1880197-20261203.htm), [Radiocor](https://www.borsaitaliana.it/borsa/notizie/radiocor/finance/dettaglio/japan-shares-close-higher-as-ai-and-chip-stocks-rebound-nRC_03122026_0820_137132819.html?lang=en), [Yicai](https://www.yicai.com/news/103466365.html), [Xinhua Finance](https://www.cnfin.com/yw-lb/detail/20261203/4503918_1.html)"
+        },
+        "sources": [
+          {
+            "name": "RTHK",
+            "url": "https://news.rthk.hk/rthk/en/component/k2/1880197-20261203.htm",
+            "lang": "en"
+          },
+          {
+            "name": "Il Sole 24 Ore Radiocor",
+            "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/finance/dettaglio/japan-shares-close-higher-as-ai-and-chip-stocks-rebound-nRC_03122026_0820_137132819.html?lang=en",
+            "lang": "en"
+          },
+          {
+            "name": "第一财经",
+            "url": "https://www.yicai.com/news/103466365.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "miit-ai-for-smes-campaign",
+        "originalLang": "zh",
+        "title": {
+          "zh": "工信部启动“智赋万企”：到2028年底开发不少于1000个工业智能体",
+          "en": "MIIT launches AI-for-SMEs drive: at least 1,000 industrial agents by end-2028"
+        },
+        "summary": {
+          "zh": "工信部发布通知开展“智赋万企”人工智能赋能中小企业全国行活动：到2028年底举办不少于1000场对接活动、服务不少于2万家中小企业，开发不少于1000个工业智能体、推广不少于1000个典型场景，推动AI领域专精特新“小巨人”突破1000家。",
+          "en": "MIIT launched a national campaign to bring AI to small firms: by end-2028, at least 1,000 matchmaking events serving 20,000+ SMEs, 1,000+ industrial AI agents, 1,000+ showcase use cases, and over 1,000 AI 'little giant' specialised firms."
+        },
+        "sources": [
+          {
+            "name": "人民网（新华社）",
+            "url": "https://finance.people.com.cn/n1/2026/1202/c1004-40844613.html",
+            "lang": "zh"
+          },
+          {
+            "name": "中国政府网",
+            "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7087890.htm",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-laos-railway-five-years",
+        "originalLang": "zh",
+        "title": {
+          "zh": "中老铁路开通五周年：累计发送旅客超8200万人次、货物超9600万吨",
+          "en": "China-Laos Railway turns five: over 82 million passengers and 96 million tonnes of freight"
+        },
+        "summary": {
+          "zh": "据国铁集团，截至12月2日中老铁路开通运营满五年，累计开行国际旅客列车超4000列、跨境旅客超99万人次；国际货物列车超2.5万列，跨境货物超2200万吨，进出口货值突破1000亿元。昆明至万象旅客列车最快9小时36分。",
+          "en": "China State Railway Group said the China-Laos Railway turned five on Dec. 2. Over 4,000 international passenger trains have carried 990,000+ cross-border travellers, and 25,000+ freight trains have moved 22 million+ tonnes worth over 100 billion yuan."
+        },
+        "sources": [
+          {
+            "name": "中国政府网（新华社）",
+            "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7087826.htm",
+            "lang": "zh"
+          },
+          {
+            "name": "中新网",
+            "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741091.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "disability-rights-white-paper",
+        "originalLang": "zh",
+        "title": {
+          "zh": "国新办发布《残疾人权利公约》通过20年白皮书",
+          "en": "China issues white paper on disability rights, 20 years after the UN convention"
+        },
+        "summary": {
+          "zh": "国务院新闻办公室12月2日发布《〈残疾人权利公约〉通过20年来中国残疾人权利保障的行动与成就》白皮书。白皮书称中国有8500万残疾人，分八部分介绍权益保障、基本生活、康复、教育、就业、无障碍等方面进展。",
+          "en": "China's State Council Information Office issued a white paper on Dec. 2, 20 years after the UN disability rights convention. It says China has 85 million disabled people and reviews progress in eight areas, including rights, rehabilitation, education, jobs and accessibility."
+        },
+        "sources": [
+          {
+            "name": "中国政府网（新华社）",
+            "url": "https://www.gov.cn/lianbo/202612/content_7087797.htm",
+            "lang": "zh"
+          },
+          {
+            "name": "中国政府网 白皮书全文",
+            "url": "https://www.gov.cn/zhengce/202612/content_7087798.htm",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "nsa-post-quantum-ai-crypto-warning",
+        "angle": {
+          "zh": "AI先于量子计算机“破解”密码？用普通人能懂的话讲清楚：什么是后量子密码，你的银行卡和比特币该不该担心。",
+          "en": "Did AI beat quantum computers to breaking crypto? Explain post-quantum cryptography in plain words, and whether bank cards and bitcoin are at risk."
+        }
+      },
+      {
+        "storyId": "miit-ai-for-smes-campaign",
+        "angle": {
+          "zh": "一千个工业智能体落到小工厂里会是什么样子：从一家中小企业的视角写“AI下沉”的机会与坑。",
+          "en": "What 1,000 industrial AI agents look like on a small factory floor: opportunities and pitfalls from one SME's view."
+        }
+      }
+    ]
+  }
+}

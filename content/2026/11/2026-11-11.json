@@ -1,0 +1,581 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-11-11",
+  "am": {
+    "tech": [
+      {
+        "id": "gemini-4-carbon",
+        "originalLang": "en",
+        "title": {
+          "zh": "谷歌发布 Gemini 4 Carbon 前沿模型",
+          "en": "Google releases Gemini 4 Carbon frontier model"
+        },
+        "summary": {
+          "zh": "谷歌 DeepMind 推出其最强模型 Gemini 4 Carbon，主打网络安全与长程智能体任务，API 定价与 Gemini 4 Argon 相同。",
+          "en": "Google DeepMind made Gemini 4 Carbon, its strongest model, available, pitching it at cybersecurity and long-horizon agentic work at the same price as Gemini 4 Argon."
+        },
+        "sources": [
+          {
+            "name": "Google Blog",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+            "lang": "en"
+          }
+        ],
+        "body": {
+          "zh": "谷歌 DeepMind 11月10日宣布向开发者、企业和消费者开放 Gemini 4 Carbon，称其在网络安全能力和复杂知识工作、软件工程、科学推理等长程智能体工作流上达到前沿水平。\n\n- API 通过 Google AI Studio 和 Gemini for business 向付费用户开放，介绍价为每百万输入 token 2 美元、输出 10 美元，与 Gemini 4 Argon 相同。\n- 同时向 Google AI Ultra 订阅者推送至 Antigravity、Gemini 应用和搜索 AI 模式。\n- 同日谷歌还发布了用于机密推理的 TPU 8tx 和大内存的 TPU 8i Max。\n\n来源：[Google Blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/)",
+          "en": "On Nov 10 Google DeepMind opened Gemini 4 Carbon to developers, enterprises and consumers, calling it frontier-level on cybersecurity and long-horizon agentic workflows across knowledge work, software engineering and scientific reasoning.\n\n- API access via Google AI Studio and Gemini for business for paying users at an introductory $2 per million input tokens and $10 per million output tokens, the same as Gemini 4 Argon.\n- Rolling out to Google AI Ultra subscribers in Antigravity, the Gemini app and AI Mode in Search.\n- Google also unveiled TPU 8tx for confidential inference and the high-memory TPU 8i Max the same day.\n\nSource: [Google Blog](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/)"
+        }
+      },
+      {
+        "id": "claude-sheets-beta",
+        "originalLang": "en",
+        "title": {
+          "zh": "Anthropic 推出 AI 电子表格 Claude Sheets",
+          "en": "Anthropic launches Claude Sheets spreadsheet tool"
+        },
+        "summary": {
+          "zh": "Anthropic 推出测试版 Claude Sheets，可创建和编辑含公式、多标签页的表格，支持协作、追踪 Claude 的修改并导出 Excel。",
+          "en": "Anthropic launched Claude Sheets in beta, an AI spreadsheet that builds and edits files with formulas and multiple tabs, supports co-editing, tracks Claude's changes and exports to Excel."
+        },
+        "sources": [
+          {
+            "name": "Engadget via Training Data Daily",
+            "url": "https://trainingdatadaily.com/archive/2026-11-10/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "nvidia-china-rental-limits",
+        "originalLang": "en",
+        "title": {
+          "zh": "报道：英伟达收紧面向中国的海外 AI 芯片租赁",
+          "en": "Report: Nvidia tightens overseas AI chip rentals to China"
+        },
+        "summary": {
+          "zh": "据报道，英伟达要求云合作伙伴至少将51%的算力服务留给非中国客户；英伟达股价周二再跌5.5%。",
+          "en": "Nvidia reportedly told cloud partners to reserve at least 51% of services for non-Chinese clients; its shares fell another 5.5% on Tuesday."
+        },
+        "sources": [
+          {
+            "name": "The Neuron",
+            "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-tuesday-november-10-2026/",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/11/10/stock-market-today-live-updates.html",
+            "lang": "en"
+          }
+        ],
+        "body": {
+          "en": "Nvidia reportedly tightened overseas AI chip rentals to Chinese customers, requiring cloud partners to reserve at least 51% of their services for non-Chinese clients. The same report said B300 server racks were selling for up to $2.8 million in China.\n\nThe stock fell 5.5% on Tuesday, its second straight decline as reports about CEO Jensen Huang and an alleged Chinese spy continued to weigh on it, according to CNBC.\n\nSources: [The Neuron](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-tuesday-november-10-2026/), [CNBC](https://www.cnbc.com/2026/11/10/stock-market-today-live-updates.html)"
+        },
+        "thread": "nvidia-chips"
+      }
+    ],
+    "world": [
+      {
+        "id": "abu-dhabi-talks-day-one",
+        "originalLang": "en",
+        "title": {
+          "zh": "阿布扎比和谈首日：鲁比奥称“非常有成效”",
+          "en": "Abu Dhabi talks day one: Rubio calls them 'very productive'"
+        },
+        "summary": {
+          "zh": "美俄乌三方在阿布扎比进行近4小时会谈，涉及人道问题、换俘和安全保障；鲁比奥称仍有大量工作要做。同时俄军夜袭乌克兰电网。",
+          "en": "US, Russian and Ukrainian negotiators met for nearly four hours in Abu Dhabi on humanitarian issues, prisoner swaps and security guarantees; Rubio said much work remains. Russia struck Ukraine's grid overnight."
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/russia-ukraine-war-putin-zelenskyy-uae-3d878a3e56d5df5bd198a6d20c824d18",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/3fec1b0a85a0/world/russia-pounds-ukraines-power-grid-talks-open-abu-dhabi-2026-11-10/",
+            "lang": "en"
+          },
+          {
+            "name": "Anadolu",
+            "url": "https://www.aa.com.tr/en/americas/us-secretary-of-state-rubio-describes-abu-dhabi-talks-between-us-russia-ukraine-as-very-productive/4119085",
+            "lang": "en"
+          }
+        ],
+        "body": {
+          "zh": "时隔九个月重启的美俄乌三方会谈首日在阿布扎比举行，持续近4小时，议题包括人道主义问题、交换战俘和安全保障。美国国务卿鲁比奥称会谈“非常有成效”，但仍有大量工作要做，并主张把欧洲盟友纳入谈判。会谈计划次日继续。\n\n- 会谈开始当天，俄军夜间空袭乌克兰10个地区，打击5座主要变电站，造成大面积停电，2人死亡（路透社）。\n- 丹麦同日宣布向乌克兰提供6.43亿欧元军援。\n\n来源：[美联社](https://apnews.com/article/russia-ukraine-war-putin-zelenskyy-uae-3d878a3e56d5df5bd198a6d20c824d18)、[路透社](https://www.reuters.com/3fec1b0a85a0/world/russia-pounds-ukraines-power-grid-talks-open-abu-dhabi-2026-11-10/)",
+          "en": "The first day of US-mediated Russia-Ukraine talks in Abu Dhabi, the first in nine months, ran nearly four hours and covered humanitarian issues, prisoner exchanges and security guarantees. Secretary of State Marco Rubio called them \"very productive\" but said much work remains and urged bringing in European allies. Talks were set to continue the next day.\n\n- Overnight Russia struck 10 Ukrainian regions, hitting five major substations, causing widespread outages and killing two people (Reuters).\n- Denmark pledged EUR 643 million in military aid the same day.\n\nSources: [AP](https://apnews.com/article/russia-ukraine-war-putin-zelenskyy-uae-3d878a3e56d5df5bd198a6d20c824d18), [Reuters](https://www.reuters.com/3fec1b0a85a0/world/russia-pounds-ukraines-power-grid-talks-open-abu-dhabi-2026-11-10/)"
+        },
+        "thread": "ukraine-talks"
+      },
+      {
+        "id": "qatar-us-iran-progress",
+        "originalLang": "en",
+        "title": {
+          "zh": "卡塔尔称美伊谈判取得“进展”",
+          "en": "Qatar sees 'progress' in US-Iran talks"
+        },
+        "summary": {
+          "zh": "卡塔尔首相会见特朗普次日，卡外交部称双方都在释放外交解决的积极信号，但无法判断距离协议还有多远。",
+          "en": "A day after Qatar's prime minister met Trump, Qatar's foreign ministry said both sides were signalling support for a diplomatic solution but it could not say how close a deal was."
+        },
+        "sources": [
+          {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/2026/11/10",
+            "lang": "en"
+          },
+          {
+            "name": "Iran International",
+            "url": "https://www.iranintl.com/en/202611103166",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      },
+      {
+        "id": "australia-ai-safety-regulator",
+        "originalLang": "en",
+        "title": {
+          "zh": "澳大利亚将立法设立 AI 安全监管机构",
+          "en": "Australia to legislate an AI safety regulator"
+        },
+        "summary": {
+          "zh": "澳总理阿尔巴尼斯等宣布，将把强制性 AI 安全要求写入法律，适用于所有在澳运营的前沿 AI 公司，并设新监管机构。",
+          "en": "Prime Minister Albanese and ministers said mandatory AI safety requirements will be legislated for all frontier AI firms operating in Australia, enforced by a new regulator."
+        },
+        "sources": [
+          {
+            "name": "AI SI Daily",
+            "url": "https://aisidaily.com/daily/ai-daily-2026-11-10/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "us-october-cpi-hot",
+        "originalLang": "en",
+        "title": {
+          "zh": "美国10月CPI高于预期，12月加息几成定局",
+          "en": "Hot US October CPI all but seals a December Fed hike"
+        },
+        "summary": {
+          "zh": "美国10月CPI环比涨0.4%，核心CPI涨0.3%，均高于预期；沃勒称应考虑加息50个基点，市场完全定价12月加息。",
+          "en": "US CPI rose 0.4% in October and core 0.3%, both above forecasts; Waller said a half-point hike should be considered, and markets fully price a December increase."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/11/10/cpi-inflation-report-october-2026.html",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/economy-news/investors-boost-odds-of-halfpoint-fed-hike-as-core-cpi-rise-meets-wallers-bar-5016055",
+            "lang": "en"
+          }
+        ],
+        "body": {
+          "zh": "美国劳工统计局11月10日公布，10月CPI季调后环比上涨0.4%（预期0.3%），核心CPI上涨0.3%（预期0.2%），核心已连续三个月为0.3%。因去年政府停摆缺少数据，本次未公布同比数字；克利夫兰联储估算同比约3.8%。\n\n- 美联储理事沃勒在数据公布前表示，若核心CPI达到0.3%左右，12月就应考虑加息50个基点；达拉斯联储主席洛根也称可能需要更快加息。\n- CME FedWatch显示，市场完全定价12月8–9日加息25个基点，加息50个基点概率一度约15%。\n- 2年期美债收益率录得自2025年4月初以来最大涨幅。\n- 美股收跌：道指跌0.30%至52,231.89点，标普500跌0.38%，纳指跌0.74%，英伟达跌5.5%。\n\n来源：[CNBC](https://www.cnbc.com/2026/11/10/cpi-inflation-report-october-2026.html)、[路透社](https://www.investing.com/news/economy-news/investors-boost-odds-of-halfpoint-fed-hike-as-core-cpi-rise-meets-wallers-bar-5016055)",
+          "en": "The BLS said Nov 10 that October CPI rose a seasonally adjusted 0.4% (forecast 0.3%) and core CPI 0.3% (forecast 0.2%), the third straight 0.3% core reading. No annual rate was published because last year's shutdown left no October 2025 data; the Cleveland Fed estimates about 3.8% year on year.\n\n- Fed Governor Christopher Waller said before the release that a core reading around 0.3% should put a 50-basis-point December hike on the table; Dallas Fed President Lorie Logan also suggested moving faster.\n- CME FedWatch shows a quarter-point hike at the Dec 8-9 meeting fully priced, with half-point odds briefly near 15%.\n- The 2-year Treasury yield posted its biggest rise since early April 2025.\n- Stocks fell: the Dow lost 0.30% to 52,231.89, the S&P 500 0.38% and the Nasdaq 0.74%, with Nvidia down 5.5%.\n\nSources: [CNBC](https://www.cnbc.com/2026/11/10/cpi-inflation-report-october-2026.html), [Reuters](https://www.investing.com/news/economy-news/investors-boost-odds-of-halfpoint-fed-hike-as-core-cpi-rise-meets-wallers-bar-5016055)"
+        }
+      },
+      {
+        "id": "anthropic-ipo-roadshow",
+        "originalLang": "en",
+        "title": {
+          "zh": "Anthropic 启动IPO路演，定价区间70至78美元",
+          "en": "Anthropic launches IPO roadshow at $70-$78 a share"
+        },
+        "summary": {
+          "zh": "Anthropic 计划发行8.25亿股A类股，每股70至78美元，拟在纳斯达克以代码 ANT 上市，隐含估值约1.4万亿美元。",
+          "en": "Anthropic plans to sell 825 million Class A shares at $70 to $78 each and list on Nasdaq as ANT, implying a valuation of about $1.4 trillion."
+        },
+        "sources": [
+          {
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com/news/roadshow-launch",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html",
+            "lang": "en"
+          },
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion/",
+            "lang": "en"
+          }
+        ],
+        "body": {
+          "zh": "Anthropic 11月10日宣布启动首次公开募股路演，发行8.25亿股A类普通股，定价区间每股70至78美元，其中约8.01亿股由公司发行、约2365万股由现有股东出售，拟在纳斯达克以代码 ANT 上市。TechCrunch 按区间上限计算隐含估值约1.404万亿美元。\n\n此前路透社报道，Anthropic 曾向投行流传一份约693亿美元的募资信息后又撤回，称定价信息有误并将更新文件。\n\n来源：[Anthropic](https://www.anthropic.com/news/roadshow-launch)、[CNBC](https://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html)、[TechCrunch](https://techcrunch.com/2026/11/10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion/)",
+          "en": "Anthropic launched its IPO roadshow on Nov 10, offering 825 million Class A shares at $70 to $78 each: about 801 million from the company and about 23.6 million from existing holders. It plans to list on Nasdaq as ANT. TechCrunch puts the implied valuation at about $1.404 trillion at the top of the range.\n\nEarlier, Reuters reported Anthropic had circulated and then retracted details of a roughly $69.3 billion raise, telling bankers the pricing information was inaccurate.\n\nSources: [Anthropic](https://www.anthropic.com/news/roadshow-launch), [CNBC](https://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html), [TechCrunch](https://techcrunch.com/2026/11/10/anthropic-sets-ipo-price-range-of-70-to-78-per-share-to-reach-an-implied-valuation-of-1-404-trillion/)"
+        }
+      }
+    ],
+    "china": [
+      {
+        "id": "china-trade-jan-oct-20pct",
+        "originalLang": "zh",
+        "title": {
+          "zh": "前10个月我国货物贸易进出口44.81万亿元，同比增长20%",
+          "en": "China's Jan-Oct goods trade hits 44.81 trillion yuan, up 20%"
+        },
+        "summary": {
+          "zh": "海关总署数据显示，前10个月出口25.99万亿元增长17.6%，进口18.82万亿元增长23.6%；10月单月进出口增长31.2%。",
+          "en": "Customs data show Jan-Oct exports of 25.99 trillion yuan (up 17.6%) and imports of 18.82 trillion (up 23.6%); October trade alone rose 31.2%."
+        },
+        "sources": [
+          {
+            "name": "中新网",
+            "url": "https://www.chinanews.com.cn/cj/2026/11-10/10729298.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "央视网",
+            "url": "https://jingji.cctv.cn/2026/11/10/ARTIfNSFJZSVlUTF6UF9MoDX261110.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "同花顺金融早报",
+            "url": "https://news.10jqka.com.cn/20261111/c681679091.shtml",
+            "lang": "zh"
+          }
+        ],
+        "body": {
+          "zh": "海关总署11月10日公布，今年前10个月我国货物贸易进出口总值44.81万亿元，同比增长20%。其中出口25.99万亿元，增长17.6%；进口18.82万亿元，增长23.6%。10月单月进出口4.87万亿元，同比增长31.2%。\n\n- 10月集成电路出口395.94亿美元，同比增长137.1%。\n- 10月汽车出口196.92亿美元，增长37.6%；稀土出口8223.99万美元，增长45%。\n\n来源：[中新网](https://www.chinanews.com.cn/cj/2026/11-10/10729298.shtml)、[同花顺金融早报](https://news.10jqka.com.cn/20261111/c681679091.shtml)",
+          "en": "China's customs administration said on Nov 10 that goods trade in the first ten months totalled 44.81 trillion yuan, up 20% year on year. Exports were 25.99 trillion yuan, up 17.6%, and imports 18.82 trillion, up 23.6%. October trade alone was 4.87 trillion yuan, up 31.2%.\n\n- October integrated-circuit exports were $39.59 billion, up 137.1%.\n- October car exports were $19.69 billion, up 37.6%; rare-earth exports were $82.24 million, up 45%.\n\nSources: [China News](https://www.chinanews.com.cn/cj/2026/11-10/10729298.shtml), [10jqka morning brief](https://news.10jqka.com.cn/20261111/c681679091.shtml)"
+        }
+      },
+      {
+        "id": "foundation-regulations-revised",
+        "originalLang": "zh",
+        "title": {
+          "zh": "修订后的《基金会管理条例》公布，明确收益须全部用于公益",
+          "en": "Revised foundation regulations require all income go to public good"
+        },
+        "summary": {
+          "zh": "国务院公布修订后的《基金会管理条例》，2027年1月1日起施行，规范互联网公开募捐，明确基金会收益应全部用于公益目的。",
+          "en": "The State Council published revised Regulations on Foundations, effective Jan 1, 2027, regulating online public fundraising and requiring all foundation income go to charitable purposes."
+        },
+        "sources": [
+          {
+            "name": "同花顺金融早报（新华社）",
+            "url": "https://news.10jqka.com.cn/20261111/c681679091.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "广州日报",
+            "url": "https://gzdaily.dayoo.com/pc/html/2026-11/11/index_2026-11-11.htm",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-us-leader-contact",
+        "originalLang": "zh",
+        "title": {
+          "zh": "外交部：中美就两国元首年内互动保持沟通",
+          "en": "China says it is in contact with US on leaders' engagement this year"
+        },
+        "summary": {
+          "zh": "外交部发言人郭嘉昆表示，中美双方就两国元首年内互动安排保持沟通；对中俄美元首会晤报道称暂无可提供的信息。",
+          "en": "Spokesman Guo Jiakun said China and the US are in contact on arrangements for leader-level engagement this year, and had no information to share on a reported China-Russia-US summit."
+        },
+        "sources": [
+          {
+            "name": "同花顺金融早报（央视新闻、澎湃）",
+            "url": "https://news.10jqka.com.cn/20261111/c681679091.shtml",
+            "lang": "zh"
+          }
+        ]
+      }
+    ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "alphaproof-code-signal",
+        "originalLang": "en",
+        "title": {
+          "zh": "DeepMind 用 AlphaProof Code 数学验证 Signal 加密代码",
+          "en": "DeepMind's AlphaProof Code verifies Signal's encryption code"
+        },
+        "summary": {
+          "zh": "谷歌 DeepMind 发布 AlphaProof Code，其智能体用 Lean 写出约300万行证明，在四周内验证了 Signal 核心加密代码的关键安全性质。",
+          "en": "Google DeepMind introduced AlphaProof Code, whose agents wrote about three million lines of Lean proofs to verify key security properties of Signal's core encryption code in four weeks."
+        },
+        "sources": [
+          {
+            "name": "The Neuron",
+            "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-11-2026/",
+            "lang": "en"
+          },
+          {
+            "name": "The daily AI brief",
+            "url": "https://www.thekush.codes/news/md",
+            "lang": "en"
+          }
+        ],
+        "body": {
+          "zh": "谷歌 DeepMind 11月11日发布 AlphaProof Code，称其为深度验证复杂软件的突破。系统的智能体在 Lean 中写出约300万行证明，用四周时间对 Signal 实际生产环境中的核心加密代码完成了指定安全性质的数学验证。\n\n- 验证范围限于指定的性质和代码，并非覆盖 Signal 的全部组件或所有可能攻击。\n- 研究人员还确认，系统会拒绝含已知漏洞的旧版本代码。\n\n来源：[The Neuron](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-11-2026/)、[The daily AI brief](https://www.thekush.codes/news/md)",
+          "en": "Google DeepMind on Nov 11 introduced AlphaProof Code, which it calls a breakthrough in verifying complex software at depth. Its agents wrote about three million lines of Lean proofs and, over four weeks, mathematically verified specified security properties of Signal's production encryption code.\n\n- The analysis covered specified properties and code, not every part of Signal or every possible attack.\n- Researchers also checked that the system rejected older versions with known bugs.\n\nSources: [The Neuron](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-11-2026/), [The daily AI brief](https://www.thekush.codes/news/md)"
+        }
+      },
+      {
+        "id": "chatgpt-business-agents",
+        "originalLang": "en",
+        "title": {
+          "zh": "ChatGPT 推出经认证的“商家智能体”",
+          "en": "ChatGPT adds verified Business Agents"
+        },
+        "summary": {
+          "zh": "OpenAI 在 ChatGPT 中测试企业主页功能，企业可认领资料并接入代表品牌的认证智能体，帮助用户比价购物等；首批面向电商和在线服务商。",
+          "en": "OpenAI is testing business profiles in ChatGPT, letting companies claim a profile and add verified agents that represent the brand for tasks like comparison shopping, starting with e-commerce and online services."
+        },
+        "sources": [
+          {
+            "name": "The Verge via The daily AI brief",
+            "url": "https://www.thekush.codes/news/md",
+            "lang": "en"
+          },
+          {
+            "name": "The Neuron",
+            "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-11-2026/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "new-york-ai-safety-registration",
+        "originalLang": "en",
+        "title": {
+          "zh": "纽约州启动 AI 安全法执行准备",
+          "en": "New York moves to enforce its AI safety law"
+        },
+        "summary": {
+          "zh": "纽约州为1月起执行的 RAISE 法案开放大型前沿模型开发者注册，要求披露安全做法、报告重大事故；州长霍楚尔同时设立独立 AI 评测项目。",
+          "en": "New York opened registration for large frontier-model developers ahead of RAISE Act enforcement in January, requiring safety disclosures and incident reports; Gov. Hochul also launched an independent AI testing program."
+        },
+        "sources": [
+          {
+            "name": "The Neuron",
+            "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-wednesday-november-11-2026/",
+            "lang": "en"
+          },
+          {
+            "name": "TechCrunch via The daily AI brief",
+            "url": "https://www.thekush.codes/news/md",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "abu-dhabi-talks-end",
+        "originalLang": "en",
+        "title": {
+          "zh": "阿布扎比俄乌和谈结束，未宣布突破",
+          "en": "Abu Dhabi Russia-Ukraine talks end without announced breakthrough"
+        },
+        "summary": {
+          "zh": "第二天会谈不到两小时即结束，据报道聚焦领土问题，未宣布进展；乌方随后另与美欧代表会面。会谈期间双方互袭无人机。",
+          "en": "The second day of talks ended after less than two hours, reportedly focused on territory, with no progress announced; Ukraine then met US and European envoys separately. Both sides traded drone strikes overnight."
+        },
+        "sources": [
+          {
+            "name": "RFE/RL",
+            "url": "https://www.rferl.org/a/ukraine-russia-talks-resume-in-abu-dhabi-amid-drone-attacks/33895197.html",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/russia-ukraine-war-talks-kushner-witkoff-7c8d1024302e0c6ad8be064eec852a64",
+            "lang": "en"
+          },
+          {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/2026/11/11/constructive-abu-dhabi-talks-resume-but-a-ceasefire-is-nowhere-near",
+            "lang": "en"
+          }
+        ],
+        "body": {
+          "zh": "美国斡旋的俄乌阿布扎比会谈11月11日结束，第二天会谈不到两小时，未立即公布任何进展。据 Politico 报道，当天议题为领土问题；Axios 称会谈分为军事组（停火监督与安全）和政治组（领土分歧）。乌克兰代表团会后与美国及欧洲代表另行会面，泽连斯基欢迎欧洲参与谈判。\n\n- 分歧依旧：俄方要求控制整个顿巴斯，乌方拒绝割让领土；乌方坚持先停火和获得安全保障，俄方则主张顺序相反。俄外长拉夫罗夫拒绝停火。\n- 会谈期间俄军袭击乌克兰四个州的六处主要电力设施，克里维里赫部分停电停暖。\n- 列宁格勒州称击落150架乌克兰无人机，乌斯季卢加港区起火，3名工人受伤；俄国防部称一夜拦截627架无人机。\n\n来源：[RFE/RL](https://www.rferl.org/a/ukraine-russia-talks-resume-in-abu-dhabi-amid-drone-attacks/33895197.html)、[美联社](https://apnews.com/article/russia-ukraine-war-talks-kushner-witkoff-7c8d1024302e0c6ad8be064eec852a64)、[Euronews](https://www.euronews.com/2026/11/11/constructive-abu-dhabi-talks-resume-but-a-ceasefire-is-nowhere-near)",
+          "en": "US-brokered Russia-Ukraine talks in Abu Dhabi wrapped up on Nov 11 after a second-day session of under two hours, with no immediate word on progress. Politico reported the day focused on territory; Axios said the talks split into a military group on ceasefire monitoring and security and a political group on territorial disputes. Ukraine's delegation then met US and European envoys separately, and Zelenskyy welcomed Europe's involvement.\n\n- The gaps remain: Moscow demands all of Donbas and Kyiv refuses to cede land; Ukraine wants a ceasefire and guarantees first, Russia the reverse. Foreign Minister Lavrov rejected a ceasefire.\n- During the talks Russia hit six major power facilities in four Ukrainian regions, leaving Kryvyi Rih partly without power and heat.\n- Russia's Leningrad region said 150 Ukrainian drones were downed and the Ust-Luga port area caught fire, injuring three; Russia's defense ministry claimed 627 drones intercepted overnight.\n\nSources: [RFE/RL](https://www.rferl.org/a/ukraine-russia-talks-resume-in-abu-dhabi-amid-drone-attacks/33895197.html), [AP](https://apnews.com/article/russia-ukraine-war-talks-kushner-witkoff-7c8d1024302e0c6ad8be064eec852a64), [Euronews](https://www.euronews.com/2026/11/11/constructive-abu-dhabi-talks-resume-but-a-ceasefire-is-nowhere-near)"
+        },
+        "thread": "ukraine-talks"
+      },
+      {
+        "id": "cop31-leaders-summit",
+        "originalLang": "en",
+        "title": {
+          "zh": "COP31 领导人峰会开幕，古特雷斯称气候危机“跑在我们前面”",
+          "en": "COP31 leaders' summit opens as Guterres says crisis is 'outrunning us'"
+        },
+        "summary": {
+          "zh": "联合国气候大会 COP31 领导人峰会在土耳其安塔利亚开幕。东道主土耳其推动到2035年把电力在能源消费中的占比提高到35%的全球目标；伊朗总统佩泽希齐扬与会。",
+          "en": "The COP31 leaders' summit opened in Antalya, Türkiye. The host is pushing a global goal to raise electricity's share of energy use to 35% by 2035; Iranian President Pezeshkian attended."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/3fec1b0a85a0/sustainability/cop/world-leaders-address-cop31-turkey-pushes-new-climate-deal-2026-11-11/",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/climate-change-cop31-turkey-un-conference-056ff011b2e6f324c2cd089862c13824",
+            "lang": "en"
+          },
+          {
+            "name": "Iran International",
+            "url": "https://www.iranintl.com/en/202611119622",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "coreweave-q3-backlog",
+        "originalLang": "en",
+        "title": {
+          "zh": "CoreWeave 三季度营收增168%，积压订单1325亿美元",
+          "en": "CoreWeave Q3 revenue jumps 168%, backlog hits $132.5 billion"
+        },
+        "summary": {
+          "zh": "CoreWeave 三季度营收36.6亿美元，同比增长168%，超出预期；积压订单约1325亿美元。盘后股价大涨，带动美股科技期货走高。",
+          "en": "CoreWeave's Q3 revenue rose 168% to $3.66 billion, beating estimates, with a backlog of about $132.5 billion. Shares jumped after hours and lifted US tech futures."
+        },
+        "sources": [
+          {
+            "name": "CoreWeave",
+            "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/11/10/coreweave-crwv-q3-earnings-report-2026.html",
+            "lang": "en"
+          },
+          {
+            "name": "TipRanks",
+            "url": "https://www.tipranks.com/news/stock-market-today-nov-11-u-s-tech-stocks-rise-after-coreweaves-strong-results",
+            "lang": "en"
+          }
+        ],
+        "body": {
+          "zh": "AI 云服务商 CoreWeave 公布2026年第三季度业绩：营收36.61亿美元，同比增长168%，高于约35.4亿美元的市场预期；截至9月30日积压订单约1325亿美元，6月底为1040亿美元。\n\n- 财报后股价盘后一度大涨逾16%（Investing.com），缓解了市场对 AI 基建支出的担忧。\n- 受此带动，11月11日美股盘前纳指100期货涨约1.6%，标普500期货涨约0.7%，道指期货基本持平（TipRanks，美东时间5:47）。\n- 前一交易日美股因 CPI 超预期和英伟达下跌5.5%而收低。\n\n来源：[CoreWeave](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx)、[CNBC](https://www.cnbc.com/2026/11/10/coreweave-crwv-q3-earnings-report-2026.html)、[TipRanks](https://www.tipranks.com/news/stock-market-today-nov-11-u-s-tech-stocks-rise-after-coreweaves-strong-results)",
+          "en": "AI cloud provider CoreWeave reported Q3 2026 revenue of $3.661 billion, up 168% year on year and above estimates near $3.54 billion. Its backlog was about $132.5 billion as of Sept 30, up from $104 billion at the end of June.\n\n- Shares jumped more than 16% in extended trading (Investing.com), easing worries about AI infrastructure spending.\n- On Nov 11, Nasdaq-100 futures were up about 1.6% and S&P 500 futures about 0.7% premarket, with Dow futures roughly flat (TipRanks, 5:47 a.m. ET).\n- Stocks had closed lower the previous session on hot CPI and a 5.5% Nvidia drop.\n\nSources: [CoreWeave](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx), [CNBC](https://www.cnbc.com/2026/11/10/coreweave-crwv-q3-earnings-report-2026.html), [TipRanks](https://www.tipranks.com/news/stock-market-today-nov-11-u-s-tech-stocks-rise-after-coreweaves-strong-results)"
+        }
+      },
+      {
+        "id": "global-markets-oil-nov11",
+        "originalLang": "en",
+        "title": {
+          "zh": "全球股市多数上涨，油价从两月低点反弹",
+          "en": "Global stocks mostly rise; oil rebounds from two-month low"
+        },
+        "summary": {
+          "zh": "芯片股带动欧亚股市多数走高，德国10月通胀降至2.8%，DAX涨1%；霍尔木兹海峡船只遇袭担忧持续，布伦特原油涨约2%至93美元上方。",
+          "en": "Chip stocks lifted most European and Asian markets; German inflation eased to 2.8% and the DAX rose 1%. Brent rose about 2% to above $93 on lingering worries over attacks on ships in the Strait of Hormuz."
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-297d040c83844a9563327340b370c24e",
+            "lang": "en"
+          },
+          {
+            "name": "TipRanks",
+            "url": "https://www.tipranks.com/news/stock-market-today-nov-11-u-s-tech-stocks-rise-after-coreweaves-strong-results",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "pboc-q3-monetary-report",
+        "originalLang": "zh",
+        "title": {
+          "zh": "央行三季度货币政策报告：再贷款额度增加7000亿元",
+          "en": "PBOC Q3 report adds 700 billion yuan in relending quotas"
+        },
+        "summary": {
+          "zh": "央行发布三季度货币政策执行报告，继续实施适度宽松的货币政策，增加科技创新和技术改造再贷款2000亿元、支农支小再贷款5000亿元，并推动贷款定价基准多元化。",
+          "en": "The PBOC's Q3 monetary policy report keeps a moderately loose stance, adds 200 billion yuan in tech-innovation relending and 500 billion in agriculture and small-business relending, and pushes loan pricing beyond LPR."
+        },
+        "sources": [
+          {
+            "name": "新浪财经",
+            "url": "https://finance.sina.com.cn/china/2026-11-11/doc-iniykefx1864645.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "每日经济新闻",
+            "url": "https://www.nbd.com.cn/articles/2026-11-11/4644991.html",
+            "lang": "zh"
+          },
+          {
+            "name": "第一财经",
+            "url": "https://www.yicai.com/brief/103436615.html",
+            "lang": "zh"
+          }
+        ],
+        "body": {
+          "zh": "中国人民银行11月11日发布《2026年第三季度中国货币政策执行报告》，提出坚持实施好适度宽松的货币政策，增强政策前瞻性、灵活性、针对性，保持流动性充裕和社会融资条件相对宽松。\n\n- 结构性工具：将“六张网”建设纳入抵押补充贷款支持范围；增加科技创新和技术改造再贷款额度2000亿元，支持比例由60%上调至100%；增加支农支小再贷款额度5000亿元，其中民营企业再贷款3000亿元。\n- 利率改革：推动贷款利率定价从比较单一地参考LPR向更加多元的定价基准转型，指导金融机构探索发放挂钩DR001的浮动利率贷款。\n- 金融稳定：用好债市非银大额赎回互换便利，维护股票、债券、外汇市场平稳运行。\n- 数据：前三季度GDP同比增长4.6%；9月末M2同比增长7.2%；人民币对美元收盘价6.7053，较上年末升值4.1%。\n\n来源：[新浪财经](https://finance.sina.com.cn/china/2026-11-11/doc-iniykefx1864645.shtml)、[每日经济新闻](https://www.nbd.com.cn/articles/2026-11-11/4644991.html)、[第一财经](https://www.yicai.com/brief/103436615.html)",
+          "en": "The People's Bank of China released its Q3 2026 monetary policy report on Nov 11, pledging to keep a moderately loose monetary policy, ample liquidity and relatively loose financing conditions.\n\n- Structural tools: the \"six networks\" build-out joins pledged supplementary lending; tech-innovation and upgrade relending rises by 200 billion yuan with coverage raised from 60% to 100%; agriculture and small-business relending rises by 500 billion, including 300 billion for private firms.\n- Rate reform: loan pricing will shift from relying mainly on the LPR toward more diverse benchmarks, with banks guided to try floating-rate loans tied to DR001.\n- Stability: the bond-market non-bank redemption swap facility will be used to keep stock, bond and FX markets stable.\n- Data: GDP grew 4.6% in the first three quarters; M2 rose 7.2% at end-September; the yuan closed at 6.7053 per dollar, up 4.1% from end-2025.\n\nSources: [Sina Finance](https://finance.sina.com.cn/china/2026-11-11/doc-iniykefx1864645.shtml), [NBD](https://www.nbd.com.cn/articles/2026-11-11/4644991.html), [Yicai](https://www.yicai.com/brief/103436615.html)"
+        }
+      },
+      {
+        "id": "beijing-embodied-ai-plan",
+        "originalLang": "zh",
+        "title": {
+          "zh": "北京发布具身智能机器人三年行动方案",
+          "en": "Beijing unveils three-year embodied-AI robotics plan"
+        },
+        "summary": {
+          "zh": "北京力争到2028年培育不少于5家国际一流、10家国内领先的人形机器人整机企业，形成20万台/年整机产能，并新建超5万PFlops具身智能专用算力。",
+          "en": "Beijing aims by 2028 to foster at least five world-class and ten leading domestic humanoid-robot makers, build 200,000 units a year of capacity, and add over 50,000 PFlops of dedicated compute."
+        },
+        "sources": [
+          {
+            "name": "中新网",
+            "url": "https://www.chinanews.com.cn/cj/2026/11-11/10730145.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "钛媒体",
+            "url": "https://www.tmtpost.com/nictation/8200979.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "credit-incentive-list-2026",
+        "originalLang": "zh",
+        "title": {
+          "zh": "发改委、央行印发全国守信激励措施基础清单",
+          "en": "China issues national list of incentives for creditworthy entities"
+        },
+        "summary": {
+          "zh": "《全国守信激励措施基础清单（2026年版）》提出200余项措施，包括行政审批绿色通道、减少抽查等行政激励，以及便捷乘机、金融服务、平台会员权益等社会化激励。",
+          "en": "A 2026 national list sets out over 200 incentives for creditworthy people and firms, from fast-track approvals and fewer inspections to easier air travel, financial services and platform membership perks."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.xinhuanet.com/government/20261111/0cb90904659646bda3d2286a4b65e312/c.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ]
+  }
+}

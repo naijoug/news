@@ -1,0 +1,495 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-09",
+  "lead": {
+    "zh": "以色列议会先废除司法改革关键条款，艾森科特政府周四表决；美联储今夜议息，英伟达财报补交期限同日到来。",
+    "en": "Israel's Knesset repeals a judicial-overhaul law before Thursday's confidence vote; the Fed decides tonight as Nvidia's filing deadline arrives."
+  },
+  "am": {
+    "tech": [
+      {
+        "id": "openai-dotmail",
+        "originalLang": "en",
+        "title": {
+          "en": "OpenAI gives ChatGPT Dots their own email addresses",
+          "zh": "OpenAI为ChatGPT的Dots智能体开通专属邮箱"
+        },
+        "summary": {
+          "en": "OpenAI launched Dotmail: Dots can get dotmail.com addresses, receive forwarded or CC'd mail and reply on their own. Live for Pro and Business users, with Plus coming soon.",
+          "zh": "OpenAI推出Dotmail：Dots智能体可拥有dotmail.com地址，接收转发或抄送邮件并自行回复。已向Pro和Business用户开放，Plus用户“即将”上线。"
+        },
+        "body": {
+          "en": "OpenAI suggests asking a Dot to review an emailed contract, or CCing it on a thread to help schedule a meeting, according to [The Verge](https://www.theverge.com/ai-artificial-intelligence/1052462/openais-dots-can-have-their-own-email-now). OpenAI had said the week before that the feature was coming.",
+          "zh": "据 [The Verge](https://www.theverge.com/ai-artificial-intelligence/1052462/openais-dots-can-have-their-own-email-now)，OpenAI建议的用法包括让Dot审阅邮件里的合同，或把它抄送进邮件线程帮忙约会议时间。OpenAI上周已预告该功能。"
+        },
+        "sources": [
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1052462/openais-dots-can-have-their-own-email-now",
+            "lang": "en"
+          },
+          {
+            "name": "OpenAI Developer Community",
+            "url": "https://community.openai.com/t/email-for-dots-you-ve-got-dotmail/1427782",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "anthropic-cryptanalysis-policy",
+        "originalLang": "en",
+        "title": {
+          "en": "Anthropic bars using Claude to find new ways to break cryptography",
+          "zh": "Anthropic禁止用Claude研究破解通用密码的新方法"
+        },
+        "summary": {
+          "en": "Anthropic's Usage Policy now prohibits using Claude to develop new or improved methods to break widely used cryptography. Expanded safeguards are live on Opus 5.5, Fable 5.2 and Mythos 5.2.",
+          "zh": "Anthropic更新使用政策，禁止用Claude开发破解广泛使用的密码算法的新方法或改进方法；扩展后的防护已在Opus 5.5、Fable 5.2和Mythos 5.2上线。"
+        },
+        "body": {
+          "en": "Anthropic said the change responds to the \"accelerating mathematical capabilities of advanced models.\" The rules cover attacks on today's standard algorithms, their post-quantum replacements and secure protocol design, and apply to all customers, including its Cyber Verification Program. It expects the safeguards to touch under 0.006% of Opus sessions. Adding encryption to apps or fixing weak cipher suites stays allowed, though Anthropic admits some number-theory work may be blocked by mistake.\n\nThis follows reports a day earlier that the NSA is weighing curbs on AI cryptography research. Source: [Anthropic](https://claude.com/changelog/cyber-safeguards-cryptanalysis).",
+          "zh": "Anthropic称此举是为应对“先进模型数学能力的加速提升”。新规覆盖针对现行标准算法、后量子替代算法以及安全通信协议设计的攻击研究，适用于所有客户，包括“网络安全验证计划”成员。公司预计受影响的Opus会话不到0.006%。给应用加密、修复过时加密套件等工作不受限制，但它承认部分数论研究可能被误拦。\n\n此前一天有报道称美国国安局正考虑限制AI密码研究。来源：[Anthropic](https://claude.com/changelog/cyber-safeguards-cryptanalysis)。"
+        },
+        "sources": [
+          {
+            "name": "Claude by Anthropic",
+            "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "knesset-repeals-judicial-law",
+        "originalLang": "en",
+        "title": {
+          "en": "Knesset repeals judicial-selection law; Eisenkot government faces Thursday vote",
+          "zh": "以色列议会废除法官遴选法，艾森科特政府周四接受信任投票"
+        },
+        "summary": {
+          "en": "In the Eisenkot bloc's first big legislative win, the Knesset voted 65-44 to repeal Netanyahu's Judicial Selection Committee law. The new government's confidence vote is set for Thursday at 2 p.m.",
+          "zh": "艾森科特阵营取得首个重大立法胜利：议会以65比44废除内塔尼亚胡推动的法官遴选委员会法。新政府信任投票定于周四下午2时举行。"
+        },
+        "body": {
+          "en": "New since yesterday: the repeal restores the committee's previous composition and voting rules ([Times of Israel](https://www.timesofisrael.com/liveblog_entry/in-first-major-legislative-victory-eisenkots-bloc-repeals-key-component-of-judicial-overhaul/)). The government needs more votes for than against; Ra'am is expected to back it, while Bennett and Elyasaf Peretz are uncertain or leaning no ([Al-Monitor](https://www.al-monitor.com/originals/2026/12/israels-knesset-set-hold-confidence-vote-new-eisenkot-government-thursday)).\n\nCaretaker PM Netanyahu posted videos urging supporters to protest the incoming government on Wednesday evening.",
+          "zh": "较昨日的新进展：废除后，遴选委员会恢复原有组成和表决规则（[以色列时报](https://www.timesofisrael.com/liveblog_entry/in-first-major-legislative-victory-eisenkots-bloc-repeals-key-component-of-judicial-overhaul/)）。新政府只需赞成票多于反对票即可通过；拉姆党预计支持，贝内特和埃利亚萨夫·佩雷茨态度未定或倾向反对（[Al-Monitor](https://www.al-monitor.com/originals/2026/12/israels-knesset-set-hold-confidence-vote-new-eisenkot-government-thursday)）。\n\n看守总理内塔尼亚胡发布视频，号召支持者周三晚上街抗议新政府。"
+        },
+        "sources": [
+          {
+            "name": "The Times of Israel",
+            "url": "https://www.timesofisrael.com/liveblog_entry/in-first-major-legislative-victory-eisenkots-bloc-repeals-key-component-of-judicial-overhaul/",
+            "lang": "en"
+          },
+          {
+            "name": "Al-Monitor",
+            "url": "https://www.al-monitor.com/originals/2026/12/israels-knesset-set-hold-confidence-vote-new-eisenkot-government-thursday",
+            "lang": "en"
+          },
+          {
+            "name": "Ynet",
+            "url": "https://www.ynetnews.com/article/hjah5quexg",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "pentagon-shutdown-ukraine-aid",
+        "originalLang": "en",
+        "title": {
+          "en": "Pentagon readies Ukraine aid halt if US government shuts down",
+          "zh": "美国若政府停摆，五角大楼准备暂停对乌援助"
+        },
+        "summary": {
+          "en": "If Congress misses the Dec. 11 funding deadline, a Pentagon draft would suspend military support to Ukraine and start redeploying some troops in Europe. Trump warned of global troop cuts.",
+          "zh": "若国会错过12月11日拨款期限，五角大楼草案将暂停对乌克兰的全部军事支持，并开始调回部分驻欧美军。特朗普警告将在全球削减驻军。"
+        },
+        "body": {
+          "en": "Defense Secretary Hegseth tied a missed budget deal to ending Ukraine aid and European withdrawals ([Politico](https://www.politico.com/news/2026/12/07/hegseth-says-no-budget-deal-means-end-of-ukraine-aid-european-troop-withdrawals-01197336), [BBC](https://www.bbc.com/news/articles/cmn503dlkgezo)). A shutdown does not by itself force pullbacks: active-duty forces keep working, and a 2026 law bars cutting below 76,000 troops in Europe without assessments, allied consultation and a 60-day wait ([NPR](https://www.npr.org/2026/12/08/nx-s1-6069519/pentagon-signals-its-ready-to-halt-aid-to-ukraine-as-government-shutdown-looms), [Al Jazeera](https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid)).",
+          "zh": "国防部长赫格塞斯把预算谈不拢与终止援乌、撤出驻欧部队挂钩（[Politico](https://www.politico.com/news/2026/12/07/hegseth-says-no-budget-deal-means-end-of-ukraine-aid-european-troop-withdrawals-01197336)、[BBC](https://www.bbc.com/news/articles/cmn503dlkgezo)）。但停摆本身并不强制撤军：现役部队照常工作，且2026年一项法律规定，驻欧兵力降到7.6万人以下前须完成评估、与盟友磋商并等待60天（[NPR](https://www.npr.org/2026/12/08/nx-s1-6069519/pentagon-signals-its-ready-to-halt-aid-to-ukraine-as-government-shutdown-looms)、[半岛电视台](https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid)）。"
+        },
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/articles/cmn503dlkgezo",
+            "lang": "en"
+          },
+          {
+            "name": "Politico",
+            "url": "https://www.politico.com/news/2026/12/07/hegseth-says-no-budget-deal-means-end-of-ukraine-aid-european-troop-withdrawals-01197336",
+            "lang": "en"
+          },
+          {
+            "name": "NPR",
+            "url": "https://www.npr.org/2026/12/08/nx-s1-6069519/pentagon-signals-its-ready-to-halt-aid-to-ukraine-as-government-shutdown-looms",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "khasab-tanker-qatar-condemns",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "en": "Tanker hits mine off Khasab; Qatar condemns Iran over Umm Slal attack",
+          "zh": "又一油轮在哈萨布外海触雷，卡塔尔谴责伊朗袭击“乌姆萨拉勒”号"
+        },
+        "summary": {
+          "en": "The IRGC said an unnamed oil tanker struck a mine and caught fire north of Oman's Khasab on Dec. 8. Qatar called the Dec. 7 strike on its LNG carrier Umm Slal a hostile violation of international law.",
+          "zh": "伊朗革命卫队称，12月8日一艘未具名油轮在阿曼哈萨布港以北触雷起火。卡塔尔则谴责伊朗7日袭击其LNG船“乌姆萨拉勒”号，称其敌对行为违反国际法。"
+        },
+        "body": {
+          "en": "New since yesterday: the IRGC said the Khasab tanker was using an unauthorized route; no vessel name or crew status was given ([Baird Maritime](https://www.bairdmaritime.com/security/incidents/khasab-oil-tanker-mine-strike), [Iran International](https://www.iranintl.com/en/202612082128)). Qatar's foreign ministry said no Umm Slal crew were hurt.",
+          "zh": "较昨日的新进展：革命卫队称哈萨布外海的油轮走了“未经许可”的航线，未公布船名和船员情况（[Baird Maritime](https://www.bairdmaritime.com/security/incidents/khasab-oil-tanker-mine-strike)、[伊朗国际](https://www.iranintl.com/en/202612082128)）。卡塔尔外交部表示“乌姆萨拉勒”号船员无人受伤。"
+        },
+        "sources": [
+          {
+            "name": "Baird Maritime",
+            "url": "https://www.bairdmaritime.com/security/incidents/khasab-oil-tanker-mine-strike",
+            "lang": "en"
+          },
+          {
+            "name": "Iran International",
+            "url": "https://www.iranintl.com/en/202612082128",
+            "lang": "en"
+          },
+          {
+            "name": "World Ports Organization",
+            "url": "https://www.worldports.org/lng-tanker-attacked-in-hormuz-as-vance-says-u-s-not-eyeing-major-combat-operations-against-iran/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "wall-street-rebounds-dec8",
+        "originalLang": "en",
+        "title": {
+          "en": "Tech rebound lifts Wall Street; Nasdaq up 0.8%",
+          "zh": "科技股反弹带动美股走高，纳指涨0.8%"
+        },
+        "summary": {
+          "en": "Tech stocks bounced after a two-day sell-off on Tuesday. The S&P 500 rose 0.5% to 7,257.08, the Dow 0.6% and the Nasdaq 0.8% to 24,026.10, with the Fed decision ahead.",
+          "zh": "周二科技股在两日抛售后反弹：标普500涨0.5%至7257.08点，道指涨0.6%，纳指涨0.8%至24026.10点，市场等待美联储决议。"
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-6070d27fec8b7d8d78c399395771e57e",
+            "lang": "en"
+          },
+          {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "pboc-gold-25th-month",
+        "originalLang": "en",
+        "title": {
+          "en": "China adds gold for 25th straight month, now third-largest holder",
+          "zh": "中国央行连续第25个月增持黄金，官方储备升至全球第三"
+        },
+        "summary": {
+          "en": "The PBOC bought 19.9 tonnes in November, lifting holdings to 2,455 tonnes and passing Italy and France, behind only the US and Germany. Gold is about 8% of its $3.7 trillion reserves.",
+          "zh": "中国人民银行11月增持19.9吨黄金，储备升至2455吨，超过意大利和法国，仅次于美国和德国；黄金约占其3.7万亿美元储备的8%。"
+        },
+        "sources": [
+          {
+            "name": "Caixin Global",
+            "url": "https://www.caixinglobal.com/2026-12-09/china-adds-to-gold-reserves-despite-price-slide-102513558.html",
+            "lang": "en"
+          },
+          {
+            "name": "Kitco News",
+            "url": "https://www.kitco.com/news/article/2026-12-07/china-extends-gold-buying-streak-25-months-central-bank-demand-remains",
+            "lang": "en"
+          },
+          {
+            "name": "财联社",
+            "url": "https://api3.cls.cn/share/article/2554919?app=&os=web&sv=845",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "tusk-meets-xi",
+        "originalLang": "en",
+        "title": {
+          "en": "Tusk hails 'promising' talks with Xi; Warsaw–Shanghai flights to return",
+          "zh": "图斯克称与习近平会谈“很有希望”，华沙—上海直航将恢复"
+        },
+        "summary": {
+          "en": "Polish PM Donald Tusk met Xi Jinping in Beijing on Dec. 8 on trade, security, Ukraine and AI. The sides signed farm and ministerial cooperation deals, and China committed to restore Warsaw–Shanghai flights.",
+          "zh": "波兰总理图斯克12月8日在北京会见习近平，谈及贸易、安全、乌克兰和AI。双方签署农业与部门合作协议，中方承诺恢复华沙—上海直航。"
+        },
+        "body": {
+          "en": "Tusk said the talks opened \"a new chapter\" in Polish-Chinese cooperation ([Euronews](https://www.euronews.com/2026/12/08/tusk-hails-promising-talks-with-chinese-president-xi-jinping), [Gov.pl](https://www.gov.pl/web/premier/otwieramy-nowy-rozdzial-wspolpracy-polsko-chinskiej)). Xi told him China-Europe differences are \"temporary\" ([CNA](https://www.channelnewsasia.com/east-asia/xi-jinping-donald-tusk-china-europe-differences-temporary-6636871)). Premier Li Qiang said China is ready to deepen practical cooperation with Poland ([gov.cn](https://english.www.gov.cn/news/202612/09/content_WS6b18a1c9c6d00ca5f9a0ecff.html)).",
+          "zh": "图斯克称会谈开启了中波合作“新篇章”（[Euronews](https://www.euronews.com/2026/12/08/tusk-hails-promising-talks-with-chinese-president-xi-jinping)、[波兰政府网](https://www.gov.pl/web/premier/otwieramy-nowy-rozdzial-wspolpracy-polsko-chinskiej)）。习近平对他表示中欧分歧是“暂时的”（[CNA](https://www.channelnewsasia.com/east-asia/xi-jinping-donald-tusk-china-europe-differences-temporary-6636871)）。国务院总理李强表示，中方愿同波方深化务实合作（[中国政府网](https://english.www.gov.cn/news/202612/09/content_WS6b18a1c9c6d00ca5f9a0ecff.html)）。"
+        },
+        "sources": [
+          {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/2026/12/08/tusk-hails-promising-talks-with-chinese-president-xi-jinping",
+            "lang": "en"
+          },
+          {
+            "name": "外交部",
+            "url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202612/t20261208_12075395.html",
+            "lang": "en"
+          },
+          {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/east-asia/xi-jinping-donald-tusk-china-europe-differences-temporary-6636871",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "china-russia-mongolia-talks",
+        "originalLang": "en",
+        "title": {
+          "en": "China, Russia and Mongolia pledge to resist 'external interference'",
+          "zh": "中俄蒙三方安全会晤：抵御“外部干涉”，加快经济走廊建设"
+        },
+        "summary": {
+          "en": "Wang Yi, Russia's Sergei Shoigu and Mongolia's Byambajargal Altangerel met in Beijing on Tuesday, pledging closer strategic alignment and faster work on the China-Mongolia-Russia Economic Corridor.",
+          "zh": "王毅与俄联邦安全会议秘书绍伊古、蒙古国家安全委员会秘书比亚姆巴扎尔加勒·阿勒坦格日勒周二在京会晤，承诺加强战略协同，加快中蒙俄经济走廊建设。"
+        },
+        "sources": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/china/diplomacy/article/3377406/china-russia-and-mongolia-pledge-resist-external-interference-and-boost-connectivity",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "anthropic-cryptanalysis-policy",
+        "angle": {
+          "zh": "AI会算数学之后，密码学成了第一块“禁区”：可以写写模型能力和安全边界谁跑得快。",
+          "en": "Once models do serious math, cryptography is the first no-go zone: a piece on capability racing past safety lines."
+        }
+      },
+      {
+        "storyId": "openai-dotmail",
+        "angle": {
+          "zh": "给AI一个邮箱，等于给它一个“社会身份”：智能体会不会成为新的同事？",
+          "en": "An inbox gives an AI a social identity: are agents becoming coworkers?"
+        }
+      }
+    ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "nvidia-10q-deadline-day",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "en": "Nvidia's delayed 10-Q comes due as some directors push for more time",
+          "zh": "英伟达延迟的季报今日到期，部分董事主张再缓"
+        },
+        "summary": {
+          "en": "Wednesday is the extended deadline for Nvidia's 10-Q after it reported material weaknesses in internal controls. Semafor says some board members would rather take more time; the filing had not appeared at last check.",
+          "zh": "英伟达因内控存在重大缺陷推迟提交的10-Q季报，延期截止日为周三。Semafor称部分董事倾向再多花时间；截至发稿时尚未见到提交记录。"
+        },
+        "body": {
+          "en": "New since yesterday: per [Reuters via Investing.com](https://www.investing.com/news/stock-market-news/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay-semafor-reports-5072356), Nvidia's finance team still expected to file Wednesday, but the timeline could change. Missing it could affect capital-market access and its expanded $150 billion buyback. The late-filing notice ([SEC](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm)) cited conflict-of-interest and information-escalation controls; Reuters says the company is examining CEO Jensen Huang's relationship with a former Megaspeed executive, an allegation Beijing has denied.",
+          "zh": "较昨日的新进展：据 [路透（Investing.com转载）](https://www.investing.com/news/stock-market-news/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay-semafor-reports-5072356)，英伟达财务团队仍预计周三提交，但时间可能变化。若逾期，可能影响其融资渠道和刚扩大的1500亿美元回购。延迟通知（[SEC](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm)）提到利益冲突和信息上报相关的内控问题；路透称公司正在调查黄仁勋与一名Megaspeed前高管的关系，北京否认相关指控。"
+        },
+        "sources": [
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay-semafor-reports-5072356",
+            "lang": "en"
+          },
+          {
+            "name": "SEC",
+            "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+            "lang": "en"
+          },
+          {
+            "name": "Bloomberg Law",
+            "url": "https://news.bloomberglaw.com/securities-law/nvidia-rushes-to-file-10-q-with-key-fundraising-tool-at-risk",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "iran-fuel-holiday",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "en": "Iran shuts offices nationwide to save gas as war and blockade bite",
+          "zh": "战争与封锁加剧气荒，伊朗全国放假一天节约燃气"
+        },
+        "summary": {
+          "en": "Iran declared a public holiday on Wednesday, closing government offices and moving schools online. Officials warn of daily gas shortfalls of 250-300 million cubic metres, up to 430 million on the coldest days.",
+          "zh": "伊朗宣布周三全国放假，政府机关关闭，学校改为网课。官方警告每日天然气缺口达2.5亿至3亿立方米，最冷时可能升至4.3亿立方米。"
+        },
+        "body": {
+          "en": "The measure has been used in past winters, but this year's shortage is worsened by the war that began in February, when US-Israeli strikes hit gas facilities. Washington has since shifted to economic pressure, expanding sanctions and keeping a naval blockade on Iran's fuel revenue ([The Guardian/AFP](https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies)). The BBC says a flu outbreak is also a factor ([BBC](https://www.bbc.com/news/articles/cm04w2vdw7d0o)).",
+          "zh": "伊朗往年冬天也这样做过，但今年气荒因2月爆发的战争而加剧：美以空袭击中了天然气设施。此后美国转向经济施压，扩大制裁并维持海上封锁，切断伊朗的燃料收入（[卫报/法新社](https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies)）。BBC称流感暴发也是原因之一（[BBC](https://www.bbc.com/news/articles/cm04w2vdw7d0o)）。"
+        },
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+            "lang": "en"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/articles/cm04w2vdw7d0o",
+            "lang": "en"
+          },
+          {
+            "name": "The National",
+            "url": "https://www.thenationalnews.com/news/gulf/2026/12/09/iran-declares-nationwide-holiday-to-save-energy-as-winter-heating-is-at-risk/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "asia-stocks-fed-nvidia-jitters",
+        "originalLang": "en",
+        "title": {
+          "en": "Asian stocks slip ahead of Fed decision and Nvidia filing",
+          "zh": "美联储决议与英伟达季报在即，亚太股市走低"
+        },
+        "summary": {
+          "en": "Japan's Nikkei fell 1.1% to 59,354.99 and Hong Kong's Hang Seng 0.49% to 22,443.30 on rate and Nvidia worries. The Fed announces its decision at 2 p.m. ET Wednesday (3 a.m. Thursday Beijing).",
+          "zh": "受利率和英伟达担忧拖累，日经225指数跌1.1%至59354.99点，恒指跌0.49%至22443.30点。美联储将于美东周三下午2时（北京时间周四凌晨3时）公布决议。"
+        },
+        "sources": [
+          {
+            "name": "Kabutan",
+            "url": "https://en.kabutan.com/jp/news/n202612090832",
+            "lang": "en"
+          },
+          {
+            "name": "RTHK",
+            "url": "https://news.rthk.hk/rthk/en/component/k2/1880897-20261209.htm",
+            "lang": "en"
+          },
+          {
+            "name": "Federal Reserve",
+            "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "brent-back-above-90",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "en": "Brent edges back above $90 on Hormuz shipping risk",
+          "zh": "霍尔木兹航运风险推动布伦特原油重回90美元上方"
+        },
+        "summary": {
+          "en": "Brent traded around $90.3-$90.9 a barrel on Wednesday as tanker incidents kept shipping risk in focus, even as US crude stocks rose. It had settled at $89.89 the session before.",
+          "zh": "周三布伦特原油在每桶90.3至90.9美元附近交易，油轮事件让航运风险持续受关注，尽管美国原油库存上升。前一交易日布伦特收于89.89美元。"
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/09/oil-wti-brent-prices-hormuz.html",
+            "lang": "en"
+          },
+          {
+            "name": "OilPrice.com",
+            "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Climbs-Back-Above-90-as-Middle-East-Tensions-Rise.html",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "china-november-cpi-ppi",
+        "originalLang": "zh",
+        "title": {
+          "zh": "11月CPI同比涨0.6%，PPI涨5.3%但环比回落",
+          "en": "China's November CPI up 0.6%, PPI up 5.3% but down month on month"
+        },
+        "summary": {
+          "zh": "国家统计局：11月CPI同比上涨0.6%、环比下降0.2%，核心CPI涨0.8%；PPI同比上涨5.3%、环比下降0.3%，购进价格同比涨8.4%。",
+          "en": "NBS: November CPI rose 0.6% y/y and fell 0.2% m/m, with core CPI up 0.8%. PPI rose 5.3% y/y but fell 0.3% m/m; purchase prices rose 8.4% y/y."
+        },
+        "body": {
+          "zh": "食品价格同比下降3.7%，其中鲜菜下降23.6%、猪肉下降9.0%，是CPI走低的主要拖累。PPI方面，采掘和原材料价格上涨，生活资料价格下降0.4%（[国家统计局](https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966050.html)、[国家统计局PPI](https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html)）。",
+          "en": "Food prices fell 3.7% y/y, with fresh vegetables down 23.6% and pork down 9.0%. On the producer side, mining and raw-material prices rose while consumer-goods prices fell 0.4% ([NBS CPI](https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966050.html), [NBS PPI](https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html))."
+        },
+        "sources": [
+          {
+            "name": "国家统计局",
+            "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966050.html",
+            "lang": "zh"
+          },
+          {
+            "name": "国家统计局",
+            "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261209_1966049.html",
+            "lang": "zh"
+          },
+          {
+            "name": "央视网",
+            "url": "https://jingji.cctv.com/2026/12/09/ARTIhutZgKWWCZEwHxsQO5Zz261209.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "cewc-expected-dec-10",
+        "originalLang": "zh",
+        "title": {
+          "zh": "市场预计中央经济工作会议12月10日至11日召开",
+          "en": "Central Economic Work Conference expected Dec. 10-11"
+        },
+        "summary": {
+          "zh": "据多家财经媒体前瞻，部署2027年经济工作的中央经济工作会议预计10日至11日在京举行，延续7日政治局会议“更加积极的财政政策、适度宽松的货币政策”定调。",
+          "en": "Financial media previews expect the Central Economic Work Conference on 2027 policy to meet in Beijing on Dec. 10-11, following the Dec. 7 Politburo line of more proactive fiscal and moderately loose monetary policy."
+        },
+        "sources": [
+          {
+            "name": "新浪财经",
+            "url": "https://finance.sina.com.cn/wm/2026-12-05/doc-inkcaaky4946920.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "央视网",
+            "url": "https://news.cctv.com/2026/12/07/ARTIqUjt58qaTZq6SHUWV9gG261207.shtml",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "iran-fuel-holiday",
+        "angle": {
+          "zh": "产气大国却闹气荒：从伊朗放假看制裁和战争怎样落到普通人的冬天。",
+          "en": "A gas giant short of gas: how sanctions and war reach ordinary Iranians' winter."
+        }
+      },
+      {
+        "storyId": "china-november-cpi-ppi",
+        "angle": {
+          "zh": "PPI涨5.3%、CPI只涨0.6%：上游涨价为何传不到消费端？",
+          "en": "PPI up 5.3%, CPI only 0.6%: why upstream inflation isn't reaching consumers."
+        }
+      }
+    ]
+  }
+}

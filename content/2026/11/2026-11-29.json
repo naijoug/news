@@ -1,0 +1,557 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-11-29",
+  "lead": {
+    "zh": "台湾地方选举蓝绿各有斩获，“废核”公投过关；泽连斯基重申可按现有战线停火；美国黑五线上消费创新高。",
+    "en": "Taiwan's local elections split the map and a pro-nuclear referendum passed; Zelensky repeats a front-line ceasefire offer; U.S. Black Friday online spending hits a record."
+  },
+  "am": {
+    "tech": [
+      {
+        "id": "musk-google-spacex-compute",
+        "originalLang": "en",
+        "title": {
+          "zh": "马斯克：谷歌有意向SpaceX租用更多算力",
+          "en": "Musk says Google wants to rent more computing capacity from SpaceX"
+        },
+        "summary": {
+          "zh": "马斯克周六在X上称，谷歌有意向SpaceX租用更多算力，未透露细节。双方已有一份多年期云服务协议：谷歌自今年10月至2029年6月每月向SpaceX支付9.2亿美元。",
+          "en": "Musk said on X on Saturday that Google is interested in renting more computing capacity from SpaceX, without details. Under an existing multi-year deal, Google pays SpaceX $920 million a month from October through June 2029."
+        },
+        "body": {
+          "zh": "现有协议涵盖约11万块英伟达GPU及配套的CPU、内存等组件，是SpaceX上市前签下的。SpaceX在6月的监管文件中披露，与Anthropic和谷歌的算力协议总额超过700亿美元；Anthropic在5月宣布接入SpaceX算力。\n\nSpaceX本月还表示，将在得州Starbase新建超算设施，并在亚利桑那州科奇斯县建第二个园区，计划投资超过740亿美元。马斯克、SpaceX和谷歌均未立即回应路透社的置评请求。\n\n来源：[CNBC/路透社](https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html)",
+          "en": "The existing agreement, signed before SpaceX's IPO, covers about 110,000 Nvidia GPUs plus CPUs, memory and related components. A June regulatory filing put SpaceX's compute agreements with Anthropic and Google at more than $70 billion combined; Anthropic announced its deal in May.\n\nSpaceX said this month it would invest more than $74 billion in a new supercomputer facility at Starbase, Texas, and a second campus in Cochise County, Arizona. Musk, SpaceX and Google did not immediately respond to Reuters.\n\nSource: [CNBC/Reuters](https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html)"
+        },
+        "sources": [
+          {
+            "name": "CNBC (Reuters)",
+            "url": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "iran-starlink-military-report",
+        "originalLang": "en",
+        "title": {
+          "zh": "报道：伊朗曾用星链对美军事行动",
+          "en": "Report: Iran used Starlink in military operations against the U.S."
+        },
+        "summary": {
+          "zh": "据《华盛顿邮报》报道，一份呈交美国防长赫格塞思的机密报告称，美伊开战初期，伊朗在传统通信被打击后改用SpaceX星链，包括用于指挥攻击无人机。五角大楼称“不知道”有这份报告。",
+          "en": "The Washington Post reports that a classified report shared with Defense Secretary Hegseth found Iran used SpaceX's Starlink to run attack-drone operations early in the war after U.S. strikes hit its usual communications. The Pentagon says it is not aware of such a report."
+        },
+        "body": {
+          "zh": "报道称，3月1日伊朗无人机袭击科威特舒艾巴港一处军事设施，造成6名美军死亡。据悉，马斯克在3月得知伊朗军方使用星链后大为恼火，也不满美军在自身无人机行动中使用更便宜版本的“星盾”。此后SpaceX收紧了星链销售，并暂停了间接经销商计划。\n\n来源：[TechCrunch](https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/)（转述《华盛顿邮报》）",
+          "en": "Six U.S. service members were killed in an Iranian drone strike on a facility at Port Shuaiba, Kuwait, on March 1. Musk was reportedly furious on learning of Iran's Starlink use in March, and also upset that the U.S. military used a cheaper Starshield variant for its own drones. SpaceX then tightened Starlink sales and paused its Indirect Reseller Program.\n\nSource: [TechCrunch](https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/), citing The Washington Post."
+        },
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      }
+    ],
+    "world": [
+      {
+        "id": "zelensky-front-line-ceasefire",
+        "originalLang": "en",
+        "title": {
+          "zh": "泽连斯基：可按现有接触线停火，但不承认吞并",
+          "en": "Zelensky: ready to stop at the current line, but won't recognize annexation"
+        },
+        "summary": {
+          "zh": "泽连斯基接受半岛电视台采访时表示，乌克兰准备在现有接触线停火并转入谈判，但不会在法律上承认俄罗斯对被占领土的吞并。俄方此前坚持乌军须先撤出顿巴斯其余地区。",
+          "en": "Zelensky told Al Jazeera Ukraine is ready to halt fighting along the current line of contact and move to talks, but will not legally recognize Russia's annexation of occupied land. Moscow has demanded Ukraine first leave the rest of Donbas."
+        },
+        "body": {
+          "zh": "泽连斯基此前提出，先在双方现有阵地停火，让“人们不再死去”，再谈分界线、监督机制、非军事化、欧洲伙伴参与和重建资金等难题；他反对先敲定完整和平方案再停火，认为那可能说明莫斯科不愿结束战争。\n\n此前一天，乌克兰外长瑟比哈称，基辅已提交黑海停火方案，正等待俄方答复。普京则指责欧盟阻挠美俄之间的协议。目前双方没有达成全面停火。\n\n来源：[半岛电视台](https://www.aljazeera.net/politics/2026/11/29/%d8%b2%d9%8a%d9%84%d9%8a%d9%86%d8%b3%d9%83%d9%8a-%d9%84%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d9%86%d9%82%d8%a8%d9%84-%d9%88%d9%82%d9%81-%d8%a7%d9%84%d9%86%d8%a7%d8%b1-%d8%b9%d9%86%d8%af-%d8%ae%d8%b7)、[The Bridge Media](https://thebridgemedia.com.ua/en/zelensky-proposes-ceasefire-along-the-frontline/)",
+          "en": "Zelensky has proposed stopping at the positions each side now holds so that \"people stop dying,\" then negotiating the demarcation line, a monitoring mission, demilitarization, Europe's role and reconstruction money. He warns against agreeing a full peace plan before any truce, saying that demand may signal Moscow does not want the war to end.\n\nA day earlier, Foreign Minister Sybiha said Kyiv had submitted a Black Sea ceasefire plan and was awaiting Russia's reply. Putin has blamed the EU for blocking a U.S.-Russia deal. No general ceasefire is in place.\n\nSources: [Al Jazeera](https://www.aljazeera.net/politics/2026/11/29/%d8%b2%d9%8a%d9%84%d9%8a%d9%86%d8%b3%d9%83%d9%8a-%d9%84%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d9%86%d9%82%d8%a8%d9%84-%d9%88%d9%82%d9%81-%d8%a7%d9%84%d9%86%d8%a7%d8%b1-%d8%b9%d9%86%d8%af-%d8%ae%d8%b7), [The Bridge Media](https://thebridgemedia.com.ua/en/zelensky-proposes-ceasefire-along-the-frontline/)."
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.net/politics/2026/11/29/%d8%b2%d9%8a%d9%84%d9%8a%d9%86%d8%b3%d9%83%d9%8a-%d9%84%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d9%86%d9%82%d8%a8%d9%84-%d9%88%d9%82%d9%81-%d8%a7%d9%84%d9%86%d8%a7%d8%b1-%d8%b9%d9%86%d8%af-%d8%ae%d8%b7"
+          },
+          {
+            "name": "The Bridge Media",
+            "url": "https://thebridgemedia.com.ua/en/zelensky-proposes-ceasefire-along-the-frontline/",
+            "lang": "en"
+          }
+        ],
+        "thread": "ukraine-talks"
+      },
+      {
+        "id": "afghanistan-kunar-school-blast",
+        "originalLang": "en",
+        "title": {
+          "zh": "阿富汗库纳尔省一所中学爆炸，7死逾90伤",
+          "en": "School explosion in Afghanistan's Kunar kills 7, injures more than 90"
+        },
+        "summary": {
+          "zh": "阿富汗东部库纳尔省首府阿萨达巴德郊外一所中学周六上午发生爆炸，至少7人死亡、97人受伤。当地官员称，爆炸疑似源自邻近一处矿业公司存放炸药的仓库，系管理疏忽所致，调查正在进行。",
+          "en": "A blast at a middle school outside Asadabad in eastern Afghanistan's Kunar province killed at least seven and injured 97 on Saturday. Officials said it likely began at a nearby depot of mining explosives through negligence; an investigation is under way."
+        },
+        "sources": [
+          {
+            "name": "The Hindu",
+            "url": "https://www.thehindu.com/news/top-news-of-the-day-november-28-2026/article71754286.ece",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "new-zealand-hung-parliament",
+        "originalLang": "en",
+        "title": {
+          "zh": "新西兰大选最终结果：悬浮议会",
+          "en": "New Zealand's final election count produces a hung parliament"
+        },
+        "summary": {
+          "zh": "新西兰选举委员会公布11月7日大选最终结果：国家党领导的执政联盟获65席，比过半所需的66席少一席；反对派合计58席，工党为最大反对党。组阁前景不明，不排除重新选举。",
+          "en": "Final results of New Zealand's Nov. 7 election give the National-led coalition 65 seats, one short of the 66 needed for a majority, with the opposition on 58 and Labour the largest opposition party. Government formation is uncertain and another election is possible."
+        },
+        "sources": [
+          {
+            "name": "Xinhua",
+            "url": "https://english.news.cn/20261128/29f387bb6551413896cc510fc3c37310/c.html",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "black-friday-online-record",
+        "originalLang": "en",
+        "title": {
+          "zh": "美国黑五线上消费增11%，创131亿美元新高",
+          "en": "U.S. Black Friday online spending rises 11% to a record $13.1 billion"
+        },
+        "summary": {
+          "zh": "Adobe Analytics数据显示，美国黑五线上消费同比增长11%，达131亿美元，高于其约129亿美元的预测。玩具和AI设备热销，消费者也借折扣囤积日用品；同期实体店客流同比下降2.2%。",
+          "en": "Adobe Analytics says U.S. online spending rose 11% to $13.1 billion on Black Friday, beating its forecast of about $12.9 billion. Toys and AI gadgets sold well and shoppers stocked up on essentials, while store foot traffic fell 2.2% from a year earlier."
+        },
+        "body": {
+          "zh": "电子产品和游戏是最强品类，服装、家电的折扣也带动了销售。消费者还趁打折购买清洁用品、宠物用品和个人护理用品等必需品。\n\n美国通胀率目前为3.8%，加上油价高企，家庭的节日预算承压。黑五当天美国门店客流近9.3亿人次，比去年少2.2%。此前Adobe报告感恩节当天线上消费为71亿美元。\n\n来源：[路透社](https://www.investing.com/news/stock-market-news/black-friday-online-shopping-rises-to-131-billion-in-the-us-adobe-analytics-data-shows-5054328)、[Adobe](https://business.adobe.com/resources/holiday-shopping-report.html)",
+          "en": "Electronics and gaming were the strongest categories, and discounts on apparel and appliances helped. Shoppers also used deals on cleaning supplies, pet care and personal hygiene products.\n\nInflation at 3.8% and high gas prices are squeezing holiday budgets. U.S. stores drew nearly 930 million visits on Black Friday, down 2.2% from last year. Adobe earlier reported a record $7.1 billion spent online on Thanksgiving Day.\n\nSources: [Reuters](https://www.investing.com/news/stock-market-news/black-friday-online-shopping-rises-to-131-billion-in-the-us-adobe-analytics-data-shows-5054328), [Adobe](https://business.adobe.com/resources/holiday-shopping-report.html)."
+        },
+        "sources": [
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/black-friday-online-shopping-rises-to-131-billion-in-the-us-adobe-analytics-data-shows-5054328",
+            "lang": "en"
+          },
+          {
+            "name": "Adobe",
+            "url": "https://business.adobe.com/resources/holiday-shopping-report.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "sp-france-outlook-negative",
+        "originalLang": "en",
+        "title": {
+          "zh": "标普将法国评级展望下调至负面，法经济部长称是“警告”",
+          "en": "S&P cuts France's outlook to negative; minister calls it a 'warning'"
+        },
+        "summary": {
+          "zh": "标普维持法国A+主权评级，但将展望由稳定调为负面，理由是增长疲弱、债务和利息成本上升及财政整顿风险。法国刚因第三季度GDP萎缩0.2%陷入技术性衰退。经济部长莱斯屈尔称这是“警告”。",
+          "en": "S&P kept France's A+ rating but moved its outlook to negative, citing weak growth, rising debt and interest costs, and fiscal-consolidation risks. France just entered a technical recession after Q3 GDP fell 0.2%. Economy minister Roland Lescure called it 'a warning'."
+        },
+        "sources": [
+          {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/2026/11/28/frances-sp-outlook-cut-to-negative-economy-minister-calls-it-warning",
+            "lang": "en"
+          },
+          {
+            "name": "France 24",
+            "url": "https://www.france24.com/en/france/20261127-s-p-revises-france-s-outlook-from-stable-to-negative",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "us-stocks-23-5-trading",
+        "originalLang": "en",
+        "title": {
+          "zh": "纳斯达克与NYSE Arca将于12月6日起实行23小时交易",
+          "en": "Nasdaq and NYSE Arca start 23-hour trading on Dec. 6"
+        },
+        "summary": {
+          "zh": "自12月6日（周日）起，纳斯达克和NYSE Arca将提供每周五天、每天23小时的美股交易，从美东时间周日晚9点到周五晚8点，每晚8点至9点暂停一小时。常规交易时段及开盘、收盘竞价不变。",
+          "en": "From Sunday, Dec. 6, Nasdaq and NYSE Arca will offer U.S. stock trading 23 hours a day, five days a week, from 9 p.m. ET Sunday to 8 p.m. ET Friday with a nightly one-hour pause. Regular 9:30–4:00 hours and auctions stay the same."
+        },
+        "sources": [
+          {
+            "name": "Nasdaq",
+            "url": "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading",
+            "lang": "en"
+          },
+          {
+            "name": "Sullivan & Cromwell",
+            "url": "https://www.sullcrom.com/insights/memo/2026/November/Preparing-Issuers-23-5-Trading",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "taiwan-local-elections-2026",
+        "originalLang": "en",
+        "title": {
+          "zh": "台湾地方选举：国民党守住台北、新北，民进党拿下台中",
+          "en": "Taiwan local elections: KMT holds Taipei and New Taipei, DPP takes Taichung"
+        },
+        "summary": {
+          "zh": "11月28日台湾“九合一”选举，22个县市长中国民党得11席、民进党10席、无党籍1席。蒋万安以53.72%得票率连任台北市长；民进党何欣纯以50.68%拿下台中，结束国民党在当地八年执政。",
+          "en": "In Taiwan's Nov. 28 local elections the KMT won 11 of 22 mayor and magistrate races, the DPP 10 and an independent 1. Chiang Wan-an kept Taipei with 53.72%; the DPP's Ho Hsin-chun took Taichung with 50.68%, ending eight years of KMT rule there."
+        },
+        "body": {
+          "zh": "选前国民党执政14个县市、民进党5个。此次民进党从国民党手中拿下台中、彰化、宜兰、新竹县、嘉义市和云林，执政县市翻倍至10个；国民党则从民进党手中夺回澎湖，并拿下金门。\n\n台北市长选举中，蒋万安获78万1312票，民进党沈伯洋获66万4586票（45.69%），沈伯洋在开票后不久承认败选；台北投票率72.14%。新北由国民党李四川胜出，桃园张善政连任。台中何欣纯得77万6310票，击败国民党江启臣（48.39%）。高雄、台南仍由民进党赖瑞隆、陈亭妃当选，陈亭妃将成为台南首位女市长。云林仅差173票，花莲差距也很小，可能重新计票。中选会将于12月4日公告当选名单。\n\n来源：[Taiwan News](https://www.taiwannews.com.tw/news/6482209)、[央广](https://election2026.rti.org.tw/en/results.html)、[BBC中文](https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/simp)",
+          "en": "Before the vote the KMT governed 14 cities and counties and the DPP five. The DPP took Taichung, Changhua, Yilan, Hsinchu County, Chiayi City and Yunlin from the KMT, doubling its count to 10; the KMT won Penghu from the DPP and added Kinmen.\n\nIn Taipei, Chiang won 781,312 votes to 664,586 (45.69%) for the DPP's Puma Shen, who conceded soon after counting; turnout was 72.14%. The KMT's Lee Shu-chuan won New Taipei and Chang San-cheng kept Taoyuan. In Taichung, Ho won 776,310 votes, beating the KMT's Johnny Chiang (48.39%). Kaohsiung and Tainan stayed with the DPP under Lai Jui-lung and Chen Ting-fei, Tainan's first female mayor. Yunlin was decided by 173 votes and Hualien may go to a recount. The election commission announces winners on Dec. 4.\n\nSources: [Taiwan News](https://www.taiwannews.com.tw/news/6482209), [RTI](https://election2026.rti.org.tw/en/results.html), [BBC Chinese](https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/simp)."
+        },
+        "sources": [
+          {
+            "name": "Taiwan News",
+            "url": "https://www.taiwannews.com.tw/news/6482209",
+            "lang": "en"
+          },
+          {
+            "name": "Radio Taiwan International",
+            "url": "https://election2026.rti.org.tw/en/results.html",
+            "lang": "en"
+          },
+          {
+            "name": "BBC 中文",
+            "url": "https://www.bbc.com/zhongwen/articles/c34gnwwlvyqno/simp",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "taiwan-nuclear-referendum-passes",
+        "originalLang": "zh",
+        "title": {
+          "zh": "台湾“废除非核家园”公投过关",
+          "en": "Taiwan referendum to scrap the 'nuclear-free homeland' policy passes"
+        },
+        "summary": {
+          "zh": "同日举行的第22案公投以743万4677票同意、455万7768票不同意通过，同意票超过500万959票的法定门槛。行政院表示尊重结果，核能将依核安、核废料处理与社会共识三原则审慎推进。",
+          "en": "Referendum No. 22 passed with 7,434,677 yes votes to 4,557,768 no, clearing the 5,000,959-vote threshold. The Cabinet said it respects the result and will proceed cautiously on nuclear power, guided by nuclear safety, waste disposal and social consensus."
+        },
+        "sources": [
+          {
+            "name": "自由时报",
+            "url": "https://news.ltn.com.tw/news/politics/breakingnews/5657040",
+            "lang": "zh"
+          },
+          {
+            "name": "Focus Taiwan",
+            "url": "https://focustaiwan.tw/politics/202611280030",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "pakistan-astronaut-tiangong-call",
+        "originalLang": "zh",
+        "title": {
+          "zh": "巴基斯坦总理与在天宫的巴航天员天地通话",
+          "en": "Pakistan's prime minister holds a space-to-ground call with its astronaut on Tiangong"
+        },
+        "summary": {
+          "zh": "11月28日，巴基斯坦总理夏巴兹与正在中国空间站执行神舟二十四号任务的巴航天员穆罕默德·齐尚·阿里通话，祝贺他成为首位绕地球轨道飞行的巴基斯坦航天员，并请他向中国航天员转达问候。",
+          "en": "On Nov. 28, Pakistani Prime Minister Shehbaz Sharif spoke with astronaut Muhammad Zeeshan Ali aboard China's space station on the Shenzhou-24 mission, congratulating him as the first Pakistani to orbit Earth and asking him to greet his Chinese crewmates."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/20261128/1bcbf0762f19448db0b7533ee1accc15/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "央视网",
+            "url": "https://tv.cctv.com/2026/11/28/VIDEtbJhVH5VxwCSpZp40leA261128.shtml",
+            "lang": "zh"
+          }
+        ]
+      }
+    ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "deepseek-ascend-950-kernels",
+        "originalLang": "zh",
+        "title": {
+          "zh": "DeepSeek升级昇腾950算子库，稀疏注意力逼近硬件峰值",
+          "en": "DeepSeek upgrades Ascend 950 kernels, sparse attention nears hardware peak"
+        },
+        "summary": {
+          "zh": "DeepSeek在11月26日至27日更新开源库FlashMLA和DeepEP的华为昇腾950版本。据报道，稀疏注意力的预填充和解码分别达到约425和372 TFLOPS，约为硬件峰值的98.5%和86.1%。",
+          "en": "DeepSeek updated the Huawei Ascend 950 versions of its open-source FlashMLA and DeepEP libraries on Nov 26-27. Reported sparse-attention prefill and decode throughput reached about 425 and 372 TFLOPS, roughly 98.5% and 86.1% of hardware peak."
+        },
+        "body": {
+          "zh": "FlashMLA新增融合算子（norm、RoPE、注意力与类型转换合并），并支持128个查询头。DeepEP-Ascend V1.1去掉了对华为HCCL通信库的依赖，改用PyTorch ProcessGroup，并增加错误恢复、冗余专家负载均衡等接口。据项目说明，EP8配置下dispatch带宽约373至375 GB/s，combine仍待优化。\n\n这次更新意味着国产算力上跑大模型推理的软件栈又补上一块。\n\n来源：[MLQ.ai](https://mlq.ai/news/deepseek-pushes-new-huawei-ascend-950-kernels-into-flashmla-and-deepep/)、[DeepEP-Ascend（GitHub）](https://github.com/deepseek-ai/DeepEP-Ascend/blob/main/README.md)、[观察者网](https://www.guancha.cn/CaiJing/2026_11_29_910334.shtml)",
+          "en": "FlashMLA adds a fused kernel (norm, RoPE, attention and cast in one pass) and supports 128 query heads. DeepEP-Ascend V1.1 drops the dependency on Huawei's HCCL library in favor of PyTorch ProcessGroup, and adds error recovery and redundant-expert load balancing. The project notes EP8 dispatch at about 373-375 GB/s; combine still needs work.\n\nSources: [MLQ.ai](https://mlq.ai/news/deepseek-pushes-new-huawei-ascend-950-kernels-into-flashmla-and-deepep/), [DeepEP-Ascend on GitHub](https://github.com/deepseek-ai/DeepEP-Ascend/blob/main/README.md), [Guancha](https://www.guancha.cn/CaiJing/2026_11_29_910334.shtml)"
+        },
+        "sources": [
+          {
+            "name": "MLQ.ai",
+            "url": "https://mlq.ai/news/deepseek-pushes-new-huawei-ascend-950-kernels-into-flashmla-and-deepep/",
+            "lang": "en"
+          },
+          {
+            "name": "DeepEP-Ascend (GitHub)",
+            "url": "https://github.com/deepseek-ai/DeepEP-Ascend/blob/main/README.md",
+            "lang": "en"
+          },
+          {
+            "name": "观察者网",
+            "url": "https://www.guancha.cn/CaiJing/2026_11_29_910334.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "north-korea-ai-chatbot",
+        "originalLang": "en",
+        "title": {
+          "zh": "朝鲜展示首个AI聊天机器人“智慧之泉”",
+          "en": "North Korea shows off 'Fountain of Wisdom' AI chatbot"
+        },
+        "summary": {
+          "zh": "朝鲜在平壤IT成果展上展示了“人工智能服务系统1.0《智慧之泉》”，由金日成综合大学人工智能技术研究所等开发，可用朝鲜语或英语回答科技问题并做翻译，但不回答政治类问题。",
+          "en": "North Korea displayed 'AI Service System 1.0, Fountain of Wisdom', built by Kim Il Sung University's AI institute and a Pyongyang software firm. It answers science and tech questions in Korean or English and translates, but refuses political questions."
+        },
+        "body": {
+          "en": "According to 38 North, the chatbot was shown at the National Exhibition of IT Successes in Pyongyang (Oct 19-30) and featured on Ryongnamsan TV on Nov 17. Its interface resembles ChatGPT, with a chat list on the left. A banner beside it read \"Development of our style generative AI model\". No architecture, benchmarks or hardware were disclosed; analysts suspect an adapted open-weight model.\n\nSources: [38 North](https://www.38north.org/2026/11/north-korea-shows-off-an-ai-chatbot/), [SCMP](https://www.scmp.com/tech/tech-trends/article/3375563/north-korea-unveils-first-ai-chatbot-it-wont-answer-uncultured-questions)",
+          "zh": "据38 North报道，这款聊天机器人在10月19日至30日的平壤全国IT成果展上亮相，11月17日龙南山电视台作了报道。界面与ChatGPT相似，左侧是对话列表。旁边的横幅写着“开发我们式的生成式人工智能模型”。朝方未公布模型架构、评测或硬件，分析人士推测是改造过的开源权重模型。\n\n来源：[38 North](https://www.38north.org/2026/11/north-korea-shows-off-an-ai-chatbot/)、[《南华早报》](https://www.scmp.com/tech/tech-trends/article/3375563/north-korea-unveils-first-ai-chatbot-it-wont-answer-uncultured-questions)"
+        },
+        "sources": [
+          {
+            "name": "38 North",
+            "url": "https://www.38north.org/2026/11/north-korea-shows-off-an-ai-chatbot/",
+            "lang": "en"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/tech/tech-trends/article/3375563/north-korea-unveils-first-ai-chatbot-it-wont-answer-uncultured-questions",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "pakistan-troops-to-saudi-arabia",
+        "originalLang": "en",
+        "title": {
+          "zh": "巴基斯坦首次证实向沙特派遣陆军部队",
+          "en": "Pakistan deploys army troops to Saudi Arabia"
+        },
+        "summary": {
+          "zh": "巴基斯坦军方周日宣布向沙特派兵，加强沙特防御能力。此前胡塞武装持续袭击沙特，沙特、土耳其、巴基斯坦三国8月签有共同防御条约。巴方未公布兵力规模和部署地点。",
+          "en": "Pakistan's military said on Sunday it is sending troops to strengthen Saudi Arabia's defenses, amid continued Houthi attacks on the kingdom and under a three-way Saudi-Turkey-Pakistan defense pact signed in August. Size and location were not disclosed."
+        },
+        "body": {
+          "en": "Defence Minister Khawaja Muhammad Asif attended a send-off ceremony on Nov 28. The military's media wing, ISPR, said the deployment reflects Pakistan's \"unwavering commitment to the security, sovereignty and territorial integrity\" of Saudi Arabia. The move came days after Islamabad hosted Saudi and Turkish officials for defense talks under the pact, which treats an attack on one member as an attack on all.\n\nSources: [Arab News](https://www.arabnews.com/saudi-arabia/pakistan-deploys-troops-to-saudi-arabia-amid-heightened-regional-security-concerns-3014460), [Xinhua](https://www.news.cn/world/20261129/af467138609343f9b655c3de99df009e/c.html)",
+          "zh": "巴国防部长阿西夫11月28日出席了送行仪式。巴军方三军新闻局称，此次部署体现巴方对沙特“安全、主权和领土完整的坚定承诺”。几天前，伊斯兰堡刚在该条约框架下接待沙特和土耳其官员举行防务会谈；条约规定任一成员遭受攻击即视为对全体的攻击。\n\n来源：[Arab News](https://www.arabnews.com/saudi-arabia/pakistan-deploys-troops-to-saudi-arabia-amid-heightened-regional-security-concerns-3014460)、[新华网](https://www.news.cn/world/20261129/af467138609343f9b655c3de99df009e/c.html)"
+        },
+        "sources": [
+          {
+            "name": "Arab News",
+            "url": "https://www.arabnews.com/saudi-arabia/pakistan-deploys-troops-to-saudi-arabia-amid-heightened-regional-security-concerns-3014460",
+            "lang": "en"
+          },
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/world/20261129/af467138609343f9b655c3de99df009e/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "联合早报",
+            "url": "https://www.zaobao.com.sg/news/world/story20261129-10076366",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "philippines-challenges-chinese-research-ship",
+        "originalLang": "en",
+        "title": {
+          "zh": "菲律宾海警出动飞机和船只拦查中国科考船“探索二号”",
+          "en": "Philippine Coast Guard challenges Chinese research ship off Ilocos Norte"
+        },
+        "summary": {
+          "zh": "菲律宾海警称，中国科学院深海科考船“探索二号”11月26日进入菲专属经济区，在北伊罗戈省外海低速往返作业，菲方无线电喊话未获回应。菲外交部称未收到海洋科研申请。",
+          "en": "The Philippine Coast Guard says the Chinese Academy of Sciences ship Tan Suo Er Hao entered its EEZ on Nov 26 and has been moving slowly off Ilocos Norte in a survey pattern, ignoring radio challenges. Manila says no research application was filed."
+        },
+        "body": {
+          "en": "A PCG surveillance flight on Nov 28 found the vessel about 49 nautical miles northwest of Burgos, and a patrol ship was sent to interrupt what the PCG called unauthorized marine scientific research. Spokesperson Jay Tarriela said the same ship, a mothership for crewed and uncrewed submersibles, was tracked off Ilocos Norte in May 2025, off Cagayan in December 2025 and near Philippine Rise and Batanes in April 2026. China has not commented in the reports.\n\nSources: [Philstar](https://www.philstar.com/headlines/2026/11/29/2573491/pcg-deploys-aircraft-vessel-challenge-chinese-research-ship-ilocos-norte), [ABS-CBN](https://www.abs-cbn.com/news/nation/2026/11/29/pcg-challenges-chinese-research-vessel-spotted-off-ilocos-norte-waters-1656)",
+          "zh": "菲海警11月28日派出巡逻机，在布尔戈斯西北约49海里处发现该船，随后派巡逻船前往，称要中断其“未经授权的海洋科学研究”。菲海警发言人塔里埃拉说，这艘可搭载载人和无人潜水器的母船，曾于2025年5月、2025年12月和2026年4月分别出现在北伊罗戈、卡加延及菲律宾海隆、巴丹群岛附近。报道中未见中方回应。\n\n来源：[Philstar](https://www.philstar.com/headlines/2026/11/29/2573491/pcg-deploys-aircraft-vessel-challenge-chinese-research-ship-ilocos-norte)、[ABS-CBN](https://www.abs-cbn.com/news/nation/2026/11/29/pcg-challenges-chinese-research-vessel-spotted-off-ilocos-norte-waters-1656)"
+        },
+        "sources": [
+          {
+            "name": "Philstar",
+            "url": "https://www.philstar.com/headlines/2026/11/29/2573491/pcg-deploys-aircraft-vessel-challenge-chinese-research-ship-ilocos-norte",
+            "lang": "en"
+          },
+          {
+            "name": "ABS-CBN",
+            "url": "https://www.abs-cbn.com/news/nation/2026/11/29/pcg-challenges-chinese-research-vessel-spotted-off-ilocos-norte-waters-1656",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "opec-plus-holds-q1-2027-targets",
+        "originalLang": "en",
+        "title": {
+          "zh": "欧佩克+周日开会，预计维持2027年一季度产量目标不变",
+          "en": "OPEC+ meets Sunday, expected to hold Q1 2027 output targets"
+        },
+        "summary": {
+          "zh": "欧佩克+已原则上同意在2027年1月至3月维持现有产量目标，待11月29日线上会议正式确认。背景是伊朗战争扰乱海湾出口，以及伊拉克、哈萨克斯坦等成员对产能评估的分歧。",
+          "en": "OPEC+ has agreed in principle to keep output targets unchanged for January-March 2027, pending formal sign-off at an online meeting on Nov 29, as the Iran war disrupts Gulf exports and members such as Iraq and Kazakhstan dispute capacity assessments."
+        },
+        "body": {
+          "en": "Iraq's oil minister said before the meeting that Baghdad was in talks with OPEC for a higher quota. Reports going into the meeting described the decision as a rollover of the current framework into early 2027. The final communique had not been reported at the time of writing.\n\nSources: [EconoTimes](https://econotimes.com/OPEC-Agrees-in-Principle-to-Keep-Oil-Targets-Through-March-2027-1781027), [ETEnergyworld](https://energy.economictimes.indiatimes.com/news/oil-and-gas/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist/136263271), [Reuters via Investing.com](https://www.investing.com/news/commodities-news/iraq-in-talks-with-opec-for-higher-oil-quota-minister-says-before-opec-meeting-5053712)",
+          "zh": "伊拉克石油部长会前表示，正与欧佩克商谈提高配额。会前报道称，这一决定相当于把现有框架延续到2027年初。截至发稿，会议最终声明尚未见报。\n\n来源：[EconoTimes](https://econotimes.com/OPEC-Agrees-in-Principle-to-Keep-Oil-Targets-Through-March-2027-1781027)、[ETEnergyworld](https://energy.economictimes.indiatimes.com/news/oil-and-gas/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist/136263271)、[路透社/Investing.com](https://www.investing.com/news/commodities-news/iraq-in-talks-with-opec-for-higher-oil-quota-minister-says-before-opec-meeting-5053712)"
+        },
+        "sources": [
+          {
+            "name": "EconoTimes",
+            "url": "https://econotimes.com/OPEC-Agrees-in-Principle-to-Keep-Oil-Targets-Through-March-2027-1781027",
+            "lang": "en"
+          },
+          {
+            "name": "ETEnergyworld",
+            "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist/136263271",
+            "lang": "en"
+          },
+          {
+            "name": "Investing.com (Reuters)",
+            "url": "https://www.investing.com/news/commodities-news/iraq-in-talks-with-opec-for-higher-oil-quota-minister-says-before-opec-meeting-5053712",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "india-bank-strike-idbi-sale",
+        "originalLang": "en",
+        "title": {
+          "zh": "印度银行工会12月3日全国罢工，反对出售IDBI银行股份",
+          "en": "Indian bank unions call Dec 3 strike over IDBI Bank stake sale"
+        },
+        "summary": {
+          "zh": "印度多家银行工会宣布12月3日举行全国罢工，反对政府将国有IDBI银行约60.72%股份出售给加拿大Fairfax集团，并要求印度央行阻止这笔收购。",
+          "en": "Major Indian bank unions have called a nationwide strike on Dec 3 against the government's plan to sell a roughly 60.72% stake in state-run IDBI Bank to Canada's Fairfax, and are pressing the RBI to block the takeover."
+        },
+        "sources": [
+          {
+            "name": "Moneycontrol",
+            "url": "https://www.moneycontrol.com/news/business/banks/bank-unions-call-nationwide-strike-on-december-3-against-idbi-bank-stake-sale-to-fairfax-14084982.html",
+            "lang": "en"
+          },
+          {
+            "name": "Mint",
+            "url": "https://www.livemint.com/companies/news/idbifairfax-deal-bank-employee-unions-press-rbi-to-block-takeover-announce-december-3-strike-what-are-their-concerns-11794846041336.html",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "taiwan-affairs-office-election-response",
+        "originalLang": "zh",
+        "title": {
+          "zh": "国台办回应台湾“九合一”选举结果",
+          "en": "Taiwan Affairs Office responds to Taiwan's local election results"
+        },
+        "summary": {
+          "zh": "国台办发言人张晗29日表示，注意到选举结果；无论岛内政治格局怎么变化，都改变不了两岸关系向前发展的方向和趋势，将继续坚持一个中国原则和“九二共识”，打击“台独”、反对外部干涉。",
+          "en": "Taiwan Affairs Office spokesperson Zhang Han said on Nov 29 that changes in Taiwan's politics cannot alter the direction of cross-strait ties, reaffirming the one-China principle and 1992 Consensus and opposing independence and foreign interference."
+        },
+        "body": {
+          "zh": "张晗说，要和平、要发展、要交流、要合作是岛内主流民意，两岸同胞对加强交流合作、维护台海和平稳定有共同期盼。选举中民进党执政县市从5个增至10个，国民党守住台北、新北（见本日早报）。\n\n来源：[新华网](https://www.news.cn/20261129/6da53929f421402eb6187eb60eb07e8c/c.html)、[中时新闻网](https://www.chinatimes.com/realtimenews/20261129000862-260409)",
+          "en": "Zhang said peace, development, exchange and cooperation are the mainstream view on the island. In Saturday's vote the DPP grew from 5 to 10 local governments while the KMT held Taipei and New Taipei (see this morning's edition).\n\nSources: [Xinhua](https://www.news.cn/20261129/6da53929f421402eb6187eb60eb07e8c/c.html), [China Times](https://www.chinatimes.com/realtimenews/20261129000862-260409)"
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/20261129/6da53929f421402eb6187eb60eb07e8c/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "中时新闻网",
+            "url": "https://www.chinatimes.com/realtimenews/20261129000862-260409",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "long-march-6c-four-satellites",
+        "originalLang": "zh",
+        "title": {
+          "zh": "长征六号丙“一箭四星”发射成功",
+          "en": "Long March 6C launches four satellites"
+        },
+        "summary": {
+          "zh": "北京时间11月29日11时53分，长征六号丙遥三火箭在太原发射，将天基云技术验证01、02星和中科卫星12、13星送入轨道。这是长征系列第683次飞行。",
+          "en": "A Long March 6C rocket lifted off from Taiyuan at 11:53 Beijing time on Nov 29, putting two space-based cloud test satellites and two SAR satellites into orbit. It was the 683rd Long March flight."
+        },
+        "body": {
+          "zh": "中科卫星12、13星由商业航天公司银河航天研制，是智能SAR（合成孔径雷达）卫星，最高分辨率达亚米级，可做毫米级地质形变监测，并能在轨预处理和智能解译图像。两星属于中科院空天院“太空云”生态第二批入轨卫星。\n\n这是长六丙第3次发射，首次采用“三平”测发模式、首次在新工位发射。\n\n来源：[中国新闻网](https://www.chinanews.com.cn/gn/2026/11-29/10739583.shtml)",
+          "en": "The two SAR satellites, built by commercial firm GalaxySpace, offer sub-meter resolution and millimeter-level ground-deformation monitoring, with on-board image processing. It was the third Long March 6C flight and the first from a new pad using horizontal integration and testing.\n\nSource: [China News Service](https://www.chinanews.com.cn/gn/2026/11-29/10739583.shtml)"
+        },
+        "sources": [
+          {
+            "name": "中国新闻网",
+            "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739583.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/20261129/efa8d9a2f59249778c752d2d56373b84/c.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "december-new-rules",
+        "originalLang": "zh",
+        "title": {
+          "zh": "12月1日起一批新规施行",
+          "en": "New rules take effect in China from Dec 1"
+        },
+        "summary": {
+          "zh": "12月起施行的新规包括：食品召回时限缩短、明确食品委托生产责任；网售重点工业产品须展示标准和警示信息；铁路可为乘车人开具电子发票；进口小客车可网上一站式上牌。",
+          "en": "Rules taking effect from Dec 1 include shorter food-recall deadlines, clearer liability for contract food production, mandatory standards and warnings for key industrial goods sold online, rail e-invoices for passengers, and one-stop online registration for imported cars."
+        },
+        "sources": [
+          {
+            "name": "中国经济网",
+            "url": "https://www.ce.cn/xwzx/gnsz/gdxw/202611/t20261128_3310694.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "中国青年网",
+            "url": "https://news.youth.cn/gn/202611/t20261128_16988023.htm",
+            "lang": "zh"
+          }
+        ]
+      }
+    ]
+  }
+}

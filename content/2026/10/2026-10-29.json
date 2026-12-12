@@ -81,7 +81,8 @@
         ],
         "body": {
           "en": "Iran's navy, in a statement carried by IRNA, did not name the tanker or report casualties. It said ships seeking safe passage must coordinate with Iran's armed forces.\n\n- CENTCOM said on X that all internationally recognized primary routes \"have been cleared of sea mines by U.S. forces and remain so,\" and that thousands of ships use them safely.\n- Independent confirmation of the strike was not available. U.S.-Iran talks begun after a June memorandum broke down over navigation in the strait.\n\nSources: [Anadolu Agency](https://www.aa.com.tr/en/middle-east/iran-says-oil-tanker-catches-fire-after-hitting-naval-mine-east-of-strait-of-hormuz/4102560), [Iran International](https://www.iranintl.com/en/202610286050)"
-        }
+        },
+        "thread": "hormuz"
       },
       {
         "id": "drc-ebola-10000",
@@ -328,7 +329,8 @@
         ],
         "body": {
           "en": "According to The Information, OpenAI wants Google's custom AI accelerators to add training and inference capacity while reducing sole reliance on Nvidia. OpenAI had already rented Google chips; a purchase would deepen that tie even as the two compete in chatbots and search.\n\n- Final pricing and volumes were not reported. Neither OpenAI nor Google publicly confirmed the deal.\n- Separately, Oracle said Google TPUs would arrive on Oracle Cloud in 2027, the first major deployment outside Google's own cloud, alongside Cerebras systems.\n\nSources: [Investing.com / Reuters](https://www.investing.com/news/stock-market-news/openai-plans-to-buy-googles-ai-chips-the-information-reports-4977342), [CNA](https://www.channelnewsasia.com/business/openai-plans-buy-googles-ai-chips-information-reports-6498406)"
-        }
+        },
+        "thread": "nvidia-chips"
       }
     ],
     "world": [

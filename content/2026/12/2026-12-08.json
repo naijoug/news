@@ -1,0 +1,366 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-08",
+  "lead": {
+    "zh": "隔夜科技股继续失血：特斯拉与SpaceX合并告吹、英伟达再跌近6%；霍尔木兹又有多艘油轮起火，油价却跌破90美元。",
+    "en": "Tech kept bleeding overnight: Tesla and SpaceX dropped their merger and Nvidia fell almost 6%. More tankers burned near Hormuz, yet Brent slipped below $90."
+  },
+  "am": {
+    "tech": [
+      {
+        "id": "agent-interop-consortium",
+        "originalLang": "en",
+        "title": {
+          "en": "Nvidia, Microsoft and OpenAI form consortium to make AI agents interoperable",
+          "zh": "英伟达、微软、OpenAI组建联盟，推动AI智能体互通"
+        },
+        "summary": {
+          "en": "A letter posted Monday invites others to join a group, which also includes Notion, committed to standards that let agents share data and context.",
+          "zh": "周一发布的公开信邀请业界加入；Notion也是成员，联盟承诺支持让不同智能体共享数据与上下文的标准。"
+        },
+        "body": {
+          "en": "Nvidia, Microsoft and OpenAI are forming a consortium to help users move data between different AI agents, according to a letter posted on the initiative's website on Monday, Reuters reported, citing Bloomberg News, which broke the story.\n\n- Productivity startup **Notion** is also a member. The group commits to expanding support for new and existing standards, such as Anthropic's Model Context Protocol and Google's Agent2Agent, so agents can share data and context.\n- Software makers can improve compatibility through an API without joining.\n- The letter says not everything has to be shared: conversation histories, memories and personalization may reasonably stay private within an agent or platform.\n\nSource: [Reuters via Investing.com](https://www.investing.com/news/stock-market-news/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloomberg-news-reports-5071503); see also [The Verge](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect).",
+          "zh": "据路透援引率先报道的彭博社消息，英伟达、微软和OpenAI正组建联盟，帮助用户在不同AI智能体之间交换数据，倡议网站周一发布了公开信。\n\n- 效率工具公司 **Notion** 也已加入。联盟承诺扩大对新旧标准的支持（如Anthropic的MCP、谷歌的Agent2Agent），让智能体能共享数据和上下文。\n- 软件厂商不加入联盟，也可以通过API提升兼容性。\n- 公开信称并非所有数据都要共享：对话历史、记忆和个性化设置可以合理地留在各自的智能体或平台内。\n\n来源：[路透（Investing.com转载）](https://www.investing.com/news/stock-market-news/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloomberg-news-reports-5071503)、[The Verge](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)。"
+        },
+        "sources": [
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloomberg-news-reports-5071503",
+            "lang": "en"
+          },
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "nsa-weighs-ai-crypto-curbs",
+        "originalLang": "en",
+        "title": {
+          "en": "NSA weighs clearances and first look at AI code-breaking findings",
+          "zh": "美国国安局拟限制AI密码研究：要求安全许可并优先审阅成果"
+        },
+        "summary": {
+          "en": "Update to OpenAI and Anthropic's crypto findings: Reuters says the NSA shared draft rules, and Google, OpenAI and Anthropic have already paused such work at its request.",
+          "zh": "OpenAI与Anthropic密码学发现的后续：路透称国安局已向AI公司提交规则草案，谷歌、OpenAI和Anthropic已应其要求暂停相关研究。"
+        },
+        "body": {
+          "en": "**What's new:** after OpenAI and Anthropic said unreleased models found weaknesses in deployed cryptography (covered here Dec 6), Reuters reports the U.S. National Security Agency is weighing sweeping restrictions on AI-powered cryptography research.\n\n- Possible rules: government security clearances for sensitive cryptography work in the AI industry, limits on commercial users hunting for flaws in algorithms, and an NSA **first look** at significant AI code-breaking findings.\n- Google effectively halted its cryptography research in November; Anthropic has held since October; OpenAI also paused, according to the sources.\n- Reuters could not determine whether the proposals would be formal requirements or who would enforce them. Critics on X, including Rep. Thomas Massie, warn the moves could slow U.S. research.\n\nSources: [CNBC/Reuters](https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html), [OpenAI joint statement](https://openai.com/index/joint-statement-recent-advances-cryptography/).",
+          "zh": "**新进展：** OpenAI与Anthropic称未发布模型发现了现网加密算法的弱点（本站12月6日已报道）之后，路透报道美国国家安全局正在考虑对AI驱动的密码学研究施加大范围限制。\n\n- 可能的规则包括：AI行业从事敏感密码研究的人员须持政府安全许可；限制商业用户用AI寻找算法漏洞；重大AI破密成果须先交国安局审阅。\n- 消息人士称，谷歌11月起已基本停止密码研究，Anthropic自10月起暂停，OpenAI也已暂停。\n- 路透无法确认这些提议会否成为正式要求、由谁执行。X上有批评者（包括众议员马西）警告此举可能拖慢美国研究。\n\n来源：[CNBC/路透](https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html)、[OpenAI联合声明](https://openai.com/index/joint-statement-recent-advances-cryptography/)。"
+        },
+        "sources": [
+          {
+            "name": "CNBC (Reuters)",
+            "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+            "lang": "en"
+          },
+          {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+            "lang": "en"
+          },
+          {
+            "name": "Cybersecurity Dive",
+            "url": "https://www.cybersecuritydive.com/news/ai-encryption-nsa-security-research-restrictions-proposal/876560/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "hormuz-tankers-mines-lng-fire",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "en": "IRGC says three tankers hit mines in Hormuz; LNG carrier ablaze off Oman",
+          "zh": "伊朗革命卫队称三艘油轮在霍尔木兹触雷，阿曼外海一艘LNG船起火"
+        },
+        "summary": {
+          "en": "Up from one tanker reported earlier Monday: the IRGC now says three hit mines, and UKMTO logged a projectile strike that left an LNG tanker with an uncontained fire.",
+          "zh": "较周一早些时候通报的一艘增至三艘；英国海事贸易行动办公室另报一艘LNG船遭不明投射物击中，火势未受控。"
+        },
+        "body": {
+          "en": "**What's new since yesterday's report of one tanker hitting a mine:** Iran's Revolutionary Guard said Monday that three oil tankers struck naval mines and caught fire: one in the eastern part of the strait and two west of Ghanem Island. It said they were using an unauthorized route.\n\n- UKMTO warning 236 (09:15 UTC): a tanker in the strait reported being hit by an unknown projectile; no damage, crew safe.\n- UKMTO warning 237 (16:32 UTC): an outbound LNG tanker was struck about 9 nautical miles northeast of Khasab, Oman; the fire was uncontained, crew safe, no environmental impact reported.\n- Al Arabiya reported Iran's navy citing a fourth tanker incident.\n\nSources: [AP](https://apnews.com/article/iran-israel-eisenkot-houthis-december-7-2026-beb844aaa3dc06103923d0bf7f5aec91), [Anadolu](https://aa.com.tr/en/middle-east/iran-s-revolutionary-guard-says-3-oil-tankers-struck-naval-mines-and-caught-fire-in-strait-of-hormuz/4150740), [UKMTO](https://www.ukmto.org/-/media/ukmto/products/20261207-ukmto_warning_237_26.pdf).",
+          "zh": "**较昨日“一艘油轮触雷”的新进展：** 伊朗革命卫队周一称，三艘油轮触碰水雷并起火，一艘在海峡东部，两艘在加内姆岛以西，并称它们走的是“未经许可的航线”。\n\n- UKMTO第236号警告（UTC 09:15）：海峡内一艘油轮报告被不明投射物击中，无损伤，船员安全。\n- UKMTO第237号警告（UTC 16:32）：一艘出港LNG船在阿曼海萨卜东北约9海里处被击中，火势未受控，船员安全，未报告环境影响。\n- 阿拉比亚电视台报道，伊朗海军另称有第四艘油轮出事。\n\n来源：[美联社](https://apnews.com/article/iran-israel-eisenkot-houthis-december-7-2026-beb844aaa3dc06103923d0bf7f5aec91)、[阿纳多卢](https://aa.com.tr/en/middle-east/iran-s-revolutionary-guard-says-3-oil-tankers-struck-naval-mines-and-caught-fire-in-strait-of-hormuz/4150740)、[UKMTO](https://www.ukmto.org/-/media/ukmto/products/20261207-ukmto_warning_237_26.pdf)。"
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/iran-israel-eisenkot-houthis-december-7-2026-beb844aaa3dc06103923d0bf7f5aec91",
+            "lang": "en"
+          },
+          {
+            "name": "Anadolu Agency",
+            "url": "https://aa.com.tr/en/middle-east/iran-s-revolutionary-guard-says-3-oil-tankers-struck-naval-mines-and-caught-fire-in-strait-of-hormuz/4150740",
+            "lang": "en"
+          },
+          {
+            "name": "UKMTO",
+            "url": "https://www.ukmto.org/-/media/ukmto/products/20261207-ukmto_warning_237_26.pdf",
+            "lang": "en"
+          },
+          {
+            "name": "Al Arabiya",
+            "url": "https://english.alarabiya.net/News/middle-east/2026/12/07/iran-says-four-oil-tankers-hit-mines-caught-fire-in-strait-of-hormuz",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "kremlin-no-talks-before-new-year",
+        "originalLang": "en",
+        "thread": "ukraine-talks",
+        "title": {
+          "en": "Kremlin: no agreement on new Ukraine talks before the New Year",
+          "zh": "克宫：新年前未就新一轮乌克兰三方会谈达成约定"
+        },
+        "summary": {
+          "en": "Peskov said no Russia–U.S.–Ukraine round is agreed for this year but it is premature to call the process stalled; the EU says the next move is Moscow's.",
+          "zh": "佩斯科夫称年内尚无俄美乌三方会谈安排，但说进程“陷入停滞”为时尚早；欧盟表示下一步要看莫斯科。"
+        },
+        "sources": [
+          {
+            "name": "TASS",
+            "url": "https://tass.com/politics/2230707",
+            "lang": "en"
+          },
+          {
+            "name": "Politico Europe",
+            "url": "https://www.politico.eu/article/eu-ready-for-ukraine-peace-talks-next-move-must-come-from-russia/",
+            "lang": "en"
+          },
+          {
+            "name": "Kyiv Post",
+            "url": "https://www.kyivpost.com/post/92289",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "knesset-clock-eisenkot",
+        "originalLang": "en",
+        "title": {
+          "en": "Knesset starts seven-day clock: Eisenkot vote by Dec. 14",
+          "zh": "以色列议会启动七天倒计时：艾森科特政府须在14日前表决"
+        },
+        "summary": {
+          "en": "Speaker Matan Kahana formally told the plenum Eisenkot intends to swear in a government; the confidence vote must happen by Monday, Dec. 14, likely no earlier than Thursday.",
+          "zh": "议长卡哈纳正式通知全会艾森科特拟宣誓组阁，信任投票须在12月14日（周一）前举行，预计最早周四。"
+        },
+        "sources": [
+          {
+            "name": "The Times of Israel",
+            "url": "https://www.timesofisrael.com/liveblog_entry/knesset-speaker-says-vote-on-eisenkot-government-to-take-place-within-week/",
+            "lang": "en"
+          },
+          {
+            "name": "Ynetnews",
+            "url": "https://www.ynetnews.com/article/sk5yfi4xql",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "tesla-spacex-merger-off",
+        "originalLang": "en",
+        "title": {
+          "en": "Tesla and SpaceX call off merger over valuation; Tesla falls 10%",
+          "zh": "特斯拉与SpaceX因估值谈不拢终止合并，特斯拉股价跌10%"
+        },
+        "summary": {
+          "en": "Monday filings say the special committees could not agree on price and other terms for what would have been the largest merger ever. Tesla closed near $368.",
+          "zh": "周一的监管文件显示，双方特别委员会未能就价格等条款达成一致，这本可能是史上最大并购。特斯拉收于约368美元。"
+        },
+        "body": {
+          "en": "Tesla said in an SEC 8-K filed Dec. 7 that it and SpaceX ended merger discussions after their special committees could not agree on terms, particularly valuation. Tesla dissolved its special committee and ended its advisers' engagements; SpaceX also dissolved its committee and said it will pursue a standalone strategy.\n\n- Tesla shares fell about 10.4% to roughly $368. SpaceX shares were little changed, a sign investors thought Tesla needed the deal more.\n- MarketWatch said the collapse added to a broader flight from tech stocks.\n- CNBC says Tesla is now under pressure to find another growth driver.\n\nSources: [Tesla 8-K](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm), [AP](https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-fb1347340c470afd53d7fb31bbbf9428), [SpaceX IR](https://ir.spacex.com/updates/releases-details/2026/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination-2026-kr83nkXnmc/), [CNBC](https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html).",
+          "zh": "特斯拉在12月7日提交的8-K文件中表示，由于双方特别委员会无法就条款（尤其是估值）达成一致，它与SpaceX已结束合并谈判。特斯拉解散特别委员会并终止顾问聘用；SpaceX也解散了委员会，称将走独立发展路线。\n\n- 特斯拉股价下跌约10.4%，至368美元左右；SpaceX股价变化不大，市场认为特斯拉更需要这笔交易。\n- MarketWatch称，谈判破裂加剧了资金撤离科技股。\n- CNBC称特斯拉如今面临寻找新增长引擎的压力。\n\n来源：[特斯拉8-K](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm)、[美联社](https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-fb1347340c470afd53d7fb31bbbf9428)、[SpaceX投资者关系](https://ir.spacex.com/updates/releases-details/2026/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination-2026-kr83nkXnmc/)、[CNBC](https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html)。"
+        },
+        "sources": [
+          {
+            "name": "SEC (Tesla 8-K)",
+            "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-fb1347340c470afd53d7fb31bbbf9428",
+            "lang": "en"
+          },
+          {
+            "name": "SpaceX",
+            "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination-2026-kr83nkXnmc/",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "wall-street-tech-slide-nvidia",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "en": "Nasdaq falls 1.5%, now 13% off peak; Nvidia drops 5.7% on filing delay",
+          "zh": "纳指跌1.5%、较高点回落逾13%，英伟达因季报延迟再跌5.7%"
+        },
+        "summary": {
+          "en": "S&P 500 lost 1.02% to 7,222.54 and the Dow 0.67% to 50,420.61. Nvidia closed at $130.87 as worries grew it may restate Asian sales. Fed decision due Wednesday.",
+          "zh": "标普500跌1.02%至7222.54点，道指跌0.67%至50420.61点。英伟达收于130.87美元，市场担心其或需重述亚洲销售额。美联储本周三公布决议。"
+        },
+        "body": {
+          "en": "U.S. stocks fell Monday as the Tesla–SpaceX breakup extended a flight from technology shares, MarketWatch reported.\n\n- **Nasdaq** −1.49% to 23,826.04, more than 13% below its October peak; **S&P 500** −1.02% to 7,222.54; **Dow** −0.67% to 50,420.61. AP said it was the S&P 500's first back-to-back loss that steep since the AI rally began.\n- **Nvidia** −5.7% to $130.87 after delaying its 10-Q over internal-control weaknesses tied to CEO Jensen Huang's undisclosed relationships (BBC). MarketWatch said investors fear a restatement of Asian sales; at the session low the stock was more than 45% below its October high.\n- Micron fell 6.8% and SanDisk 11.4%.\n- The Fed meets Dec. 8–9; futures price about a 99% chance of a 25 bp **hike** to 4.00%–4.25%.\n\nSources: [MarketWatch](https://www.marketwatch.com/story/u-s-stocks-fall-as-flight-from-tech-continues-324a19a8), [AP](https://apnews.com/article/wall-street-stocks-dow-nasdaq-d6b55f296c12d0c2611bacf28426635b), [BBC](https://www.bbc.com/news/articles/cmvg2ljp9lrdo).",
+          "zh": "据MarketWatch报道，特斯拉与SpaceX分手加剧了资金撤离科技股，美股周一走低。\n\n- **纳指** 跌1.49%至23826.04点，较10月高点回落逾13%；**标普500** 跌1.02%至7222.54点；**道指** 跌0.67%至50420.61点。美联社称，这是AI行情启动以来标普500首次连续两日出现如此跌幅。\n- **英伟达** 跌5.7%至130.87美元。该公司因与CEO黄仁勋未披露关系相关的内控缺陷推迟提交10-Q（BBC）。MarketWatch称投资者担心其需重述亚洲销售额；盘中低点时股价较10月高点跌逾45%。\n- 美光跌6.8%，闪迪跌11.4%。\n- 美联储12月8日至9日开会，期货显示加息25个基点至4.00%–4.25%的概率约99%。\n\n来源：[MarketWatch](https://www.marketwatch.com/story/u-s-stocks-fall-as-flight-from-tech-continues-324a19a8)、[美联社](https://apnews.com/article/wall-street-stocks-dow-nasdaq-d6b55f296c12d0c2611bacf28426635b)、[BBC](https://www.bbc.com/news/articles/cmvg2ljp9lrdo)。"
+        },
+        "sources": [
+          {
+            "name": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/u-s-stocks-fall-as-flight-from-tech-continues-324a19a8",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-d6b55f296c12d0c2611bacf28426635b",
+            "lang": "en"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/articles/cmvg2ljp9lrdo",
+            "lang": "en"
+          },
+          {
+            "name": "Frenzy Capital FedWatch",
+            "url": "https://www.frenzycap.com/fedwatch/2026-12-09",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "brent-settles-below-90",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "en": "Brent reverses to settle at $89.89 despite new tanker attacks",
+          "zh": "布伦特原油盘中冲高后回落，收于89.89美元，无视油轮遇袭"
+        },
+        "summary": {
+          "en": "After trading above $93 earlier Monday, February Brent settled down $1.74, or 1.9%, as traders weighed a mixed supply outlook.",
+          "zh": "周一早些时候一度站上93美元，最终2月布伦特合约收跌1.74美元（1.9%），交易员权衡好坏参半的供应前景。"
+        },
+        "sources": [
+          {
+            "name": "Morningstar (Dow Jones)",
+            "url": "https://www.morningstar.com/news/dow-jones/202612076355/front-month-ice-brent-crude-fell-190-to-settle-at-8989-data-talk",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/07/wti-brent-oil-prices.html",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "china-november-trade",
+        "originalLang": "zh",
+        "title": {
+          "zh": "海关总署：11月出口按人民币计增10.3%，美元计口径下降6.8%",
+          "en": "China's November exports: +10.3% in yuan, −6.8% in dollar terms"
+        },
+        "summary": {
+          "zh": "按人民币计，11月出口增10.3%、进口增15.6%，顺差2636亿元；路透报道美元计出口降6.8%、进口降8.7%，顺差541亿美元。",
+          "en": "In yuan, exports rose 10.3% and imports 15.6% for a 263.6 billion yuan surplus. Reuters reported dollar exports fell 6.8% and imports 8.7%, a $54.1 billion surplus."
+        },
+        "body": {
+          "zh": "海关总署周二公布11月外贸数据。\n\n- **人民币口径**（界面新闻）：出口同比增10.3%，预期2%，前值6.1%；进口增15.6%，预期12.5%，前值15.9%；贸易顺差2636亿元，前值2544.7亿元。\n- **美元口径**（路透，经The Edge转载）：出口同比降6.8%，逊于路透调查预期的降5.0%；进口降8.7%，好于预期的降12.6%；顺差541亿美元。\n- 两个口径的方向相反，差距异常大，以海关总署正式发布为准。\n\n来源：[界面新闻](https://www.jiemian.com/article/1802482.html)、[The Edge/路透](https://theedgemalaysia.com/article/china-nov-exports-fall-68-pct-dollar-terms-missing-forecasts)。",
+          "en": "China's customs administration released November trade data on Tuesday.\n\n- **Yuan terms** (Jiemian): exports +10.3% y/y vs. 2% expected (prior 6.1%); imports +15.6% vs. 12.5% expected (prior 15.9%); surplus 263.6 billion yuan (prior 254.47 billion).\n- **Dollar terms** (Reuters via The Edge): exports −6.8%, worse than the −5.0% Reuters poll; imports −8.7% vs. −12.6% expected; surplus $54.10 billion.\n- The two measures point in opposite directions by an unusually wide margin; rely on the official customs release.\n\nSources: [Jiemian](https://www.jiemian.com/article/1802482.html), [The Edge/Reuters](https://theedgemalaysia.com/article/china-nov-exports-fall-68-pct-dollar-terms-missing-forecasts)."
+        },
+        "sources": [
+          {
+            "name": "界面新闻",
+            "url": "https://www.jiemian.com/article/1802482.html",
+            "lang": "zh"
+          },
+          {
+            "name": "The Edge Malaysia (Reuters)",
+            "url": "https://theedgemalaysia.com/article/china-nov-exports-fall-68-pct-dollar-terms-missing-forecasts",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "china-russia-mongolia-security",
+        "originalLang": "zh",
+        "title": {
+          "zh": "王毅将在京主持中俄蒙三国安全事务高级代表会晤",
+          "en": "Wang Yi to host China–Russia–Mongolia security talks in Beijing"
+        },
+        "summary": {
+          "zh": "外交部7日宣布，王毅将与俄联邦安全会议秘书绍伊古、蒙古国家安全委员会秘书宾巴扎尔格勒在北京举行会晤，另有中俄战略安全磋商。",
+          "en": "The foreign ministry said Monday Wang Yi will meet Russia's Security Council secretary Shoigu and Mongolia's security council secretary in Beijing, alongside China–Russia strategic security consultations."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/world/20261207/614a01e37fd74b9b8ebfd425d75beb5c/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "外交部",
+            "url": "https://www.mfa.gov.cn/wjdt_674879/fyrbt_674889/202612/t20261207_12074540.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "barrot-to-visit-china",
+        "originalLang": "zh",
+        "title": {
+          "zh": "法国外长巴罗将于12月10日至11日访华",
+          "en": "French foreign minister Barrot to visit China Dec. 10–11"
+        },
+        "summary": {
+          "zh": "应王毅邀请，法国欧洲和外交部长巴罗将访华。本周北京外交密集：德国外长瓦德富尔刚访华，波兰总理图斯克今日会见习近平。",
+          "en": "Barrot visits at Wang Yi's invitation in a busy week for Beijing diplomacy: Germany's Wadephul just visited, and Poland's Tusk meets Xi today."
+        },
+        "sources": [
+          {
+            "name": "外交部",
+            "url": "https://www.fmprc.gov.cn/wjdt_674879/wsrc_674883/202612/t20261207_12074524.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "PAP",
+            "url": "https://www.pap.pl/en/news/polish-pm-begins-visit-china",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "tesla-spacex-merger-off",
+        "angle": {
+          "zh": "史上最大并购为何卡在估值上：用一张图讲清特斯拉与SpaceX谁更需要谁，以及马斯克帝国的关联交易问题。",
+          "en": "Why the biggest merger ever died on price: who needed whom more, and the related-party questions inside Musk's empire."
+        }
+      },
+      {
+        "storyId": "nsa-weighs-ai-crypto-curbs",
+        "angle": {
+          "zh": "数学研究要不要安全许可？从冷战时期的密码出口管制讲到今天的AI破密，写一篇可读的历史对照。",
+          "en": "Should math need a security clearance? Compare Cold War crypto export controls with today's AI code-breaking curbs."
+        }
+      }
+    ]
+  }
+}

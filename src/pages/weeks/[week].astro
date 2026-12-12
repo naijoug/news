@@ -1,0 +1,124 @@
+---
+import Base from '../../layouts/Base.astro';
+import InkLabel from '../../components/InkLabel.astro';
+import StoryCard from '../../components/StoryCard.astro';
+import UiText from '../../components/UiText.astro';
+import { getWeeks, sectionList, storiesInSection, weekPath, type WeekReview } from '../../lib/catalog';
+import { formatDate, sectionPath, storyPath } from '../../lib/editions';
+import { href } from '../../lib/urls';
+
+export function getStaticPaths() {
+  const weeks = getWeeks();
+  return weeks.map((week, index) => ({
+    params: { week: week.id },
+    props: {
+      week,
+      newer: index > 0 ? weeks[index - 1] : null,
+      older: index < weeks.length - 1 ? weeks[index + 1] : null,
+    },
+  }));
+}
+
+interface Props {
+  week: WeekReview;
+  newer: WeekReview | null;
+  older: WeekReview | null;
+}
+
+const { week, newer, older } = Astro.props;
+const sections = sectionList()
+  .map((section) => ({ section, stories: storiesInSection(week, section.id) }))
+  .filter((group) => group.stories.length > 0);
+---
+
+<Base
+  title={`朝夕 · ${week.label}`}
+  titleEn={`朝夕 · ${week.labelEn}`}
+  description={week.curated?.lead?.zh || week.curated?.lead?.en || `${week.label}，${week.rangeLabel}。`}
+  path={weekPath(week)}
+  current="weeks"
+  noindex={!week.indexable}
+>
+  <header class="page-head">
+    <p class="eyebrow">
+      <a href={href('weeks/')}>
+        <UiText zh="周览" en="Weekly" />
+      </a>
+    </p>
+    <h1>
+      <UiText zh={week.label} en={week.labelEn} />
+    </h1>
+    <p class="dek">
+      <UiText zh={week.rangeLabel} en={week.rangeLabelEn} />
+    </p>
+    {
+      week.curated?.lead && (
+        <p class="lead">
+          <UiText zh={week.curated.lead.zh} en={week.curated.lead.en} />
+        </p>
+      )
+    }
+  </header>
+  {
+    week.curated ? (
+      <section class="section-group">
+        <h2>
+          <UiText zh="所辑" en="Selected" />
+        </h2>
+        <div class="card-grid">
+          {week.curated.picks.map((story) => (
+            <StoryCard story={story} />
+          ))}
+        </div>
+      </section>
+    ) : (
+      sections.map((group) => (
+        <section class="section-group">
+          <h2>
+            <InkLabel href={href(sectionPath(group.section.id))} sectionId={group.section.id}>
+              <UiText zh={group.section.name.zh} en={group.section.name.en} />
+            </InkLabel>
+          </h2>
+          <ol class="headline-list">
+            {group.stories.map((story) => (
+              <li class="headline-row">
+                <a class="headline-title" href={href(storyPath(story))}>
+                  <UiText zh={story.title.zh} en={story.title.en} />
+                </a>
+                <span class="fine">
+                  <UiText zh={formatDate(story.date).shortDate} en={formatDate(story.date).shortDateEn} />
+                </span>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))
+    )
+  }
+  {
+    (older || newer) && (
+      <nav class="pager" aria-label="weeks">
+        <div>
+          {older && (
+            <a href={href(weekPath(older))}>
+              <small>
+                <UiText zh="上一周" en="Previous week" />
+              </small>
+              <UiText zh={older.label} en={older.labelEn} />
+            </a>
+          )}
+        </div>
+        <div class="next">
+          {newer && (
+            <a href={href(weekPath(newer))}>
+              <small>
+                <UiText zh="下一周" en="Next week" />
+              </small>
+              <UiText zh={newer.label} en={newer.labelEn} />
+            </a>
+          )}
+        </div>
+      </nav>
+    )
+  }
+</Base>

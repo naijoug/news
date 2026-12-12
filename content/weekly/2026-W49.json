@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/weekly.schema.json",
+  "week": "2026-W49",
+  "lead": {
+    "zh": "这一周海峡又有油轮触雷，基辅遇袭正值安全保障会谈，英伟达放出新的开放模型。",
+    "en": "Tankers hit mines again, Kyiv was struck during security talks, and Nvidia shipped a new open model."
+  },
+  "picks": [
+    { "date": "2026-12-02", "id": "hormuz-tankers-hit-mines" },
+    { "date": "2026-12-01", "id": "zelensky-security-guarantees-kyiv-talks" },
+    { "date": "2026-12-01", "id": "nvidia-nemotron-4-open-models" },
+    { "date": "2026-12-02", "id": "amazon-ergo-open-weight-model" },
+    { "date": "2026-11-30", "id": "shenzhou-23-lands" }
+  ]
+}

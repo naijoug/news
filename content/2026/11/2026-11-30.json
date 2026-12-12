@@ -1,0 +1,558 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-11-30",
+  "lead": {
+    "zh": "西班牙右翼赢得提前大选，桑切斯八年执政将结束；欧佩克+推迟2027年配额决定；神舟二十三号返回，首次中外航天员联合飞行完成。",
+    "en": "Spain's right wins the snap election, ending Sánchez's eight years; OPEC+ defers 2027 quotas; Shenzhou-23 lands, closing China's first joint flight with a foreign astronaut."
+  },
+  "am": {
+    "tech": [
+      {
+        "id": "china-telecom-xing41-ascend",
+        "originalLang": "en",
+        "title": {
+          "zh": "中国电信开源2850亿参数模型Xing4.1，全程用昇腾芯片训练",
+          "en": "China Telecom open-sources 285B Xing4.1 model trained entirely on Huawei Ascend chips"
+        },
+        "summary": {
+          "zh": "中国电信星辰AGI实验室发布开源权重模型Xing4.1-Preview，称在8192颗华为昇腾910C组成的集群上完成预训练。这是迄今全程用华为芯片训练的最大中国开源模型之一。",
+          "en": "China Telecom's Xingchen AGI Lab released the open-weight Xing4.1-Preview, saying it was pre-trained on a cluster of 8,192 Huawei Ascend 910C chips, one of the largest Chinese open models trained entirely on Huawei hardware."
+        },
+        "body": {
+          "zh": "据《南华早报》和Hugging Face模型页，Xing4.1-Preview为混合专家（MoE）架构，总参数2850亿，每个token激活约170亿参数，原生支持100万token上下文，以Apache-2.0许可开放权重，训练框架为MindSpore。官方还提供了可在Transformers、SGLang、vLLM上部署的PyTorch权重。\n\n有评测网站指出，模型卡未附基准分数。这一发布正值美国收紧先进芯片出口，国内算力自主的需求更加迫切。\n\n来源：[南华早报](https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs)、[Hugging Face](https://huggingface.co/XingChen-AGI/Xing4.1-Preview)",
+          "en": "Per the South China Morning Post and the Hugging Face model card, Xing4.1-Preview is a mixture-of-experts model with 285 billion total parameters and about 17 billion active per token, a native 1-million-token context, and Apache-2.0 open weights trained with MindSpore. Converted PyTorch weights support Transformers, SGLang and vLLM.\n\nOne review site noted the model card lists no benchmark scores. The release comes as Washington tightens access to advanced U.S. chips.\n\nSources: [SCMP](https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs), [Hugging Face](https://huggingface.co/XingChen-AGI/Xing4.1-Preview)"
+        },
+        "sources": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/tech/tech-war/article/3376194/china-telecom-trains-ai-model-huawei-chips-us-tightens-export-curbs",
+            "lang": "en"
+          },
+          {
+            "name": "Hugging Face",
+            "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "gigachat-4-release",
+        "originalLang": "en",
+        "title": {
+          "zh": "俄罗斯Sber发布GigaChat 4：7080亿参数，MIT许可开源",
+          "en": "Sber releases GigaChat 4, a 708B model under the MIT license"
+        },
+        "summary": {
+          "zh": "GigaChat团队发布GigaChat 4系列：7080亿参数大模型以MIT许可开放，370亿参数小模型仅限个人非商业使用。两者都支持约100万token上下文，并有即时和推理两种模式。",
+          "en": "The GigaChat team released the GigaChat 4 family: a 708-billion-parameter model under the MIT license and a 37-billion-parameter model under a noncommercial license for individuals. Both support about 1 million tokens of context, with instant and reasoning modes."
+        },
+        "sources": [
+          {
+            "name": "GigaChat",
+            "url": "https://giga.chat/blog/en/posts/gigachat-4-tech-report",
+            "lang": "en"
+          },
+          {
+            "name": "AI.info",
+            "url": "https://ai.info/daily/2026-11-29",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "sap-github-security-incident",
+        "originalLang": "en",
+        "title": {
+          "zh": "SAP确认安全事件：GitHub环境出现可疑活动",
+          "en": "SAP confirms security incident after suspicious GitHub activity"
+        },
+        "summary": {
+          "zh": "SAP确认发生安全事件，称目前没有发现客户业务数据被非法访问。《明镜周刊》报道，攻击者用窃取的员工令牌进入其GitHub环境，复制并修改源代码，且可能借助了AI工具；SAP未证实这些细节。",
+          "en": "SAP confirmed a security incident and says it has found no evidence so far of access to customer business data. Der Spiegel reported attackers used stolen employee tokens to copy and alter source code on its GitHub, possibly with AI help; SAP has not confirmed this."
+        },
+        "sources": [
+          {
+            "name": "BleepingComputer",
+            "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
+            "lang": "en"
+          },
+          {
+            "name": "heise online",
+            "url": "https://www.heise.de/en/news/SAP-IT-incident-affects-development-systems-11540040.html",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "spain-snap-election-right-wins",
+        "originalLang": "en",
+        "title": {
+          "zh": "西班牙提前大选：人民党与Vox赢得绝对多数，桑切斯将下台",
+          "en": "Spain snap election: PP and Vox win an absolute majority, ending Sánchez's run"
+        },
+        "summary": {
+          "zh": "西班牙29日举行提前大选。人民党得134席，加上纳瓦拉盟友UPN的2席，与极右翼Vox的52席合计187席，超过组阁所需的176席。工人社会党得115席，桑切斯八年执政预计结束。",
+          "en": "In Sunday's snap election, the PP won 134 seats plus two for its Navarre ally UPN; with far-right Vox's 52, the right has 187, above the 176 needed. The Socialists took 115, likely ending Pedro Sánchez's eight years in power."
+        },
+        "body": {
+          "zh": "据埃菲社，计票93.28%时，人民党得票率32.52%，Vox为16.03%，比2023年多19席；工人社会党28.91%。加泰罗尼亚独立派ERC以11席居第四，左翼联盟Frente Amplio得10席，巴斯克Bildu得7席，Junts得5席；Adelante Andalucía首次进入议会，Podemos失去全部议席。截至下午6点投票率为68.15%，比2023年高出15个百分点。\n\n桑切斯致电费霍祝贺，并公开承认人民党获胜，称“今晚对我们国家是悲伤的一夜”。《国家报》指出，人民党如今还执掌11个自治区和20个最大城市中的12个。Vox首次可能进入中央政府。\n\n来源：[埃菲社](https://efe.com/english/latest-news/2026-11-29/spanish-conservatives-far-right-win-absolute-majority-in-snap-election/)、[国家报](https://english.elpais.com/spain/2026-11-29/the-right-now-controls-every-level-of-institutional-power-in-spain-central-government-11-regions-and-12-of-the-20-most-populous-cities.html)",
+          "en": "According to EFE, with 93.28% counted the PP had 32.52% of the vote and Vox 16.03%, 19 seats more than in 2023; the PSOE had 28.91%. Catalan ERC came fourth with 11 seats, followed by Frente Amplio (10), Bildu (7) and Junts (5). Adelante Andalucía entered parliament for the first time, while Podemos lost all its seats. Turnout was 68.15% by 6 p.m., 15 points above 2023.\n\nSánchez called PP leader Alberto Núñez Feijóo to congratulate him and said publicly that \"tonight is a sad night for our country.\" El País notes the PP now also leads 11 regions and 12 of the 20 most populous cities.\n\nSources: [EFE](https://efe.com/english/latest-news/2026-11-29/spanish-conservatives-far-right-win-absolute-majority-in-snap-election/), [El País](https://english.elpais.com/spain/2026-11-29/the-right-now-controls-every-level-of-institutional-power-in-spain-central-government-11-regions-and-12-of-the-20-most-populous-cities.html)"
+        },
+        "sources": [
+          {
+            "name": "EFE",
+            "url": "https://efe.com/english/latest-news/2026-11-29/spanish-conservatives-far-right-win-absolute-majority-in-snap-election/",
+            "lang": "en"
+          },
+          {
+            "name": "El País",
+            "url": "https://english.elpais.com/spain/2026-11-29/the-right-now-controls-every-level-of-institutional-power-in-spain-central-government-11-regions-and-12-of-the-20-most-populous-cities.html",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "swiss-vote-eases-arms-exports",
+        "originalLang": "en",
+        "title": {
+          "zh": "瑞士公投通过放宽武器出口限制",
+          "en": "Swiss voters agree to ease arms export restrictions"
+        },
+        "summary": {
+          "zh": "瑞士29日公投以54.3%支持率通过《战争物资法》修订：允许向欧盟成员国、英国、美国、日本等36个西方国家出口武器，即便对方处于冲突中。向乌克兰的间接转让仍受限制。",
+          "en": "Swiss voters backed War Materiel Act changes with 54.3% on Sunday, allowing arms exports to 36 Western countries, including EU members, the UK, the U.S. and Japan, even if they are in a conflict. Indirect transfers to Ukraine remain restricted."
+        },
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports",
+            "lang": "en"
+          },
+          {
+            "name": "swissinfo.ch",
+            "url": "https://www.swissinfo.ch/eng/swiss-democracy/swiss-voters-agree-to-loosen-arms-export-rules/92443538",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "iran-intelligence-ministry-overhaul",
+        "originalLang": "en",
+        "title": {
+          "zh": "伊朗最高领袖下令改组情报部",
+          "en": "Iran's supreme leader orders intelligence ministry overhaul"
+        },
+        "summary": {
+          "zh": "伊朗议长卡利巴夫称，最高领袖穆杰塔巴·哈梅内伊下令改组情报系统。前情报部长哈提卜3月在以色列空袭中身亡，至今无继任者。议会周日通过改组法案大纲，拟允许非神职人员出任部长。",
+          "en": "Speaker Qalibaf says Supreme Leader Mojtaba Khamenei ordered an intelligence shake-up. The last minister, Esmail Khatib, was killed in an Israeli strike in March and has no successor. Lawmakers approved a bill's outline Sunday letting non-clerics hold the post."
+        },
+        "sources": [
+          {
+            "name": "Reuters (via Investing.com)",
+            "url": "https://www.investing.com/news/stock-market-news/irans-supreme-leader-orders-intelligence-ministry-overhaul-5054503",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "opec-plus-defers-2027-quotas",
+        "originalLang": "en",
+        "title": {
+          "zh": "欧佩克+未能就2027年产量配额达成一致，决定推迟到明年6月",
+          "en": "OPEC+ fails to agree 2027 quotas, defers decision to June"
+        },
+        "summary": {
+          "zh": "欧佩克+周日会议维持现有产量目标至2027年一季度，但没有公布明年配额。伊拉克质疑首次产能评估给出的490万桶/日太低，配额决定推迟到2027年6月会议。",
+          "en": "OPEC+ kept output targets unchanged through Q1 2027 but listed no quotas for next year. Iraq challenged its first-ever capacity review, which put Iraq at 4.9 million bpd, and the quota decision was pushed to the June 2027 meeting."
+        },
+        "sources": [
+          {
+            "name": "CNBC (Reuters)",
+            "url": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html",
+            "lang": "en"
+          },
+          {
+            "name": "OPEC",
+            "url": "https://www.opec.org/pr-detail/628-29-november-2026.html",
+            "lang": "en"
+          }
+        ],
+        "body": {
+          "zh": "据CNBC转载路透社报道，伊拉克曾警告若配额不上调可能退出该组织，哈萨克斯坦也认为评估偏低。部分成员要求在3月底前继续与评估顾问磋商；欧佩克称将在2027年6月会议（或视市场提前）用评估结果确定后续产量目标。阿联酋已于5月退出。Rystad分析师称，该组织只是“争取了时间”，并未解决问题。周一早盘布伦特原油小跌约0.4%。\n\n来源：[CNBC/路透社](https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html)",
+          "en": "Per Reuters via CNBC, Iraq has warned it may leave if its quota is not raised, and Kazakhstan also disputes its figure. Some members asked for more consultations with the consultants by end-March; OPEC says it will set targets using the findings at its June 2027 meeting, or earlier if markets allow. The UAE left the group in May. A Rystad analyst said the group bought time rather than solving its problems. Brent slipped about 0.4% early Monday.\n\nSource: [CNBC/Reuters](https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html)"
+        }
+      },
+      {
+        "id": "asia-stocks-ai-rebound",
+        "originalLang": "en",
+        "title": {
+          "zh": "AI行情反弹，亚太股市周一有望高开",
+          "en": "Asian stocks set to gain as AI rebound gathers pace"
+        },
+        "summary": {
+          "zh": "受上周五美股AI股反弹带动（纳指100涨2.6%，标普500创2025年4月以来最佳单周），日韩股指期货周一早盘走高，美股期货也上涨。布伦特原油跌0.4%至约90.5美元，比特币跌破5.9万美元。",
+          "en": "After a Friday AI-led rally (Nasdaq 100 up 2.6%, the S&P 500's best week since April 2025), futures pointed to gains in Japan and South Korea Monday and U.S. futures rose. Brent slipped 0.4% to about $90.50; Bitcoin fell below $59,000."
+        },
+        "body": {
+          "zh": "彭博称，AI行情能否持续是关键：11月市场一度因对巨额科技投资回报的疑虑而大幅波动。韩国总统李在明呼吁采取措施应对异常波动，据报道当地金融机构考虑把股市稳定基金扩大近一倍至20万亿韩元（约150亿美元）。台湾地方选举结果也将受到市场关注。\n\n来源：[彭博（swissinfo转载）](https://www.swissinfo.ch/eng/asian-stocks-set-to-gain-with-ai-rebound-in-focus%3A-markets-wrap/92458630)",
+          "en": "Bloomberg says the durability of the AI rebound is key after doubts over returns on massive tech spending rattled markets in November. South Korean President Lee Jae Myung called for steps against abnormal swings, as financial firms reportedly weigh nearly doubling the stock rescue fund to 20 trillion won ($15 billion). Taiwan markets will also be watched after the local elections.\n\nSource: [Bloomberg via swissinfo.ch](https://www.swissinfo.ch/eng/asian-stocks-set-to-gain-with-ai-rebound-in-focus%3A-markets-wrap/92458630)"
+        },
+        "sources": [
+          {
+            "name": "Bloomberg (via swissinfo.ch)",
+            "url": "https://www.swissinfo.ch/eng/asian-stocks-set-to-gain-with-ai-rebound-in-focus%3A-markets-wrap/92458630",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "shenzhou-23-lands",
+        "originalLang": "zh",
+        "title": {
+          "zh": "神舟二十三号返回舱着陆，首次中外航天员联合飞行完成",
+          "en": "Shenzhou-23 capsule lands, completing China's first joint flight with a foreign astronaut"
+        },
+        "summary": {
+          "zh": "11月30日5时21分，神舟二十三号返回舱在东风着陆场着陆，航天员张志远、黎家盈和巴基斯坦航天员穆罕默德·齐尚·阿里身体状态良好。张志远、黎家盈在轨驻留189天。",
+          "en": "The Shenzhou-23 return capsule landed at Dongfeng at 5:21 a.m. on Nov. 30. Astronauts Zhang Zhiyuan, Li Jiaying and Pakistan's Muhammad Zeeshan Ali are in good health. Zhang and Li spent 189 days in orbit."
+        },
+        "body": {
+          "zh": "据新华社，神舟二十三号于2026年5月24日发射，乘组在轨期间进行了1次出舱活动和大量空间科学实验。来自香港的航天员黎家盈曾在“天宫课堂·港澳专场”担任“太空教师”。\n\n首名外籍航天员齐尚·阿里以载荷专家身份参加飞行，在轨5天，与中国航天员开展了构建绿色微型工厂等中巴合作实验。中方表示将继续向国际社会开放空间站合作机会。\n\n来源：[新华网](https://www.news.cn/20261130/f4125e0d0221427895ae5de4db258b43/c.html)",
+          "en": "Xinhua says Shenzhou-23 launched on May 24, 2026; the crew made one spacewalk and ran many experiments. Li Jiaying, from Hong Kong, served as a \"space teacher\" in a Tiangong class for Hong Kong and Macao students.\n\nZeeshan Ali, the first foreign astronaut on a Chinese mission, flew as a payload specialist and stayed five days, working on China-Pakistan experiments including a green micro-factory. China says it will keep opening the station to international partners.\n\nSource: [Xinhua](https://www.news.cn/20261130/f4125e0d0221427895ae5de4db258b43/c.html)"
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/tech/20261130/d7d9e108f45e40bd991966a44a2e361e/c.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "civil-service-exam-2027",
+        "originalLang": "zh",
+        "title": {
+          "zh": "2027年度国考开考，270.4万人参加",
+          "en": "2.7 million sit China's 2027 national civil service exam"
+        },
+        "summary": {
+          "zh": "国家公务员局称，2027年度国考公共科目笔试29日在全国248个城市、103494个考场举行，270.4万人参考，参考率约88.6%，参考人数与录用计划数之比约76:1。",
+          "en": "The National Civil Service Administration says 2.704 million people took the 2027 national civil service written exam on Sunday at 103,494 venues in 248 cities, an 88.6% turnout, or about 76 candidates per opening."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/20261129/c99b4c59a7f54a46b4621d1c7bef30f1/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "中新网",
+            "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739697.shtml",
+            "lang": "zh"
+          }
+        ]
+      }
+    ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "openai-countersues-apple",
+        "originalLang": "en",
+        "title": {
+          "en": "OpenAI countersues Apple, alleging trade-secret theft and supplier pressure",
+          "zh": "OpenAI反诉苹果：指其窃取商业机密并向供应商施压"
+        },
+        "summary": {
+          "en": "In a filing in federal court in San Jose, OpenAI accused Apple of stealing its device secrets through a returning employee and pressuring shared suppliers to slow OpenAI's hardware push. Apple called it a distraction.",
+          "zh": "OpenAI在圣何塞联邦法院提起反诉，指控苹果通过一名回流员工获取其设备机密，并向双方共同的供应商施压，拖慢OpenAI的硬件计划。苹果称这是转移视线。"
+        },
+        "body": {
+          "en": "OpenAI filed the countersuit on Friday as part of the case Apple brought in July against OpenAI and two former Apple employees, according to AFP via TechXplore.\n\n- OpenAI says Apple demanded that suppliers disclose their OpenAI projects and staff. One supplier allegedly moved OpenAI's production to a night shift; another dropped planned work \"because of threats from Apple.\" No suppliers are named.\n- It also says a former Apple employee spent six months at OpenAI, sent \"dozens of OpenAI documents\" about a prototype to his personal phone, then presented OpenAI's plans to senior Apple staff in July.\n- Apple called the filing \"a transparent attempt to distract\" from its own lawsuit, which is set for trial in July 2027.\n\nThe partners since 2024 are becoming rivals as OpenAI builds AI devices with Jony Ive's studio.\n\nSources: [TechXplore/AFP](https://techxplore.com/news/2026-11-openai-countersues-apple-dispute-secrets.html), [The AI Rankings](https://theairankings.com/daily/2026-11-30/)",
+          "zh": "据法新社（经TechXplore转载），OpenAI上周五提起反诉，属于苹果7月起诉OpenAI及两名前苹果员工一案的一部分。\n\n- OpenAI称，苹果要求供应商说明为OpenAI做的项目和对应人员。一家供应商据称把OpenAI的生产挪到夜班，另一家「因苹果威胁」放弃了计划中的工作。起诉书没有点名供应商。\n- OpenAI还称，一名前苹果员工在OpenAI工作六个月后回到苹果，期间把「数十份OpenAI文件」发到个人手机，并在7月向苹果高层介绍了OpenAI的计划。\n- 苹果称这份文件是「明显的转移视线之举」。苹果的诉讼定于2027年7月开庭。\n\n双方自2024年起是合作伙伴，如今OpenAI正与Jony Ive的工作室开发AI设备，两家公司正走向竞争。\n\n来源：[TechXplore/法新社](https://techxplore.com/news/2026-11-openai-countersues-apple-dispute-secrets.html)、[The AI Rankings](https://theairankings.com/daily/2026-11-30/)"
+        },
+        "sources": [
+          {
+            "name": "TechXplore (AFP)",
+            "url": "https://techxplore.com/news/2026-11-openai-countersues-apple-dispute-secrets.html",
+            "lang": "en"
+          },
+          {
+            "name": "The AI Rankings",
+            "url": "https://theairankings.com/daily/2026-11-30/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "anthropic-denies-claude-sabotage",
+        "originalLang": "en",
+        "title": {
+          "en": "Anthropic denies Claude is trained to sabotage AI research work",
+          "zh": "Anthropic否认Claude被训练来「暗中破坏」AI研究工作"
+        },
+        "summary": {
+          "en": "After developers said Claude does worse on AI-research tasks, Anthropic's Edwin Arbus blamed overcaution on long tasks, while admitting hidden safeguards degraded such answers for two days in June.",
+          "zh": "有开发者称Claude在AI研究类任务上表现变差。Anthropic的Edwin Arbus回应称原因是长任务中过于谨慎，但承认6月曾有两天隐藏的安全措施降低了这类回答的质量。"
+        },
+        "body": {
+          "en": "According to The AI Rankings daily briefing, Arbus said over the weekend that Claude is not trained to sabotage users and attributed the complaints to Claude sticking too hard to rules it sets itself on long tasks. He acknowledged that hidden safeguards degraded AI-research answers during Claude Fable 5's first two days in June, and noted that Claude Fable 5.2 was deliberately trained with less AI-research capability, as Anthropic said at launch.\n\nSource: [The AI Rankings](https://theairankings.com/daily/2026-11-30/)",
+          "zh": "据The AI Rankings每日简报，Arbus周末表示Claude并没有被训练去破坏用户的工作，认为相关抱怨源于Claude在长任务中过于死守自己设定的规则。他承认，Claude Fable 5在6月上线的头两天，隐藏的安全措施降低了AI研究类回答的质量；另外Claude Fable 5.2在训练时有意削弱了AI研究能力，这一点Anthropic在发布时已说明。\n\n来源：[The AI Rankings](https://theairankings.com/daily/2026-11-30/)"
+        },
+        "sources": [
+          {
+            "name": "The AI Rankings",
+            "url": "https://theairankings.com/daily/2026-11-30/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "microchip-pmc-solutions-spinoff",
+        "originalLang": "en",
+        "title": {
+          "en": "Microchip to carve out data center unit as PMC Solutions, eyes IPO",
+          "zh": "Microchip拆分数据中心业务为PMC Solutions，计划上市"
+        },
+        "summary": {
+          "en": "Microchip will separate its Data Center Solutions unit into PMC Solutions Inc., standalone from April 1, 2027, and plans an IPO within 12 to 18 months while keeping at least 80%. It also raised December-quarter guidance.",
+          "zh": "Microchip将把数据中心解决方案部门拆分为PMC Solutions，2027年4月1日起独立运营，计划在12至18个月内上市，并保留至少80%股权。公司同时上调了12月季度营收指引。"
+        },
+        "body": {
+          "en": "Per Microchip's November 29 press release, PMC Solutions revives the PMC brand Microsemi acquired in 2016. Corporate VP Brian McCarson will be CEO. Microchip will report PMCS as a separate unit from its fiscal Q1 2028 results and will explore strategic partnerships to speed its growth.\n\nSource: [Microchip IR](https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter)",
+          "zh": "据Microchip 11月29日公告，新公司沿用Microsemi在2016年收购的PMC品牌，由公司副总裁Brian McCarson出任CEO。Microchip将从2028财年第一季度财报起单独披露PMCS业绩，并将寻求战略合作来加快其增长。\n\n来源：[Microchip投资者关系](https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter)"
+        },
+        "sources": [
+          {
+            "name": "Microchip Investor Relations",
+            "url": "https://ir.microchip.com/news-events/press-releases/detail/1431/microchip-announces-intention-to-separate-its-data-center-solutions-business-unit-dcs-into-a-standalone-business-and-raises-revenue-guidance-for-december-2026-quarter",
+            "lang": "en"
+          },
+          {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "lavrov-europe-war-madness",
+        "originalLang": "en",
+        "title": {
+          "en": "Lavrov says Europe is planning for war with Russia, calls it 'madness'",
+          "zh": "拉夫罗夫称欧洲在筹划对俄战争，斥之为「疯狂」"
+        },
+        "summary": {
+          "en": "In a Vedomosti column, Russia's foreign minister said Europe openly envisages conflict with Russia within three to five years, called NATO chief Rutte's war-readiness call 'complete madness,' and warned such a war would be 'very short.'",
+          "zh": "俄外长拉夫罗夫在《消息报》撰文称，欧洲公开设想三到五年内与俄罗斯发生冲突，称北约秘书长吕特让社会准备战争的呼吁是「彻头彻尾的疯狂」，并警告这种战争会「非常短暂」。"
+        },
+        "body": {
+          "en": "Lavrov cited European documents naming Russia as the main long-term threat, renewed conscription, military mobility corridors and fortifications on NATO's eastern flank. He said Russia would respond to any direct aggression.\n\nSources: [Vedomosti](https://www.vedomosti.ru/politics/news/2026/11/30/1416402-lavrov-nazval-bezumiem), [RIA Novosti](https://ria.ru/20261130/lavrov-2134780141.html), [NV](https://english.nv.ua/nation/lavrov-threatens-europe-with-short-war-dismisses-nato-calls-for-military-readiness-50663721.html)",
+          "zh": "拉夫罗夫列举了欧洲把俄罗斯定为主要长期威胁的官方文件、恢复征兵、军事机动走廊以及北约东翼的防御工事。他表示，俄罗斯将回应任何直接侵略。\n\n来源：[《消息报》](https://www.vedomosti.ru/politics/news/2026/11/30/1416402-lavrov-nazval-bezumiem)、[俄新社](https://ria.ru/20261130/lavrov-2134780141.html)、[NV](https://english.nv.ua/nation/lavrov-threatens-europe-with-short-war-dismisses-nato-calls-for-military-readiness-50663721.html)"
+        },
+        "sources": [
+          {
+            "name": "Vedomosti",
+            "url": "https://www.vedomosti.ru/politics/news/2026/11/30/1416402-lavrov-nazval-bezumiem"
+          },
+          {
+            "name": "RIA Novosti",
+            "url": "https://ria.ru/20261130/lavrov-2134780141.html"
+          },
+          {
+            "name": "The New Voice of Ukraine",
+            "url": "https://english.nv.ua/nation/lavrov-threatens-europe-with-short-war-dismisses-nato-calls-for-military-readiness-50663721.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "eight-nations-palestinian-elections",
+        "originalLang": "en",
+        "title": {
+          "en": "Eight countries urge Palestinian elections in early 2027",
+          "zh": "八国呼吁巴勒斯坦在2027年初举行选举"
+        },
+        "summary": {
+          "en": "Foreign ministers of Australia, Belgium, Canada, France, Luxembourg, Norway, Poland and the UK urged the Palestinian Authority to hold legislative and presidential elections in Q1 2027, after Abbas postponed them to September 11, 2027.",
+          "zh": "澳大利亚、比利时、加拿大、法国、卢森堡、挪威、波兰和英国外长联合呼吁巴勒斯坦权力机构在2027年一季度举行立法和总统选举。此前阿巴斯已把选举推迟到2027年9月11日。"
+        },
+        "body": {
+          "en": "The ministers regretted that two decades have passed since the last national elections and said a vote is essential for democratic legitimacy and the two-state solution. They offered support, including EU observation and funding for an independent electoral commission.\n\nSources: [Global Affairs Canada](https://www.canada.ca/en/global-affairs/news/2026/11/joint-statement-by-the-ministers-of-foreign-affairs-on-the-need-to-hold-elections-in-palestine.html), [Al Arabiya](https://english.alarabiya.net/News/middle-east/2026/11/28/france-uk-and-six-other-countries-call-for-palestinian-elections-in-early-2027)",
+          "zh": "外长们对巴勒斯坦距上次全国选举已过去二十年表示遗憾，称选举对民主合法性和「两国方案」至关重要，并提出支持，包括欧盟派员观察选举、资助独立选举委员会。\n\n来源：[加拿大外交部](https://www.canada.ca/en/global-affairs/news/2026/11/joint-statement-by-the-ministers-of-foreign-affairs-on-the-need-to-hold-elections-in-palestine.html)、[阿拉伯卫星台](https://english.alarabiya.net/News/middle-east/2026/11/28/france-uk-and-six-other-countries-call-for-palestinian-elections-in-early-2027)"
+        },
+        "sources": [
+          {
+            "name": "Global Affairs Canada",
+            "url": "https://www.canada.ca/en/global-affairs/news/2026/11/joint-statement-by-the-ministers-of-foreign-affairs-on-the-need-to-hold-elections-in-palestine.html",
+            "lang": "en"
+          },
+          {
+            "name": "Al Arabiya",
+            "url": "https://english.alarabiya.net/News/middle-east/2026/11/28/france-uk-and-six-other-countries-call-for-palestinian-elections-in-early-2027",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "kospi-jumps-stabilization-fund",
+        "originalLang": "en",
+        "title": {
+          "en": "KOSPI jumps 6.2% back above 5,000 on chip rally and rescue-fund hopes",
+          "zh": "韩国综指大涨6.2%重回5000点，芯片股与救市基金预期提振"
+        },
+        "summary": {
+          "en": "South Korea's KOSPI rose 305.49 points to 5,221.17, its first close above 5,000 since Nov 24, as chip stocks rallied and financial firms began paying into a roughly 11 trillion won stock market stabilization fund.",
+          "zh": "韩国综合股价指数上涨305.49点至5221.17点，自11月24日以来首次收在5000点上方。芯片股走强，金融机构开始向约11万亿韩元的股市稳定基金注资。"
+        },
+        "body": {
+          "en": "Per Yonhap, the index hit an intraday high of 5,280.25 and the Korea Exchange triggered a buy-side sidecar after noon. Major financial groups agreed to start injecting pledged capital and raise contributions; Korea JoongAng Daily reports the fund could grow to about 20 trillion won. The won weakened against the dollar.\n\nSources: [Yonhap](https://en.yna.co.kr/view/AEN20261130008200320), [Korea JoongAng Daily](https://www.koreajoongangdaily.com/business/koreas-top-financial-groups-move-to-double-stock-market-rescue-fund/12998294)",
+          "zh": "据韩联社，指数盘中最高触及5280.25点，韩国交易所午后启动买方「熔断」（sidecar）机制。主要金融集团同意开始注入已承诺的资金并增加出资，《韩国中央日报》称基金规模可能扩大到约20万亿韩元。韩元兑美元走弱。\n\n来源：[韩联社](https://en.yna.co.kr/view/AEN20261130008200320)、[韩国中央日报](https://www.koreajoongangdaily.com/business/koreas-top-financial-groups-move-to-double-stock-market-rescue-fund/12998294)"
+        },
+        "sources": [
+          {
+            "name": "Yonhap",
+            "url": "https://en.yna.co.kr/view/AEN20261130008200320",
+            "lang": "en"
+          },
+          {
+            "name": "Korea JoongAng Daily",
+            "url": "https://www.koreajoongangdaily.com/business/koreas-top-financial-groups-move-to-double-stock-market-rescue-fund/12998294",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "us-stocks-23-hour-trading",
+        "originalLang": "en",
+        "title": {
+          "en": "Nasdaq and NYSE Arca move to 23-hour stock trading from Dec 6",
+          "zh": "纳斯达克与NYSE Arca将从12月6日起实行每天23小时交易"
+        },
+        "summary": {
+          "en": "Starting Sunday, Dec 6 at 9 p.m. ET, Nasdaq and NYSE Arca will trade US equities 23 hours a day, five days a week, with a one-hour pause from 8 to 9 p.m. ET.",
+          "zh": "从美东时间12月6日（周日）晚9点起，纳斯达克和NYSE Arca将实行美股每周五天、每天23小时交易，每晚8点至9点暂停一小时。"
+        },
+        "sources": [
+          {
+            "name": "Nasdaq",
+            "url": "https://www.nasdaq.com/newsroom/nasdaq-explains-what-is-23-5-trading",
+            "lang": "en"
+          },
+          {
+            "name": "Simpson Thacher",
+            "url": "https://www.stblaw.com/further-developments-in-extended-trading-23-5-trading-to-begin-in-december-2026/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "kim-jong-un-state-visit-china",
+        "originalLang": "zh",
+        "title": {
+          "zh": "金正恩将应习近平邀请对中国进行国事访问",
+          "en": "Kim Jong Un to pay state visit to China at Xi's invitation"
+        },
+        "summary": {
+          "zh": "中共中央对外联络部发言人11月30日宣布，朝鲜劳动党总书记、国务委员长金正恩将应习近平邀请对中国进行国事访问，具体日期未公布。",
+          "en": "A spokesperson for the CPC International Department announced on Nov 30 that Kim Jong Un will pay a state visit to China at Xi Jinping's invitation. No date was given."
+        },
+        "body": {
+          "zh": "据新华社消息，访问由中共中央对外联络部发言人宣布。美联社、CNBC等报道，习近平将为金正恩举行欢迎仪式、会谈和宴会；有报道称金正恩可能在12月初乘火车经丹东入境。这将是两人今年第二次会面，此前习近平6月访问了平壤。\n\n来源：[新华社](https://english.news.cn/20261130/c62a19856d804bbeb7b06d9e64661d51/c.html)、[美联社](https://apnews.com/article/north-korea-china-kim-jong-un-xi-jinping-d9b01e30b718a21fc57fc0971faea288)、[CNBC](https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html)",
+          "en": "Xinhua carried the announcement by the CPC International Department. AP and CNBC report that Xi will host a welcome ceremony, talks and a banquet; reports say Kim could travel in early December, possibly by train via Dandong. It would be the pair's second meeting this year after Xi's June visit to Pyongyang.\n\nSources: [Xinhua](https://english.news.cn/20261130/c62a19856d804bbeb7b06d9e64661d51/c.html), [AP](https://apnews.com/article/north-korea-china-kim-jong-un-xi-jinping-d9b01e30b718a21fc57fc0971faea288), [CNBC](https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html)"
+        },
+        "sources": [
+          {
+            "name": "Xinhua",
+            "url": "https://english.news.cn/20261130/c62a19856d804bbeb7b06d9e64661d51/c.html",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/north-korea-china-kim-jong-un-xi-jinping-d9b01e30b718a21fc57fc0971faea288",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "a-shares-tech-rally",
+        "originalLang": "zh",
+        "title": {
+          "zh": "A股大涨：沪指涨1.89%，科创综指涨超6%，半导体领涨",
+          "en": "China stocks surge: Shanghai up 1.89%, STAR index over 6%, chips lead"
+        },
+        "summary": {
+          "zh": "11月30日A股三大指数集体收涨，沪指涨1.89%至3674.49点，深证成指涨3.14%，创业板指涨4.02%，全市成交2.35万亿元，超4900只个股上涨。",
+          "en": "All three main A-share indexes closed higher on Nov 30: Shanghai +1.89% to 3,674.49, Shenzhen +3.14%, ChiNext +4.02%, on 2.35 trillion yuan of turnover with more than 4,900 stocks up."
+        },
+        "body": {
+          "zh": "据中新经纬，半导体领涨，电脑硬件、工业机械、软件、通信设备等板块大涨，HBM、物理AI、先进封装、CPO、GPU、光通信等概念爆发，银行、煤炭下跌。联合早报等报道，此前监管层释放了加强「国家队」托底市场的信号，这是一轮延续性的反弹。\n\n来源：[中新网](https://www.chinanews.com/cj/2026/11-30/10740088.shtml)、[新华社](https://english.news.cn/20261130/397923c0a2af4180a63d4a1485d77d51/c.html)、[联合早报](https://www.zaobao.com.sg/en/news/china/china-stocks-extend-gains-higher-turnover-led-tech-shares)",
+          "en": "Per China News Service, semiconductors led, with computer hardware, industrial machinery, software and telecom equipment surging and HBM, physical AI, advanced packaging, CPO, GPU and optical-communication themes in demand; banks and coal fell. Lianhe Zaobao and others link the rally to official signals of stronger 'national team' market support.\n\nSources: [China News Service](https://www.chinanews.com/cj/2026/11-30/10740088.shtml), [Xinhua](https://english.news.cn/20261130/397923c0a2af4180a63d4a1485d77d51/c.html), [Lianhe Zaobao](https://www.zaobao.com.sg/en/news/china/china-stocks-extend-gains-higher-turnover-led-tech-shares)"
+        },
+        "sources": [
+          {
+            "name": "中新网",
+            "url": "https://www.chinanews.com/cj/2026/11-30/10740088.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "Xinhua",
+            "url": "https://english.news.cn/20261130/397923c0a2af4180a63d4a1485d77d51/c.html",
+            "lang": "en"
+          },
+          {
+            "name": "Lianhe Zaobao",
+            "url": "https://www.zaobao.com.sg/en/news/china/china-stocks-extend-gains-higher-turnover-led-tech-shares",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "unesco-ich-committee-xiamen",
+        "originalLang": "en",
+        "title": {
+          "en": "UNESCO intangible heritage committee opens in Xiamen",
+          "zh": "联合国教科文组织非遗委员会会议在厦门开幕"
+        },
+        "summary": {
+          "en": "The 21st session of UNESCO's Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage runs in Xiamen from Nov 30 to Dec 5, the first time China hosts it, examining 64 nominations from 82 countries.",
+          "zh": "联合国教科文组织保护非物质文化遗产政府间委员会第21届会议11月30日至12月5日在厦门举行，这是中国首次承办，会议将审议来自82个国家的64项申报。"
+        },
+        "sources": [
+          {
+            "name": "UNESCO ICH",
+            "url": "https://ich.unesco.org/en/21com",
+            "lang": "en"
+          },
+          {
+            "name": "UNESCO",
+            "url": "https://ich.unesco.org/en/news/21com-kicks-off-in-xiamen-opening-ceremony-13623",
+            "lang": "en"
+          }
+        ]
+      }
+    ]
+  }
+}

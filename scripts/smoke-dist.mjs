@@ -32,7 +32,11 @@ function walkContent(dir, out = []) {
 }
 
 function escapeText(value) {
-  return value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+  return value
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;');
 }
 
 function partHasStories(block) {
@@ -48,6 +52,13 @@ const required = [
   'sections/business/index.html',
   'sections/china/index.html',
   'rss.xml',
+  'atom.xml',
+  'search-index.json',
+  'search/index.html',
+  'weeks/index.html',
+  'weeks/2026-W49/index.html',
+  'threads/index.html',
+  'threads/hormuz/index.html',
   'sitemap.xml',
   'robots.txt',
   '404.html',
@@ -55,7 +66,9 @@ const required = [
 ];
 for (const rel of required) read(rel);
 
+const DAY_FILE_RE = /\/\d{4}\/\d{2}\/\d{4}-\d{2}-\d{2}\.json$/;
 const days = walkContent(path.join(repoRoot, 'content'))
+  .filter((file) => DAY_FILE_RE.test(file))
   .map((file) => JSON.parse(fs.readFileSync(file, 'utf8')))
   .sort(compareDaysDesc);
 
@@ -94,6 +107,8 @@ if (home && latest) {
   if (!home.includes('id="theme-toggle"')) fail('homepage missing theme toggle');
   if (!home.includes('id="ui-toggle"')) fail('homepage missing language toggle');
   if (!home.includes('application/rss+xml')) fail('homepage missing RSS autodiscovery');
+  if (!home.includes('application/atom+xml')) fail('homepage missing Atom autodiscovery');
+  if (!home.includes('周览') || !home.includes('检索')) fail('homepage nav is missing 周览 or 检索');
   if (!home.includes('day-index')) fail('homepage missing the date index');
   if (home.includes('card-grid')) fail('homepage still renders the story grid');
   if (home.includes(LETTER_ICON)) fail('homepage still uses the letter-shaped translation icon');
@@ -231,6 +246,31 @@ if (/#b23a2b|#c9897c/i.test(`${builtCss}\n${home}\n${read('favicon.svg')}`)) {
 }
 
 if (!rss.includes('<rss') || !rss.includes('朝夕')) fail('RSS feed is missing its channel');
+const atom = read('atom.xml');
+if (!atom.includes('<feed') || !atom.includes('朝夕')) fail('Atom feed is missing its feed');
+const searchIndex = read('search-index.json');
+if (searchIndex && !searchIndex.trim().startsWith('[')) fail('search index is not a JSON array');
+const searchPage = read('search/index.html');
+if (searchPage && !searchPage.includes('朝夕 · 检索')) fail('search title is not 朝夕 · 检索');
+if (searchPage && !searchPage.includes('data-title-en="朝夕 · Search"')) fail('search English title is not 朝夕 · Search');
+if (searchPage && (!searchPage.includes('>科技</span>') || !searchPage.includes('>Tech</span>'))) {
+  fail('search filters are missing bilingual section labels');
+}
+const weeksPage = read('weeks/index.html');
+if (weeksPage && !weeksPage.includes('朝夕 · 周览')) fail('weekly index title is not 朝夕 · 周览');
+const curatedWeek = read('weeks/2026-W49/index.html');
+if (curatedWeek && !curatedWeek.includes('英伟达放出新的开放模型')) fail('curated week is missing its lead');
+if (curatedWeek && !curatedWeek.includes('所辑')) fail('curated week is missing 所辑');
+const threadPage = read('threads/hormuz/index.html');
+if (threadPage && !threadPage.includes('朝夕 · 美伊与霍尔木兹')) fail('Hormuz thread title is not 朝夕 · 美伊与霍尔木兹');
+if (threadPage && !threadPage.includes('data-title-en="朝夕 · Iran and Hormuz"')) {
+  fail('Hormuz thread English title is not 朝夕 · Iran and Hormuz');
+}
+const hormuzStory = read('stories/2026-12-02/hormuz-tankers-hit-mines/index.html');
+if (hormuzStory && !hormuzStory.includes('threads/hormuz/')) fail('Hormuz story is missing its thread link');
+const pickedDay = read('days/2026-12-02/index.html');
+if (pickedDay && !pickedDay.includes('选题')) fail('Dec 2 is missing 选题');
+if (pickedDay && !pickedDay.includes('靶场撑不过一下午')) fail('Dec 2 is missing a pick angle');
 if (!sitemap.includes('<urlset')) fail('sitemap is missing urlset');
 
 const real = days.filter((day) => day.sample !== true);

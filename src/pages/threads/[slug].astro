@@ -1,0 +1,86 @@
+---
+import Base from '../../layouts/Base.astro';
+import StoryCard from '../../components/StoryCard.astro';
+import UiText from '../../components/UiText.astro';
+import { getThreadPages, threadPath, type ThreadPage } from '../../lib/catalog';
+import { dayPath, formatDate, type Story } from '../../lib/editions';
+import { href } from '../../lib/urls';
+
+export function getStaticPaths() {
+  return getThreadPages().map((thread) => ({
+    params: { slug: thread.slug },
+    props: { thread },
+  }));
+}
+
+interface Props {
+  thread: ThreadPage;
+}
+
+const { thread } = Astro.props;
+const groups: { date: string; label: string; labelEn: string; stories: Story[] }[] = [];
+for (const story of thread.stories) {
+  const last = groups[groups.length - 1];
+  if (!last || last.date !== story.date) {
+    const formatted = formatDate(story.date);
+    groups.push({
+      date: story.date,
+      label: formatted.dateLabel,
+      labelEn: formatted.dateLabelEn,
+      stories: [story],
+    });
+  } else {
+    last.stories.push(story);
+  }
+}
+
+const titleZh = thread.title.zh || thread.slug;
+const titleEn = thread.title.en || thread.slug;
+---
+
+<Base
+  title={`朝夕 · ${titleZh}`}
+  titleEn={`朝夕 · ${titleEn}`}
+  description={`${titleZh}：按日子先后回看同一件事。`}
+  path={threadPath(thread.slug)}
+  noindex={!thread.indexable}
+>
+  <header class="page-head">
+    <p class="eyebrow">
+      <a href={href('threads/')}>
+        <UiText zh="事件线" en="Threads" />
+      </a>
+    </p>
+    <h1>
+      <UiText zh={titleZh} en={titleEn} />
+    </h1>
+    <p class="dek">
+      <UiText
+        zh={`${thread.stories.length} 则，从早到晚。`}
+        en={`${thread.stories.length} stories, earliest first.`}
+      />
+    </p>
+  </header>
+  {
+    groups.length === 0 ? (
+      <p class="empty">
+        <UiText zh="这一线还没有条目。" en="Nothing on this thread yet." />
+      </p>
+    ) : (
+      groups.map((group) => (
+          <section class="section-group">
+            <h2>
+              <a href={href(dayPath({ date: group.date }))}>
+                <UiText zh={group.label} en={group.labelEn} />
+              </a>
+            </h2>
+            <div class="card-grid">
+              {group.stories.map((story) => (
+                <StoryCard story={story} showThread={false} />
+              ))}
+            </div>
+          </section>
+      ))
+    )
+  }
+</Base>

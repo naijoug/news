@@ -1,4 +1,5 @@
 ---
+import ThreadFollow from '../../components/ThreadFollow.astro';
 import Base from '../../layouts/Base.astro';
 import UiText from '../../components/UiText.astro';
 import { getThreadPages, threadPath } from '../../lib/catalog';
@@ -13,6 +14,7 @@ const threads = getThreadPages().filter((thread) => thread.stories.length > 0);
   titleEn="朝夕 · Threads"
   description="同一件事，按日子先后连成一条线。"
   path="threads/"
+  current="threads"
   noindex={!hasRealDay()}
 >
   <header class="page-head">
@@ -23,7 +25,7 @@ const threads = getThreadPages().filter((thread) => thread.stories.length > 0);
       <UiText zh="事件线" en="Threads" />
     </h1>
     <p class="dek">
-      <UiText zh="跨日仍在继续的事，按时间排开。" en="Ongoing stories, in the order they happened." />
+      <UiText zh="关注后，首页会提示你尚未打开的新稿。关注记录只保存在当前浏览器。" en="Follow a thread to see new stories on the homepage. Follows stay in this browser." />
     </p>
   </header>
   {
@@ -35,15 +37,18 @@ const threads = getThreadPages().filter((thread) => thread.stories.length > 0);
       <ol class="thread-index">
         {threads.map((thread) => (
           <li>
-            <a href={href(threadPath(thread.slug))}>
-              <UiText zh={thread.title.zh} en={thread.title.en} />
-            </a>
-            <span>
-              <a href={href(threadPath(thread.slug)) + '#day-' + thread.stories.at(-1)?.date}>
-                <UiText zh="最新进展" en="Latest" />
-              </a> ·{' '}
-              <UiText zh={`${thread.stories.length} 则`} en={`${thread.stories.length} stories`} />
-            </span>
+            <div>
+              <a class="topic-title" href={href(threadPath(thread.slug))}>
+                <UiText zh={thread.title.zh} en={thread.title.en} />
+              </a>
+              <div class="topic-meta">
+                <a href={href(threadPath(thread.slug)) + '#day-' + thread.stories.at(-1)?.date}>
+                    <UiText zh="最新进展" en="Latest" /> · {thread.stories.at(-1)?.date}
+                </a> ·{' '}
+                <UiText zh={`${thread.stories.length} 则`} en={`${thread.stories.length} stories`} />
+              </div>
+            </div>
+            <ThreadFollow thread={thread} mode="index" />
           </li>
         ))}
       </ol>

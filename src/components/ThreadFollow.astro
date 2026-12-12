@@ -1,0 +1,166 @@
+---
+import UiText from './UiText.astro';
+import { threadPath, type ThreadPage } from '../lib/catalog';
+import { partMeta, storyPath } from '../lib/editions';
+import { href } from '../lib/urls';
+
+interface Props {
+  thread: ThreadPage;
+  mode: 'home' | 'index' | 'detail';
+}
+
+const { thread, mode } = Astro.props;
+const keys = new Set(thread.publishedKeys);
+const target = href(threadPath(thread.slug)) + '#updates';
+const stories = mode === 'detail'
+  ? thread.stories.filter((story) => keys.has(story.date + '/' + story.id)).reverse()
+  : [];
+---
+
+{thread.indexable && (
+  <div class="follow" data-follow={thread.slug} data-keys={thread.publishedKeys.join(' ')} data-mode={mode} hidden>
+    {mode === 'home' ? (
+      <a href={target}>
+        <UiText zh={thread.title.zh} en={thread.title.en} />
+        <span data-badge hidden> · <b data-count></b> <UiText zh="则新稿" en="new" /></span>
+      </a>
+    ) : (
+      <div class="actions">
+        <button type="button" data-toggle aria-pressed="false">
+          <span class="off"><UiText zh="＋ 关注" en="+ Follow" /></span>
+          <span class="on"><UiText zh="取消关注" en="Unfollow" /></span>
+        </button>
+        <span aria-live="polite">
+          <span data-caught-up hidden><UiText zh="暂无新稿" en="No new stories" /></span>
+          <span data-badge hidden>
+            <a href={target}><b data-count></b> <UiText zh="则新稿" en="new" /></a>
+          </span>
+        </span>
+        {mode === 'detail' && (
+          <button type="button" data-clear hidden><UiText zh="清除更新提示" en="Dismiss updates" /></button>
+        )}
+        <span data-error role="status" hidden>
+          <UiText zh="浏览器无法保存关注记录。" en="This browser cannot save follows." />
+        </span>
+      </div>
+    )}
+    {mode === 'detail' && (
+      <ul data-new-list hidden>
+        {stories.map((story) => (
+          <li data-new-key={story.date + '/' + story.id} hidden>
+            <time datetime={story.date}>
+              {story.date} <UiText zh={partMeta(story.part).zh} en={story.part.toUpperCase()} />
+            </time>
+            <a href={href(storyPath(story))}><UiText zh={story.title.zh} en={story.title.en} /></a>
+          </li>
+        ))}
+      </ul>
+    )}
+  </div>
+)}
+
+<script>
+  import { newStories } from '../../scripts/follow.mjs';
+
+  for (const root of document.querySelectorAll<HTMLElement>('[data-follow]')) {
+    const key = 'zhaoxi:follow:' + root.dataset.follow;
+    const keys = root.dataset.keys!.split(' ');
+    const home = root.dataset.mode === 'home';
+    const toggle = root.querySelector<HTMLButtonElement>('[data-toggle]');
+    const clear = root.querySelector<HTMLButtonElement>('[data-clear]');
+    const list = root.querySelector<HTMLElement>('[data-new-list]');
+    const error = root.querySelector<HTMLElement>('[data-error]');
+
+    function unavailable() {
+      root.hidden = home;
+      if (error) error.hidden = false;
+      if (toggle) toggle.hidden = true;
+      if (clear) clear.hidden = true;
+      if (list) list.hidden = true;
+      root.querySelector<HTMLElement>('[data-badge]')!.hidden = true;
+      const caught = root.querySelector<HTMLElement>('[data-caught-up]');
+      if (caught) caught.hidden = true;
+    }
+
+    function refresh() {
+      try {
+        const updates = newStories(localStorage.getItem(key), keys,
+          (id: string) => localStorage.getItem('zhaoxi:read:' + id) === '1');
+        const pending = new Set(updates ?? []);
+        if (error && !error.hidden) return;
+        root.hidden = home && updates === null;
+        toggle?.setAttribute('aria-pressed', String(updates !== null));
+        root.querySelector<HTMLElement>('[data-count]')!.textContent = String(pending.size);
+        root.querySelector<HTMLElement>('[data-badge]')!.hidden = pending.size === 0;
+        const caught = root.querySelector<HTMLElement>('[data-caught-up]');
+        if (caught) caught.hidden = updates === null || pending.size > 0;
+        if (clear) clear.hidden = !pending.size;
+        if (list) {
+          list.hidden = !pending.size;
+          list.querySelectorAll<HTMLElement>('[data-new-key]').forEach((row) => {
+            row.hidden = !pending.has(row.dataset.newKey!);
+          });
+        }
+      } catch {
+        unavailable();
+      }
+    }
+
+    function update(follow: boolean) {
+      try {
+        if (follow) localStorage.setItem(key, JSON.stringify(keys));
+        else localStorage.removeItem(key);
+        refresh();
+      } catch {
+        unavailable();
+      }
+    }
+
+    toggle?.addEventListener('click', () => update(toggle.getAttribute('aria-pressed') !== 'true'));
+    clear?.addEventListener('click', () => {
+      update(true);
+      toggle?.focus();
+    });
+    window.addEventListener('pageshow', refresh);
+    window.addEventListener('storage', (event) => {
+      if (!event.key || event.key === key || event.key.startsWith('zhaoxi:read:')) refresh();
+    });
+    refresh();
+  }
+</script>
+
+<style>
+  .follow {
+    font: 500 .84rem/1.65 var(--sans);
+    color: var(--muted);
+  }
+  .follow [hidden], .follow[hidden],
+  [aria-pressed="false"] .on, [aria-pressed="true"] .off { display: none; }
+  .follow .actions { display: flex; align-items: baseline; gap: .35rem .85rem; flex-wrap: wrap; }
+  .follow button {
+    padding: .25rem 0;
+    min-height: 2.5rem;
+    font: inherit;
+    color: var(--ink);
+    border: 0;
+    border-bottom: 1px solid var(--rule);
+    background: none;
+    cursor: pointer;
+  }
+  .follow button:hover { border-color: currentColor; }
+  .follow a { color: var(--ink); text-decoration: none; }
+  .follow a:hover { text-decoration: underline; text-underline-offset: .25em; }
+  .follow [data-badge] { color: var(--ink); }
+  .follow ul {
+    list-style: none;
+    padding: .75rem 0;
+    margin: .75rem 0 0;
+    border-block: 1px solid var(--rule);
+  }
+  .follow li { display: flex; gap: .2rem 1rem; align-items: baseline; padding: .35rem 0; }
+  .follow time { white-space: nowrap; }
+  .follow li a { font-size: .97rem; overflow-wrap: anywhere; }
+  @media (max-width: 38rem) {
+    .follow li { flex-direction: column; }
+  }
+</style>

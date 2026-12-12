@@ -181,6 +181,12 @@ No other story fields. Section labels such as `"科技"` are not keys.
 
 On a story, set `"thread": "hormuz"` only when that story is clearly the same ongoing event. The slug must exist in the registry. A story with no thread omits the key. The site links the title from the story, and lists every tagged story on `/threads/hormuz/` from earliest to latest.
 
+### Following a thread
+
+Choose Follow on the thread index or detail page to add a thread to the homepage. The browser remembers which published stories belonged to the thread when you followed it. New stories are those added since then and not yet opened in this browser. The key is the date and story ID, so a title edit does not create an alert. Dismiss updates resets the baseline without changing saved stories or reading history. Unfollowing removes that thread’s snapshot. No account, background notifications or cross-device sync are involved.
+
+Each thread with non-sample stories also has two RSS feeds. Use `/threads/<slug>/rss.xml` for Chinese and `/threads/<slug>/rss-en.xml` for English. These work without browser storage. The collector manifest lists their URLs under `threadFeeds`. See the [implementation notes](docs/plans/2026-12-12-thread-following.md).
+
 ### Topic picks（选题）
 
 Optional, on `am` or `pm`, not on the story. Use it for a content-creation angle. Omit the key when the block has none. Do not send `"picks": []`.
@@ -295,7 +301,7 @@ See README.md (“Authoring spec”) and schemas/edition.schema.json.
 | Collector manifest | https://naijoug.github.io/news/grok/v1/manifest.json |
 | Atom | https://naijoug.github.io/news/atom.xml |
 
-RSS and Atom list every non-sample story. There is no item cap. `pubDate` is a nominal time: 08:00 Asia/Shanghai for `am`, 16:00 for `pm`. The default feeds prefer Chinese. English RSS prefers English and falls back to the original language. The header 订阅 link points at the RSS feed, Atom sits beside it, and both are `link rel="alternate"` in `<head>`.
+Site-wide RSS and Atom list every non-sample story. There is no item cap. `pubDate` is a nominal time: 08:00 Asia/Shanghai for `am`, 16:00 for `pm`. The default feeds prefer Chinese. English RSS prefers English and falls back to the original language. The header 订阅 link points at the RSS feed, Atom sits beside it, and both are `link rel="alternate"` in `<head>`.
 
 ## Local preview
 

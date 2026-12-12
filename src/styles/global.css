@@ -1356,7 +1356,7 @@ html[data-ui="en"] .day-en {
   margin: 0.4rem 0 0;
 }
 
-.thread-index li {
+.thread-index > li {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -1366,7 +1366,7 @@ html[data-ui="en"] .day-en {
   border-bottom: 1px solid var(--rule);
 }
 
-.thread-index a {
+.thread-index .topic-title {
   color: inherit;
   text-decoration: none;
   font-size: 1.15rem;
@@ -1377,7 +1377,8 @@ html[data-ui="en"] .day-en {
   color: var(--accent);
 }
 
-.thread-index span {
+.thread-index .topic-meta {
+  margin-top: .4rem;
   color: var(--muted);
   font-family: var(--sans);
   font-size: 0.8rem;
@@ -1624,6 +1625,18 @@ html[data-ui="en"] .day-en {
 }
 
 @media (max-width: 38rem) {
+  .nav-list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    font-size: clamp(.73rem, 3.4vw, .92rem);
+    letter-spacing: .04em;
+    row-gap: 0;
+  }
+  .nav-list li { justify-content: center; }
+  .nav-list li:not(:last-child)::after { display: none; }
+  .nav-list a[aria-current="page"] { text-decoration: underline; text-underline-offset: .35em; }
+  .nav-list a[aria-current="page"]::before,
+  .nav-list a[aria-current="page"]::after { display: none; }
   .day-row { grid-template-columns: minmax(0, 1fr); }
   .day-row .day-body { padding: 0; border: 0; }
   .day-v { writing-mode: horizontal-tb; letter-spacing: .08em; }

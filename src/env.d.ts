@@ -71,3 +71,7 @@ declare module '../../scripts/weeks.mjs' {
   export function isIsoWeek(id: string): boolean;
   export function dateInIsoWeek(iso: string, id: string): boolean;
 }
+
+declare module '../../scripts/follow.mjs' {
+  export function newStories(snapshot: string | null, keys: string[], isRead: (id: string) => boolean): string[] | null;
+}

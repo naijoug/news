@@ -19,7 +19,7 @@ interface Props {
   titleEn?: string;
   description: string;
   path: string;
-  current?: 'home' | 'archive' | 'weeks' | 'search' | 'tech' | 'world' | 'business' | 'china';
+  current?: 'home' | 'archive' | 'weeks' | 'threads' | 'search' | 'tech' | 'world' | 'business' | 'china';
   noindex?: boolean;
   prev?: string;
   next?: string;
@@ -84,6 +84,7 @@ const atom = absolute('atom.xml');
     <link rel="alternate" type="application/rss+xml" title="朝夕" href={rss} />
     <link rel="alternate" type="application/rss+xml" title="Zhaoxi · English" hreflang="en" href={absolute('rss-en.xml')} />
     <link rel="alternate" type="application/atom+xml" title="朝夕" href={atom} />
+    <slot name="feeds" />
     <link rel="icon" href={href('favicon.svg')} type="image/svg+xml" />
     <link rel="apple-touch-icon" href={href('apple-touch-icon.png')} />
     {noindex && <meta name="robots" content="noindex, nofollow" />}

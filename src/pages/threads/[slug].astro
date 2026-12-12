@@ -1,10 +1,11 @@
 ---
+import ThreadFollow from '../../components/ThreadFollow.astro';
 import Base from '../../layouts/Base.astro';
 import StoryCard from '../../components/StoryCard.astro';
 import UiText from '../../components/UiText.astro';
 import { getThreadPages, threadPath, type ThreadPage } from '../../lib/catalog';
 import { dayPath, formatDate, type Story } from '../../lib/editions';
-import { href } from '../../lib/urls';
+import { absolute, href } from '../../lib/urls';
 
 export function getStaticPaths() {
   return getThreadPages().map((thread) => ({
@@ -44,9 +45,18 @@ const titleEn = thread.title.en || thread.slug;
   title={`朝夕 · ${titleZh}`}
   titleEn={`朝夕 · ${titleEn}`}
   description={`${titleZh}：按日子先后回看同一件事。`}
+  current="threads"
   path={threadPath(thread.slug)}
   noindex={!thread.indexable}
 >
+  <Fragment slot="feeds">
+    {thread.indexable && (
+      <>
+        <link rel="alternate" type="application/rss+xml" hreflang="zh" title={titleZh} href={absolute(threadPath(thread.slug) + 'rss.xml')} />
+        <link rel="alternate" type="application/rss+xml" hreflang="en" title={titleEn} href={absolute(threadPath(thread.slug) + 'rss-en.xml')} />
+      </>
+    )}
+  </Fragment>
   <header class="page-head">
     <p class="eyebrow">
       <a href={href('threads/')}>
@@ -72,8 +82,17 @@ const titleEn = thread.title.en || thread.slug;
             <UiText zh={'上次报道 · ' + prior.label} en={'Previous · ' + prior.labelEn} />
           </a>
         )}
+        {thread.indexable && (
+          <>
+            <a href={href(threadPath(thread.slug) + 'rss.xml')}><UiText zh="本事件 RSS" en="Thread RSS · 中文" /></a>
+            <a href={href(threadPath(thread.slug) + 'rss-en.xml')}>English RSS</a>
+          </>
+        )}
       </div>
     )}
+    <div id="updates">
+      <ThreadFollow thread={thread} mode="detail" />
+    </div>
   </header>
   {
     groups.length === 0 ? (

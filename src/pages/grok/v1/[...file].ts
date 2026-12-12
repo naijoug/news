@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import type { APIRoute } from 'astro';
 import { getDays, SECTIONS, storyPath } from '../../../lib/editions';
-import { getThreads } from '../../../lib/catalog';
+import { getThreads, threadPath } from '../../../lib/catalog';
 import { absolute } from '../../../lib/urls';
 
 export function getStaticPaths() {
@@ -18,6 +18,8 @@ export function getStaticPaths() {
       link: absolute(storyPath({ id, date: day.date })),
     })),
   }));
+  const publishedThreads = new Set(days.flatMap((day) => day.stories.map((story) => story.thread)));
+  const threads = getThreads();
   const manifest = {
     version: 1,
     timezone: 'Asia/Shanghai',
@@ -28,6 +30,11 @@ export function getStaticPaths() {
     schema: url('edition.schema.json'),
     recent: url('recent.json'),
     threads: url('threads.json'),
+    threadFeeds: threads.filter(({ slug }) => publishedThreads.has(slug)).map(({ slug }) => ({
+      slug,
+      zh: absolute(threadPath(slug) + 'rss.xml'),
+      en: absolute(threadPath(slug) + 'rss-en.xml'),
+    })),
     archive: url('archive.json'),
     feeds: { zh: absolute('rss.xml'), en: absolute('rss-en.xml'), atom: absolute('atom.xml') },
     sections: SECTIONS,
@@ -40,7 +47,7 @@ export function getStaticPaths() {
     'instructions.txt': instructions,
     'edition.schema.json': read('schemas/edition.schema.json'),
     'recent.json': JSON.stringify(context),
-    'threads.json': JSON.stringify({ threads: getThreads() }),
+    'threads.json': JSON.stringify({ threads }),
     'archive.json': JSON.stringify(days.map(({ date }) => ({ date, edition: url('days/' + date + '.json') }))),
   };
   for (const { date } of days) {

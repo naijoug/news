@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { xmlEscape } from './feed.mjs';
 import { isoWeekId } from './weeks.mjs';
 import { compareDaysDesc } from './edition-order.mjs';
 
@@ -336,6 +337,42 @@ for (const day of publicDays) {
 const english = read('rss-en.xml');
 if (!english.includes('<language>en</language>') ||
     english.split('<item>').length !== rss.split('<item>').length) fail('English RSS differs');
+
+// Compare the full feed sequence, including editions with repeated story IDs.
+const byThread = new Map();
+for (const day of publicDays) {
+  for (const part of ['pm', 'am']) {
+    for (const section of SECTION_IDS) {
+      for (const story of day[part]?.[section] ?? []) {
+        if (!story.thread) continue;
+        if (!byThread.has(story.thread)) byThread.set(story.thread, []);
+        byThread.get(story.thread).push({ key: day.date + '/' + story.id, title: story.title });
+      }
+    }
+  }
+}
+if (manifest.threadFeeds?.length !== byThread.size) fail('thread feed directory differs');
+for (const [slug, expectedItems] of byThread) {
+  const entry = manifest.threadFeeds?.find((row) => row.slug === slug);
+  const page = read('threads/' + slug + '/index.html');
+  if (!page.includes('data-follow="' + slug + '"') || !home.includes('data-follow="' + slug + '"')) {
+    fail('missing follow controls for ' + slug);
+  }
+  for (const lang of ['zh', 'en']) {
+    const file = 'threads/' + slug + (lang === 'zh' ? '/rss.xml' : '/rss-en.xml');
+    const url = 'https://naijoug.github.io/news/' + file;
+    if (entry?.[lang] !== url || !page.includes(url)) fail('missing RSS discovery for ' + file);
+    const xml = read(file);
+    const items = xml.split('<item>').slice(1);
+    if (!xml.includes('<language>' + (lang === 'zh' ? 'zh-Hans' : 'en') + '</language>') ||
+        items.length !== expectedItems.length) fail('unexpected RSS channel ' + file);
+    expectedItems.forEach(({ key, title }, index) => {
+      const text = xmlEscape(title[lang] || title.zh || title.en);
+      if (!items[index]?.includes('/stories/' + key + '/</link>') ||
+          !items[index]?.includes('<title>' + text + '</title>')) fail('incorrect ' + file + ' item ' + key);
+    });
+  }
+}
 
 if (failures.length > 0) {
   console.error('Smoke test failed:');

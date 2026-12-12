@@ -8,12 +8,13 @@ export function feedDescription(): string {
   return DESCRIPTION;
 }
 
-export function storyFeedItems(lang: Lang = 'zh') {
+export function storyFeedItems(lang: Lang = 'zh', thread?: string) {
   return getDays()
     .filter((day) => !day.sample)
     .flatMap((day) => {
-      const pm = day.stories.filter((story) => story.part === 'pm');
-      const am = day.stories.filter((story) => story.part === 'am');
+      const stories = thread ? day.stories.filter((story) => story.thread === thread) : day.stories;
+      const pm = stories.filter((story) => story.part === 'pm');
+      const am = stories.filter((story) => story.part === 'am');
       return [...pm, ...am].map((story) => ({
         title: story.title[lang] || story.title[story.originalLang] || story.id,
         link: absolute(storyPath(story)),

@@ -18,6 +18,7 @@ export interface ThreadInfo {
 }
 
 export interface ThreadPage {
+  publishedKeys: string[];
   slug: string;
   title: Localized;
   stories: Story[];
@@ -116,11 +117,15 @@ export function getThreadPages(days: Day[] = getDays()): ThreadPage[] {
         if (a.part !== b.part) return a.part === 'am' ? -1 : 1;
         return 0;
       });
+    const publishedKeys = stories
+      .filter((story) => sampleByDate.get(story.date) === false)
+      .map((story) => story.date + '/' + story.id);
     return {
+      publishedKeys,
       slug: thread.slug,
       title: thread.title,
       stories,
-      indexable: stories.some((story) => sampleByDate.get(story.date) === false),
+      indexable: publishedKeys.length > 0,
     };
   });
 }

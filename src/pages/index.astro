@@ -1,4 +1,7 @@
 ---
+import ThreadFollow from '../components/ThreadFollow.astro';
+import { getThreadPages } from '../lib/catalog';
+import { href } from '../lib/urls';
 import Base from '../layouts/Base.astro';
 import DayIndex from '../components/DayIndex.astro';
 import UiText from '../components/UiText.astro';
@@ -43,5 +46,22 @@ if (days.length === 0) throw new Error('No days to render');
       />
     </p>
   </header>
+  <aside class="following">
+    <a href={href('threads/')}><UiText zh="我的关注" en="Following" /></a>
+    {getThreadPages(days).map((thread) => <ThreadFollow thread={thread} mode="home" />)}
+  </aside>
   <DayIndex days={days} />
 </Base>
+
+<style>
+  .following { display: none; }
+  .following:has([data-follow]:not([hidden])) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .6rem 1.35rem;
+    padding: .85rem 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .following > a { font-size: .85rem; color: var(--muted); }
+</style>

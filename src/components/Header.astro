@@ -4,7 +4,7 @@ import UiText from './UiText.astro';
 import { href } from '../lib/urls';
 
 interface Props {
-  current?: 'home' | 'archive' | 'weeks' | 'search' | 'tech' | 'world' | 'business' | 'china';
+  current?: 'home' | 'archive' | 'weeks' | 'threads' | 'search' | 'tech' | 'world' | 'business' | 'china';
 }
 
 const { current } = Astro.props;
@@ -44,6 +44,11 @@ const { current } = Astro.props;
         <li>
           <a href={href('weeks/')} aria-current={current === 'weeks' ? 'page' : undefined}>
             <UiText zh="周览" en="Weekly" />
+          </a>
+        </li>
+        <li>
+          <a href={href('threads/')} aria-current={current === 'threads' ? 'page' : undefined}>
+            <UiText zh="事件线" en="Threads" />
           </a>
         </li>
         <li>

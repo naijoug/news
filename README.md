@@ -205,6 +205,8 @@ Optional, on `am` or `pm`, not on the story. Use it for a content-creation angle
 
 Each ISO week (Monday–Sunday) that has a day file gets `/weeks/YYYY-Www/`. With no curated file, the page lists that week's headlines grouped by section.
 
+The weekly index displays the editor’s introduction when available. Each week also links to threads covered on at least two distinct publication dates during that week. Expand a thread to see its stories in chronological order. The full thread opens at the latest date covered in that week. Sample days do not count toward this list.
+
 To curate a week, add `content/weekly/YYYY-Www.json`:
 
 ```json
@@ -245,6 +247,17 @@ On a bilingual story, use Compare languages on wide screens or expand the other 
 [Grok Bot instructions](docs/research/group-daily.md) and the [implementation plan](docs/plans/2026-12-12-grok-news-v1.md) describe the collection workflow. The public [v1 manifest](https://naijoug.github.io/news/grok/v1/manifest.json) links to instructions, recent news, a dated archive, registered threads and the edition schema. These are static snapshots of non-sample days. Collectors supply candidates only.
 
 Editors can run `node scripts/grok-draft.mjs /path/to/batch.json` on an up-to-date checkout. The command prints a proposed edition and a separate report without changing any files. Check flagged links, independent evidence, translations and the latest repository version before accepting a draft. Keep the report outside `content/`.
+
+### Seven-day editorial review
+
+Run `npm run --silent review:week` to print the [editorial review](docs/plans/2026-12-12-weekly-review.md) as Markdown. The default window ends on the latest non-sample day. For a fixed window use either form below.
+
+```sh
+npm run --silent review:week -- 2026-12-12
+npm run --silent review:week -- 2026-W49 --json
+```
+
+The first command covers December 6–12 inclusive. The second covers the ISO week from November 30 through December 6. Both compare against the previous seven calendar days. Missing days remain visible. The report samples a lead, one afternoon story with a prior story on the same thread, and one single-link story per day when available. Prior coverage can come from the same morning or the six preceding days. A shared thread only suggests what to compare. Editors still verify the facts and check collection logs. Output goes to standard output and stays out of the published site.
 
 ### What CI checks
 

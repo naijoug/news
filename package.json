@@ -9,6 +9,7 @@
   },
   "scripts": {
     "validate": "node scripts/validate-content.mjs",
+    "review:week": "node scripts/weekly-review.mjs",
     "test": "node --test scripts/*.test.mjs",
     "check": "astro check",
     "dev": "astro dev",

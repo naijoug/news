@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { compareDaysDesc } from '../../scripts/edition-order.mjs';
-import { isoWeekId, isoWeekRange } from '../../scripts/weeks.mjs';
+import { isoWeekId, isoWeekRange, weekThreads } from '../../scripts/weeks.mjs';
 import {
   SECTIONS,
   formatDate,
@@ -45,6 +45,7 @@ export interface WeekReview {
   days: Day[];
   storyCount: number;
   curated?: WeekCurated;
+  threads: (ThreadInfo & { dates: number; stories: Story[] })[];
   indexable: boolean;
 }
 
@@ -169,6 +170,7 @@ function loadCurated(days: Day[]): Map<string, WeekCurated> {
 
 export function getWeeks(days: Day[] = getDays()): WeekReview[] {
   const curated = loadCurated(days);
+  const titles = new Map(getThreads().map((thread) => [thread.slug, thread.title]));
   const groups = new Map<string, Day[]>();
   for (const day of days) {
     const id = isoWeekId(day.date);
@@ -185,6 +187,10 @@ export function getWeeks(days: Day[] = getDays()): WeekReview[] {
         days: ordered,
         storyCount: ordered.reduce((count, day) => count + day.storyCount, 0),
         curated: curated.get(id),
+        threads: weekThreads(ordered.flatMap((day) => day.sample ? [] : day.stories)).map((group) => ({
+          ...group,
+          title: titles.get(group.slug) ?? { zh: group.slug },
+        })),
         indexable: ordered.some((day) => !day.sample),
       };
     })

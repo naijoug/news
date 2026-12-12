@@ -1,0 +1,97 @@
+---
+import UiText from './UiText.astro';
+import { threadPath, type WeekReview } from '../lib/catalog';
+import { partMeta, storyPath } from '../lib/editions';
+import { href } from '../lib/urls';
+
+interface Props {
+  threads: WeekReview['threads'];
+}
+
+const { threads } = Astro.props;
+---
+
+{threads.length > 0 && (
+  <section class="section-group week-threads" aria-labelledby="week-threads">
+    <h2 id="week-threads"><UiText zh="本周追踪" en="This week in context" /></h2>
+    {threads.map(({ slug, title, stories, dates }) => {
+      const latest = stories[stories.length - 1];
+      return (
+        <article class="coverage">
+          <div class="topic">
+            <h3><UiText zh={title.zh} en={title.en} /></h3>
+            <span class="meta">
+              <UiText zh={dates + ' 天 · ' + stories.length + ' 则'} en={dates + ' days · ' + stories.length + ' stories'} />
+            </span>
+          </div>
+          <div>
+            <p class="meta">
+              <UiText zh="周内最新" en="Latest this week" /> · <time datetime={latest.date}>{latest.date.slice(5)}</time>
+              {' '}<UiText zh={partMeta(latest.part).zh} en={partMeta(latest.part).en} />
+            </p>
+            <a class="headline-title" data-entry={latest.date + '/' + latest.id} href={href(storyPath(latest))}>
+              <UiText zh={latest.title.zh} en={latest.title.en} />
+            </a>
+            <details>
+              <summary><UiText zh="按时间回看" en="See the timeline" /></summary>
+              <ol>
+                {stories.map((story) => (
+                  <li>
+                    <time datetime={story.date}>
+                      {story.date.slice(5)} <UiText zh={partMeta(story.part).zh} en={story.part.toUpperCase()} />
+                    </time>
+                    <a data-entry={story.date + '/' + story.id} href={href(storyPath(story))}>
+                      <UiText zh={story.title.zh} en={story.title.en} />
+                    </a>
+                  </li>
+                ))}
+              </ol>
+              <a class="all" href={href(threadPath(slug)) + '#day-' + latest.date}>
+                <UiText zh="从这里查看完整事件线" en="Continue in the full thread" /> →
+              </a>
+            </details>
+          </div>
+        </article>
+      );
+    })}
+  </section>
+)}
+
+<style>
+  .coverage {
+    display: grid;
+    grid-template-columns: minmax(9rem, 24%) minmax(0, 1fr);
+    gap: .45rem 1.2rem;
+    padding: .9rem 0;
+    overflow-wrap: anywhere;
+  }
+
+  .coverage + .coverage { border-top: 1px dotted var(--rule); }
+  .coverage h3 { font-size: 1.03rem; font-weight: 600; margin: 0 0 .3rem; }
+  .coverage .meta, .coverage time, .coverage summary, .coverage .all {
+    color: var(--muted);
+    font: 400 .8rem/1.6 var(--sans);
+  }
+
+  .coverage p { margin-bottom: .25rem; }
+  .coverage summary { cursor: pointer; padding: .5rem 0; width: fit-content; }
+  .coverage ol { margin: .2rem 0 .65rem; padding: 0; list-style: none; }
+  .coverage li {
+    display: grid;
+    grid-template-columns: 6rem minmax(0, 1fr);
+    gap: .6rem;
+    align-items: baseline;
+    padding: .4rem 0;
+    font-size: .9rem;
+    line-height: 1.6;
+  }
+
+  .coverage a { text-decoration: none; }
+  .coverage a:hover, .coverage summary:hover { text-decoration: underline; text-underline-offset: .25em; }
+
+  @media (max-width: 38rem) {
+    .coverage { grid-template-columns: minmax(0, 1fr); }
+    .topic { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .8rem; }
+    .coverage li { grid-template-columns: minmax(0, 1fr); gap: .1rem; }
+  }
+</style>

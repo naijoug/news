@@ -1,4 +1,5 @@
 ---
+import WeekThreads from '../../components/WeekThreads.astro';
 import Base from '../../layouts/Base.astro';
 import InkLabel from '../../components/InkLabel.astro';
 import StoryCard from '../../components/StoryCard.astro';
@@ -59,6 +60,7 @@ const sections = sectionList()
       )
     }
   </header>
+  <WeekThreads threads={week.threads} />
   {
     week.curated ? (
       <section class="section-group">
@@ -82,7 +84,7 @@ const sections = sectionList()
           <ol class="headline-list">
             {group.stories.map((story) => (
               <li class="headline-row">
-                <a class="headline-title" href={href(storyPath(story))}>
+                <a class="headline-title" data-entry={story.date + '/' + story.id} href={href(storyPath(story))}>
                   <UiText zh={story.title.zh} en={story.title.en} />
                 </a>
                 <span class="fine">

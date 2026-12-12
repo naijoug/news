@@ -67,3 +67,27 @@ export function dateInIsoWeek(iso, id) {
     return false;
   }
 }
+
+/**
+ * Group a week's published stories in reading order, keeping all updates on
+ * a date together. Single-day threads are already in the regular headlines.
+ * @template {{date: string, part: string, thread?: string}} T
+ * @param {T[]} stories
+ * @returns {{slug: string, dates: number, stories: T[]}[]}
+ */
+export function weekThreads(stories) {
+  const groups = new Map();
+  for (const story of stories) {
+    if (!story.thread) continue;
+    if (!groups.has(story.thread)) groups.set(story.thread, []);
+    groups.get(story.thread).push(story);
+  }
+  const byTime = (a, b) => a.date.localeCompare(b.date) || a.part.localeCompare(b.part);
+  return Array.from(groups, ([slug, items]) => ({
+    slug,
+    dates: new Set(items.map((story) => story.date)).size,
+    stories: items.sort(byTime),
+  }))
+    .filter((group) => group.dates > 1)
+    .sort((a, b) => byTime(b.stories.at(-1), a.stories.at(-1)) || a.slug.localeCompare(b.slug));
+}

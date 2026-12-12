@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isoWeekId } from './weeks.mjs';
 import { compareDaysDesc } from './edition-order.mjs';
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -263,6 +264,33 @@ if (weeksPage && !weeksPage.includes('朝夕 · 周览')) fail('weekly index tit
 const curatedWeek = read('weeks/2026-W49/index.html');
 if (curatedWeek && !curatedWeek.includes('英伟达放出新的开放模型')) fail('curated week is missing its lead');
 if (curatedWeek && !curatedWeek.includes('所辑')) fail('curated week is missing 所辑');
+if (!weeksPage.includes('英伟达放出新的开放模型')) fail('weekly index is missing the curated lead');
+const coverage = new Map();
+for (const day of days) {
+  const week = isoWeekId(day.date);
+  if (!coverage.has(week)) coverage.set(week, new Map());
+  if (day.sample) continue;
+  const groups = coverage.get(week);
+  for (const { thread } of orderedStories(day)) {
+    if (!thread) continue;
+    if (!groups.has(thread)) groups.set(thread, new Set());
+    groups.get(thread).add(day.date);
+  }
+}
+for (const [week, groups] of coverage) {
+  const page = read('weeks/' + week + '/index.html');
+  const recurring = [...groups].filter(([, dates]) => dates.size > 1);
+  const linked = weeksPage.includes('weeks/' + week + '/#week-threads');
+  if (linked !== (recurring.length > 0) || linked !== page.includes('id="week-threads"')) {
+    fail('incorrect thread navigation on ' + week);
+  }
+  for (const [slug, dates] of recurring) {
+    const latest = [...dates].sort().at(-1);
+    if (!page.includes('threads/' + slug + '/#day-' + latest)) {
+      fail('missing thread link for ' + week + '/' + slug);
+    }
+  }
+}
 const threadPage = read('threads/hormuz/index.html');
 if (threadPage && !threadPage.includes('朝夕 · 美伊与霍尔木兹')) fail('Hormuz thread title is not 朝夕 · 美伊与霍尔木兹');
 if (threadPage && !threadPage.includes('data-title-en="朝夕 · Iran and Hormuz"')) {

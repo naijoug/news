@@ -63,6 +63,9 @@ declare module '../../scripts/feed.mjs' {
 }
 
 declare module '../../scripts/weeks.mjs' {
+  export function weekThreads<T extends { date: string; part: string; thread?: string }>(
+    stories: T[],
+  ): { slug: string; dates: number; stories: T[] }[];
   export function isoWeekId(iso: string): string;
   export function isoWeekRange(id: string): { start: string; end: string };
   export function isIsoWeek(id: string): boolean;

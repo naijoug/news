@@ -1,7 +1,8 @@
 ---
 import InkLabel from './InkLabel.astro';
 import UiText from './UiText.astro';
-import { dayPath, sectionById, sectionPath, storyPath, type Day } from '../lib/editions';
+import { previewStories } from '../../scripts/edition-order.mjs';
+import { PARTS, partStoryCount, dayPath, sectionById, sectionPath, storyPath, type Day } from '../lib/editions';
 import { href } from '../lib/urls';
 
 interface Props {
@@ -9,13 +10,13 @@ interface Props {
 }
 
 const { days } = Astro.props;
-const PREVIEW = 8;
+
 ---
 
 <ol class="day-index">
   {
     days.map((day, index) => {
-      const shown = day.stories.slice(0, PREVIEW);
+      const shown = previewStories(day.stories);
       const more = day.stories.length - shown.length;
       const dayNumber = String(Number(day.date.slice(8)));
       return (
@@ -59,6 +60,16 @@ const PREVIEW = 8;
             </h2>
           </div>
           <div class="day-body">
+          <div class="edition-links">
+            {PARTS.map((part) => {
+              const count = partStoryCount(day, part.id);
+              return count > 0 && (
+                <a href={href(dayPath(day)) + '#' + part.id}>
+                  <UiText zh={part.zh + ' ' + count + ' 则'} en={part.en + ' · ' + count} />
+                </a>
+              );
+            })}
+          </div>
           <ul class="headline-list">
             {shown.map((story) => {
               const section = sectionById(story.sectionId);
@@ -71,7 +82,8 @@ const PREVIEW = 8;
                       <UiText zh={section.name.zh} en={section.name.en} />
                     </InkLabel>
                   )}
-                  <a class="headline-title" href={href(storyPath(story))}>
+                  <a data-entry={story.date + "/" + story.id} class="headline-title" href={href(storyPath(story))}>
+                    {story.part === 'pm' && <span class="pm-label"><UiText zh="下午" en="PM" /></span>}
                     <span
                       class="copy"
                       data-original={story.originalLang}

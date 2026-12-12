@@ -34,6 +34,8 @@ for (const story of thread.stories) {
   }
 }
 
+const latest = groups.at(-1);
+const prior = groups.at(-2);
 const titleZh = thread.title.zh || thread.slug;
 const titleEn = thread.title.en || thread.slug;
 ---
@@ -60,6 +62,18 @@ const titleEn = thread.title.en || thread.slug;
         en={`${thread.stories.length} stories, earliest first.`}
       />
     </p>
+    {latest && (
+      <div class="edition-links">
+        <a href={'#day-' + latest.date}>
+          <UiText zh={'最新进展 · ' + latest.label} en={'Latest · ' + latest.labelEn} />
+        </a>
+        {prior && (
+          <a href={'#day-' + prior.date}>
+            <UiText zh={'上次报道 · ' + prior.label} en={'Previous · ' + prior.labelEn} />
+          </a>
+        )}
+      </div>
+    )}
   </header>
   {
     groups.length === 0 ? (
@@ -68,7 +82,7 @@ const titleEn = thread.title.en || thread.slug;
       </p>
     ) : (
       groups.map((group) => (
-          <section class="section-group">
+          <section id={'day-' + group.date} class="section-group">
             <h2>
               <a href={href(dayPath({ date: group.date }))}>
                 <UiText zh={group.label} en={group.labelEn} />

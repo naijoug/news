@@ -1,4 +1,5 @@
 ---
+import { getThreadPages } from '../../../lib/catalog';
 import Base from '../../../layouts/Base.astro';
 import InkLabel from '../../../components/InkLabel.astro';
 import Sources from '../../../components/Sources.astro';
@@ -18,10 +19,15 @@ import {
 import { href } from '../../../lib/urls';
 
 export function getStaticPaths() {
-  return getDays().flatMap((day) =>
+  const days = getDays();
+  const previous = new Map<Story, Story>();
+  for (const { stories } of getThreadPages(days)) {
+    for (let i = 1; i < stories.length; i++) previous.set(stories[i], stories[i - 1]);
+  }
+  return days.flatMap((day) =>
     day.stories.map((story) => ({
       params: { date: day.date, id: story.id },
-      props: { day, story },
+      props: { day, story, previous: previous.get(story) },
     })),
   );
 }
@@ -29,9 +35,10 @@ export function getStaticPaths() {
 interface Props {
   day: Day;
   story: Story;
+  previous?: Story;
 }
 
-const { day, story } = Astro.props;
+const { day, story, previous } = Astro.props;
 const section = sectionById(story.sectionId);
 const part = partMeta(story.part);
 const hasZh = Boolean(story.title.zh && story.summary.zh);
@@ -50,7 +57,7 @@ const hasBody = Boolean(story.bodyHtml?.zh || story.bodyHtml?.en);
   current={section?.id as 'tech' | 'world' | 'business' | 'china' | undefined}
   noindex={day.sample}
 >
-  <article class="story-detail">
+  <article class="story-detail" data-story={story.date + '/' + story.id}>
     <header class="page-head">
       <p class="kicker">
         <a href={href(dayPath(day))}>
@@ -66,6 +73,20 @@ const hasBody = Boolean(story.bodyHtml?.zh || story.bodyHtml?.en);
         <UiText zh={part.zh} en={part.en} />
       </p>
       <ThreadLink slug={story.thread} />
+      <div class="edition-links">
+        <button hidden id="save-story" type="button" aria-pressed="false">
+          <span class="save-off"><UiText zh="收藏" en="Save" /></span>
+          <span class="save-on"><UiText zh="已收藏" en="Saved" /></span>
+        </button>
+        <a href={href('search/?list=saved')}><UiText zh="我的收藏" en="My saves" /></a>
+        {hasZh && hasEn && (
+          <label class="compare-control">
+            <input type="checkbox" id="compare-text" />
+            <UiText zh="双语对照" en="Compare languages" />
+          </label>
+        )}
+      </div>
+      <small id="storage-error" hidden><UiText zh="本浏览器无法保存阅读记录。" en="Reading history is unavailable in this browser." /></small>
       <div
         class="copy"
         data-original={story.originalLang}
@@ -109,6 +130,14 @@ const hasBody = Boolean(story.bodyHtml?.zh || story.bodyHtml?.en);
       )
     }
     <Sources sources={story.sources} />
+    {previous && (
+      <p class="permalink">
+        <UiText zh="上次报道" en="Previous coverage" /> · {previous.date} ·{' '}
+        <a href={href(storyPath(previous))}>
+          <UiText zh={previous.title.zh} en={previous.title.en} />
+        </a>
+      </p>
+    )}
     <p class="permalink">
       <a href={href(dayPath(day))}>
         <UiText zh="返回这一天" en="Back to this day" />

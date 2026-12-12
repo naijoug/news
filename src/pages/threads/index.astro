@@ -39,6 +39,9 @@ const threads = getThreadPages().filter((thread) => thread.stories.length > 0);
               <UiText zh={thread.title.zh} en={thread.title.en} />
             </a>
             <span>
+              <a href={href(threadPath(thread.slug)) + '#day-' + thread.stories.at(-1)?.date}>
+                <UiText zh="最新进展" en="Latest" />
+              </a> ·{' '}
               <UiText zh={`${thread.stories.length} 则`} en={`${thread.stories.length} stories`} />
             </span>
           </li>

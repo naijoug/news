@@ -59,6 +59,12 @@ const parts = Object.fromEntries(PARTS.map((part) => [part.id, { zh: part.zh, en
         ))
       }
     </div>
+    <div class="filter-row" role="group" aria-label="阅读记录 / Reading history">
+      <button type="button" data-list=""><UiText zh="所有稿件" en="All stories" /></button>
+      <button type="button" data-list="saved"><UiText zh="我的收藏" en="Saved" /></button>
+      <button type="button" data-list="read"><UiText zh="已读" en="Read" /></button>
+    </div>
+    <p class="local-note"><UiText zh="收藏与已读只保存在当前浏览器。" en="Saves and reading history stay in this browser." /></p>
   </form>
   <p class="search-status" id="search-status" aria-live="polite"></p>
   <ol class="search-hits" id="search-hits"></ol>
@@ -70,6 +76,9 @@ const parts = Object.fromEntries(PARTS.map((part) => [part.id, { zh: part.zh, en
       var list = document.getElementById('search-hits');
       var buttons = form ? form.querySelectorAll('[data-section]') : [];
       var section = '';
+      var filters = form.querySelectorAll('[data-list]');
+      var param = new URLSearchParams(location.search).get('list');
+      var mode = ['saved', 'read'].includes(param) ? param : '';
       var rows = null;
       var loading = null;
 
@@ -131,7 +140,10 @@ const parts = Object.fromEntries(PARTS.map((part) => [part.id, { zh: part.zh, en
         if (!list || !status || !input) return;
         var query = input.value.trim().toLowerCase();
         var en = ui() === 'en';
-        if (!query && !section) {
+        filters.forEach(function (button) {
+          button.setAttribute('aria-pressed', String(button.dataset.list === mode));
+        });
+        if (!query && !section && !mode) {
           list.innerHTML = '';
           status.innerHTML = en
             ? '<span class="ui-en">Type a word, or choose a section.</span>'
@@ -147,21 +159,16 @@ const parts = Object.fromEntries(PARTS.map((part) => [part.id, { zh: part.zh, en
           });
           return;
         }
-        var matched = [];
-        for (var i = 0; i < rows.length; i++) {
-          var row = rows[i];
-          if (section && row.section !== section) continue;
-          if (query && haystack(row).indexOf(query) === -1) continue;
-          matched.push(row);
-          if (matched.length === 80) break;
-        }
-        var count = 0;
-        for (var j = 0; j < rows.length; j++) {
-          var item = rows[j];
-          if (section && item.section !== section) continue;
-          if (query && haystack(item).indexOf(query) === -1) continue;
-          count += 1;
-        }
+        var matching = rows.filter(function (row) {
+          if (section && row.section !== section) return false;
+          if (query && haystack(row).indexOf(query) === -1) return false;
+          if (!mode) return true;
+          try {
+            return localStorage.getItem('zhaoxi:' + mode + ':' + row.date + '/' + row.id) === '1';
+          } catch (e) { return false; }
+        });
+        var count = matching.length;
+        var matched = mode ? matching : matching.slice(0, 80);
         if (count === 0) {
           list.innerHTML = '';
           status.innerHTML = en ? '<span class="ui-en">No matches.</span>' : '<span class="ui-zh">没有相符的条目。</span>';
@@ -208,6 +215,15 @@ const parts = Object.fromEntries(PARTS.map((part) => [part.id, { zh: part.zh, en
           render();
         });
       });
+      filters.forEach(function (button) {
+        button.addEventListener('click', function () {
+          mode = button.dataset.list;
+          history.replaceState(null, '', location.pathname + (mode ? '?list=' + mode : ''));
+          render();
+        });
+      });
+      window.addEventListener('pageshow', render);
+      window.addEventListener('storage', render);
       applyChrome();
       var root = document.documentElement;
       if (window.MutationObserver) {

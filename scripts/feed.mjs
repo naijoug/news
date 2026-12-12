@@ -32,20 +32,20 @@ function cdata(html) {
   return html.replaceAll(']]>', ']]]]><![CDATA[>');
 }
 
-function preferZh(text) {
+function localized(text, lang) {
   if (!text || typeof text !== 'object') return '';
-  return text.zh || text.en || '';
+  return text[lang] || text.zh || text.en || '';
 }
 
-export function renderStoryText(story) {
-  return `${preferZh(story.title)}\n${preferZh(story.summary)}`;
+export function renderStoryText(story, lang = 'zh') {
+  return `${localized(story.title, lang)}\n${localized(story.summary, lang)}`;
 }
 
-export function renderStoryHtml(story) {
+export function renderStoryHtml(story, lang = 'zh') {
   const sources = (story.sources || [])
     .map((source) => `<a href="${xmlEscape(source.url)}">${xmlEscape(source.name)}</a>`)
     .join(' · ');
-  return `<h3>${xmlEscape(preferZh(story.title))}</h3><p>${xmlEscape(preferZh(story.summary))}</p><p>来源：${sources}</p>`;
+  return `<h3>${xmlEscape(localized(story.title, lang))}</h3><p>${xmlEscape(localized(story.summary, lang))}</p><p>${lang === 'en' ? 'Sources: ' : '来源：'}${sources}</p>`;
 }
 
 export function renderRss({ title, link, selfUrl, description, language = 'zh-Hans', items }) {

@@ -9,26 +9,39 @@ interface Props {
 
 const { day } = Astro.props;
 const picks = day.parts.flatMap((part) => part.picks);
+const highlights = day.parts.flatMap((part) => part.picks.slice(0, 1));
+if (highlights.length === 1 && picks.length > 1) highlights.push(picks[1]);
 ---
 
 {
   picks.length > 0 && (
     <section class="picks" aria-labelledby="picks-heading">
       <h2 id="picks-heading">
-        <UiText zh="选题" en="Picks" />
+        <UiText zh="今日必读" en="Today’s highlights" />
       </h2>
       <ol>
-        {picks.map((pick) => (
+        {highlights.map((pick) => (
           <li>
             <a href={href(storyPath(pick.story))}>
               <UiText zh={pick.story.title.zh} en={pick.story.title.en} />
             </a>
             <p class="pick-angle">
-              <UiText zh={pick.angle.zh} en={pick.angle.en} />
+              <UiText zh={pick.story.summary.zh} en={pick.story.summary.en} />
             </p>
           </li>
         ))}
       </ol>
+      <details>
+        <summary><UiText zh="选题与阅读角度" en="Editorial angles" /> · {picks.length}</summary>
+        <ol>
+          {picks.map(({ story, angle }) => (
+            <li>
+              <a href={href(storyPath(story))}><UiText zh={story.title.zh} en={story.title.en} /></a>
+              <p class="pick-angle"><UiText zh={angle.zh} en={angle.en} /></p>
+            </li>
+          ))}
+        </ol>
+      </details>
     </section>
   )
 }

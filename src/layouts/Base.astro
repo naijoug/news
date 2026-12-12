@@ -82,6 +82,7 @@ const atom = absolute('atom.xml');
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     <link rel="alternate" type="application/rss+xml" title="朝夕" href={rss} />
+    <link rel="alternate" type="application/rss+xml" title="Zhaoxi · English" hreflang="en" href={absolute('rss-en.xml')} />
     <link rel="alternate" type="application/atom+xml" title="朝夕" href={atom} />
     <link rel="icon" href={href('favicon.svg')} type="image/svg+xml" />
     <link rel="apple-touch-icon" href={href('apple-touch-icon.png')} />
@@ -110,6 +111,9 @@ const atom = absolute('atom.xml');
       </main>
       <Footer />
     </div>
+    <script>
+      import '../lib/reading';
+    </script>
     <script is:inline>
       (function () {
         document.querySelectorAll('details.version-fold').forEach(function (fold) {

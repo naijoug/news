@@ -58,8 +58,8 @@ const { day, older = null, newer = null, showPermalink = false } = Astro.props;
     )
   }
 </header>
-<DayFeed day={day} />
 <Picks day={day} />
+<DayFeed day={day} />
 {
   (older || newer) && (
     <nav class="pager" aria-label="days">

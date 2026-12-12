@@ -20,11 +20,15 @@ const latest = getDays()[0];
         <UiText zh="订阅 RSS" en="RSS" />
       </a>
       <span aria-hidden="true"> · </span>
+      <a href={href('rss-en.xml')}>English RSS</a>
+      <span aria-hidden="true"> · </span>
       <a href={href('atom.xml')}>Atom</a>
       <span aria-hidden="true"> · </span>
       <a href={href('threads/')}>
         <UiText zh="事件线" en="Threads" />
       </a>
+      <span aria-hidden="true"> · </span>
+      <a href={href('search/?list=saved')}><UiText zh="收藏" en="Saved" /></a>
     </p>
     {
       latest && (

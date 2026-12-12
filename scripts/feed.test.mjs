@@ -65,3 +65,8 @@ test('atom escapes html and uses the nominal UTC time', () => {
   assert.match(atom, /<content type="html">&lt;p&gt;标题 &amp;amp; 摘要&lt;\/p&gt;<\/content>/);
   assert.match(atom, /<category term="科技"\/>/);
 });
+
+test('English RSS prefers English with a fallback for single-language stories', () => {
+  const story = { title: { zh: '中文', en: 'English' }, summary: { zh: '仅有中文' }, sources: [] };
+  assert.equal(renderStoryHtml(story, 'en'), '<h3>English</h3><p>仅有中文</p><p>Sources: </p>');
+});

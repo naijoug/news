@@ -318,7 +318,12 @@ function loadDay(contentRoot: string, file: string): Day {
 
 const DAY_REL_RE = /^\d{4}\/\d{2}\/\d{4}-\d{2}-\d{2}\.json$/;
 
+// Static builds render every story in one process. Reuse the parsed editions
+// across pages, keeping fresh reads for the dev server.
+let buildDays: Day[] | undefined;
+
 export function getDays(): Day[] {
+  if (buildDays) return buildDays;
   const contentRoot = path.join(process.cwd(), 'content');
   const days = walk(contentRoot)
     .filter((file) => DAY_REL_RE.test(path.relative(contentRoot, file).split(path.sep).join('/')))
@@ -327,6 +332,7 @@ export function getDays(): Day[] {
     fail('No days found. Add content/YYYY/MM/YYYY-MM-DD.json');
   }
   days.sort(compareDaysDesc);
+  if (import.meta.env.PROD) buildDays = days;
   return days;
 }
 

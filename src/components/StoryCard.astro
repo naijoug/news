@@ -39,7 +39,7 @@ const hasEn = Boolean(story.title.en && story.summary.en);
       }
       </p>
   </div>
-  <a class="card-link" href={href(storyPath(story))}>
+  <a data-entry={story.date + "/" + story.id} class="card-link" href={href(storyPath(story))}>
     <div
       class="copy"
       data-original={story.originalLang}

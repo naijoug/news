@@ -25,7 +25,7 @@ If Pages is already set to GitHub Actions, publishing a new day does not need an
 
 ## Why Astro
 
-The site is [Astro](https://astro.build/). It turns a handful of page types — the latest day, day archives, story pages, section indexes, weekly reviews, event threads, search, RSS, Atom, sitemap — into static HTML. Search is a small script over a JSON file built with the site. There is no client-side framework. Day files stay plain JSON outside the app, so a writer adds a day by creating one file, or appends the afternoon by editing that file. The build runs only in GitHub Actions.
+The site is [Astro](https://astro.build/). It turns a handful of page types — the date index, day archives, story pages, section indexes, weekly reviews, event threads, search, RSS, Atom, sitemap — into static HTML. Search is a small script over a JSON file built with the site. There is no client-side framework. Day files stay plain JSON outside the app, so a writer adds a day by creating one file, or appends the afternoon by editing that file. The build runs only in GitHub Actions.
 
 Latin text uses self-hosted Fira Code. Chinese text uses self-hosted Noto Serif SC, then the system songti stack. There is no separate i18n framework: the page renders both languages, and a small script plus CSS chooses which one is visible.
 
@@ -197,7 +197,7 @@ Optional, on `am` or `pm`, not on the story. Use it for a content-creation angle
 ]
 ```
 
-`storyId` is a story `id` in **that same** `am` or `pm` block. `angle` is `{ "zh"?, "en"? }`, at least one language, 2–200 characters each. One story may be picked once per block. At most 8 picks. The day page prints them in a short list at the end.
+`storyId` is a story `id` in **that same** `am` or `pm` block. `angle` is `{ "zh"?, "en"? }`, at least one language, 2–200 characters each. One story may be picked once per block. At most 8 picks. The day page shows up to two highlights before the full edition, preferring one per part. Expand Editorial angles to read every pick and its rationale.
 
 `schemas/edition.example.json` shows `thread` and `picks` so the shape is visible. Replace `sample-thread` with a real slug, or delete `thread`. Delete `picks` when there is no angle.
 
@@ -234,9 +234,17 @@ Story `id`s repeat across days, so a weekly pick always names the date. If the f
 
 ### Sample days
 
-`"sample": true` still builds and is labeled 示例 / Sample. Sample days are left out of the RSS feed and the sitemap, and their pages are `noindex`. The files under `content/2026/10/` are samples so the site builds; replace them, or add a later date, when real copy starts. Do not set `sample` on a real day. While every day is a sample, `robots.txt` disallows crawlers.
+`"sample": true` still builds and is labeled 示例 / Sample. Sample days are left out of the RSS feed and the sitemap, and their pages are `noindex`. Only an explicit sample flag marks a placeholder, regardless of its month. Do not set `sample` on a real day. While every day is a sample, `robots.txt` disallows crawlers.
 
-The homepage lists dates, newest first, with up to eight headlines and a count of the rest. Open a date for that day's page: morning is above afternoon.
+The homepage lists dates, newest first. Each date links to its populated morning and afternoon sections. When both have stories, the eight-title preview reserves up to two slots for afternoon stories, preferring underrepresented sections. The day page keeps the full morning and afternoon order.
+
+## Reading and collecting
+
+On a bilingual story, use Compare languages on wide screens or expand the other version on a phone. Saved and read stories are stored in the current browser under a key containing the story date and ID. Find both lists under Search.
+
+[Grok Bot instructions](docs/research/group-daily.md) and the [implementation plan](docs/plans/2026-12-12-grok-news-v1.md) describe the collection workflow. The public [v1 manifest](https://naijoug.github.io/news/grok/v1/manifest.json) links to instructions, recent news, a dated archive, registered threads and the edition schema. These are static snapshots of non-sample days. Collectors supply candidates only.
+
+Editors can run `node scripts/grok-draft.mjs /path/to/batch.json` on an up-to-date checkout. The command prints a proposed edition and a separate report without changing any files. Check flagged links, independent evidence, translations and the latest repository version before accepting a draft. Keep the report outside `content/`.
 
 ### What CI checks
 
@@ -256,7 +264,7 @@ See README.md (“Authoring spec”) and schemas/edition.schema.json.
 
 | Page | URL |
 | --- | --- |
-| Latest day | https://naijoug.github.io/news/ |
+| Date index | https://naijoug.github.io/news/ |
 | One day | https://naijoug.github.io/news/days/2026-10-27/ |
 | One story | https://naijoug.github.io/news/stories/2026-10-27/model-eval/ |
 | Archive | https://naijoug.github.io/news/archive/ |
@@ -270,9 +278,11 @@ See README.md (“Authoring spec”) and schemas/edition.schema.json.
 | 一条事件线 | https://naijoug.github.io/news/threads/hormuz/ |
 | 检索 | https://naijoug.github.io/news/search/ |
 | RSS | https://naijoug.github.io/news/rss.xml |
+| English RSS | https://naijoug.github.io/news/rss-en.xml |
+| Collector manifest | https://naijoug.github.io/news/grok/v1/manifest.json |
 | Atom | https://naijoug.github.io/news/atom.xml |
 
-RSS and Atom list every non-sample story. There is no item cap. `pubDate` is a nominal time: 08:00 Asia/Shanghai for `am`, 16:00 for `pm`. The feed prefers the Chinese title when it exists. The header 订阅 link points at the RSS feed, Atom sits beside it, and both are `link rel="alternate"` in `<head>`.
+RSS and Atom list every non-sample story. There is no item cap. `pubDate` is a nominal time: 08:00 Asia/Shanghai for `am`, 16:00 for `pm`. The default feeds prefer Chinese. English RSS prefers English and falls back to the original language. The header 订阅 link points at the RSS feed, Atom sits beside it, and both are `link rel="alternate"` in `<head>`.
 
 ## Local preview
 

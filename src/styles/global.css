@@ -1573,3 +1573,66 @@ html[data-ui="en"] .day-en {
     grid-template-columns: 1fr;
   }
 }
+
+/* Edition navigation and reader controls */
+.edition-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 1.2rem;
+  align-items: baseline;
+  color: var(--muted);
+  font: 500 .83rem/1.75 var(--sans);
+  margin: .4rem 0 .85rem;
+}
+
+.edition-links a, .edition-links button {
+  color: inherit;
+  font: inherit;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.edition-links :is(a, button):hover { color: var(--ink); border-color: currentColor; }
+.pm-label { font-size: .73rem; color: var(--muted); margin-right: .45rem; }
+.was-read { color: var(--muted); }
+.was-read::before { content: "✓ "; font-size: .78rem; }
+.local-note { color: var(--muted); font-size: .8rem; margin-top: .75rem; }
+.part-block, .section-group { scroll-margin-top: 1rem; }
+.picks { margin: 0 0 2rem; border-block: 1px solid var(--rule); padding-block: 1rem; }
+.picks details { margin-top: 1rem; }
+.picks summary, .compare-control { cursor: pointer; }
+.compare-control { display: none; }
+#save-story[aria-pressed="true"] .save-off,
+#save-story[aria-pressed="false"] .save-on { display: none; }
+
+@media (min-width: 54rem) {
+  .compare-control { display: inline-flex; align-items: center; gap: .3rem; }
+  .story-detail:has(#compare-text:checked) { max-width: none; }
+  .story-detail:has(#compare-text:checked) .copy {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+    overflow-wrap: anywhere;
+  }
+  .story-detail:has(#compare-text:checked) .copy > div { display: block; }
+  .story-detail:has(#compare-text:checked) .copy h1 { font-size: 1.55rem; }
+  .story-detail:has(#compare-text:checked) .version-fold { display: none; }
+}
+
+@media (max-width: 38rem) {
+  .day-row { grid-template-columns: minmax(0, 1fr); }
+  .day-row .day-body { padding: 0; border: 0; }
+  .day-v { writing-mode: horizontal-tb; letter-spacing: .08em; }
+  .v-week { display: inline; margin-left: .8rem; }
+  html[data-ui="en"] .day-en { flex-direction: row; align-items: baseline; gap: .85rem; }
+  .day-num { display: none; }
+  .day-literary { font-size: 1.3rem; }
+  .day-date { display: inline; margin-left: .65rem; }
+  html[data-ui="en"] .day-date { display: none; }
+  .headline-title { overflow-wrap: anywhere; }
+  .edition-links { gap: .3rem .9rem; }
+}

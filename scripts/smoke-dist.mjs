@@ -52,6 +52,8 @@ const required = [
   'sections/business/index.html',
   'sections/china/index.html',
   'rss.xml',
+  'rss-en.xml',
+  'grok/v1/manifest.json',
   'atom.xml',
   'search-index.json',
   'search/index.html',
@@ -279,6 +281,33 @@ if (real.length === 0) {
 } else if (!/Sitemap:/.test(robots)) {
   fail('robots.txt is missing a sitemap');
 }
+
+// Public collector files must match the same build as the reading pages.
+const manifest = JSON.parse(read('grok/v1/manifest.json'));
+const publicDays = days.filter((day) => !day.sample);
+const archive = JSON.parse(read('grok/v1/archive.json'));
+const recent = JSON.parse(read('grok/v1/recent.json'));
+if (manifest.mode !== 'read-only' || manifest.version !== 1) fail('invalid collector version');
+if (manifest.latestDate !== (publicDays[0]?.date ?? null)) fail('incorrect latest collector date');
+if (archive.length !== publicDays.length) fail('collector archive length differs');
+const expected = publicDays.filter((day) => Date.parse(manifest.latestDate) - Date.parse(day.date) < 7 * 86400000);
+if (recent.map((day) => day.date).join() !== expected.map((day) => day.date).join()) fail('collector window differs');
+if (!read('grok/v1/instructions.txt').includes('不得修改仓库')) fail('collector must be read-only');
+for (const key of ['schema', 'threads', 'recent', 'archive', 'instructions']) {
+  if (!manifest[key]?.includes('/news/grok/v1/')) fail('missing collector base path for ' + key);
+}
+for (const day of publicDays) {
+  const copy = JSON.parse(read('grok/v1/days/' + day.date + '.json'));
+  if (copy.sample || copy.date !== day.date || JSON.stringify(copy.am) !== JSON.stringify(day.am) ||
+      JSON.stringify(copy.pm) !== JSON.stringify(day.pm)) fail('incorrect collector edition ' + day.date);
+  for (const part of ['am', 'pm']) {
+    const anchor = 'days/' + day.date + '/#' + part;
+    if (partHasStories(day[part]) !== home.includes(anchor)) fail('wrong day navigation ' + anchor);
+  }
+}
+const english = read('rss-en.xml');
+if (!english.includes('<language>en</language>') ||
+    english.split('<item>').length !== rss.split('<item>').length) fail('English RSS differs');
 
 if (failures.length > 0) {
   console.error('Smoke test failed:');

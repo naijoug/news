@@ -1,6 +1,7 @@
 /// <reference types="astro/client" />
 
 declare module '../../scripts/edition-order.mjs' {
+  export function previewStories<T extends { part: string; sectionId: string }>(stories: T[]): T[];
   export function compareDaysDesc<T extends { date: string }>(a: T, b: T): number;
 }
 
@@ -41,8 +42,8 @@ declare module '../../scripts/feed.mjs' {
   export function xmlEscape(value: string): string;
   export function storyPubDate(date: string, part: string): string;
   export function storyPubISO(date: string, part: string): string;
-  export function renderStoryText(story: FeedStory): string;
-  export function renderStoryHtml(story: FeedStory): string;
+  export function renderStoryText(story: FeedStory, lang?: 'zh' | 'en'): string;
+  export function renderStoryHtml(story: FeedStory, lang?: 'zh' | 'en'): string;
   export function renderRss(input: {
     title: string;
     link: string;

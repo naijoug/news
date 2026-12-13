@@ -1,0 +1,331 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-13",
+  "am": {
+    "tech": [
+      {
+        "id": "anthropic-ai-rd-risk-uncertain",
+        "originalLang": "en",
+        "title": {
+          "zh": "Anthropic将自动化AI研发风险上调为“不确定”，下一代预训练推迟至1月",
+          "en": "Anthropic raises automated AI R&D risk to 'uncertain', pushes next pretraining to January"
+        },
+        "summary": {
+          "zh": "Anthropic于12月10日更新风险报告：内部“Model 7”能力大幅提升，自动化AI研发的灾难性风险评级由“低”调为“不确定”，失准风险仍为“低”但较8月上升。",
+          "en": "In a Dec. 10 update to its August Risk Report, Anthropic moved catastrophic risk from automated AI R&D from 'low' to 'uncertain' after its internal Model 7, and said misalignment risk remains 'low' but has risen."
+        },
+        "body": {
+          "zh": "触发这次上调的是内部代号“Model 7”的模型：它比8月风险报告覆盖的模型强得多，已出现从头到尾产出可投产研发改进的早期案例，但仍不能完全从零训练出下一代模型。\n\nAnthropic的应对措施包括：\n\n- 下一代前沿模型的预训练由11月推迟到2027年1月，以加强权重安全与对齐，进展不足还可能继续推迟；\n- 新前沿模型用于能力研究前设14天等待期；\n- 公司还承认，目前没有任何前沿开发者能阻止资源最充足的攻击者窃取模型权重。\n\n这次更新发布于周四（12月10日），本刊此前未收录，特此补记。来源：[Anthropic](https://www.anthropic.com/news/risk-report-updates)、[Lumo](https://lumofyi.com/en/daily/2026-12-12/)。",
+          "en": "The trigger is an internal model Anthropic calls Model 7, substantially more capable than those covered in August, with early cases of models producing production-ready R&D improvements end to end, though they still cannot fully train a successor from scratch.\n\nAnthropic's response:\n\n- Pretraining of its next frontier model moves from November to at least January 2027 to improve weight security and alignment, with further delay possible.\n- A 14-day wait before new frontier models are used for capabilities research.\n- It also says no frontier developer can yet stop the best-resourced attackers from stealing model weights.\n\nThe update was published Dec. 10 and had not yet appeared here. Sources: [Anthropic](https://www.anthropic.com/news/risk-report-updates), [Lumo](https://lumofyi.com/en/daily/2026-12-12/)."
+        },
+        "sources": [
+          {
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com/news/risk-report-updates",
+            "lang": "en"
+          },
+          {
+            "name": "Lumo",
+            "url": "https://lumofyi.com/en/daily/2026-12-12/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "xianyu-bans-foreign-ai-accounts",
+        "originalLang": "zh",
+        "title": {
+          "zh": "闲鱼禁止境外大模型账号、Token与API中转交易",
+          "en": "Xianyu bans trading of foreign AI model accounts, tokens and API relays"
+        },
+        "summary": {
+          "zh": "闲鱼发布AI商品治理公告，明确禁止境外大模型账号买卖、API密钥与中转交易、AI越狱工具、深度伪造工具等六类商品，违规将删帖、封号。",
+          "en": "Alibaba's secondhand marketplace Xianyu banned six categories of AI listings, including foreign AI model accounts, API keys and relay services, jailbreak tools and deepfake tools, with takedowns and account bans for violators."
+        },
+        "sources": [
+          {
+            "name": "IT之家",
+            "url": "https://www.ithome.com/1/040/798.htm",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "kyiv-car-bomb-zaporizhzhia-buses",
+        "originalLang": "en",
+        "title": {
+          "zh": "基辅汽车炸弹炸死一名准将，俄军袭击扎波罗热两辆公交致至少25死",
+          "en": "Kyiv car bomb kills a general; Russian strikes on Zaporizhzhia buses kill at least 25"
+        },
+        "summary": {
+          "zh": "节日停火刚敲定，周五基辅市中心汽车爆炸炸死北方作战司令部副司令瑟琴科准将等4人；数小时后俄军打击扎波罗热两辆客车，至少25人遇难。泽连斯基同日回击鲁比奥“不知感恩”的指责。",
+          "en": "Just as holiday truces were agreed, a car bomb in central Kyiv on Friday killed Brig. Gen. Serhii Sirchenko and three others; hours later Russian strikes on two buses in Zaporizhzhia killed at least 25. Zelensky also hit back at Rubio's 'ingratitude' charge."
+        },
+        "body": {
+          "zh": "**新进展**：上一期报道了特朗普与普京通话、敲定两段节日停火和3404人换俘。停火生效前，暴力仍在升级。\n\n路透社报道，12月11日（周五），基辅市中心一辆汽车爆炸，乌克兰“北方”作战司令部副司令、“乌克兰英雄”谢尔希·瑟琴科准将，以及两名校级军官和一名前国民警卫队员遇难。乌克兰安全局称这是俄罗斯破坏乌政局稳定的恐怖行动；据IntelliNews，泽连斯基称安全局已锁定一名经波兰逃往白俄罗斯的嫌疑人。俄方未予置评。\n\n数小时后，俄军打击扎波罗热两辆载客公交车，至少25人死亡，泽连斯基称之为“疯狂而野蛮”。\n\n另据《乌克兰真理报》，泽连斯基在接受天空新闻采访时回应美国国务卿鲁比奥的“不知感恩”指责：“我们的人民在付出最高代价——生命。”他说，乌克兰在保卫欧洲、美国和北约，“这场战争不是客套话”。",
+          "en": "**What's new**: the last edition covered the Trump–Putin call that set two holiday truces and a 3,404-person prisoner swap. Before any truce begins, the violence escalated.\n\nReuters reports that on Friday, Dec. 11, a car bomb in central Kyiv killed Brig. Gen. Serhii Sirchenko, a Hero of Ukraine and deputy commander of Operational Command North, along with two senior officers and a former national guardsman. The SBU called it part of a Russian campaign to destabilize Ukraine; per IntelliNews, Zelensky said a suspect who fled via Poland to Belarus had been identified. Russia did not comment.\n\nHours later, Russian strikes on two passenger buses in Zaporizhzhia killed at least 25 people, which Zelensky called 'insane and savage'.\n\nSeparately, Ukrainska Pravda reports Zelensky told Sky News, in response to Secretary of State Marco Rubio's ingratitude charge, that 'our people pay the highest price – they lose lives', adding that Ukraine is defending Europe, the US and NATO."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/3fec1b0a85a0/world/europe/russian-strikes-kill-six-ukraine-hit-kyiv-bridge-2026-12-11/",
+            "lang": "en"
+          },
+          {
+            "name": "Ukrainska Pravda",
+            "url": "https://www.pravda.com.ua/eng/news/2026/12/12/8067462/",
+            "lang": "en"
+          },
+          {
+            "name": "IntelliNews",
+            "url": "https://www.intellinews.com/zelenskiy-says-sbu-identified-suspect-in-kyiv-car-bombing-that-killed-ukrainian-general/",
+            "lang": "en"
+          }
+        ],
+        "thread": "ukraine-talks"
+      },
+      {
+        "id": "hormuz-supertanker-mine-fire",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：伊朗革命卫队称载油超200万桶的超级油轮在霍尔木兹触雷起火",
+          "en": "Update: IRGC says supertanker carrying over 2 million barrels hit a mine in Hormuz and caught fire"
+        },
+        "summary": {
+          "zh": "伊朗革命卫队海军周六称，一艘载有逾200万桶原油的超级油轮周五夜在霍尔木兹海峡南部航线触雷起火，机舱严重受损后被弃置；船名和船员情况未公布。",
+          "en": "Iran's IRGC navy said Saturday that a supertanker carrying more than 2 million barrels of crude struck a naval mine on a southern Hormuz route on Friday night, caught fire and was abandoned with severe engine-room damage. It did not name the ship or say what happened to the crew."
+        },
+        "body": {
+          "zh": "**新进展**：这是继英国海事机构报告一艘出海油轮遭不明发射物击中之后的又一起事件，且涉事船只为满载的超级油轮。\n\n据伊朗国际和阿纳多卢通讯社，革命卫队海军声明称，油轮在海峡南部航线触雷后爆炸起火，机舱严重受损，被弃置于海峡南岸附近水域。财联社援引声明称，革命卫队还指责美方要求油轮不公开触雷事件，以营造海峡通航正常的假象。\n\n背景：美国正对伊朗港口实施海上封锁；伊朗此前宣布，自2027年1月1日起，停靠以色列港口的船只两年内不得通过霍尔木兹海峡。",
+          "en": "**What's new**: after a UKMTO report of an outbound tanker hit by an unknown projectile, this is a laden supertanker.\n\nIran International and Anadolu report the IRGC navy said the ship exploded and caught fire after hitting a mine on a southern route, suffered severe engine-room damage and was abandoned near the strait's southern shore. Cailian Press, citing the statement, adds that the IRGC accused the US of asking the tanker to keep the incident quiet to make traffic look normal.\n\nContext: the US is blockading Iranian ports, and Iran says that from Jan. 1, 2027, ships calling at Israeli ports will be barred from Hormuz for two years."
+        },
+        "sources": [
+          {
+            "name": "Iran International",
+            "url": "https://www.iranintl.com/en/202612122353",
+            "lang": "en"
+          },
+          {
+            "name": "Anadolu Agency",
+            "url": "https://www.aa.com.tr/en/middle-east/supertanker-catches-fire-after-striking-naval-mine-in-hormuz-irans-irgc/4156705",
+            "lang": "en"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2560581",
+            "lang": "zh"
+          }
+        ],
+        "thread": "hormuz"
+      },
+      {
+        "id": "drc-ebola-tops-13000",
+        "originalLang": "en",
+        "title": {
+          "zh": "刚果（金）埃博拉确诊破1.3万例，东部战火阻碍防疫",
+          "en": "DR Congo Ebola cases top 13,000 as fighting hampers the response"
+        },
+        "summary": {
+          "zh": "据联合国新闻，自5月暴发以来，刚果（金）已确诊13037例、死亡6495例，病死率近50%；伊图里省难民营周边的交火正严重干扰防疫。",
+          "en": "UN News says DR Congo has recorded 13,037 confirmed Ebola cases and 6,495 deaths since May, a fatality rate near 50%, as fighting around a displacement camp in Ituri disrupts the response."
+        },
+        "body": {
+          "en": "UN senior Ebola coordinator Julien Harneis reported fighting and artillery around the Plaine de Savo camp in Ituri, which shelters tens of thousands; the hospital in nearby Fataki received 18 wounded civilians.\n\nMore than 80 new cases were reported in 24 hours (41 in North Kivu, 39 in Ituri, one in Tshopo), up from 68 the day before, along with 50 confirmed deaths. Five of the eight affected provinces reported no new cases that day. Source: [UN News](https://news.un.org/en/story/2026/12/1168991)."
+        },
+        "sources": [
+          {
+            "name": "UN News",
+            "url": "https://news.un.org/en/story/2026/12/1168991",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "openai-q4-revenue-miss",
+        "originalLang": "en",
+        "title": {
+          "zh": "《华尔街日报》：OpenAI 11月几乎各业务线均未达标，企业产品落后季度目标42%",
+          "en": "WSJ: OpenAI trailed Q4 targets in nearly every segment in November; business product 42% behind"
+        },
+        "summary": {
+          "zh": "据《华尔街日报》披露的内部财务数据，OpenAI企业产品落后第四季度目标42%，11月对重点客户销售明显下滑，广告也未达标。高管承认GPT-6.2 Astra反响不佳，寄望新模型提振增长。",
+          "en": "Leaked financials reported by the WSJ show OpenAI's business product 42% behind its Q4 goal, with November sales to key customers down sharply and ads lagging. Executives acknowledged GPT-6.2 Astra's poor reception and hope a new model reaccelerates growth."
+        },
+        "body": {
+          "en": "TNW, citing the Journal and Bloomberg, notes an earlier WSJ report that OpenAI ended November about 20% below its annualized-revenue target, which had stalled around $50bn. OpenAI released GPT-6.3 Astra this week partly to recover from the uneven launch of its predecessor, and Bloomberg says it has lowered its funding and valuation targets for a new round.\n\nCailian Press separately reports OpenAI has told IPO bankers it is optimistic about listing in the first half of 2027. TNW says it has not independently verified the WSJ figures."
+        },
+        "sources": [
+          {
+            "name": "The Next Web",
+            "url": "https://thenextweb.com/news/openai-missed-its-enterprise-sales-target-by-42-wsj-reports",
+            "lang": "en"
+          },
+          {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+            "lang": "en"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2560581",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-grain-output-2026",
+        "originalLang": "zh",
+        "title": {
+          "zh": "2026年全国粮食产量14446.9亿斤，单产首次突破400公斤",
+          "en": "China's 2026 grain output hits 722 million tonnes; yield tops 400 kg per mu for the first time"
+        },
+        "summary": {
+          "zh": "国家统计局数据：2026年全国粮食总产量14446.9亿斤，比上年增加149.4亿斤、增长1.0%，连续3年在1.4万亿斤以上；单产402.7公斤/亩，首次突破400公斤。",
+          "en": "China's statistics bureau says 2026 grain output was 1.44469 trillion jin (about 722 million tonnes), up 1.0%, the third straight year above 1.4 trillion jin; yield reached 402.7 kg per mu, topping 400 kg for the first time."
+        },
+        "sources": [
+          {
+            "name": "中国政府网",
+            "url": "https://www.gov.cn/lianbo/202612/content_7088412.htm",
+            "lang": "zh"
+          },
+          {
+            "name": "国家统计局",
+            "url": "https://www.stats.gov.cn/sj/sjjd/202612/t20261211_1966058.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "a-share-equity-etf-inflows",
+        "originalLang": "zh",
+        "title": {
+          "zh": "9月28日以来股票型ETF净流入超8700亿元",
+          "en": "Equity ETFs in China have drawn over 870 billion yuan since Sept. 28"
+        },
+        "summary": {
+          "zh": "据财联社，自9月28日以来股票型ETF合计净流入超8700亿元，多只宽基ETF规模快速扩大，并频繁出现在上市公司前十大股东名单中，成为重要加仓力量。",
+          "en": "Cailian Press says Chinese equity ETFs have taken in a net 870 billion yuan or more since Sept. 28, swelling broad-based funds that now often appear among listed companies' top-ten shareholders."
+        },
+        "sources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2560581",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "mof-more-proactive-fiscal-2027",
+        "originalLang": "zh",
+        "title": {
+          "zh": "财政部：明年实施更加积极有效的财政政策，继续发行超长期特别国债",
+          "en": "Finance ministry: a more proactive fiscal policy next year, with more ultra-long special bonds"
+        },
+        "summary": {
+          "zh": "财政部党组会议传达中央经济工作会议精神，强调明年保持适当的赤字、债务规模和支出强度，发行超长期特别国债支持“两重”“两新”；国资委同日要求央企聚焦“十五五”重大工程扩大有效投资。",
+          "en": "China's finance ministry pledged a more proactive fiscal policy for 2027, with appropriate deficit and debt levels and ultra-long special treasury bonds; the SOE regulator urged more investment in major Five-Year Plan projects."
+        },
+        "body": {
+          "zh": "据财联社早报，财政部部长蓝佛安12月11日主持党组会议，研究落实中央经济工作会议部署。会议提出明年实施更加积极有效的财政政策，保持适当的财政赤字、债务规模和财政支出强度，发行超长期特别国债，支持“两重”建设和“两新”工作。\n\n国务院国资委党委同日召开扩大会议，要求国资央企支撑扩大内需，聚焦“十五五”重大工程、“六张网”建设和“两重”“两新”等领域扩大有效投资，推动消费扩容提质，并抓好新一轮国资国企改革方案实施。\n\n这是上期“中央经济工作会议闭幕”“国常会部署落实”之后，部委层面的具体表态。"
+        },
+        "sources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2560581",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "cold-wave-level-4-response",
+        "originalLang": "zh",
+        "title": {
+          "zh": "五省启动国家低温雨雪冰冻四级应急响应，14至15日为最强时段",
+          "en": "China activates level-4 emergency response for freezing rain and snow in five provinces"
+        },
+        "summary": {
+          "zh": "应急管理部12月12日18时针对安徽、河南、湖北、湖南、贵州启动国家低温雨雪冰冻灾害四级应急响应；中国气象局启动Ⅲ级应急响应。河南中南部、湖北西部局地有大暴雪，湖北、湖南、贵州部分地区有冻雨。",
+          "en": "China's emergency ministry activated a national level-4 response for freezing rain and snow in Anhui, Henan, Hubei, Hunan and Guizhou at 6 p.m. Dec. 12; the weather service raised a level-III alert, with heavy snow and freezing rain expected to peak Dec. 14–15."
+        },
+        "sources": [
+          {
+            "name": "应急管理部",
+            "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261212_742443.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "中国气象局",
+            "url": "https://www.cma.gov.cn/2011xwzx/2011xqxxw/2011xqxyw/202612/t20261212_8189557.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "2027-resident-medical-insurance-400",
+        "originalLang": "zh",
+        "title": {
+          "zh": "2027年居民医保个人缴费定为400元，最低标准三年不涨",
+          "en": "Resident health insurance premium set at 400 yuan for 2027, unchanged for a third year"
+        },
+        "summary": {
+          "zh": "全国医疗保障工作会议12日召开，明确2027年居民医保个人缴费400元；将探索用职工医保个人账户购买商业健康保险。新版医保目录新增107种药品，自2027年1月1日起执行。",
+          "en": "China's national health-insurance work conference set 2027 resident premiums at 400 yuan, unchanged at the minimum for a third year, and will explore letting employee accounts buy commercial health insurance. The new drug list, adding 107 drugs, takes effect Jan. 1, 2027."
+        },
+        "sources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2560581",
+            "lang": "zh"
+          },
+          {
+            "name": "网易新闻（伊金霍洛发布）",
+            "url": "https://c.m.163.com/news/a/LE0OVGRH0534ADHZ.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "nanjing-memorial-day-13th",
+        "originalLang": "zh",
+        "title": {
+          "zh": "今天是第13个南京大屠杀死难者国家公祭日",
+          "en": "China marks its 13th National Memorial Day for Nanjing Massacre victims"
+        },
+        "summary": {
+          "zh": "12月13日是第13个南京大屠杀死难者国家公祭日。1937年侵华日军攻占南京后屠杀30万同胞；江苏学者近日比对日军日记手写稿发现，出版本遭大面积篡改。",
+          "en": "Dec. 13 is China's 13th National Memorial Day for the Nanjing Massacre, in which Japanese troops killed some 300,000 people in 1937. Jiangsu scholars report that a published Japanese soldier's diary was heavily altered from the handwritten original."
+        },
+        "sources": [
+          {
+            "name": "扬子晚报·紫牛新闻",
+            "url": "https://www.yangtse.com/news/txs/202612/t20261213_421689.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "openai-q4-revenue-miss",
+        "angle": {
+          "zh": "一边发布最强模型，一边被曝营收大幅不达标：AI“靠发模型拉增长”的商业模式还能撑多久？",
+          "en": "Flagship launches versus missed revenue: how long can 'growth by model release' carry an AI company toward an IPO?"
+        }
+      },
+      {
+        "storyId": "xianyu-bans-foreign-ai-accounts",
+        "angle": {
+          "zh": "从闲鱼禁售看国内“AI中转”灰色产业链：谁在买、谁在卖、风险在哪。",
+          "en": "What Xianyu's ban reveals about China's gray market for relayed access to foreign AI models."
+        }
+      }
+    ]
+  }
+}

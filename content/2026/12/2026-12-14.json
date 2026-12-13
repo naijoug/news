@@ -1,0 +1,276 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-14",
+  "lead": {
+    "zh": "G20迈阿密峰会开幕在即，习近平抵美、越美贸易协定周一签署；伊朗称霍尔木兹一天五船触雷，美军否认；OpenAI公布扩展黎曼猜想机器证明。",
+    "en": "Leaders converge on Miami for the G20 as Xi lands and a US-Vietnam deal is set; Iran claims five mine strikes in Hormuz, which the US denies; OpenAI posts a machine-checked ERH proof."
+  },
+  "am": {
+    "tech": [
+      {
+        "id": "openai-erh-abc-lean-proofs",
+        "originalLang": "en",
+        "title": {
+          "en": "OpenAI posts Lean-checked proofs of the extended Riemann hypothesis and abc conjecture",
+          "zh": "OpenAI公布扩展黎曼猜想与abc猜想的Lean形式化证明"
+        },
+        "summary": {
+          "en": "OpenAI released 12 new AI-written manuscripts, including a 145-page proof of the extended Riemann hypothesis. Independent Lean checks by Waterloo's Michael Rubinstein and MIT's Andrew Sutherland passed, but mathematicians say human understanding is still far off.",
+          "zh": "OpenAI发布12篇AI撰写的新论文，其中包括145页的扩展黎曼猜想证明。滑铁卢大学Rubinstein和MIT的Sutherland独立用Lean验证全部通过，但数学家称人类真正读懂还早。"
+        },
+        "body": {
+          "en": "On Dec. 12 OpenAI added 12 manuscripts to its openai/math repository, among them *The extended Riemann hypothesis for Dedekind zeta functions* (dated Dec. 11, 145 pages) with a full Lean formalization. The classical Riemann Hypothesis is the special case of the rational numbers.\n\n- **Rubinstein (Waterloo):** his check of the formal proof (1,083 files, ~200,000 lines resting only on Mathlib) is complete and every check passed, including kernel replay and five independent proof checkers. [Source](https://www.math.uwaterloo.ca/~mrubinst/openai_erh/)\n- **Sutherland (MIT):** three of four abc-conjecture challenges, including the classical and effective forms, pass every check; one fails a comparator test over an auxiliary lemma. He stresses the checks cover the Lean statements, not whether they match the papers' claims. [Source](https://math.mit.edu/~drew/abc/)\n- **Reaction:** number theorist Abhishek Saha called the ERH proof \"a psychedelic dream conjured up by a superhuman AI,\" noting it leans on two other long AI-generated papers, per [The Decoder](https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/).\n\nThe release lands amid a wave of AI proof claims, including Anthropic mathematician Levent Alpöge's earlier announcements; the Clay Institute has said formal correctness alone is not enough without careful human review.",
+          "zh": "12月12日，OpenAI在其openai/math代码库新增12篇论文，其中《Dedekind zeta函数的扩展黎曼猜想》（落款12月11日，145页）附完整Lean形式化证明。经典黎曼猜想是其在有理数域上的特例。\n\n- **Rubinstein（滑铁卢大学）**：对形式化证明（1083个文件、约20万行，仅依赖Mathlib）的检查已完成，包括内核重放和五个独立校验器在内全部通过。[来源](https://www.math.uwaterloo.ca/~mrubinst/openai_erh/)\n- **Sutherland（MIT）**：abc猜想四项挑战中三项（含经典形式和有效形式）全部通过，一项因辅助引理在比对测试中未通过。他强调验证的是Lean中的陈述本身，是否与论文主张完全一致是另一回事。[来源](https://math.mit.edu/~drew/abc/)\n- **反应**：据[The Decoder](https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/)，数论学家Abhishek Saha称这份证明\"像超人AI召唤出的迷幻之梦\"，且依赖另外两篇冗长的AI论文。\n\n此前Anthropic数学家Levent Alpöge等人也提出过类似主张；克雷数学研究所表示，仅有形式正确还不够，仍需人类细致审阅。"
+        },
+        "sources": [
+          {
+            "name": "Michael Rubinstein, University of Waterloo",
+            "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/",
+            "lang": "en"
+          },
+          {
+            "name": "Andrew Sutherland, MIT",
+            "url": "https://math.mit.edu/~drew/abc/",
+            "lang": "en"
+          },
+          {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "openrouter-state-of-ai-open-weight-78",
+        "originalLang": "en",
+        "title": {
+          "en": "OpenRouter: open-weight models now handle 78% of tokens, but closed models keep most spend",
+          "zh": "OpenRouter年报：开源权重模型占78%的token，但花费仍流向闭源模型"
+        },
+        "summary": {
+          "en": "OpenRouter's State of AI 2026 counts 3.13 quadrillion tokens, 25x last year. Agentic keys sent 79% of tokens by November; open-weight models hit 78% of tokens, yet closed models still take nearly three-quarters of spend. DeepSeek led October token share at 30.6%.",
+          "zh": "OpenRouter《2026 AI现状》统计全年3.13千万亿token，是去年的25倍。到11月，智能体调用占79%的token；开源权重模型token占比达78%，但闭源模型仍拿走近四分之三的花费。10月DeepSeek以30.6%的份额居首。"
+        },
+        "sources": [
+          {
+            "name": "OpenRouter",
+            "url": "https://openrouter.ai/state-of-ai/2026",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "hormuz-five-tankers-centcom-denies",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "en": "Update: IRGC claims five tankers hit mines in Hormuz in one day; CENTCOM says lanes are clear",
+          "zh": "更新：伊朗革命卫队称霍尔木兹一天内五艘油轮触雷，美军中央司令部否认"
+        },
+        "summary": {
+          "en": "New since Saturday: the IRGC Navy said two more tankers struck mines late Sunday, bringing the day's total to five, and accused them of breaking Iran's transit rules. US Central Command said no ship has hit a mine in the recognized lanes, which US forces cleared.",
+          "zh": "相比周六的新进展：伊朗革命卫队海军称周日晚又有两艘油轮触雷，当天累计五艘，并指其违反伊朗通行规则。美军中央司令部则称，在国际公认航道内从未有船触雷，主航道早已被美军清扫。"
+        },
+        "body": {
+          "en": "According to [Anadolu](https://www.aa.com.tr/en/middle-east/iran-says-5-vessels-hit-mines-in-hormuz-in-single-day-us-disputes-claim/4157551), citing state broadcaster IRIB, one tanker hit a mine north of Ghanam Island and another in the eastern part of the strait, both causing explosions and fires. The IRGC did not name the vessels or give crew details, and said it holds \"operational control\" over the whole strait.\n\nCENTCOM wrote on X: \"No ships have ever hit sea mines while transiting internationally recognized traffic lanes in the Strait of Hormuz,\" adding that the primary routes were cleared earlier this year and remain clear. Iran says the ships were on unauthorized routes, which may explain the gap between the two accounts.",
+          "zh": "据[阿纳多卢通讯社](https://www.aa.com.tr/en/middle-east/iran-says-5-vessels-hit-mines-in-hormuz-in-single-day-us-disputes-claim/4157551)援引伊朗国家广播电视台报道，一艘油轮在加纳姆岛以北触雷，另一艘在海峡东部触雷，均引发爆炸和火灾。革命卫队未公布船名和船员情况，并称对整个海峡保持\"作战控制\"。\n\n美军中央司令部在X上表示，\"在霍尔木兹海峡国际公认航道通行的船只从未触雷\"，主航道今年早些时候已被清扫且至今畅通。伊朗方面称这些船走的是\"未经授权的航线\"，这或许是双方说法不一的原因。"
+        },
+        "sources": [
+          {
+            "name": "Anadolu Agency",
+            "url": "https://www.aa.com.tr/en/middle-east/iran-says-5-vessels-hit-mines-in-hormuz-in-single-day-us-disputes-claim/4157551",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "g20-miami-vance-globalism-over",
+        "originalLang": "en",
+        "title": {
+          "en": "As leaders reach Miami for the G20, Vance tells CEOs 'the era of globalism is over'",
+          "zh": "各国领导人抵达迈阿密出席G20，万斯对企业高管称\"全球化时代已经结束\""
+        },
+        "summary": {
+          "en": "At a G20 Business Roundtable at Trump's Doral resort, Vance urged executives to hire Americans \"before you even think to look overseas.\" Modi, Carney, Sheinbaum and others arrived Sunday; Trump said Putin will join \"through Zoom.\"",
+          "zh": "在特朗普多拉尔度假村举行的G20商业圆桌会上，万斯要求高管\"在考虑海外之前\"先雇用美国工人。莫迪、卡尼、辛鲍姆等人周日抵达；特朗普称普京将\"通过Zoom\"参会。"
+        },
+        "body": {
+          "en": "Per [AFP](https://www.afp.com/en/vance-tells-us-executives-g20-era-globalism-over), Vance called for \"economic patriotism\" and warned executives that if workers do not share in prosperity \"we're going to get socialism.\" JPMorgan's Jamie Dimon, Apple's Tim Cook and Anthropic's Dario Amodei attended. AFP framed the speech as an early move in the 2028 Republican race.\n\n[RTHK](https://news.rthk.hk/rthk/en/component/k2/1881391-20261214.htm) reports trade tensions and the Ukraine war will top the agenda. Zelensky was not invited; Trump said he \"is not a member of the G20.\"",
+          "zh": "据[法新社](https://www.afp.com/en/vance-tells-us-executives-g20-era-globalism-over)报道，万斯呼吁\"经济爱国主义\"，并警告若工人不能分享繁荣，\"我们就会走向社会主义\"。摩根大通戴蒙、苹果库克和Anthropic的阿莫代伊在场。法新社认为这是万斯为2028年共和党初选造势。\n\n[香港电台](https://news.rthk.hk/rthk/en/component/k2/1881391-20261214.htm)称，贸易摩擦和乌克兰战争将是峰会焦点。泽连斯基未获邀请，特朗普称他\"不是G20成员\"。"
+        },
+        "sources": [
+          {
+            "name": "AFP",
+            "url": "https://www.afp.com/en/vance-tells-us-executives-g20-era-globalism-over",
+            "lang": "en"
+          },
+          {
+            "name": "RTHK",
+            "url": "https://news.rthk.hk/rthk/en/component/k2/1881391-20261214.htm",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "vietnam-zero-tariffs-us-deal",
+        "originalLang": "en",
+        "title": {
+          "en": "Greer: Vietnam will cut tariffs on all US industrial goods to zero in deal signed Monday",
+          "zh": "格里尔：越南将把美国工业品关税降至零，协议周一签署"
+        },
+        "summary": {
+          "en": "USTR Jamieson Greer told Fox News Sunday that Vietnam will scrap tariffs on all US industrial goods and almost all farm goods. Trump and To Lam sign Monday at the G20; the US rate on Vietnamese goods was not disclosed (a 20% cap was floated earlier).",
+          "zh": "美国贸易代表格里尔在福克斯《周日新闻》表示，越南将取消所有美国工业品和几乎全部农产品关税。特朗普与苏林将于周一在G20期间签署协议；美方对越南商品的税率未公布（此前曾提出20%上限）。"
+        },
+        "sources": [
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/world-news/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-us-trade-chief-says-5084018",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "futures-up-oracle-micron-week",
+        "originalLang": "en",
+        "title": {
+          "en": "US futures edge up Sunday night ahead of Oracle, Micron and retail sales week",
+          "zh": "美股期货周日晚小幅走高，本周迎甲骨文、美光财报和零售数据"
+        },
+        "summary": {
+          "en": "S&P 500 and Dow futures rose about 0.4% at the Sunday open after a roughly 3% weekly drop. Oracle reports Monday, PPI comes Tuesday, retail sales Wednesday, and Micron, which guided to a record ~$61.5B quarter, reports Thursday.",
+          "zh": "上周美股跌约3%后，周日晚开盘标普500和道指期货涨约0.4%。甲骨文周一发财报，周二公布PPI，周三零售销售，周四美光发财报（此前指引季度营收约615亿美元，将创纪录）。"
+        },
+        "sources": [
+          {
+            "name": "X News",
+            "url": "https://x.com/i/trending/2132259723038580896",
+            "lang": "en"
+          },
+          {
+            "name": "Cedar Global Markets",
+            "url": "https://cedarglobalmarkets.com/2026/12/12/market-glance-2026-12-12-week-ahead/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "guangdong-trade-tops-10-trillion",
+        "originalLang": "zh",
+        "title": {
+          "zh": "广东成为首个外贸规模超10万亿元的省份",
+          "en": "Guangdong becomes the first Chinese province with foreign trade above 10 trillion yuan"
+        },
+        "summary": {
+          "zh": "海关数据显示，广东前11个月货物贸易进出口10.81万亿元，同比增长25.7%，占全国21.7%，为全国首个外贸规模超10万亿元的省份。",
+          "en": "Guangdong's goods trade reached 10.81 trillion yuan in January-November, up 25.7% year on year and 21.7% of China's total, making it the first province to pass 10 trillion yuan, customs data show."
+        },
+        "sources": [
+          {
+            "name": "人民网",
+            "url": "https://finance.people.com.cn/n1/2026/1211/c1004-40849752.html",
+            "lang": "zh"
+          },
+          {
+            "name": "每日经济新闻",
+            "url": "https://www.nbd.com.cn/articles/2026-12-13/4677079.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "xi-arrives-miami-trump-dinner",
+        "originalLang": "en",
+        "title": {
+          "en": "Update: Xi lands in Miami for the G20; Trump to host him for dinner Tuesday",
+          "zh": "更新：习近平抵达迈阿密出席G20，特朗普将于周二设宴款待"
+        },
+        "summary": {
+          "en": "New since departure: Xi arrived in Florida on Sunday, his second US visit this year. The White House says Tuesday's small dinner, their fourth meeting of 2026, will be a \"stock-taking\" with no announcements expected.",
+          "zh": "相比离京时的新进展：习近平周日抵达佛罗里达，这是他今年第二次访美。白宫称周二的小范围晚宴是两人今年第四次会面，属于\"盘点式\"交流，预计不会有任何宣布。"
+        },
+        "body": {
+          "en": "[RTHK](https://news.rthk.hk/rthk/en/component/k2/1881391-20261214.htm) says it is Xi's 12th G20 summit since 2013, and supporters with red banners lined streets near the airport. White House deputy press secretary Anna Kelly told reporters the dinner reciprocates the lunch in Shenzhen last month and that \"we are not expecting any announcements,\" per [CNA](https://www.channelnewsasia.com/world/donald-trump-g20-summit-xi-jinping-6712301). Whether the US-China trade truce will be extended remains open.",
+          "zh": "[香港电台](https://news.rthk.hk/rthk/en/component/k2/1881391-20261214.htm)称，这是习近平自2013年以来第12次出席G20峰会，机场附近有支持者举红色横幅欢迎。据[亚洲新闻台](https://www.channelnewsasia.com/world/donald-trump-g20-summit-xi-jinping-6712301)，白宫副新闻秘书安娜·凯利表示，晚宴是对上月深圳午宴的回请，\"我们预计不会有任何宣布\"。中美贸易休战是否延长仍无定论。"
+        },
+        "sources": [
+          {
+            "name": "RTHK",
+            "url": "https://news.rthk.hk/rthk/en/component/k2/1881391-20261214.htm",
+            "lang": "en"
+          },
+          {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/world/donald-trump-g20-summit-xi-jinping-6712301",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "gansu-huining-m58-earthquake",
+        "originalLang": "zh",
+        "title": {
+          "zh": "甘肃白银会宁县发生5.8级地震，部分农房倒塌开裂",
+          "en": "Magnitude-5.8 quake hits Huining, Gansu; some rural houses collapse or crack"
+        },
+        "summary": {
+          "zh": "中国地震台网测定，12月14日5时13分会宁县发生5.8级地震，震源深度10公里，宁夏西吉、隆德震感强烈。网友视频显示部分房屋墙体倒塌开裂，截至6时许尚未接到人员伤亡报警。",
+          "en": "A magnitude-5.8 quake struck Huining county at 5:13 a.m. Monday at a depth of 10 km, the China Earthquake Networks Center said, shaking Xiji and Longde in Ningxia hard. Videos show some walls collapsed or cracked; no casualties had been reported as of about 6 a.m."
+        },
+        "sources": [
+          {
+            "name": "中新网",
+            "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748055.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "zhuhai-airshow-closes-298b",
+        "originalLang": "zh",
+        "title": {
+          "zh": "第十六届中国航展闭幕，成交额2980亿元创新高",
+          "en": "16th China Airshow closes with a record 298 billion yuan in deals"
+        },
+        "summary": {
+          "zh": "第十六届中国国际航空航天博览会13日在珠海闭幕，主展区接待观众55.4万人次，成交额达2980亿元，再创新高。下届将于2028年11月举行。",
+          "en": "The 16th China International Aviation and Aerospace Exhibition closed in Zhuhai on Sunday with 554,000 visitors and a record 298 billion yuan in deals. The next edition is set for November 2028."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.xinhuanet.com/politics/20261213/3fa5142644bf49e487e2460960e55826/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34691764",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "openai-erh-abc-lean-proofs",
+        "angle": {
+          "zh": "机器能验证、人却读不懂的证明，算不算\"解决\"了问题？可以写给非数学读者的科普。",
+          "en": "If a machine can check a proof no human can follow, is the problem solved? An explainer for non-mathematicians."
+        }
+      },
+      {
+        "storyId": "openrouter-state-of-ai-open-weight-78",
+        "angle": {
+          "zh": "中国开源模型拿下token、美国闭源模型拿下收入：两种生意模式的对照。",
+          "en": "Chinese open models win the tokens, US closed models win the revenue: two business models side by side."
+        }
+      }
+    ]
+  }
+}

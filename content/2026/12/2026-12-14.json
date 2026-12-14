@@ -272,5 +272,332 @@
         }
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "azure-outage-indigo-flights",
+        "originalLang": "en",
+        "title": {
+          "en": "Microsoft Azure storage outage forces IndiGo to cancel hundreds of flights",
+          "zh": "微软Azure存储故障，印度靛蓝航空取消数百个航班"
+        },
+        "summary": {
+          "en": "A multi-region Azure storage outage that began Sunday knocked out IndiGo's booking and check-in systems. India's largest airline cancelled more than 250 Monday flights; the aviation ministry put affected passengers at about 51,000.",
+          "zh": "周日开始的Azure多区域存储故障导致靛蓝航空订票和值机系统瘫痪。这家印度最大航司取消了周一250多个航班，印度民航部称约5.1万名旅客受影响。"
+        },
+        "body": {
+          "en": "Microsoft said the outage began at about 5:30 p.m. UTC on Sunday, hitting Azure storage infrastructure and several dependent services across multiple regions, [CNBC reported](https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html).\n\n- IndiGo cancelled more than 250 flights scheduled for Monday on domestic routes serving New Delhi, Mumbai, Bengaluru, Kolkata and Hyderabad, and is offering full refunds or free rebooking.\n- India's Ministry of Civil Aviation said it was monitoring the situation round the clock; [The Hindu](https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece) cited the ministry as saying about 51,000 passengers were affected.\n- [The Economic Times](https://economictimes.indiatimes.com/news/company/corporate-trends/microsoft-azure-restored-company-says-services-resume-after-multi-region-indigo-outage-engineers-monitor-residual-impact/articleshow/136721158.cms) reported Microsoft said services were restored and engineers were monitoring residual impact. IndiGo said its systems were back online and gradually stabilising.",
+          "zh": "据[CNBC](https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html)报道，微软称故障于周日UTC时间下午5:30左右开始，波及多个区域的Azure存储基础设施及多项依赖服务。\n\n- 靛蓝航空取消了周一250多个国内航班，涉及新德里、孟买、班加罗尔、加尔各答和海得拉巴等城市，提供全额退款或免费改签。\n- 印度民航部表示全天候监测；[The Hindu](https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece)援引该部称约5.1万名旅客受影响。\n- [《经济时报》](https://economictimes.indiatimes.com/news/company/corporate-trends/microsoft-azure-restored-company-says-services-resume-after-multi-region-indigo-outage-engineers-monitor-residual-impact/articleshow/136721158.cms)报道，微软称服务已恢复，工程师仍在监测残余影响；靛蓝航空称系统已重新上线并逐步恢复。"
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+            "lang": "en"
+          },
+          {
+            "name": "The Economic Times",
+            "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/microsoft-azure-restored-company-says-services-resume-after-multi-region-indigo-outage-engineers-monitor-residual-impact/articleshow/136721158.cms",
+            "lang": "en"
+          },
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.com/news/articles/cmlyd4k9gk25o",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "korea-ai-for-all-agents",
+        "originalLang": "en",
+        "title": {
+          "en": "South Korea unveils free government-backed 'AI for All' agents from SK Telecom, KT and Kakao",
+          "zh": "韩国发布政府支持的免费“全民AI”智能体，由SK电讯、KT和Kakao开发"
+        },
+        "summary": {
+          "en": "The state-backed agents can help people find benefits, issue public certificates and book KTX train tickets, reachable by phone, text, TV and KakaoTalk. Public rollout begins Dec. 15.",
+          "zh": "这些由政府支持的智能体可帮助民众查询福利、开具公共证明、预订KTX高铁票，可通过电话、短信、电视和KakaoTalk使用，12月15日起面向公众推出。"
+        },
+        "sources": [
+          {
+            "name": "Yonhap News Agency",
+            "url": "https://en.yna.co.kr/view/AEN20261214006751320",
+            "lang": "en"
+          },
+          {
+            "name": "The Korea Times",
+            "url": "https://www.koreatimes.co.kr/business/tech-science/20261214/korea-debuts-state-backed-ai-agents-for-free-public-use",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "senators-press-lutnick-nvidia-exports",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "en": "Update: Bipartisan senators to press Lutnick for an immediate crackdown on Nvidia chip exports",
+          "zh": "更新：两党参议员将敦促卢特尼克立即严查英伟达芯片出口"
+        },
+        "summary": {
+          "en": "The Washington Post reports a bipartisan group of senators will call on Commerce Secretary Howard Lutnick to crack down on exports of powerful Nvidia chips, adding pressure before he testifies to the Senate Banking Committee on Thursday.",
+          "zh": "《华盛顿邮报》报道，一批两党参议员将要求商务部长卢特尼克立即严查英伟达高端芯片出口；卢特尼克周四将在参议院银行委员会作证，压力进一步加大。"
+        },
+        "sources": [
+          {
+            "name": "The Washington Post",
+            "url": "https://www.washingtonpost.com/technology/2026/12/14/senators-will-demand-lutnick-launch-crackdown-nvidia-chip-exports/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "hormuz-acers-abandoned-kuwait-drone",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "en": "Update: Hormuz drone-boat strike leaves tanker ablaze; Iran claims Kuwait base attack",
+          "zh": "更新：油轮Acers在霍尔木兹遭无人艇袭击后起火弃船；伊朗称袭击科威特空军基地"
+        },
+        "summary": {
+          "en": "The Antigua-flagged Acers was hit by an unmanned surface vessel off Oman while leaving the strait and abandoned as it leaked burning cargo. Separately, the IRGC said it struck a US drone communications centre at Kuwait's Ali Al Salem Air Base.",
+          "zh": "悬挂安提瓜和巴布达旗的油轮Acers驶出海峡时在阿曼附近遭无人水面艇袭击，泄漏的货油起火，船员弃船。另外，伊朗革命卫队称打击了科威特阿里·萨利姆空军基地的美军无人机通信中心。"
+        },
+        "body": {
+          "en": "What is new since this morning: an attack rather than a mine claim, and Iran widening its targets to a Gulf base.\n\n- [TradeWinds](https://www.tradewindsnews.com/casualties/tanker-leaking-burning-cargo-and-abandoned-after-new-strait-of-hormuz-attack/2-1-2088169) says security sources identified the ship as the 51,371 dwt Acers, struck about 11 nautical miles north-east of Limah, Oman, shortly after 4 a.m. local time. The crew could not put out the fire and abandoned ship.\n- [AP](https://apnews.com/article/iran-kuwait-us-houthis-hormuz-war-december-14-2026-9d5855ef7062f7467c6221480a054218) reports Iran claimed a drone attack on an air base in Kuwait used by the US military, the latest in a string of attacks on Gulf states allied with Washington. Kuwait said its air defences were intercepting hostile drones; there was no independent confirmation of damage.\n- Iran also claimed three more tankers hit mines and caught fire; the US disputes mine strikes in the recognised lanes.",
+          "zh": "与今晨相比的新进展：这次是袭击而非触雷说法，伊朗还把目标扩大到海湾基地。\n\n- [TradeWinds](https://www.tradewindsnews.com/casualties/tanker-leaking-burning-cargo-and-abandoned-after-new-strait-of-hormuz-attack/2-1-2088169)称，安全消息人士确认该船为5.1万载重吨的Acers号，当地时间凌晨4点后在阿曼利马东北约11海里处遇袭，船员无法扑灭大火后弃船。\n- [美联社](https://apnews.com/article/iran-kuwait-us-houthis-hormuz-war-december-14-2026-9d5855ef7062f7467c6221480a054218)报道，伊朗声称用无人机袭击了美军使用的科威特空军基地，这是其针对美国海湾盟友的一系列袭击中的最新一起。科威特称防空系统正在拦截敌方无人机，损伤情况尚无独立证实。\n- 伊朗还称另有三艘油轮触雷起火，美方否认公认航道内有触雷事件。"
+        },
+        "sources": [
+          {
+            "name": "TradeWinds",
+            "url": "https://www.tradewindsnews.com/casualties/tanker-leaking-burning-cargo-and-abandoned-after-new-strait-of-hormuz-attack/2-1-2088169",
+            "lang": "en"
+          },
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/iran-kuwait-us-houthis-hormuz-war-december-14-2026-9d5855ef7062f7467c6221480a054218",
+            "lang": "en"
+          },
+          {
+            "name": "Anadolu Agency",
+            "url": "https://www.aa.com.tr/en/middle-east/iran-says-3-oil-tankers-caught-fire-after-striking-mines-in-strait-of-hormuz/4157806",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "g20-miami-opens-declaration-at-risk",
+        "originalLang": "en",
+        "title": {
+          "en": "G20 opens in Miami at risk of its first summit without a joint declaration since 2008",
+          "zh": "G20迈阿密峰会开幕，或成2008年以来首次无联合宣言的峰会"
+        },
+        "summary": {
+          "en": "SCMP reports China, Brazil, Russia, Indonesia and the African Union oppose US-drafted trade language that would loosen core WTO rules, which could leave Trump with only a chair's statement. Putin joins by video; Ukraine is absent.",
+          "zh": "《南华早报》报道，中国、巴西、俄罗斯、印尼和非盟反对美方起草的放松WTO核心规则的贸易措辞，特朗普可能只能发表主席声明。普京以视频方式出席，乌克兰缺席。"
+        },
+        "body": {
+          "en": "The two-day summit at Trump National Doral runs Dec. 14–15 with sessions on growth, innovation and energy, plus a Mar-a-Lago dinner on Monday evening, according to [Anadolu](https://aa.com.tr/en/world/morning-briefing-dec-14-2026/4157836).\n\n- Negotiators were still haggling over the text on Sunday, and Brazil lodged a formal objection to the energy section, [SCMP](https://www.scmp.com/news/china/diplomacy/article/3377924/g20-risks-first-summit-without-joint-declaration-china-developing-nations-defy-us) reported.\n- Trump is due to meet Turkey's Erdogan on Monday, with Ankara's F-35 bid on the agenda, and to host Xi for dinner on Tuesday.\n- Putin is attending by video, and UK Prime Minister Andy Burnham has said he will stay in the room to call out Russia's invasion.",
+          "zh": "据[阿纳多卢通讯社](https://aa.com.tr/en/world/morning-briefing-dec-14-2026/4157836)，峰会12月14至15日在特朗普国家多拉尔度假村举行，设增长、创新和能源三个议题，周一晚在海湖庄园设宴。\n\n- [《南华早报》](https://www.scmp.com/news/china/diplomacy/article/3377924/g20-risks-first-summit-without-joint-declaration-china-developing-nations-defy-us)报道，谈判代表周日仍在磋商文本，巴西已对能源部分正式提出异议。\n- 特朗普周一将会见土耳其总统埃尔多安，土方争取重返F-35项目；周二将设宴款待习近平。\n- 普京以视频方式出席，英国首相伯纳姆表示会留在会场当面谴责俄罗斯的入侵。"
+        },
+        "sources": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/china/diplomacy/article/3377924/g20-risks-first-summit-without-joint-declaration-china-developing-nations-defy-us",
+            "lang": "en"
+          },
+          {
+            "name": "Anadolu Agency",
+            "url": "https://aa.com.tr/en/world/morning-briefing-dec-14-2026/4157836",
+            "lang": "en"
+          },
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/g20-summit-trump-russia-ukraine-ai-trade-57633b4da949fe97cfe275ca7741b48d",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "japan-enacts-food-tax-cut",
+        "originalLang": "en",
+        "title": {
+          "en": "Japan enacts a two-year cut in the food consumption tax to 1% plus income-based cash aid",
+          "zh": "日本通过食品消费税两年内降至1%并发放按收入现金补贴"
+        },
+        "summary": {
+          "en": "The upper house passed the bill 126-117. From April 2027 the tax on food and non-alcoholic drinks falls from 8% to 1% for two years, the first cut since the levy began in 1989, at an estimated cost of about 10 trillion yen.",
+          "zh": "参议院以126票对117票通过该法案。自2027年4月起两年内，食品和无酒精饮料消费税由8%降至1%，为1989年开征以来首次下调，预计耗资约10万亿日元。"
+        },
+        "body": {
+          "en": "[Kyodo](https://english.kyodonews.net/articles/-/94444) reports the government has not yet said how it will make up the lost revenue and plans to set out funding in its fiscal 2027 budget by year-end.\n\n- It was the first time since 1979 that a government bill rejected by an upper-house committee passed in a full-chamber vote.\n- The cash benefit is expected to cover about 34 million people with annual incomes between 560,000 and 4.8 million yen.\n- Prime Minister Sanae Takaichi, in Miami for the G20, said on X the cut would be appreciated by future generations.",
+          "zh": "[共同社](https://english.kyodonews.net/articles/-/94444)报道，政府尚未说明如何弥补税收缺口，计划在年底前的2027财年预算中给出财源方案。\n\n- 这是1979年以来首次有被参议院委员会否决的政府法案在全体会议上获得通过。\n- 现金补贴预计覆盖约3400万名年收入在56万至480万日元之间的人。\n- 正在迈阿密出席G20的首相高市早苗在X上表示，减税将“受到后代的赞赏”。"
+        },
+        "sources": [
+          {
+            "name": "Kyodo News",
+            "url": "https://english.kyodonews.net/articles/-/94444",
+            "lang": "en"
+          },
+          {
+            "name": "NHK World-Japan",
+            "url": "https://www3.nhk.or.jp/nhkworld/news/20261214de91250/",
+            "lang": "en"
+          },
+          {
+            "name": "The Japan Times",
+            "url": "https://www.japantimes.co.jp/news/2026/12/14/japan/politics/tax-cut-bill-passed-in-upper-house/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "boj-tankan-highest-since-1991",
+        "originalLang": "en",
+        "title": {
+          "en": "BOJ Tankan: big manufacturers' confidence hits highest level since 1991 as Asian stocks rebound",
+          "zh": "日本央行短观：大型制造商信心升至1991年以来最高，亚洲股市反弹"
+        },
+        "summary": {
+          "en": "The December Tankan's index for large manufacturers rose to 27 from 24, and large non-manufacturers to 36 from 35, with NHK citing AI demand. Asian tech shares bounced Monday after Wall Street's Friday recovery and lower oil prices.",
+          "zh": "12月短观调查显示，大型制造商景气指数由24升至27，大型非制造业由35升至36，NHK称AI需求是推动因素。周一亚洲科技股随上周五美股回升和油价回落而反弹。"
+        },
+        "sources": [
+          {
+            "name": "Bank of Japan",
+            "url": "https://www.boj.or.jp/en/statistics/tk/yoshi/tk2612.htm",
+            "lang": "en"
+          },
+          {
+            "name": "The Japan Times",
+            "url": "https://www.japantimes.co.jp/business/2026/12/14/economy/boj-tankan-december/",
+            "lang": "en"
+          },
+          {
+            "name": "NHK World-Japan",
+            "url": "https://www3.nhk.or.jp/nhkworld/news/20261214de91048/",
+            "lang": "en"
+          },
+          {
+            "name": "AFP",
+            "url": "https://www.afp.com/en/asian-stocks-start-week-front-foot-tech-leads-gains",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "a-shares-close-dec-14",
+        "originalLang": "zh",
+        "title": {
+          "zh": "A股周一涨跌不一：上证指数涨0.1%，汽车整车走强，成交缩量至1.49万亿",
+          "en": "A-shares mixed Monday: Shanghai up 0.1%, carmakers rally, turnover shrinks to 1.49 trillion yuan"
+        },
+        "summary": {
+          "zh": "上证指数收报3632.59点涨0.1%，深成指涨0.6%，创业板指涨0.25%，科创综指跌0.51%。汽车整车、电力、中药板块走强，光刻机、旅游酒店走低，全市场超3700只个股上涨。",
+          "en": "The Shanghai Composite closed up 0.1% at 3,632.59, Shenzhen up 0.6%, ChiNext up 0.25% and the STAR composite down 0.51%. Carmakers, power and traditional Chinese medicine rose; lithography and tourism fell. More than 3,700 stocks gained."
+        },
+        "body": {
+          "zh": "据[第一财经](https://www.yicai.com/news/103481189.html)，沪深两市成交额1.49万亿元，较上一交易日缩量2247亿元。\n\n- 汽车整车板块走强，精锻科技、长城汽车等多股涨停。\n- 旅游板块跌幅明显，西藏旅游、张家界等跌超6%。\n- 据[金十数据](https://flash.jin10.com/detail/20261214150236678800)，沪深300涨0.21%报3998.25点，科创50跌1.1%报1333.12点。",
+          "en": "Combined Shanghai and Shenzhen turnover was 1.49 trillion yuan, 224.7 billion less than the previous session, [Yicai](https://www.yicai.com/news/103481189.html) reported.\n\n- Carmakers led, with Great Wall Motor among several stocks hitting the daily limit.\n- Tourism fell sharply; Tibet Tourism and Zhangjiajie dropped more than 6%.\n- The CSI 300 rose 0.21% to 3,998.25 and the STAR 50 fell 1.1% to 1,333.12, per [Jin10](https://flash.jin10.com/detail/20261214150236678800)."
+        },
+        "sources": [
+          {
+            "name": "第一财经",
+            "url": "https://www.yicai.com/news/103481189.html",
+            "lang": "zh"
+          },
+          {
+            "name": "金十数据",
+            "url": "https://flash.jin10.com/detail/20261214150236678800",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "gansu-quake-death-toll-62",
+        "originalLang": "zh",
+        "title": {
+          "zh": "更新：甘肃会宁5.8级地震已致62人遇难，国家救灾应急响应升至二级",
+          "en": "Update: Gansu's magnitude-5.8 quake kills 62; national disaster response raised to Level II"
+        },
+        "summary": {
+          "zh": "截至14日17时20分，会宁地震已致62人遇难（甘肃60人、宁夏2人），百余人受伤。正在美国出席G20的习近平要求全力搜救，并妥善安置受灾群众温暖过冬。",
+          "en": "As of 5:20 p.m. on Dec. 14 the Huining quake had killed 62 people, 60 in Gansu and two in Ningxia, and injured more than 100. Xi, in the US for the G20, ordered an all-out rescue and warm winter shelter for survivors."
+        },
+        "body": {
+          "zh": "今晨本站报道了地震造成部分农房倒塌和开裂，此后伤亡数字大幅上升。\n\n- 地震于14日凌晨5时左右发生在白银市会宁县，震源深度10公里（[《南华早报》](https://www.scmp.com/news/china/politics/article/3377928/14-dead-rescuers-mobilised-after-58-magnitude-earthquake-northwest-china)援引中国地震台网）。\n- [新华网](https://www.news.cn/politics/20261214/778003158ad444fc992cd0c4a71494fa/c.html)：截至17时20分共62人遇难，其中甘肃60人、宁夏2人。\n- [应急管理部](https://www.mem.gov.cn:10443/xw/yjglbgzdt/202612/t20261214_742619.shtml)：国家综合性消防救援队伍1568人持续开展抢险救援，已营救99名被困人员；中央救灾物资已运抵灾区。",
+          "en": "This morning we reported collapsed and cracked rural houses; the toll has since risen sharply.\n\n- The quake struck Huining county, Baiyin, at about 5 a.m. at a depth of 10 km, [SCMP](https://www.scmp.com/news/china/politics/article/3377928/14-dead-rescuers-mobilised-after-58-magnitude-earthquake-northwest-china) reported, citing the China Earthquake Networks Centre.\n- [Xinhua](https://www.news.cn/politics/20261214/778003158ad444fc992cd0c4a71494fa/c.html): 62 dead as of 5:20 p.m., 60 in Gansu and two in Ningxia.\n- The [Ministry of Emergency Management](https://www.mem.gov.cn:10443/xw/yjglbgzdt/202612/t20261214_742619.shtml) said 1,568 national fire and rescue personnel were working and had rescued 99 trapped people; central relief supplies have reached the area."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/politics/20261214/778003158ad444fc992cd0c4a71494fa/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "应急管理部",
+            "url": "https://www.mem.gov.cn:10443/xw/yjglbgzdt/202612/t20261214_742619.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/china/politics/article/3377928/14-dead-rescuers-mobilised-after-58-magnitude-earthquake-northwest-china",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "xi-meets-merz-costa-von-der-leyen",
+        "originalLang": "zh",
+        "title": {
+          "zh": "习近平在迈阿密会见德国总理默茨及欧盟领导人科斯塔、冯德莱恩",
+          "en": "Xi meets Germany's Merz and EU leaders Costa and von der Leyen in Miami"
+        },
+        "summary": {
+          "zh": "G20峰会首日外交中，习近平与默茨强调中德伙伴定位、深化经贸合作，默茨重申一个中国政策；会见欧盟领导人时表示中欧合作大于竞争，支持欧盟战略自主，主张妥善解决经贸摩擦。",
+          "en": "On the summit's first diplomatic day, Xi and Merz stressed partnership and deeper trade ties, and Merz reaffirmed the one-China policy. With EU leaders, Xi said cooperation outweighs competition, backed EU strategic autonomy and urged resolving trade frictions."
+        },
+        "sources": [
+          {
+            "name": "中华人民共和国外交部",
+            "url": "https://www.mfa.gov.cn/web/ziliao_674904/zt_674979/dnzt_674981/xjpfmgcxesgjtldrfh/zxxx_159518/202612/t20261214_12079022.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "央视网",
+            "url": "https://news.cctv.cn/2026/12/14/ARTIyJr5gMZUj19MKfYMvCNx261214.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "联合早报",
+            "url": "https://www.zaobao.com.sg/news/china/story20261214-10149653",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "azure-outage-indigo-flights",
+        "angle": {
+          "zh": "一次云存储故障停飞数百航班：从CrowdStrike到Azure，关键行业把“单点故障”外包给了谁？",
+          "en": "One cloud storage fault grounds hundreds of flights: who owns the single point of failure when airlines outsource to hyperscalers?"
+        }
+      },
+      {
+        "storyId": "korea-ai-for-all-agents",
+        "angle": {
+          "zh": "韩国把AI智能体做成公共服务、打电话就能用，对比中美的做法，适合写给小红书读者。",
+          "en": "Korea turns AI agents into a free public utility you can phone; a useful contrast with US and Chinese approaches."
+        }
+      }
+    ]
   }
 }

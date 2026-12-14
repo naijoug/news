@@ -1,0 +1,330 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-15",
+  "lead": {
+    "zh": "G20迈阿密峰会进入正式议程，习特晚宴在即；伊朗下令突破美国封锁；OpenAI推出语音操控电脑的Skydive；美股冲高回落。",
+    "en": "G20 talks begin in Miami ahead of a Trump-Xi dinner; Iran orders forces to break the US blockade; OpenAI ships Skydive; Wall Street reverses lower."
+  },
+  "am": {
+    "tech": [
+      {
+        "id": "openai-skydive",
+        "originalLang": "en",
+        "title": {
+          "en": "OpenAI launches Skydive, voice-driven real-time computer control in ChatGPT for Mac",
+          "zh": "OpenAI推出Skydive：在Mac版ChatGPT里用语音实时操控电脑"
+        },
+        "summary": {
+          "en": "Skydive lets ChatGPT see the screen and click, type and navigate apps on command, which OpenAI says is over 10x faster than its earlier computer use. It is rolling out to Pro users outside the EEA, UK and Switzerland and to Business Premium users.",
+          "zh": "Skydive让ChatGPT看到屏幕并按指令点击、输入和切换应用，OpenAI称速度是其此前电脑操作能力的10倍以上。首批面向欧洲经济区、英国和瑞士以外的Pro用户及全球Business Premium用户。"
+        },
+        "body": {
+          "en": "OpenAI on Monday (Dec. 14, US time) introduced **Skydive**, a new mode in the ChatGPT desktop app for macOS that turns spoken or typed instructions into on-screen actions in real time.\n\n- It can see the screen, click, type and move between apps, and can overlay graphics to show what it is doing or annotate apps.\n- OpenAI says it runs at speeds over 10x faster than ChatGPT's existing computer use, crediting speed, accuracy and alignment gains in the GPT-6 model family.\n- Users can watch, interrupt and redirect it at any moment. Setup requires Screen Recording and Accessibility permissions on the Mac.\n- Rollout: all Pro users outside the EEA, UK and Switzerland, and all Business Premium users globally. OpenAI says Windows and the excluded regions come later.\n\nSources: [OpenAI](https://openai.com/index/meet-skydive/), [9to5Mac](https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/).",
+          "zh": "OpenAI于美国时间12月14日（周一）发布**Skydive**，这是macOS版ChatGPT桌面应用中的新模式，可把语音或文字指令实时变成屏幕上的操作。\n\n- 它能看到屏幕，执行点击、输入和跨应用操作，还能在屏幕上叠加图形，展示自己在做什么或给应用加标注。\n- OpenAI称其速度是ChatGPT现有电脑操作能力的10倍以上，归功于GPT-6系列在速度、准确性和对齐上的进步。\n- 用户可随时旁观、打断和改变方向。首次使用需在Mac上授予屏幕录制和辅助功能权限。\n- 推送范围：欧洲经济区、英国和瑞士以外的全部Pro用户，以及全球Business Premium用户；Windows版和上述地区稍后推出。\n\n来源：[OpenAI](https://openai.com/index/meet-skydive/)、[9to5Mac](https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/)。"
+        },
+        "sources": [
+          {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/meet-skydive/",
+            "lang": "en"
+          },
+          {
+            "name": "9to5Mac",
+            "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
+            "lang": "en"
+          },
+          {
+            "name": "OpenAI Help Center",
+            "url": "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "amodei-60-minutes",
+        "originalLang": "en",
+        "title": {
+          "en": "Amodei on 60 Minutes: 'We don't know how they work,' AI is more like drug design than chips",
+          "zh": "阿莫代伊上《60分钟》：“我们不知道模型如何运作”，AI更像药物研发而非芯片"
+        },
+        "summary": {
+          "en": "In a CBS 60 Minutes interview aired Dec. 13, Anthropic CEO Dario Amodei said AI models are grown more than designed, called recursive self-improvement a serious risk, and said chip and software executives wrongly treat AI safety as a bug to fix.",
+          "zh": "在12月13日播出的CBS《60分钟》专访中，Anthropic CEO阿莫代伊称AI模型更像“种出来”而非设计出来，把递归自我改进列为重大风险，并批评芯片和软件公司高管把AI安全当成可修复的bug。"
+        },
+        "body": {
+          "en": "Anthropic CEO Dario Amodei told CBS's Ross Douthat that AI models \"sort of learn in this self-organizing way\" and that \"it's a little bit more like growing a plant than it is like designing a bridge,\" which he said is a core reason for safety worries.\n\n- He said leaders from chipmaking or ordinary software see safety as an engineering problem, while AI is \"more like pharmaceutical design,\" and the industry needs that field's \"ethos of deep concern about safety.\"\n- He discussed recursive self-improvement as a potential civilizational risk that calls for regulation, and the US-China AI race.\n- The interview comes a day after Anthropic raised its own rating of automated AI R&D risk (covered here on Dec. 13).\n\nSources: [CBS News takeaways](https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/), [transcript](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/).",
+          "zh": "Anthropic CEO达里奥·阿莫代伊对CBS主持人罗斯·杜塔特说，AI模型是“以一种自组织的方式学习”，“更像种一棵植物，而不是设计一座桥”，这正是安全担忧的根源之一。\n\n- 他说来自芯片或普通软件行业的领导者把安全看作工程问题，而AI“更像药物设计”，行业需要医药界那种“对安全的深切关注”。\n- 他谈到递归自我改进可能构成文明级风险、需要监管，也谈到中美AI竞争。\n- 此前一天，Anthropic刚上调了自动化AI研发风险评级（本站12月13日已报道）。\n\n来源：[CBS News要点](https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/)、[文字稿](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/)。"
+        },
+        "sources": [
+          {
+            "name": "CBS News",
+            "url": "https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/",
+            "lang": "en"
+          },
+          {
+            "name": "CBS News (transcript)",
+            "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "iran-orders-break-blockade",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "en": "Update: Iran orders forces to break US naval blockade and strike US ships that come too close",
+          "zh": "更新：伊朗下令军队突破美国海上封锁，美舰过近将遭打击"
+        },
+        "summary": {
+          "en": "Iran's security chief Mohsen Rezaei said the General Staff has issued 'the first order' to break the US blockade, telling forces to strike US vessels that come within an unspecified distance to control Iranian ships. He said more phases will follow.",
+          "zh": "伊朗最高国家安全委员会秘书礼萨伊称，总参谋部已下达突破美国封锁的“第一道命令”：美舰若为管控伊朗船只而靠近到一定距离内，将遭打击；他说后续还有更多阶段。"
+        },
+        "body": {
+          "en": "**What's new:** after days of claimed mine strikes on tankers in Hormuz (see Dec. 13-14), Tehran has moved from claims to an explicit order aimed at the US blockade itself.\n\n- Rezaei, secretary of the Supreme National Security Council, told state TV on Monday: \"If they have the audacity, let their naval vessels come closer than a certain distance in order to control our ships. We will strike their vessels without a doubt.\" He did not give the distance.\n- Washington reimposed the blockade after an interim deal to end the war stalled in July. Reuters says visible Iranian crude exports have fallen to near zero.\n- Iran says it will reopen Hormuz only when the US halts hostilities, lifts the blockade and waives sanctions.\n\nSource: Reuters via [Al-Monitor](https://www.al-monitor.com/originals/2026/12/iran-issues-orders-aimed-breaking-us-naval-blockade-top-security-official-says); also [The Straits Times](https://www.straitstimes.com/world/middle-east/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says).",
+          "zh": "**新进展：**此前几天伊朗多次声称霍尔木兹有油轮触雷（见12月13—14日），如今德黑兰直接针对美国封锁本身下达了命令。\n\n- 最高国家安全委员会秘书礼萨伊周一对国家电视台说：“如果他们胆敢让军舰为管控我们的船只而靠近到一定距离内，我们毫无疑问会打击。”他没有说明具体距离。\n- 美国在7月结束战争的临时协议陷入僵局后重新实施封锁。路透社称伊朗可见的原油出口已降至接近零。\n- 伊朗表示，只有美国停止敌对行动、解除封锁并豁免制裁，才会重开霍尔木兹海峡。\n\n来源：路透社，经[Al-Monitor](https://www.al-monitor.com/originals/2026/12/iran-issues-orders-aimed-breaking-us-naval-blockade-top-security-official-says)转载；另见[《海峡时报》](https://www.straitstimes.com/world/middle-east/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says)。"
+        },
+        "sources": [
+          {
+            "name": "Al-Monitor / Reuters",
+            "url": "https://www.al-monitor.com/originals/2026/12/iran-issues-orders-aimed-breaking-us-naval-blockade-top-security-official-says",
+            "lang": "en"
+          },
+          {
+            "name": "The Straits Times",
+            "url": "https://www.straitstimes.com/world/middle-east/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says",
+            "lang": "en"
+          },
+          {
+            "name": "TASS",
+            "url": "https://tass.com/world/2235021",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "trump-ndaa-iran-veto",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "en": "Trump threatens to veto defense bill if it limits offensive operations against Iran",
+          "zh": "特朗普威胁：国防授权法案若限制对伊朗进攻行动，将予以否决"
+        },
+        "summary": {
+          "en": "Trump said he may veto the annual NDAA if Congress bars funding for offensive US operations against Iran. Senate Democrats led by Tammy Duckworth want to allow only defensive strikes, intelligence work and convoys protecting Hormuz shipping.",
+          "zh": "特朗普表示，若国会在年度国防授权法案中禁止为对伊朗的进攻行动拨款，他可能否决该法案。以达克沃思为首的参院民主党人希望只允许防御性打击、情报工作和霍尔木兹护航。"
+        },
+        "sources": [
+          {
+            "name": "The Hill",
+            "url": "https://thehill.com/homenews/administration/6278202-donald-trump-defense-spending-bill-iran-war-veto-threat/",
+            "lang": "en"
+          },
+          {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-signals-possible-veto-of-key-defense-bill-over-iran-limits",
+            "lang": "en"
+          },
+          {
+            "name": "CBS News",
+            "url": "https://www.cbsnews.com/news/tammy-duckworth-ndaa-deal-funding-congress/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "g20-miami-growth-session",
+        "originalLang": "en",
+        "title": {
+          "en": "Update: G20 day one in Miami: Takaichi targets mineral curbs, Milei pitches deregulation",
+          "zh": "更新：G20迈阿密首日：高市批出口管制，米莱力推“去监管”"
+        },
+        "summary": {
+          "en": "At the Trump-chaired 'growth and deregulation' session, Japan's Takaichi criticized arbitrary critical-mineral export restrictions and called for safe passage through Hormuz, while Argentina's Milei said regulation 'condemns' countries to poverty.",
+          "zh": "在特朗普主持的“增长和去监管”议题会议上，日本首相高市早苗批评关键矿产的任意出口限制并呼吁确保霍尔木兹航行安全；阿根廷总统米莱称监管“注定让国家陷入贫困”。"
+        },
+        "body": {
+          "en": "**What's new since Monday's opening:** the first working session was held on Dec. 14 at Trump National Doral.\n\n- Takaichi warned against overcapacity driven by opaque subsidies and against arbitrary curbs on critical minerals that disrupt supply chains, a line widely read as aimed at China ([Kyodo](https://english.kyodonews.net/articles/-/94492)).\n- Milei cited Argentina's more than 20,000 deregulations and urged leaders to \"remove the state from the middle\" ([Buenos Aires Herald](https://buenosairesherald.com/politics/regulations-condemn-countries-to-poverty-says-milei-at-g20)).\n- Xi Jinping spoke in the same session (see the China section). Trump hosts Xi for a small dinner on Tuesday evening, US time.",
+          "zh": "**相比周一开幕的新进展：**首个工作会议12月14日在特朗普多拉尔度假村举行。\n\n- 高市警告不透明补贴导致的产能过剩，以及扰乱供应链的关键矿产任意限制，外界普遍认为矛头指向中国（[共同社](https://english.kyodonews.net/articles/-/94492)）。\n- 米莱举出阿根廷废除逾2万项规定的成绩，呼吁各国“把国家从中间移开”（[《布宜诺斯艾利斯先驱报》](https://buenosairesherald.com/politics/regulations-condemn-countries-to-poverty-says-milei-at-g20)）。\n- 习近平在同一议题会议上发言（见中国栏目）。特朗普将于美国时间周二晚设小范围晚宴款待习近平。"
+        },
+        "sources": [
+          {
+            "name": "Kyodo News",
+            "url": "https://english.kyodonews.net/articles/-/94492",
+            "lang": "en"
+          },
+          {
+            "name": "Buenos Aires Herald",
+            "url": "https://buenosairesherald.com/politics/regulations-condemn-countries-to-poverty-says-milei-at-g20",
+            "lang": "en"
+          },
+          {
+            "name": "Anadolu Agency",
+            "url": "https://www.aa.com.tr/en/americas/argentinas-milei-urges-g20-leaders-to-cut-regulations-revive-economic-growth/4158997",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "wall-street-reversal-dec14",
+        "originalLang": "en",
+        "title": {
+          "en": "Wall Street flips from early rally to 1% drop as banks and tech slide; Nvidia falls 3%",
+          "zh": "美股冲高回落跌约1%，银行与科技股走弱，英伟达跌3%"
+        },
+        "summary": {
+          "en": "The S&P 500 fell 1.15% to 6,984.58, the Nasdaq 1.18% and the Dow 494 points on Monday after early gains of up to 1.4% faded. Banks fell on cyberattack worries; Nvidia closed near $123.6. Anthropic rose 1% on new bullish coverage.",
+          "zh": "周一标普500指数跌1.15%至6984.58点，纳指跌1.18%，道指跌494点，早盘最高1.4%的涨幅全部回吐。银行股受网络攻击担忧拖累，英伟达收于约123.6美元；Anthropic因多家投行看多首次覆盖涨1%。"
+        },
+        "body": {
+          "en": "US stocks opened strongly on Monday, Dec. 14, then reversed.\n\n- Close: S&P 500 -1.15% to 6,984.58; Nasdaq -1.18% to 23,308.75; Dow -494.33 (-1.01%) to 48,499.55. At the highs the Nasdaq had been up 1.4%.\n- JPMorgan fell almost 3% and Bank of America and Wells Fargo about 2% each, extending a month of losses tied to worries about cyberattacks on the financial system.\n- Meta, Nvidia, Apple, Intel and Qualcomm fell; Tesla and Oracle rose. Anthropic shares rose 1% as several banks initiated coverage with bullish views.\n- Context: the S&P 500 fell 3.2% last week, its second straight weekly loss. Oracle and Micron report this week, and the ECB and Bank of England (Thursday) and Bank of Japan (Friday) are widely expected to hike by 25 bp.\n\nSources: [CNBC](https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html), [AP](https://apnews.com/article/wall-street-stocks-dow-nasdaq-e3bcc15def76e6735c90f45b11f08d9e).",
+          "zh": "12月14日（周一）美股高开后反转。\n\n- 收盘：标普500跌1.15%至6984.58点；纳指跌1.18%至23308.75点；道指跌494.33点（1.01%）至48499.55点。纳指盘中一度涨1.4%。\n- 摩根大通跌近3%，美国银行和富国银行各跌约2%，延续了一个月来因担心金融体系遭网络攻击而出现的跌势。\n- Meta、英伟达、苹果、英特尔和高通下跌，特斯拉和甲骨文上涨；Anthropic因多家投行以看多评级首次覆盖涨1%。\n- 背景：标普500上周跌3.2%，连续两周下跌。本周甲骨文、美光发布财报；欧洲央行和英国央行（周四）、日本央行（周五）普遍预计加息25个基点。\n\n来源：[CNBC](https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html)、[美联社](https://apnews.com/article/wall-street-stocks-dow-nasdaq-e3bcc15def76e6735c90f45b11f08d9e)。"
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-e3bcc15def76e6735c90f45b11f08d9e",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "central-banks-hike-week",
+        "originalLang": "en",
+        "title": {
+          "en": "ECB, Bank of England and Bank of Japan all expected to raise rates this week",
+          "zh": "欧洲央行、英国央行和日本央行本周均料加息"
+        },
+        "summary": {
+          "en": "Markets expect 25 bp hikes from the ECB (deposit rate to 2.75%) and the Bank of England (to 4.25%) on Thursday, and from the Bank of Japan (to 1.5%) on Friday, as energy-driven inflation persists.",
+          "zh": "市场预计周四欧洲央行（存款利率升至2.75%）和英国央行（升至4.25%）、周五日本央行（升至1.5%）各加息25个基点，原因是能源推高的通胀仍未消退。"
+        },
+        "sources": [
+          {
+            "name": "Money.it",
+            "url": "https://en.money.it/ecb-boe-boj-rate-hikes-week-ahead-december-17-18",
+            "lang": "en"
+          },
+          {
+            "name": "The Edge Malaysia",
+            "url": "https://theedgemalaysia.com/node/829506",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "trump-media-tae-merger-vote",
+        "originalLang": "en",
+        "title": {
+          "en": "Trump Media shareholders approve all-stock merger with fusion developer TAE",
+          "zh": "特朗普媒体科技集团股东批准与核聚变公司TAE全股票合并"
+        },
+        "summary": {
+          "en": "About 98.8% of votes cast backed the deal, valued at more than $6 billion when announced; closing is expected by Dec. 18. CNBC notes TAE has a $1.8 billion accumulated deficit and auditor going-concern warnings. DJT shares fell about 4%.",
+          "zh": "约98.8%的投票支持这笔宣布时估值逾60亿美元的交易，预计12月18日前完成。CNBC指出TAE累计亏损18亿美元，审计机构对其持续经营能力提出警告。DJT股价周一跌约4%。"
+        },
+        "sources": [
+          {
+            "name": "GlobeNewswire",
+            "url": "https://www.globenewswire.com/news-release/2026/12/14/3421223/0/en/trump-media-technology-group-shareholders-approve-the-proposed-merger-with-tae-technologies.html",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "xi-g20-speech-growth",
+        "originalLang": "zh",
+        "title": {
+          "zh": "习近平在G20迈阿密峰会讲话：保护主义保护不出竞争力，今晚将与特朗普共进晚餐",
+          "en": "Xi at Miami G20: protectionism won't protect competitiveness; dinner with Trump is next"
+        },
+        "summary": {
+          "zh": "习近平在“增长和去监管”议题发表《建设合作伙伴关系 促进世界经济增长》讲话，提出三点主张，称处理贸易不平衡不应人为限制贸易。白宫称周二晚的习特晚宴不预期有重大宣布。",
+          "en": "In the 'growth and deregulation' session, Xi set out three proposals and said trade imbalances should be fixed by expanding cooperation, not restricting trade. The White House says no major announcements are expected at Tuesday's Trump-Xi dinner."
+        },
+        "body": {
+          "zh": "据新华社，当地时间12月14日上午，习近平在迈阿密出席G20第二十一次峰会，在第一阶段会议发表题为《建设合作伙伴关系 促进世界经济增长》的讲话，特朗普主持会议。\n\n- **三点主张：**筑牢稳健强韧的全球增长基础（加强政策协调，防范金融和新兴技术风险，维护产业链供应链稳定）；营造开放包容的增长环境（“保护主义保护不出新产业、新就业，也保护不出竞争力”）；拓展合作共赢的增长路径（避免经济问题政治化、泛安全化）。\n- 他称中国经济“十五五”实现良好开局，将长期成为各国可靠的合作伙伴。\n- **接下来：**特朗普将于美国时间周二晚（北京时间周三上午）设小范围晚宴款待习近平，这是两人今年第四次会面。白宫称“不预期有任何宣布”；外界认为最现实的议题是延长1月10日到期的中美贸易休战。\n\n来源：[新华网](https://www.news.cn/world/20261215/434a938425ba4b2ea37aeb956d79133c/c.html)、[外交部讲话全文](https://www.mfa.gov.cn/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261215_12079882.shtml)、[法新社](https://www.afp.com/en/us-plays-down-expectations-trump-and-xis-g20-dinner)。",
+          "en": "Per Xinhua, Xi spoke on the morning of Dec. 14 (local time) in the first session of the 21st G20 summit in Miami, chaired by Trump.\n\n- **Three proposals:** a sturdy base for global growth (policy coordination, managing financial and emerging-tech risks, stable supply chains); an open growth environment (\"protectionism cannot protect new industries, new jobs or competitiveness\"); and win-win growth paths (avoid politicizing economic issues or over-stretching security).\n- He said China's 15th Five-Year Plan period had started well and China would remain a reliable partner.\n- **Next:** Trump hosts Xi for a small dinner Tuesday evening US time, their fourth meeting this year. The White House says it expects no announcements; extending the US-China trade truce that expires Jan. 10 is seen as the most practical topic.\n\nSources: [Xinhua](https://www.news.cn/world/20261215/434a938425ba4b2ea37aeb956d79133c/c.html), [MFA full text](https://www.mfa.gov.cn/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261215_12079882.shtml), [AFP](https://www.afp.com/en/us-plays-down-expectations-trump-and-xis-g20-dinner)."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/world/20261215/434a938425ba4b2ea37aeb956d79133c/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "中华人民共和国外交部",
+            "url": "https://www.mfa.gov.cn/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261215_12079882.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "AFP",
+            "url": "https://www.afp.com/en/us-plays-down-expectations-trump-and-xis-g20-dinner",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "h3c-nvidia-credit-guarantee",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "en": "H3C halves its Nvidia purchase-credit guarantee to $1 billion as US curbs tighten",
+          "zh": "新华三将英伟达采购信用担保减半至10亿美元，应对美方收紧管制"
+        },
+        "summary": {
+          "en": "Unisplendour's H3C plans to guarantee up to $1 billion of Nvidia purchases from April 2027 to May 2029, half its current $2 billion cap, though the new one covers two units. The FT read it as bracing for tighter US controls.",
+          "zh": "紫光股份旗下新华三拟为2027年4月至2029年5月期间的英伟达产品采购提供最高10亿美元担保，仅为现行20亿美元上限的一半，但新担保覆盖两家子公司。英国《金融时报》认为这是在为美国更严管制做准备。"
+        },
+        "body": {
+          "en": "**Why it matters for the chip thread:** the filing came days after bipartisan senators pressed Commerce Secretary Lutnick for a crackdown on Nvidia exports (covered here Dec. 14).\n\n- The filing to the Shenzhen exchange, dated Dec. 10, gave no reason for the lower cap and still needs shareholder approval (Reuters).\n- The guarantee lets H3C Information and H3C Technologies buy Nvidia products on credit.\n- Last month the US tightened rules on overseas data centers that sell computing power to Chinese firms.\n- Nvidia closed about 3% lower on Monday near $123.6, roughly half its October peak.\n\nSources: Reuters via [The Economic Times](https://economictimes.indiatimes.com/tech/technology/chinas-h3c-plans-1-billion-nvidia-product-purchase-credit-guarantee-down-from-2-billion/articleshow/136724227.cms); FT report via [Techmeme](https://www.techmeme.com/261214/p13).",
+          "zh": "**为何值得关注：**就在几天前，两党参议员刚敦促商务部长卢特尼克严查英伟达芯片出口（本站12月14日已报道）。\n\n- 据路透社，这份12月10日提交深交所的公告没有说明下调原因，仍需股东大会批准。\n- 该担保使新华三信息和新华三技术可以赊购英伟达产品。\n- 上月美国收紧了对向中国企业提供算力的海外数据中心的规定。\n- 英伟达周一收跌约3%，报约123.6美元，大约是10月高点的一半。\n\n来源：路透社，经[《经济时报》](https://economictimes.indiatimes.com/tech/technology/chinas-h3c-plans-1-billion-nvidia-product-purchase-credit-guarantee-down-from-2-billion/articleshow/136724227.cms)转载；英国《金融时报》报道见[Techmeme](https://www.techmeme.com/261214/p13)。"
+        },
+        "sources": [
+          {
+            "name": "The Economic Times / Reuters",
+            "url": "https://economictimes.indiatimes.com/tech/technology/chinas-h3c-plans-1-billion-nvidia-product-purchase-credit-guarantee-down-from-2-billion/articleshow/136724227.cms",
+            "lang": "en"
+          },
+          {
+            "name": "Techmeme (FT)",
+            "url": "https://www.techmeme.com/261214/p13",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "openai-skydive",
+        "angle": {
+          "zh": "语音操控电脑会不会取代鼠标键盘？可以亲测一个日常任务，写“我让AI替我干了一小时活”的体验帖。",
+          "en": "Will talking to your computer replace the mouse? Test one daily chore and write up an hour of letting AI drive."
+        }
+      },
+      {
+        "storyId": "xi-g20-speech-growth",
+        "angle": {
+          "zh": "对照高市、米莱、习近平在同一场“去监管”会议上的三种说法，做一期中美日阿四方观点对比。",
+          "en": "Same session, four takes: compare Xi, Takaichi, Milei and Trump's host framing on 'growth and deregulation.'"
+        }
+      }
+    ]
+  }
+}

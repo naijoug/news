@@ -1,0 +1,303 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-16",
+  "am": {
+    "tech": [
+      {
+        "id": "openai-jalapeno-agentx",
+        "originalLang": "en",
+        "title": {
+          "en": "OpenAI's in-house Jalapeño chip posts up to 17x Vera Rubin's efficiency on an agent benchmark",
+          "zh": "OpenAI自研芯片Jalapeño亮相：SemiAnalysis智能体基准测试中能效最高达英伟达Vera Rubin的17倍"
+        },
+        "summary": {
+          "en": "OpenAI submitted Jalapeño, its first in-house AI chip built with Broadcom on TSMC N3P, to the AgentX agentic-inference benchmark, where it delivered up to 17x the tokens per megawatt of a Vera Rubin NVL72 at matched latency.",
+          "zh": "OpenAI将与博通合作、台积电N3P工艺制造的首款自研AI芯片Jalapeño提交至AgentX智能体推理基准，在相近延迟下每兆瓦吞吐最高约为英伟达Vera Rubin NVL72的17倍。"
+        },
+        "body": {
+          "en": "According to SemiAnalysis's InferenceX, Jalapeño served 22.1 million tokens per second per megawatt of provisioned power on Meta's Muse Spark 1.3 (816B, FP4) with a 4.36-second P90 end-to-end latency, versus 1.29 million tokens/s/MW at 4.39 seconds for Vera Rubin NVL72.\n\nAgentX replays 393 opt-in Claude Code sessions, keeping request lengths, timing, subagent structure and prefix-cache reuse, and measures serving over a one-hour closed loop. The result is a single matched-latency point, not a general head-to-head, but it is the first public number on OpenAI's custom silicon.\n\nSources: [InferenceX](https://inferencex.semianalysis.com/news/2026-12-14-agentx-jalapeno-muse-spark), [MLQ.ai](https://mlq.ai/news/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test/).",
+          "zh": "据SemiAnalysis旗下InferenceX，Jalapeño在Meta的Muse Spark 1.3（816B，FP4）上实现每兆瓦供电每秒2210万token，P90端到端延迟4.36秒；Vera Rubin NVL72为每秒129万token/兆瓦、延迟4.39秒。\n\nAgentX回放393段用户授权的Claude Code会话，保留请求长度、时间间隔、子智能体结构和前缀缓存复用，在一小时闭环内测量服务性能。这只是一个对齐延迟的测试点，并非全面对比，但这是OpenAI自研芯片首次公开成绩。\n\n来源：[InferenceX](https://inferencex.semianalysis.com/news/2026-12-14-agentx-jalapeno-muse-spark)、[MLQ.ai](https://mlq.ai/news/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test/)。"
+        },
+        "sources": [
+          {
+            "name": "InferenceX (SemiAnalysis)",
+            "url": "https://inferencex.semianalysis.com/news/2026-12-14-agentx-jalapeno-muse-spark",
+            "lang": "en"
+          },
+          {
+            "name": "MLQ.ai",
+            "url": "https://mlq.ai/news/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "anthropic-43000-agents",
+        "originalLang": "en",
+        "title": {
+          "en": "Anthropic: 43,000 Claude agents now run internally at once, outnumbering staff about 8 to 1",
+          "zh": "Anthropic：内部同时运行约4.3万个Claude智能体，约为员工数的8倍"
+        },
+        "summary": {
+          "en": "A new Anthropic Institute report says that by October about 43,000 agents ran at any one time on its main internal platform versus roughly 5,300 employees, with about three-quarters working in teams of 10 or more.",
+          "zh": "Anthropic研究院新报告称，到10月，其主要内部平台上任一时刻约有4.3万个智能体在运行，而员工约5300人；约四分之三的智能体以10个以上的团队协作。"
+        },
+        "body": {
+          "en": "From March to October, work that would take a person a workweek or more rose from 4% to about 70% of agents' output, and sessions with no clear specification grew from 5% to 41%. Larger agent teams mainly finish faster: they reach a given score many times sooner for only a little more compute, though smaller teams can eventually catch up.\n\nAnthropic says agents already author over 90% of merged changes in its main codebase, and that a 1,000-agent team formalized a proof of Fermat's Last Theorem in 30 hours. In a drug-discovery-style test, 100 agents matched 10 agents' antibody design quality in about half the time.\n\nSource: [Anthropic Institute](https://www.anthropic.com/institute/scaling-agents).",
+          "zh": "3月到10月，相当于人工一周以上工作量的任务占智能体产出的比例从4%升至约70%，没有明确需求的协作会话从5%升至41%。团队越大主要是越快：只多花少量算力，就能快很多倍达到同样水平，但小团队给足时间也能追上。\n\nAnthropic称，其主代码库中合并的改动已有九成以上由智能体编写；一个1000个智能体的团队用30小时完成了费马大定理证明的形式化。在一项模拟早期药物研发的测试中，100个智能体用约一半时间达到10个智能体的抗体设计质量。\n\n来源：[Anthropic研究院](https://www.anthropic.com/institute/scaling-agents)。"
+        },
+        "sources": [
+          {
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com/institute/scaling-agents",
+            "lang": "en"
+          },
+          {
+            "name": "Tom's Hardware",
+            "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "g20-doral-declaration",
+        "originalLang": "en",
+        "title": {
+          "en": "Update: Miami G20 ends with a Doral Declaration silent on Ukraine and climate; Brazil won't sign",
+          "zh": "更新：迈阿密G20闭幕，《多拉尔宣言》未提乌克兰与气候，巴西拒绝签署"
+        },
+        "summary": {
+          "en": "New since Monday: leaders adopted Trump's Doral Declaration on deregulation, energy abundance, innovation and trade. It omits climate change, the Ukraine war, the Iran war and tariffs; Brazil declined to sign and South Africa was not invited.",
+          "zh": "周一以来的新进展：峰会通过特朗普主导的《多拉尔宣言》，强调放松监管、能源充裕、创新与贸易，未提及气候变化、俄乌战争、伊朗战争和关税；巴西拒签，南非未获邀请。"
+        },
+        "body": {
+          "en": "The text praises the US host year's \"positive contribution to making the G20 great again\". Russian Foreign Minister Sergey Lavrov said Washington opposed a European bid to mention the Ukraine war, while Italy's Giorgia Meloni said Zelensky should have been invited. Photos posted by Russian official accounts showed Lavrov with Vice President JD Vance and other senior US officials on the sidelines.\n\nBrazil's foreign ministry said it could not endorse a text that left out climate, energy transition and sustainable development and used forced-labor language to justify US tariffs, including the 12.5% tariff on Brazil.\n\nSources: [Al Jazeera](https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions), [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/15/itamaraty-diz-nao-reconhecer-declaracao-do-g20-pois-esbarra-em-pontos-com-os-quais-nao-era-possivel-concordar.ghtml).",
+          "zh": "宣言称赞美国主办年对“让G20再次伟大”的“积极贡献”。俄外长拉夫罗夫说，美方反对欧洲在宣言中写入乌克兰战争；意大利总理梅洛尼则认为应邀请泽连斯基。俄官方账号发布的照片显示，拉夫罗夫在场边与美国副总统万斯等高官交谈。\n\n巴西外交部表示，宣言删去气候、能源转型与可持续发展，并借“强迫劳动”措辞为美国关税（包括对巴西的12.5%关税）辩护，因此无法认可。\n\n来源：[半岛电视台](https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions)、[Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/15/itamaraty-diz-nao-reconhecer-declaracao-do-g20-pois-esbarra-em-pontos-com-os-quais-nao-era-possivel-concordar.ghtml)。"
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions",
+            "lang": "en"
+          },
+          {
+            "name": "Council of the EU",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026/",
+            "lang": "en"
+          },
+          {
+            "name": "Valor Econômico",
+            "url": "https://valor.globo.com/mundo/noticia/2026/12/15/itamaraty-diz-nao-reconhecer-declaracao-do-g20-pois-esbarra-em-pontos-com-os-quais-nao-era-possivel-concordar.ghtml"
+          }
+        ]
+      },
+      {
+        "id": "iran-two-day-hormuz-plan",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "en": "Update: Iran offers a two-day plan to reopen Hormuz if the US returns to the June deal",
+          "zh": "更新：伊朗提出“两天方案”，称美方回到6月协议即可重开霍尔木兹"
+        },
+        "summary": {
+          "en": "New: Iran's foreign minister said the strait could reopen within two days if Washington ends its blockade, lifts oil sanctions and frees assets on day one. Two more tankers were hit Monday evening, UK authorities said.",
+          "zh": "新进展：伊朗外长称，若美方第一天结束海上封锁、解除石油制裁并解冻资产，海峡第二天即可重开。英国方面说，周一晚又有两艘油轮遇袭。"
+        },
+        "body": {
+          "en": "Speaking in Ghana on Tuesday, the minister said Tehran had sent Washington a two-day plan: US commitments on day one, a toll-free reopening on day two, then a return to peace talks. The Pakistan-brokered June agreement collapsed amid mutual accusations, renewed attacks on shipping and the reimposed US blockade. Tehran also wants written US acceptance of seven conditions before talks resume.\n\nHundreds of ships remain stranded; an Emirati vessel was struck by a missile off Oman on Sunday. CENTCOM has disputed Iranian claims of new minefields.\n\nSources: [Africanews/AP](https://www.africanews.com/2026/12/15/iran-says-strait-of-hormuz-could-reopen-if-us-abides-by-pakistan-brokered-deal/), [The Sudan Times](https://thesudantimes.com/international/iran-demands-written-us-acceptance-of-seven-terms-to-reopen-hormuz/).",
+          "zh": "伊朗外长周二在加纳访问时说，德黑兰已向美方提交“两天方案”：第一天美方兑现承诺，第二天免收通行费重开海峡，随后恢复和谈。由巴基斯坦斡旋的6月协议因互相指责违约、航运再遭袭击和美方重新封锁而破裂。伊方还要求美方书面接受七项条件后才恢复谈判。\n\n目前仍有数百艘船滞留；周日一艘阿联酋船只在阿曼附近海域被导弹击中。美军中央司令部否认伊朗新布雷的说法。\n\n来源：[Africanews/美联社](https://www.africanews.com/2026/12/15/iran-says-strait-of-hormuz-could-reopen-if-us-abides-by-pakistan-brokered-deal/)、[The Sudan Times](https://thesudantimes.com/international/iran-demands-written-us-acceptance-of-seven-terms-to-reopen-hormuz/)。"
+        },
+        "sources": [
+          {
+            "name": "Africanews / AP",
+            "url": "https://www.africanews.com/2026/12/15/iran-says-strait-of-hormuz-could-reopen-if-us-abides-by-pakistan-brokered-deal/",
+            "lang": "en"
+          },
+          {
+            "name": "The Sudan Times",
+            "url": "https://thesudantimes.com/international/iran-demands-written-us-acceptance-of-seven-terms-to-reopen-hormuz/",
+            "lang": "en"
+          },
+          {
+            "name": "Tasnim",
+            "url": "https://www.tasnimnews.ir/en/news/2026/12/15/3773680/fm-iran-ready-to-reopen-hormuz-if-us-honors-commitments",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "wall-street-eight-month-lows",
+        "originalLang": "en",
+        "title": {
+          "en": "Dow and S&P 500 close at eight-month lows; Dow and Nasdaq erase their 2026 gains",
+          "zh": "道指、标普500收于八个月低点，道指和纳指年内涨幅全部抹去"
+        },
+        "summary": {
+          "en": "Stocks rose early Tuesday then sank again on worries over AI profits, inflation and rates: the Dow fell 786 points (1.6%) to 47,713.51, the S&P 500 1.3% to 6,893.46 and the Nasdaq 0.9% to 23,106.43.",
+          "zh": "周二美股高开后再度走低，市场担心AI盈利、通胀和利率：道指跌786点（1.6%）至47713.51，标普500跌1.3%至6893.46，纳指跌0.9%至23106.43。"
+        },
+        "body": {
+          "en": "It followed Monday's steep drop. RTTNews said the averages hit new session lows into the close, leaving the Dow and S&P 500 at their lowest closes in eight months; MarketWatch said the Dow and Nasdaq are now down for 2026. Big tech trading stayed unsteady, AP reported.\n\nSources: [AP](https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc), [RTTNews](https://www.rttnews.com/3723477/dow-s-p-500-tumble-to-eight-month-closing-lows.aspx?type=uscom), [MarketWatch](https://www.marketwatch.com/story/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-7255cdd4).",
+          "zh": "这是继周一大跌后的又一跌。RTTNews称三大指数尾盘创日内新低，道指和标普创八个月最低收盘；MarketWatch称道指和纳指已转为年内下跌。美联社报道，大型科技股交易依旧不稳。\n\n来源：[美联社](https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc)、[RTTNews](https://www.rttnews.com/3723477/dow-s-p-500-tumble-to-eight-month-closing-lows.aspx?type=uscom)、[MarketWatch](https://www.marketwatch.com/story/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-7255cdd4)。"
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc",
+            "lang": "en"
+          },
+          {
+            "name": "RTTNews",
+            "url": "https://www.rttnews.com/3723477/dow-s-p-500-tumble-to-eight-month-closing-lows.aspx?type=uscom",
+            "lang": "en"
+          },
+          {
+            "name": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-7255cdd4",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "tier1-home-prices-turn-up",
+        "originalLang": "zh",
+        "title": {
+          "zh": "11月一线城市房价同比由降转涨，新房涨0.4%、二手房涨0.5%",
+          "en": "China's tier-1 home prices turn positive year on year in November"
+        },
+        "summary": {
+          "zh": "国家统计局数据显示，11月一线城市新建商品住宅价格同比由降0.1%转为涨0.4%，二手住宅由降0.4%转为涨0.5%；二三线城市同比降幅继续收窄。",
+          "en": "Statistics bureau data show tier-1 new-home prices went from down 0.1% to up 0.4% year on year in November, and resale prices from down 0.4% to up 0.5%; declines in smaller cities kept narrowing."
+        },
+        "body": {
+          "zh": "分城市看，新房上海、广州、深圳同比分别涨3.1%、0.1%、0.9%，北京降2.3%；二手房上海、深圳分别涨3.3%、0.4%，北京、广州分别降0.6%、0.9%。环比方面，一线新房由持平转为涨0.1%，二手房则由涨0.2%转为降0.2%，新华社解读称二手房修复仍是结构性的。\n\n来源：[中国新闻网](https://m.chinanews.com.cn/wap/detail/chs/zw/10748947.shtml)、[界面新闻](https://www.jiemian.com/article/15447212.html)、[中国金融信息网](https://www.cnfin.com/hg-lb/detail/20261215/4509448_1.html)。",
+          "en": "By city, new-home prices rose 3.1% in Shanghai, 0.1% in Guangzhou and 0.9% in Shenzhen, and fell 2.3% in Beijing. Resales rose 3.3% in Shanghai and 0.4% in Shenzhen, and fell 0.6% in Beijing and 0.9% in Guangzhou. Month on month, tier-1 new homes edged up 0.1% while resales slipped 0.2%; a Xinhua analysis called the resale recovery still uneven.\n\nSources: [China News](https://m.chinanews.com.cn/wap/detail/chs/zw/10748947.shtml), [Jiemian](https://www.jiemian.com/article/15447212.html), [CNFIN](https://www.cnfin.com/hg-lb/detail/20261215/4509448_1.html)."
+        },
+        "sources": [
+          {
+            "name": "中国新闻网",
+            "url": "https://m.chinanews.com.cn/wap/detail/chs/zw/10748947.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "界面新闻",
+            "url": "https://www.jiemian.com/article/15447212.html",
+            "lang": "zh"
+          },
+          {
+            "name": "中国金融信息网",
+            "url": "https://www.cnfin.com/hg-lb/detail/20261215/4509448_1.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "trump-xi-doral-truce-huang",
+        "originalLang": "en",
+        "title": {
+          "en": "Update: Greer says China truce likely extended; Trump says he raised Nvidia's Huang with Xi",
+          "zh": "更新：格里尔称中美休战大概率延长，特朗普称曾与习近平谈及英伟达黄仁勋"
+        },
+        "summary": {
+          "en": "New since Monday: US trade chief Jamieson Greer said the truce expiring Jan. 10 is likely to get a short extension before the deadline. At his G20 closing press conference, Trump said he talked with Xi about the allegations against Nvidia CEO Jensen Huang.",
+          "zh": "周一以来的新进展：美国贸易代表格里尔表示，1月10日到期的中美贸易休战大概率在截止前短期延长。特朗普在G20闭幕记者会上说，他与习近平谈过针对英伟达CEO黄仁勋的指控。"
+        },
+        "body": {
+          "en": "The Trump–Xi dinner at Doral, their fourth meeting this year, was framed by US officials as a stocktaking with no major announcements expected. Reports said an extension depends on continued Chinese purchases of US farm goods and smoother rare-earth flows. Beijing has not confirmed an extension, and tariffs, AI chips, rare earths and Taiwan remain open.\n\nTrump said the controversy around Huang, who acknowledged in congressional testimony this month that Nvidia-equipped computers had been diverted to China, had hurt the US economy.\n\nSources: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/us-trade-chief-greer-says-china-trade-truce-headed-for-extension), [Reuters via StreetInsider](https://www.streetinsider.com/Reuters/Trump+says+he+spoke+to+Chinas+Xi+about+Nvidias+Huang/27480336.html), [SCMP](https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit).",
+          "zh": "特朗普与习近平在多拉尔的晚宴是两人今年第四次会面，美方事先定调为“盘点”，不预期重大宣布。报道称，延长与否取决于中方继续采购美国农产品和稀土供应改善。北京尚未确认延长，关税、AI芯片、稀土和台湾等分歧仍未解决。\n\n黄仁勋本月在国会作证时承认装有英伟达芯片的计算机曾被转运至中国。特朗普称围绕黄仁勋的争议伤害了美国经济。\n\n来源：[彭博](https://www.bloomberg.com/news/articles/2026-12-15/us-trade-chief-greer-says-china-trade-truce-headed-for-extension)、[路透/StreetInsider](https://www.streetinsider.com/Reuters/Trump+says+he+spoke+to+Chinas+Xi+about+Nvidias+Huang/27480336.html)、[南华早报](https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit)。"
+        },
+        "sources": [
+          {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-15/us-trade-chief-greer-says-china-trade-truce-headed-for-extension",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters via StreetInsider",
+            "url": "https://www.streetinsider.com/Reuters/Trump+says+he+spoke+to+Chinas+Xi+about+Nvidias+Huang/27480336.html",
+            "lang": "en"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "qiushi-modern-industrial-system",
+        "originalLang": "zh",
+        "title": {
+          "zh": "《求是》发表习近平文章《扎扎实实建设现代化产业体系》",
+          "en": "Qiushi publishes Xi article on building a modern industrial system"
+        },
+        "summary": {
+          "zh": "《求是》2026年第24期刊发习近平2017年10月至2026年1月有关论述节录，强调以实体经济为着力点、先进制造业为骨干，因地制宜发展新质生产力。",
+          "en": "Issue 24 of Qiushi carries excerpts of Xi's remarks from Oct. 2017 to Jan. 2026, stressing the real economy and advanced manufacturing as the backbone and locally suited 'new quality productive forces'."
+        },
+        "body": {
+          "zh": "文章提出推动产业智能化、绿色化、融合化，保持产业体系的完整性、先进性和安全性；通过补链、延链、升链、建链提升产业链水平，并警惕“脱实向虚”、贪大求洋和闭门造车。\n\n来源：[求是网](https://www.qstheory.cn/20261215/65fdd3892d284b498587a91a09dcf59b/c.html)、[中国政府网](https://www.gov.cn/yaowen/liebiao/202612/content_7088974.htm)。",
+          "en": "The article calls for smarter, greener and more integrated industry while keeping the system complete, advanced and secure; strengthening supply chains by filling gaps, extending and upgrading links; and guarding against a shift from the real economy to finance, chasing size or foreign prestige, and working behind closed doors.\n\nSources: [Qiushi](https://www.qstheory.cn/20261215/65fdd3892d284b498587a91a09dcf59b/c.html), [gov.cn](https://www.gov.cn/yaowen/liebiao/202612/content_7088974.htm)."
+        },
+        "sources": [
+          {
+            "name": "求是网",
+            "url": "https://www.qstheory.cn/20261215/65fdd3892d284b498587a91a09dcf59b/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "中国政府网",
+            "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088974.htm",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "panda-twins-return-from-korea",
+        "originalLang": "zh",
+        "title": {
+          "zh": "旅韩大熊猫双胞胎“睿宝”“辉宝”平安回国",
+          "en": "Korea-born giant panda twins Rui Bao and Hui Bao arrive safely in China"
+        },
+        "summary": {
+          "zh": "12月15日，在韩国出生的双胞胎大熊猫“睿宝”“辉宝”平安回国，抵达成都后转运至中国大熊猫保护研究中心绵阳基地，开始至少30天的隔离检疫。",
+          "en": "South Korea-born panda twins Rui Bao and Hui Bao returned to China on Dec. 15, landing in Chengdu before moving to the panda center's Mianyang base for at least 30 days of quarantine."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/20261216/6244ffd37e2c4d4eb27fdb2ea4e79ab3/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "央视网",
+            "url": "https://news.cctv.cn/2026/12/15/ARTIFetLtJ9uUX5QOl4cZPrI261215.shtml",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "anthropic-43000-agents",
+        "angle": {
+          "zh": "“一家公司8个AI员工对1个真人”：可以写普通人怎么带一支自己的AI小队，拿一个周末项目亲测。",
+          "en": "Eight AI workers per human: try running a small agent team on one weekend project and report what actually got done."
+        }
+      },
+      {
+        "storyId": "tier1-home-prices-turn-up",
+        "angle": {
+          "zh": "上海涨3.1%、北京跌2.3%：一线城市房价为何分化？可以做一张四城对比图配解读。",
+          "en": "Shanghai up 3.1%, Beijing down 2.3%: a four-city chart explaining why tier-1 home prices are splitting."
+        }
+      }
+    ]
+  }
+}

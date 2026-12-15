@@ -326,5 +326,279 @@
         }
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "nvidia-halts-compliant-china-chips",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "en": "Nvidia halts China shipments of several export-compliant AI chips, Reuters says",
+          "zh": "路透：英伟达暂停向中国发运多款合规AI芯片"
+        },
+        "summary": {
+          "en": "Nvidia told Chinese customers it is suspending shipments of four chips it may legally sell there, including the L20, RTX Pro 5000 and RTX Pro 6000D, and cancelled planned December shipments of the new RTX Pro 5500.",
+          "zh": "英伟达通知中国客户，暂停发运四款按美国出口管制可合法销售的芯片，包括L20、RTX Pro 5000和RTX Pro 6000D，并取消新款RTX Pro 5500原定12月的小批量发货。"
+        },
+        "body": {
+          "en": "Reuters reported on Tuesday (Dec. 15), citing two people familiar with the matter, that Nvidia has told Chinese customers it is suspending shipments of several AI chips that comply with US export controls, a reversal of its long-held strategy of maximising China sales.\n\n- The halt covers four products, including the **L20, RTX Pro 5000 and RTX Pro 6000D**. The sources did not say why or for how long. Nvidia did not immediately comment.\n- Nvidia also cancelled planned small December shipments of the new **RTX Pro 5500**. A rack system linking 256 of the cards would have exceeded US export limits in aggregate compute, one person said.\n- Reuters reported in October that ByteDance, Alibaba and Tencent had ordered more than 3 million RTX Pro 5500 cards, worth over $35 billion at list price.\n- The move comes as Nvidia and CEO Jensen Huang face bipartisan US scrutiny over alleged diversion of powerful chips to China. It follows this morning's report that H3C halved its Nvidia credit guarantee.\n\nSource: [CNBC / Reuters](https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html).",
+          "zh": "路透社12月15日（周二）援引两名知情人士报道，英伟达已通知中国客户，暂停发运多款符合美国出口管制、本可合法销售的AI芯片。这是该公司长期以来“尽量多卖给中国”策略的重大转向。\n\n- 暂停范围涉及四款产品，包括**L20、RTX Pro 5000和RTX Pro 6000D**。知情人士未说明原因和持续时间，英伟达未立即回应。\n- 英伟达还取消了新款**RTX Pro 5500**原定12月的小批量发货。一名知情人士称，由256张该卡组成的整机柜系统，总算力会超过美国出口限制。\n- 路透10月曾报道，字节跳动、阿里巴巴和腾讯合计订购了300多万张RTX Pro 5500，标价总额超过350亿美元。\n- 此举正值英伟达及CEO黄仁勋因涉嫌先进芯片流入中国而受到美国两党审查。今早本刊报道了新华三把对英伟达的采购信用担保减半。\n\n来源：[CNBC / 路透](https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html)。"
+        },
+        "sources": [
+          {
+            "name": "CNBC (Reuters)",
+            "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+            "lang": "en"
+          },
+          {
+            "name": "The Straits Times",
+            "url": "https://www.straitstimes.com/world/united-states/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "sensenova-6-9-flash",
+        "originalLang": "zh",
+        "title": {
+          "zh": "商汤发布SenseNova 6.9 Flash：主打三维构建与代码生成视频",
+          "en": "SenseTime releases SenseNova 6.9 Flash, aimed at 3D scene building and code-to-video"
+        },
+        "summary": {
+          "zh": "商汤推出Flash级模型SenseNova 6.9 Flash，可配合Blender搭建三维场景、用代码生成视频；已适配摩尔线程、寒武纪、沐曦芯片，目标2027年上半年国产芯片承载至少80%的推理服务。",
+          "en": "SenseTime's new Flash-tier model builds 3D scenes with Blender and generates video from code. It runs on Moore Threads, Cambricon and MetaX chips, and SenseTime aims for domestic chips to serve at least 80% of inference by mid-2027."
+        },
+        "body": {
+          "zh": "据IT之家12月15日报道，商汤科技12月14日发布**日日新SenseNova 6.9 Flash**，定位是以理解与生成统一架构做三维与动态视觉创作的轻量模型。\n\n- **三维与视频**：可与Blender协同，根据描述构建三维场景；支持代码生成视频（Code2Video）。\n- **落地场景**：已接入Seko影视创作（把剧本动作转成三维白模动画预览）、城市巡飞平台、小浣熊教育版和办公版等。\n- **能力**：官方称在DeepSWE、AutomationBench等评测中领先1T参数以内的模型，部分评测超过约3T参数模型（官方数据）。\n- **国产算力**：已适配摩尔线程MTT S5000、寒武纪MLU590、沐曦C500，国产芯片已承接日均万亿级Token推理；目标2027年上半年国产芯片承载至少80%的推理服务。\n\n来源：[IT之家](https://www.ithome.com/1/042/374.htm)、[新浪财经](https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefhin7386284.shtml)。",
+          "en": "SenseTime released **SenseNova 6.9 Flash** on Dec. 14, IT Home reported on Dec. 15. It is pitched as a small, fast model that uses one architecture for understanding and generation in 3D and moving-image work.\n\n- **3D and video**: it can work with Blender to build 3D scenes from a description and supports code-to-video (Code2Video).\n- **Deployments**: SenseTime says it already powers the Seko film tool (turning script actions into 3D previs), a city drone-patrol platform, and its Raccoon education and office assistants.\n- **Claims**: SenseTime says it beats models under 1 trillion parameters on DeepSWE and AutomationBench and tops some ~3T models on certain tests. These are the company's own numbers.\n- **Domestic chips**: it runs on Moore Threads MTT S5000, Cambricon MLU590 and MetaX C500. SenseTime targets domestic chips serving at least 80% of its inference in the first half of 2027.\n\nSources: [IT Home](https://www.ithome.com/1/042/374.htm), [Sina Finance](https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefhin7386284.shtml)."
+        },
+        "sources": [
+          {
+            "name": "IT之家",
+            "url": "https://www.ithome.com/1/042/374.htm",
+            "lang": "zh"
+          },
+          {
+            "name": "新浪财经",
+            "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefhin7386284.shtml",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "iran-blockade-breaking-begun",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "en": "Update: Iran says blockade-breaking has begun, threatens bases used in any attack",
+          "zh": "更新：伊朗称已开始突破封锁，威胁打击用于袭伊的美军基地"
+        },
+        "summary": {
+          "en": "New since this morning: Iran's security chief Mohsen Rezaei said 'we have begun' and called it an initial phase. CENTCOM says it has redirected 170 vessels since the blockade resumed in July and stands ready to respond.",
+          "zh": "今早新进展：伊朗最高国家安全委员会秘书雷扎伊称“我们已经开始”，这只是初始阶段。美军中央司令部称，7月封锁恢复以来已拦截改道170艘商船，并随时准备应对。"
+        },
+        "body": {
+          "en": "This morning's edition reported Iran's order to break the US naval blockade. The new development, per Euronews: Mohsen Rezaei, secretary of Iran's Supreme National Security Council, told state TV IRIB the operation is under way.\n\n- \"We have begun... the first order to break the blockade has been given to the armed forces,\" he said, calling it an initial phase with further stages to come.\n- He said Iran would strike any base, \"near or far\", from which US or Israeli aircraft took off to attack Iran, and warned of an economic crisis in Europe and America.\n- He also warned newly appointed Israeli Prime Minister Gadi Eisenkot against attacking Iran.\n- CENTCOM said US forces have redirected 170 commercial vessels since the blockade resumed on July 14, and more than 4,500 ships have transited Hormuz under US protection. It has not responded directly to Rezaei's threat.\n\nSources: [Euronews](https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun), [Al Arabiya](https://english.alarabiya.net/News/middle-east/2026/12/15/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says).",
+          "zh": "今早本刊报道了伊朗下令突破美国海上封锁。据欧洲新闻台，新进展是：伊朗最高国家安全委员会秘书穆赫辛·雷扎伊对伊朗国家电视台表示，行动已经启动。\n\n- 他说：“我们已经开始……突破封锁的第一道命令已下达给武装部队。”他称这是初始阶段，后面还有更多阶段。\n- 他表示，美国或以色列飞机无论从远近哪个国家的美军基地起飞袭击伊朗，伊朗都会立即打击该地点，并警告欧美将出现经济危机。\n- 他还警告新任以色列总理加迪·艾森科特不要攻击伊朗。\n- 美军中央司令部称，自7月14日封锁恢复以来，美军已让170艘商船改道，另有4500多艘船在美方护航下通过霍尔木兹海峡。该司令部尚未直接回应雷扎伊的威胁。\n\n来源：[Euronews](https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun)、[Al Arabiya](https://english.alarabiya.net/News/middle-east/2026/12/15/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says)。"
+        },
+        "sources": [
+          {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/2026/12/15/iran-threatens-us-warships-as-it-says-blockade-breaking-has-begun",
+            "lang": "en"
+          },
+          {
+            "name": "Al Arabiya",
+            "url": "https://english.alarabiya.net/News/middle-east/2026/12/15/iran-issues-orders-aimed-at-breaking-the-us-naval-blockade-top-security-official-says",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "ukraine-russia-largest-pow-swap",
+        "originalLang": "en",
+        "thread": "ukraine-talks",
+        "title": {
+          "en": "Russia and Ukraine begin largest prisoner swap of the war in Belarus",
+          "zh": "俄乌在白俄罗斯启动开战以来最大规模换俘"
+        },
+        "summary": {
+          "en": "About 1,702 prisoners from each side are to be exchanged over Dec. 15–16 at the Belarus border, starting with 501 each on Tuesday. It is the only visible result so far of November's US-mediated talks.",
+          "zh": "双方各约1702名战俘将于12月15日至16日在白俄罗斯边境交换，周二先换各501人。这是11月美国斡旋谈判迄今唯一看得见的成果。"
+        },
+        "body": {
+          "en": "A Russian delegation led by human rights ombudswoman Yana Lantratova arrived in Belarus on Tuesday for what is expected to be the biggest prisoner-of-war exchange since the full-scale invasion, AP reported, citing Belarus state agency Belta.\n\n- The swap runs Tuesday and Wednesday at a crossing in Belarus's Homel (Gomel) region. Trump said last Friday about 1,702 prisoners would be exchanged by each side; RT said the first 501 each would go on Tuesday.\n- The Independent notes it is the only visible result so far of November's US-mediated talks. The two sides remain far apart on territory.\n- Both sides' figures say more than 18,000 people have been returned from captivity since February 2022.\n\nSources: [AP](https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142), [The Independent](https://www.independent.co.uk/news/world/europe/ukrain-russia-prisoner-swap-belarus-b3102941.html), [Ukrinform](https://www.ukrinform.net/rubric-polytics/4195364-ukrainerussia-prisoner-swap-to-take-place-on-belarusian-border-on-dec-1516.html).",
+          "zh": "据美联社援引白俄罗斯国家通讯社Belta报道，由俄罗斯人权专员亚娜·兰特拉托娃率领的代表团周二抵达白俄罗斯，准备进行全面战争爆发以来规模最大的一次战俘交换。\n\n- 交换于周二、周三在白俄罗斯戈梅利州的口岸进行。特朗普上周五说双方各将交换约1702人；据RT报道，周二先交换各501人。\n- 《独立报》指出，这是11月美国斡旋谈判迄今唯一看得见的成果，双方在领土等核心问题上仍分歧很大。\n- 按双方官方数据，2022年2月以来已有超过1.8万人获释回国。\n\n来源：[美联社](https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142)、[The Independent](https://www.independent.co.uk/news/world/europe/ukrain-russia-prisoner-swap-belarus-b3102941.html)、[Ukrinform](https://www.ukrinform.net/rubric-polytics/4195364-ukrainerussia-prisoner-swap-to-take-place-on-belarusian-border-on-dec-1516.html)。"
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142",
+            "lang": "en"
+          },
+          {
+            "name": "The Independent",
+            "url": "https://www.independent.co.uk/news/world/europe/ukrain-russia-prisoner-swap-belarus-b3102941.html",
+            "lang": "en"
+          },
+          {
+            "name": "Ukrinform",
+            "url": "https://www.ukrinform.net/rubric-polytics/4195364-ukrainerussia-prisoner-swap-to-take-place-on-belarusian-border-on-dec-1516.html",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "asia-stocks-ai-worries-dec15",
+        "originalLang": "en",
+        "title": {
+          "en": "Asian stocks slide on AI worries; Kospi drops 2.4% to barely hold 5,000",
+          "zh": "AI担忧拖累亚股，韩国综指跌2.4%勉强守住5000点"
+        },
+        "summary": {
+          "en": "Asia followed Wall Street lower: the Kospi fell 2.36% to 5,010 as Samsung and SK hynix dropped, the Nikkei lost 0.8% and the Hang Seng 0.9%. US stock futures rose about 0.6%.",
+          "zh": "亚股跟随美股下跌：韩国综指跌2.36%至5010点，三星和SK海力士走低；日经225跌0.8%，恒指跌0.9%。美股期货涨约0.6%。"
+        },
+        "body": {
+          "en": "World shares slipped on Tuesday after renewed selling of AI-linked stocks on Wall Street, AP reported.\n\n- **Seoul**: the Kospi fell 121 points, or 2.36%, to 5,010.04, Yonhap said. Samsung Electronics lost 2.17% and SK hynix 3.02%. Analysts cited AI-spending worries and expectations of further Fed rate hikes. Foreigners sold a net 2.8 trillion won. The Korea Times said SK hynix's 20 trillion won buyback is nearly finished, removing a source of demand.\n- **Tokyo / Hong Kong / Shanghai**: the Nikkei 225 fell 0.83%, the Hang Seng 0.9% to 22,126 and the Shanghai Composite 0.14% to 3,627. RTHK linked the mainland and Hong Kong losses to weak domestic data.\n- **Europe and US**: the DAX, CAC 40 and FTSE 100 were down 0.2–0.3% early, while S&P 500 and Dow futures were up 0.6%.\n\nSources: [AP](https://apnews.com/article/stock-markets-ai-earnings-oil-4f089a26e21e8fa2b92123be84a96381), [Yonhap](https://en.yna.co.kr/view/AEN20261215006451320), [RTHK](https://news.rthk.hk/rthk/en/component/k2/1881623-20261215.htm).",
+          "zh": "据美联社，华尔街AI概念股再遭抛售后，全球股市周二走低。\n\n- **首尔**：据韩联社，韩国综指跌121点（2.36%）至5010.04点，三星电子跌2.17%，SK海力士跌3.02%。分析人士称原因是对AI投资的担忧，以及美联储可能继续加息。外资净卖出2.8万亿韩元。《韩国时报》指出，SK海力士20万亿韩元回购即将结束，少了一股买盘支撑。\n- **东京／香港／上海**：日经225跌0.83%，恒指跌0.9%至22126点，上证指数跌0.14%至3627点。香港电台认为港股和A股下跌与内需数据疲软有关。\n- **欧美**：德、法、英股指早盘跌0.2%至0.3%，标普500和道指期货涨0.6%。\n\n来源：[美联社](https://apnews.com/article/stock-markets-ai-earnings-oil-4f089a26e21e8fa2b92123be84a96381)、[韩联社](https://en.yna.co.kr/view/AEN20261215006451320)、[香港电台](https://news.rthk.hk/rthk/en/component/k2/1881623-20261215.htm)。"
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-4f089a26e21e8fa2b92123be84a96381",
+            "lang": "en"
+          },
+          {
+            "name": "Yonhap",
+            "url": "https://en.yna.co.kr/view/AEN20261215006451320",
+            "lang": "en"
+          },
+          {
+            "name": "RTHK",
+            "url": "https://news.rthk.hk/rthk/en/component/k2/1881623-20261215.htm",
+            "lang": "en"
+          },
+          {
+            "name": "The Korea Times",
+            "url": "https://www.koreatimes.co.kr/economy/20261215/kospi-barely-holds-5000-as-sk-hynix-buyback-winds-down",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "china-november-data-misses",
+        "originalLang": "zh",
+        "title": {
+          "zh": "11月经济数据：社零增0.5%、工业增4.6%，固投降幅扩至8.9%",
+          "en": "China's November data: retail sales up 0.5%, industry up 4.6%, investment down 8.9%"
+        },
+        "summary": {
+          "zh": "国家统计局公布，11月社会消费品零售总额同比增0.5%，规上工业增加值增4.6%，均低于市场预期；1—11月固定资产投资下降8.9%，房地产开发投资降22.1%。",
+          "en": "China's statistics bureau said November retail sales rose 0.5% and industrial output 4.6%, both below forecasts. Fixed-asset investment fell 8.9% in January–November, and property investment dropped 22.1%."
+        },
+        "body": {
+          "zh": "国家统计局12月15日发布11月国民经济数据，官方定调为“总体平稳、向新向优态势明显”，但多项指标弱于预期。\n\n- **生产**：规上工业增加值同比增4.6%，其中高技术制造业增18.3%、装备制造业增10.2%；服务业生产指数增4.3%。\n- **消费**：社会消费品零售总额44096亿元，同比增0.5%；1—11月增1.0%。\n- **投资**：1—11月固定资产投资同比下降8.9%，房地产开发投资降22.1%。CNBC称这是2020年4月以来最大降幅。\n- **预期对比**：据CNBC引述LSEG调查，市场原预期社零增0.7%、工业增5%、固投降8.3%。\n- 统计局也表示，外部环境复杂严峻，经济转型仍面临不少困难，要实施更加积极有为的宏观政策。\n\n来源：[国家统计局](https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html)、[CNBC](https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html)。",
+          "en": "China's National Bureau of Statistics released November data on Dec. 15. It called the economy \"generally stable\", but several numbers missed forecasts.\n\n- **Output**: industrial value added rose 4.6% year on year. High-tech manufacturing grew 18.3% and equipment manufacturing 10.2%. The services production index rose 4.3%.\n- **Consumption**: retail sales were 4.41 trillion yuan, up 0.5%, and up 1.0% for January–November.\n- **Investment**: fixed-asset investment fell 8.9% in January–November, and property development investment fell 22.1%. CNBC said it was the sharpest contraction since April 2020.\n- **Versus forecasts**: an LSEG poll cited by CNBC expected retail sales up 0.7%, output up 5% and investment down 8.3%.\n- The bureau said the external environment remains complex and severe, and called for more proactive macro policy.\n\nSources: [NBS](https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html), [CNBC](https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html)."
+        },
+        "sources": [
+          {
+            "name": "国家统计局",
+            "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html",
+            "lang": "zh"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "trump-xi-dinner-truce-mfa",
+        "originalLang": "en",
+        "title": {
+          "en": "Trump-Xi G20 dinner set for Tuesday as Beijing stays quiet on truce extension",
+          "zh": "习特G20晚宴定在周二，北京对延长关税休战不置可否"
+        },
+        "summary": {
+          "en": "Trump hosts Xi for trade talks and a private dinner on Tuesday evening in Florida, their fourth meeting this year. Trump says the truce expiring Jan. 10 will be extended; China's foreign ministry would only say details will come in due course.",
+          "zh": "特朗普将于周二晚在佛州与习近平进行贸易会谈并共进私人晚餐，这是两人今年第四次会面。特朗普称将延长1月10日到期的关税休战；中国外交部只表示有关信息会适时发布。"
+        },
+        "body": {
+          "en": "Reuters reported Trump will host Xi for trade talks and a private dinner on **Tuesday** as the G20 in Florida closes. White House aides played down hopes of big breakthroughs.\n\n- The trade truce that paused tariff and critical-minerals escalation expires **Jan. 10**. Trump told reporters last week \"we'll extend it... and we'll do better\", but no written terms or new date have been published.\n- Latin Times reported Trump said Beijing promised to buy \"a lot more soybeans\". On Monday he also floated exporting US crude oil to China for refining.\n- At Tuesday's briefing, AFP asked whether the extension was agreed. Spokesperson Guo Jiakun said information on the two presidents' interactions \"will be released in due course\", and that China will work with the US on a \"constructive relationship of strategic stability\".\n- *Correction note: this morning's edition said the dinner would be that evening. Current reports place it on Tuesday evening, Florida time (Wednesday morning, Beijing time).*\n\nSources: [Jerusalem Post / Reuters](https://www.jpost.com/international/article-918242), [Chinese Foreign Ministry](https://www.fmprc.gov.cn/mfa%5feng/xw/fyrbt/lxjzh/202612/t20261215_12080295.html), [Latin Times](https://www.latintimes.com/trump-us-china-tariff-truce-extension-g20-602533).",
+          "zh": "据路透社，G20佛州峰会闭幕之际，特朗普将于**周二**与习近平进行贸易会谈并共进私人晚餐。白宫人士淡化了重大突破的预期。\n\n- 暂停关税和关键矿产升级的贸易休战将于**1月10日**到期。特朗普上周对记者说“我们会延长，而且会做得更好”，但尚无书面条款或新期限公布。\n- 据Latin Times，特朗普称北京承诺“大量增购大豆”。周一他还提出可能向中国出口美国原油供炼化。\n- 在周二的例行记者会上，法新社问是否已同意延长休战。外交部发言人郭嘉昆表示，两国元首互动的信息“将适时发布”，中方愿同美方构建“建设性战略稳定关系”。\n- *更正说明：今早本刊称晚宴在当晚举行；最新报道显示晚宴在佛州时间周二晚（北京时间周三上午）。*\n\n来源：[Jerusalem Post / 路透](https://www.jpost.com/international/article-918242)、[中国外交部](https://www.fmprc.gov.cn/mfa%5feng/xw/fyrbt/lxjzh/202612/t20261215_12080295.html)、[Latin Times](https://www.latintimes.com/trump-us-china-tariff-truce-extension-g20-602533)。"
+        },
+        "sources": [
+          {
+            "name": "The Jerusalem Post (Reuters)",
+            "url": "https://www.jpost.com/international/article-918242",
+            "lang": "en"
+          },
+          {
+            "name": "Ministry of Foreign Affairs of the PRC",
+            "url": "https://www.fmprc.gov.cn/mfa%5feng/xw/fyrbt/lxjzh/202612/t20261215_12080295.html",
+            "lang": "en"
+          },
+          {
+            "name": "Latin Times",
+            "url": "https://www.latintimes.com/trump-us-china-tariff-truce-extension-g20-602533",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "chongqing-wanzhou-hsr-trial",
+        "originalLang": "zh",
+        "title": {
+          "zh": "渝万高铁进入试运行，预计2027年春节前开通",
+          "en": "Chongqing–Wanzhou high-speed rail begins trial runs, set to open before 2027 Spring Festival"
+        },
+        "summary": {
+          "zh": "全长254公里、设计时速350公里的渝万高铁12月15日进入运行试验阶段，55902次试验列车从重庆东站驶出，预计2027年春节前开通运营。",
+          "en": "The 254-km, 350 km/h Chongqing–Wanzhou line entered trial operation on Dec. 15 as test train 55902 left Chongqing East. It is expected to open before the 2027 Spring Festival."
+        },
+        "sources": [
+          {
+            "name": "科技日报",
+            "url": "https://www.stdaily.com/web/gdxw/2026-12/15/content_630270.html",
+            "lang": "zh"
+          },
+          {
+            "name": "新华网",
+            "url": "https://www.xinhuanet.com/20261215/99647b45adcb487a85312dbcb8aa4a68/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "Xinhua",
+            "url": "https://english.news.cn/20261215/0d5e726a1ae64c78bd6b6cd4a9f382ec/c.html",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "china-november-data-misses",
+        "angle": {
+          "zh": "“工业强、消费弱、投资降”三条线放在一张图里：可以写一篇普通人看得懂的“11月经济体检报告”。",
+          "en": "Strong factories, weak shoppers, falling investment: one chart and a plain-language 'November checkup' of China's economy."
+        }
+      },
+      {
+        "storyId": "nvidia-halts-compliant-china-chips",
+        "angle": {
+          "zh": "连“合规芯片”都停了：梳理英伟达对华产品线从H20到RTX Pro 5500的一年变化，适合做时间线内容。",
+          "en": "Even compliant chips are paused: a timeline of Nvidia's China lineup over the past year makes a strong explainer."
+        }
+      }
+    ]
   }
 }

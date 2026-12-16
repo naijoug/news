@@ -299,5 +299,327 @@
         }
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "google-lyria-4",
+        "originalLang": "en",
+        "title": {
+          "en": "Google DeepMind launches Lyria 4, a music model built for co-production",
+          "zh": "谷歌DeepMind发布音乐模型Lyria 4，主打与音乐人“共同制作”"
+        },
+        "summary": {
+          "en": "Lyria 4 plans a timestamped song structure before generating, accepts users' own recordings as references, and edits single sections or instruments without redoing the whole track. Output is 48kHz, up to five minutes.",
+          "zh": "Lyria 4在生成前先规划带时间戳的歌曲结构，可上传用户自己的录音作参考，并能单独修改某一段落或乐器而无需整首重做；输出48kHz音频，最长5分钟。"
+        },
+        "body": {
+          "en": "Google positions Lyria 4 as a co-production tool rather than a one-shot song generator. Besides section and stem edits, it can restyle an entire track and translate lyrics across languages.\n\nIt is available in Google Flow Music, Google AI Studio, the Gemini API and, for eligible AI Ultra subscribers, the Gemini app. The same day Google DeepMind also released Gemini Decision 2, a decision-scoring model, according to the AIHOT daily roundup.\n\nSources: [Google Blog](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/), [AIHOT](https://aihot.news/en/daily/2026-12-16).",
+          "zh": "谷歌把Lyria 4定位为“共同制作”工具，而非一键生成整首歌。除分段、分轨编辑外，它还能整体改换曲风，并把歌词翻译成其他语言。\n\n该模型已在Google Flow Music、Google AI Studio、Gemini API上线，符合条件的AI Ultra订阅用户可在Gemini应用中使用。据AIHOT日报，谷歌DeepMind同日还发布了决策评分模型Gemini Decision 2。\n\n来源：[Google Blog](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/)、[AIHOT](https://aihot.news/en/daily/2026-12-16)。"
+        },
+        "sources": [
+          {
+            "name": "Google Blog",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+            "lang": "en"
+          },
+          {
+            "name": "AIHOT",
+            "url": "https://aihot.news/en/daily/2026-12-16",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "anthropic-russia-recruitment-claude",
+        "originalLang": "en",
+        "title": {
+          "en": "Anthropic says a Moscow firm used Claude to run a deceptive recruitment pipeline for Russia's army",
+          "zh": "Anthropic披露：莫斯科一家公司利用Claude为俄军搭建欺骗性招募流水线"
+        },
+        "summary": {
+          "en": "Anthropic, with OpenAI and Meta, disclosed operation GTG-23003: a Moscow software company used Claude to build a CRM, recruiter scripts, travel routing and a visa app to lure job seekers from poorer countries into Russian military contracts.",
+          "zh": "Anthropic联合OpenAI与Meta披露代号GTG-23003的行动：莫斯科一家软件公司用Claude搭建客户管理系统、招募话术、出行路线和签证应用，诱骗低收入国家求职者签约加入俄军。"
+        },
+        "body": {
+          "en": "Anthropic identified the operator with high confidence as Skala Technologies LLC, with a team of at least 52 people, after its systems flagged at least 12 accounts in September 2026. The OneClickVisa app collected documents and payment details and enabled phone surveillance.\n\nAbout 190 people entered the pipeline in September; at least 61 were processed for visas and 15 arrived in Russia, according to the report. The accounts were banned.\n\nSources: [Anthropic](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia), [DailyAI](https://dailyai.com/2026/12/russia-recruitment-ai-claude-anthropic-openai-meta-ukraine/).",
+          "zh": "Anthropic称其系统在2026年9月识别出至少12个相关账号，并高度确信幕后是莫斯科的Skala Technologies公司，团队至少52人。其OneClickVisa应用会收集证件和支付信息，并可监控手机。\n\n报告称，9月约有190人进入该招募流程，至少61人办理了签证，15人已抵达俄罗斯。相关账号已被封禁。\n\n来源：[Anthropic](https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia)、[DailyAI](https://dailyai.com/2026/12/russia-recruitment-ai-claude-anthropic-openai-meta-ukraine/)。"
+        },
+        "sources": [
+          {
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+            "lang": "en"
+          },
+          {
+            "name": "DailyAI",
+            "url": "https://dailyai.com/2026/12/russia-recruitment-ai-claude-anthropic-openai-meta-ukraine/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "apple-intelligence-china-qwen",
+        "originalLang": "zh",
+        "title": {
+          "en": "Apple Intelligence launches in mainland China, with Alibaba's Qwen inside Siri",
+          "zh": "Apple智能正式登陆中国大陆，阿里通义千问接入Siri"
+        },
+        "summary": {
+          "en": "With iOS, iPadOS and macOS 27.3, Apple Intelligence is now available in mainland China. Alibaba's Qwen powers answers via Siri, Writing Tools and Visual Intelligence; next-generation Siri AI features are not included.",
+          "zh": "随iOS、iPadOS和macOS 27.3推送，Apple智能12月15日起面向中国大陆用户开放。阿里通义千问为Siri、写作工具和视觉智能提供问答与图文理解，新一代Siri AI功能暂不包括在内。"
+        },
+        "body": {
+          "en": "Users can ask Qwen questions through Siri, ask about photos and documents, and sign in with a Qwen account or Apple ID, according to Apple's China newsroom and Hong Kong's The Standard. Apple's China AI rollout had been delayed for well over a year pending local partnerships and approvals.\n\nSources: [Apple (China)](https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/), [The Standard](https://www.thestandard.com.hk/innovation/article/351436/Apple-Intelligence-launches-in-Chinese-mainland-with-Alibabas-Qwen-integration-via-Siri).",
+          "zh": "据苹果中国官网新闻稿及香港《英文虎报》，用户可通过Siri向千问提问，询问照片和文档内容，并可用千问账号或Apple ID登录。苹果在华推出AI功能此前因本地合作与审批推迟了一年多。\n\n来源：[Apple（中国大陆）](https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/)、[The Standard](https://www.thestandard.com.hk/innovation/article/351436/Apple-Intelligence-launches-in-Chinese-mainland-with-Alibabas-Qwen-integration-via-Siri)。"
+        },
+        "sources": [
+          {
+            "name": "Apple (中国大陆)",
+            "url": "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/",
+            "lang": "zh"
+          },
+          {
+            "name": "The Standard",
+            "url": "https://www.thestandard.com.hk/innovation/article/351436/Apple-Intelligence-launches-in-Chinese-mainland-with-Alibabas-Qwen-integration-via-Siri",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "kyiv-strikes-during-pow-swap",
+        "originalLang": "en",
+        "title": {
+          "en": "Update: Russian missiles kill at least 7 in Kyiv as the war's largest prisoner swap continues",
+          "zh": "更新：俄导弹袭击基辅至少7死，史上最大规模换俘仍在进行"
+        },
+        "summary": {
+          "en": "New since Tuesday: overnight strikes killed at least seven in Kyiv and four more elsewhere, hours after about 500 prisoners were swapped. US envoys Witkoff and Kushner head to Belarus to oversee Wednesday's final exchange.",
+          "zh": "相较周二的新进展：约500名战俘交换完成数小时后，俄军连夜空袭，基辅至少7人死亡，其他地区另有4人遇难。美国特使威特科夫和库什纳将赴白俄罗斯监督周三的最后一轮交换。"
+        },
+        "body": {
+          "en": "At least 20 people were injured, including four children, Ukrainian officials said; Kyiv's heating network was damaged. Russia's defence ministry said it targeted a Kyiv power substation and a refinery in Sumy. Zelensky accused Moscow of trying to make sure peace \"does not come any closer\".\n\nThe swap, agreed in Abu Dhabi talks on Friday after a Trump–Putin call, is meant to total 3,404 prisoners over two days in Belarus's Homel region. Peace talks themselves remain stalled.\n\nSource: [Al Jazeera/AP/Reuters](https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way).",
+          "zh": "乌方称袭击还造成至少20人受伤，其中4名儿童，基辅部分供暖管网受损。俄国防部称打击目标包括基辅一座变电站和苏梅州一座炼油厂。泽连斯基指责俄方竭力“让和平无法靠近”。\n\n此次换俘是上周五阿布扎比会谈在特朗普与普京通话后达成的，计划两天内在白俄罗斯戈梅利州共交换3404人。和谈本身仍陷僵局。\n\n来源：[半岛电视台/美联社/路透社](https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way)。"
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
+            "lang": "en"
+          }
+        ],
+        "thread": "ukraine-talks"
+      },
+      {
+        "id": "iran-preemptive-threat-tanker-mine",
+        "originalLang": "en",
+        "title": {
+          "en": "Update: Iran threatens 'preemptive operations' against US ships; another tanker hits a mine",
+          "zh": "更新：伊朗威胁对美舰“先发制人”，又一艘油轮触雷起火"
+        },
+        "summary": {
+          "en": "New today: a senior Iranian army official threatened preemptive operations against US vessels enforcing the blockade, and Iran's navy said a tanker caught fire after hitting a mine in the eastern Strait of Hormuz.",
+          "zh": "今日新进展：伊朗军方一名高级官员威胁对执行封锁的美国舰船采取“先发制人行动”；伊朗海军称一艘油轮在霍尔木兹海峡东部触雷起火。"
+        },
+        "body": {
+          "en": "Iran's navy said the tanker had switched off its positioning systems and entered a prohibited area despite warnings, and was left unable to move, according to Tasnim via Reuters. The IRGC said the US was \"not committed to ensuring safe navigation\" and had pushed tanker owners into accepting risks.\n\nThe threat came a day after Tehran floated a two-day plan to reopen the strait if Washington lifts its blockade and sanctions first.\n\nSources: [Al Jazeera](https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out), [Reuters via Devdiscourse](https://www.devdiscourse.com/article/international/4021899-irans-navy-says-a-tanker-struck-naval-mine-east-of-hormuz-strait-tasnim-reports).",
+          "zh": "据路透社援引塔斯尼姆通讯社，伊朗海军称该油轮关闭定位系统、无视警告驶入禁区，触雷后失去动力。伊斯兰革命卫队称美国“并未致力于保障航行安全”，反而迫使油轮船东“承担风险”。\n\n就在一天前，德黑兰提出“两天方案”：若美方先解除封锁和制裁，即可重开海峡。\n\n来源：[半岛电视台](https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out)、[路透社/Devdiscourse](https://www.devdiscourse.com/article/international/4021899-irans-navy-says-a-tanker-struck-naval-mine-east-of-hormuz-strait-tasnim-reports)。"
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters via Devdiscourse",
+            "url": "https://www.devdiscourse.com/article/international/4021899-irans-navy-says-a-tanker-struck-naval-mine-east-of-hormuz-strait-tasnim-reports",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      }
+    ],
+    "business": [
+      {
+        "id": "world-stocks-dec16",
+        "originalLang": "en",
+        "title": {
+          "en": "Asian and European stocks slip after Wall Street's tech rout; US futures rebound",
+          "zh": "华尔街科技股重挫后亚欧股市走低，美股期货反弹"
+        },
+        "summary": {
+          "en": "The Nikkei closed 0.3% lower at 58,033.11 and the Hang Seng fell 0.8% to 21,956.81, while the Kospi rose 0.6% to 5,039.69. Germany's DAX and France's CAC 40 fell early; S&P 500 futures rose 0.7%.",
+          "zh": "日经225指数收跌0.3%至58033.11点，恒生指数跌0.8%至21956.81点，韩国综合指数涨0.6%至5039.69点；德法股市早盘下跌，标普500期货涨0.7%。"
+        },
+        "body": {
+          "en": "AP said world shares were mostly lower after losses in major technology stocks deepened on Wall Street, where the Dow and S&P 500 closed at eight-month lows on Tuesday. Oil prices also climbed. In early European trade the DAX fell 0.6% to 25,005.24 and the CAC 40 0.8% to 8,056.56.\n\nSources: [AP](https://apnews.com/article/stock-markets-ai-earnings-oil-d65efabbc76f71cb4bac8486137c0aaf), [TheCloseReport](https://www.theclosereport.com/).",
+          "zh": "美联社称，华尔街大型科技股跌势加深后全球股市普遍走低，道指和标普500周二收于八个月低点；油价同步上涨。欧洲早盘德国DAX跌0.6%至25005.24点，法国CAC 40跌0.8%至8056.56点。\n\n来源：[美联社](https://apnews.com/article/stock-markets-ai-earnings-oil-d65efabbc76f71cb4bac8486137c0aaf)、[TheCloseReport](https://www.theclosereport.com/)。"
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-d65efabbc76f71cb4bac8486137c0aaf",
+            "lang": "en"
+          },
+          {
+            "name": "TheCloseReport",
+            "url": "https://www.theclosereport.com/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "a-shares-close-dec16",
+        "originalLang": "zh",
+        "title": {
+          "en": "A-shares mixed: ChiNext up 1.29% on computing hardware and robots; consumer stocks fall",
+          "zh": "A股涨跌不一：创业板指涨1.29%，算力硬件、机器人活跃，大消费走弱"
+        },
+        "summary": {
+          "en": "The Shanghai Composite fell 0.15% to 3,622.14 while the Shenzhen Component rose 0.32% and ChiNext 1.29%. Turnover was about 1.41 trillion yuan and more than 3,900 stocks fell.",
+          "zh": "沪指跌0.15%报3622.14点，深成指涨0.32%，创业板指涨1.29%报2359.21点。两市成交约1.41万亿元，超3900只个股下跌。"
+        },
+        "body": {
+          "en": "Indexes rose early then gave back gains. Computing hardware, CPO, consumer electronics, humanoid robots, lithium batteries and optical fiber led; tourism and hotels, film, retail and food and beverage fell most.\n\nSources: [Yicai](https://www.yicai.com/brief/103493117.html), [NBD](https://www.nbd.com.cn/articles/2026-12-16/4679826.html).",
+          "zh": "三大指数集体冲高回落。算力硬件、CPO、消费电子、人形机器人、锂电池、光纤概念走强；旅游及酒店、影视、零售、食品饮料等大消费方向跌幅居前。\n\n来源：[第一财经](https://www.yicai.com/brief/103493117.html)、[每经网](https://www.nbd.com.cn/articles/2026-12-16/4679826.html)。"
+        },
+        "sources": [
+          {
+            "name": "第一财经",
+            "url": "https://www.yicai.com/brief/103493117.html",
+            "lang": "zh"
+          },
+          {
+            "name": "每经网",
+            "url": "https://www.nbd.com.cn/articles/2026-12-16/4679826.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "uk-cpi-holds-3-6",
+        "originalLang": "en",
+        "title": {
+          "en": "UK inflation unexpectedly holds at 3.6% a day before an expected Bank of England hike",
+          "zh": "英国11月通胀意外持平于3.6%，英央行周四料加息"
+        },
+        "summary": {
+          "en": "UK consumer prices rose 3.6% in the year to November, unchanged from October and below the 3.7% forecast, as cheaper petrol and diesel offset food and clothing. The BoE decides Thursday whether to lift Bank Rate from 4% to 4.25%.",
+          "zh": "英国11月CPI同比上涨3.6%，与10月持平，低于3.7%的预期，汽柴油降价抵消了食品和服装涨价。英国央行周四将决定是否把利率从4%上调至4.25%。"
+        },
+        "body": {
+          "en": "Reuters reported the Bank of England is set to raise rates again to counter inflation risks from the Iran war. This week the ECB and Bank of Japan are also expected to tighten.\n\nSources: [BBC](https://www.bbc.com/news/articles/ck1ewx698w3qo), [Reuters via Investing.com](https://www.investing.com/news/economy-news/bank-of-england-set-to-raise-rates-again-to-tackle-iran-war-inflation-risks-5084397).",
+          "zh": "路透社报道称，为应对伊朗战争带来的通胀风险，英国央行料将再度加息。本周欧洲央行和日本央行也预计收紧政策。\n\n来源：[BBC](https://www.bbc.com/news/articles/ck1ewx698w3qo)、[路透社/Investing.com](https://www.investing.com/news/economy-news/bank-of-england-set-to-raise-rates-again-to-tackle-iran-war-inflation-risks-5084397)。"
+        },
+        "sources": [
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/articles/ck1ewx698w3qo",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/economy-news/bank-of-england-set-to-raise-rates-again-to-tackle-iran-war-inflation-risks-5084397",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "xi-trump-doral-dinner-chips",
+        "originalLang": "zh",
+        "title": {
+          "en": "Update: At Doral dinner, Trump tells Xi the US is willing to export more chips to China",
+          "zh": "更新：多拉尔晚宴上特朗普对习近平称美方愿向中国出口更多芯片"
+        },
+        "summary": {
+          "en": "New since this morning: China's foreign ministry said the two leaders reached important common understandings at the 2.5-hour dinner; Trump said US Taiwan policy is unchanged and both sides agreed to work together on chips.",
+          "zh": "相较今晨的新进展：中国外交部通报，两国元首在约两个半小时的晚宴上达成重要共识；特朗普表示美国对台政策没有改变，双方同意在芯片问题上开展合作、实现互利。"
+        },
+        "body": {
+          "en": "According to the MFA readout, Xi called 2026 a historic year for China–US relations and urged both sides to respect each other's core interests. Trump said the US does not support the views and actions of the Taiwan leader. They also discussed Japan and the Korean Peninsula; Cai Qi, Wang Yi and He Lifeng attended.\n\nAP noted little substance followed the meetings, and no joint statement or US export-rule details have emerged. Earlier, Japan's PM Takaichi had a 35-minute meeting with Trump just before the dinner, according to X's news summary.\n\nSources: [MFA](https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html), [AP](https://apnews.com/article/trump-xi-g20-ai-trade-8c93a32c9f9637ec74d31b4d4e047150).",
+          "zh": "据外交部通报，习近平称今年是中美关系具有历史意义的标志性年份，双方应相互尊重核心利益和重大关切。特朗普表示美方不支持台湾地区领导人的观点和行为。双方还就日本和朝鲜半岛问题交换意见，蔡奇、王毅、何立峰等在座。\n\n美联社指出会晤缺乏实质成果，目前没有联合声明，美方也未公布出口规则细节。另据X平台新闻摘要，日本首相高市早苗在晚宴前与特朗普会谈约35分钟。\n\n来源：[外交部](https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html)、[美联社](https://apnews.com/article/trump-xi-g20-ai-trade-8c93a32c9f9637ec74d31b4d4e047150)。"
+        },
+        "sources": [
+          {
+            "name": "外交部 (MFA)",
+            "url": "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/trump-xi-g20-ai-trade-8c93a32c9f9637ec74d31b4d4e047150",
+            "lang": "en"
+          }
+        ],
+        "thread": "nvidia-chips"
+      },
+      {
+        "id": "li-qiang-anhui-henan-farming",
+        "originalLang": "zh",
+        "title": {
+          "en": "Li Qiang tours Anhui and Henan, urging grain security and safer reservoirs as El Niño deepens",
+          "zh": "李强在安徽、河南调研三农：一季接着一季抓粮食，加快病险水库除险加固"
+        },
+        "summary": {
+          "en": "Premier Li Qiang inspected wheat fields, farm firms and land-contract extension pilots in Fuyang, Zhoukou and Xuchang, calling for steady grain output, higher farm incomes and faster repair of old reservoirs.",
+          "zh": "国务院总理李强在阜阳、周口、许昌考察小麦苗情、农业企业和二轮延包试点，强调抓好粮食生产、促进农民增收，并加快老旧水库改造和病险水库除险加固。"
+        },
+        "body": {
+          "en": "Li said winter wheat is at a critical stage and cold-wave damage must be prevented. On land-contract extension he stressed \"broad stability, small adjustments\". At Xuchang's Fo'ergang reservoir he warned that a super El Niño's effects are still deepening. He also visited a synthetic-diamond maker in Henan.\n\nSource: [Xinhua](http://www.news.cn/politics/leaders/20261216/29ed6f66407b4d6b94b367dcf1739c47/c.html).",
+          "zh": "李强指出，当前正值小麦越冬关键期，要防范寒潮等灾害；二轮延包要坚持“大稳定、小调整”。在许昌佛耳岗水库，他强调超强厄尔尼诺影响仍在加深，要强化底线思维、极限思维。他还考察了河南黄河旋风公司的人造金刚石产业链。\n\n来源：[新华网](http://www.news.cn/politics/leaders/20261216/29ed6f66407b4d6b94b367dcf1739c47/c.html)。"
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/politics/leaders/20261216/29ed6f66407b4d6b94b367dcf1739c47/c.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "lijian-1-china-mobile-03-launch",
+        "originalLang": "zh",
+        "title": {
+          "en": "Lijian-1 rocket launches China Mobile 03 and Taijing-6 satellites from the sea off Rizhao",
+          "zh": "力箭一号遥十六成功海上发射中国移动03星、泰景六号卫星"
+        },
+        "summary": {
+          "en": "At 11:21 Beijing time on Dec. 16, a Lijian-1 Y16 rocket lifted off from waters near Rizhao, Shandong, and placed the China Mobile 03 and Taijing-6 satellites into their planned orbits.",
+          "zh": "12月16日11时21分，太原卫星发射中心在山东日照附近海域用力箭一号遥十六运载火箭，将中国移动03星、泰景六号卫星送入预定轨道，任务圆满成功。"
+        },
+        "body": {
+          "en": "The launch was run by the Taiyuan Satellite Launch Center using CAS Space's Lijian-1 solid-fuel rocket, Xinhua reported.\n\nSource: [Xinhua](https://www.xinhuanet.com/tech/20261216/8dddb4c1d6904f32bdb48fa01afb8b4e/c.html).",
+          "zh": "据新华社报道，此次发射由太原卫星发射中心组织实施，使用中科宇航的力箭一号固体运载火箭。\n\n来源：[新华网](https://www.xinhuanet.com/tech/20261216/8dddb4c1d6904f32bdb48fa01afb8b4e/c.html)。"
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.xinhuanet.com/tech/20261216/8dddb4c1d6904f32bdb48fa01afb8b4e/c.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "apple-intelligence-china-qwen",
+        "angle": {
+          "zh": "实测国行Apple智能+千问Siri：和海外版ChatGPT集成比，哪些能用、哪些缺席？适合做中英双平台对比视频。",
+          "en": "Hands-on: China's Apple Intelligence with Qwen vs. the ChatGPT-powered version abroad, and what's missing."
+        }
+      },
+      {
+        "storyId": "anthropic-russia-recruitment-claude",
+        "angle": {
+          "zh": "AI如何被用来搭建“招兵骗局”的全流程工具链？从报告拆解AI滥用的新形态。",
+          "en": "How an AI assistant became the back office of a recruitment scam: unpacking the GTG-23003 report."
+        }
+      }
+    ]
   }
 }

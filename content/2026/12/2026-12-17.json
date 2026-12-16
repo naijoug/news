@@ -1,0 +1,396 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-17",
+  "am": {
+    "tech": [
+      {
+        "id": "google-gemini-titanium",
+        "originalLang": "en",
+        "title": {
+          "zh": "谷歌发布首个前沿网络安全模型Gemini Titanium，仅向审核过的防御方开放",
+          "en": "Google launches Gemini Titanium, a frontier cyber model for vetted defenders only"
+        },
+        "summary": {
+          "zh": "谷歌推出专用于漏洞发现、利用验证、渗透测试、补丁修复和恶意软件逆向的Gemini Titanium，只通过Fairwind Beacon计划向关键基础设施运营方、盟国政府和授权安全研究人员提供。",
+          "en": "Google released Gemini Titanium for vulnerability discovery, exploit validation, pen-testing, patching and malware analysis. Access runs only via its Fairwind Beacon program for infrastructure operators, allied governments and vetted researchers."
+        },
+        "body": {
+          "en": "Google says Gemini Titanium is not a mainstream Gemini release. It is a restricted model for frontier cyber defense: finding and validating vulnerabilities, penetration testing, writing patches, reverse-engineering malware, security operations and AI red-teaming.\n\n- **Who gets it:** approved partners in the Fairwind Beacon program, namely critical-infrastructure operators, allied governments and authorized red teams and researchers ([Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/), [The Next Web](https://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon)).\n- **Price:** $6 per million input tokens and $30 per million output tokens.\n\nThe same day Google also shipped the Gemini Live 1 and Live Duplex 1 voice models, according to AI news trackers.",
+          "zh": "谷歌表示，Gemini Titanium不是面向大众的Gemini版本，而是一款受限的前沿网络防御模型，用于发现和验证漏洞、渗透测试、编写补丁、逆向分析恶意软件、安全运营以及AI红队测试。\n\n- **谁能用：** 只有Fairwind Beacon计划审核通过的合作方，即关键基础设施运营方、盟国政府和获授权的红队与研究人员（[谷歌博客](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)、[The Next Web](https://thenextweb.com/news/google-gemini-titanium-cyber-model-fairwind-beacon)）。\n- **价格：** 每百万输入token 6美元，每百万输出token 30美元。\n\nAI新闻追踪网站称，谷歌同日还发布了语音模型Gemini Live 1和Live Duplex 1。"
+        },
+        "sources": [
+          {
+            "name": "Google Blog",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+            "lang": "en"
+          },
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "apple-micron-8-5b-memory",
+        "originalLang": "en",
+        "title": {
+          "zh": "苹果与美光签约约85亿美元，采购美国本土制造的存储芯片",
+          "en": "Apple and Micron sign about $8.5 billion deal for American-made memory"
+        },
+        "summary": {
+          "zh": "美光将在弗吉尼亚州马纳萨斯工厂用1α工艺为苹果自研5G基带生产LPDDR5X内存，预计2028年投产。消息带动美光股价周三大涨7.9%。",
+          "en": "Micron will make LPDDR5X memory for Apple's in-house 5G modems at its Manassas, Virginia fab on its 1-alpha process, with production expected from 2028. Micron shares jumped 7.9% on Wednesday."
+        },
+        "sources": [
+          {
+            "name": "Apple Newsroom",
+            "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-d65efabbc76f71cb4bac8486137c0aaf",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "samsung-texas-133b",
+        "originalLang": "en",
+        "title": {
+          "zh": "三星把得州芯片投资增至最高1330亿美元，拟再建三座晶圆厂",
+          "en": "Samsung raises Texas chip investment to up to $133 billion, plans three more fabs"
+        },
+        "summary": {
+          "zh": "三星在得州的投资从370多亿美元扩大到最高1330亿美元，其中约750亿美元用于在泰勒市再建三座2纳米及以下逻辑芯片厂，包括HBM基础芯片。新厂暂未公布建设时间表。",
+          "en": "Samsung is lifting its Texas investment from over $37 billion to up to $133 billion. About $75 billion goes to three more Taylor fabs for 2nm-and-below logic, including HBM base dies. No timeline has been given for the new fabs."
+        },
+        "sources": [
+          {
+            "name": "Samsung Semiconductor",
+            "url": "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "iran-four-tankers-new-phase",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：伊朗革命卫队称霍尔木兹四艘油轮起火，宣布进入“管理新阶段”",
+          "en": "Update: IRGC says four tankers on fire near Hormuz, declares a new 'phase of management'"
+        },
+        "summary": {
+          "zh": "革命卫队称两艘油轮在海峡以东过驳时起火，两艘在以西触雷。路透无法独立核实，美军中央司令部称主航道无雷。特朗普再度威胁打击伊朗镐山核设施。",
+          "en": "The IRGC said two tankers caught fire during ship-to-ship transfers east of the strait and two hit mines to the west. Reuters could not verify it; CENTCOM said main routes are clear of mines. Trump again threatened Iran's Pickaxe Mountain site."
+        },
+        "body": {
+          "en": "**What is new since yesterday:** the number of stricken ships claimed by Iran rose to four in a single announcement, and Tehran paired it with a declaration of a new phase of \"intelligent monitoring\" and traffic control in the strait.\n\n- Iran's Revolutionary Guard said two tankers caught fire during ship-to-ship crude transfers east of the Strait of Hormuz, and two more after striking naval mines to the west ([Reuters via ThePrint](https://theprint.in/world/iran-says-oil-tankers-on-fire-in-hormuz-announces-new-phase-of-management/3128824/)).\n- Reuters could not independently verify the incidents. US Central Command said the main transit routes remained clear of mines.\n- Iraq separately said several tankers were hit by drones of unknown origin, and [Semafor](https://www.semafor.com/article/12/16/2026/iran-broadens-strikes-on-tankers) described Iran as broadening its strikes on shipping.\n- Trump said he would strike Iran's Pickaxe Mountain nuclear site \"if necessary\" should Tehran resume work there, but announced no strike order.",
+          "zh": "**与昨日相比的新进展：** 伊朗一次性宣称的受损船只增至四艘，并同时宣布在海峡实行“智能监控”和通行管控的新阶段。\n\n- 伊朗革命卫队称，两艘油轮在霍尔木兹海峡以东进行原油过驳时起火，另两艘在海峡以西触雷后起火（[路透/ThePrint](https://theprint.in/world/iran-says-oil-tankers-on-fire-in-hormuz-announces-new-phase-of-management/3128824/)）。\n- 路透无法独立核实；美军中央司令部称主要通行航道仍无水雷。\n- 伊拉克另称多艘油轮遭不明来源无人机袭击，[Semafor](https://www.semafor.com/article/12/16/2026/iran-broadens-strikes-on-tankers)称伊朗正扩大对航运的打击。\n- 特朗普表示，若伊朗在镐山核设施恢复活动，“如有必要”将予以打击，但未宣布打击命令。"
+        },
+        "sources": [
+          {
+            "name": "Reuters via ThePrint",
+            "url": "https://theprint.in/world/iran-says-oil-tankers-on-fire-in-hormuz-announces-new-phase-of-management/3128824/",
+            "lang": "en"
+          },
+          {
+            "name": "Semafor",
+            "url": "https://www.semafor.com/article/12/16/2026/iran-broadens-strikes-on-tankers",
+            "lang": "en"
+          },
+          {
+            "name": "Annahar",
+            "url": "https://en.annahar.com/en/international/us/375735/trump-renews-threat-to-strike-irans-pickaxe-mountain-as-tehran-vows-to-break-us-naval-blockade",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      },
+      {
+        "id": "eu-india-fta-signed",
+        "originalLang": "en",
+        "title": {
+          "zh": "欧盟与印度在布鲁塞尔签署自贸协定，预计2027年6月生效",
+          "en": "EU and India sign free-trade agreement in Brussels, eyeing June 2027 entry into force"
+        },
+        "summary": {
+          "zh": "莫迪与欧盟领导人出席签字仪式，美联社称这是双方在美国之外构建贸易伙伴关系的“协议之母”。协定仍需欧洲议会批准，表决预计在2027年4至5月。",
+          "en": "Modi and EU leaders attended the signing of what AP called the 'mother of all deals' as both build trade ties away from the US. It still needs European Parliament consent, with a vote expected in April–May 2027."
+        },
+        "sources": [
+          {
+            "name": "European Commission",
+            "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2859",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/eu-india-trade-agreement-brussels-modi-summit-6e79f355bb60a90d8f9b063a723c5b0c",
+            "lang": "en"
+          },
+          {
+            "name": "Times Now",
+            "url": "https://www.timesnownews.com/business-economy/european-union-parliament-likely-to-vote-on-india-eu-fta-in-april-may-2027-may-come-into-force-on-june-1-article-156678294",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "ukraine-1002-pows-holiday-truce",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：俄乌最大规模换俘完成，双方各换回1002人，美方参与节日停火磋商",
+          "en": "Update: Biggest POW swap ends with 1,002 returned each way; US joins holiday-truce talks"
+        },
+        "summary": {
+          "zh": "为期两天的换俘结束，年底前还计划再换约700人。美国特使加入三方会谈，讨论新年和东正教圣诞节期间停火如何监督。同日俄军袭击在多州造成至少12人死亡。",
+          "en": "The two-day swap ended with 1,002 people returned by each side, and about 700 more are planned before year-end. US envoys joined talks on monitoring New Year and Orthodox Christmas truces. Russian strikes killed at least 12 the same day."
+        },
+        "sources": [
+          {
+            "name": "Kyiv Independent",
+            "url": "https://kyivindependent.com/ukraine-war-latest-ukraine-returns-1002-pows-over-2-days-in-the-biggest-prisoner-exchange-of-russias-war/",
+            "lang": "en"
+          },
+          {
+            "name": "Kyiv Post",
+            "url": "https://www.kyivpost.com/post/93157",
+            "lang": "en"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way",
+            "lang": "en"
+          }
+        ],
+        "thread": "ukraine-talks"
+      },
+      {
+        "id": "israel-shell-kills-un-peacekeepers",
+        "originalLang": "en",
+        "title": {
+          "zh": "以军炮弹击中叙利亚境内联合国哨所，四名尼泊尔维和人员死亡",
+          "en": "Israeli shell hits UN post in Syria, killing four Nepalese peacekeepers"
+        },
+        "summary": {
+          "zh": "炮弹落在南叙利亚黑门山附近的联合国脱离接触观察员部队阵地，另有约10人受伤。以军称炮弹偏离目标，初步调查指向第810旅下属一支预备役炮兵部队。",
+          "en": "The shell struck a UNDOF position near Mount Hermon in southern Syria, wounding about 10 more. Israel said it veered off target; a preliminary probe points to a reserve artillery unit under Brigade 810."
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/israel-syria-united-nations-assad-sharaa-b49c46a551c63afd2408e6856d735e7c",
+            "lang": "en"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/articles/c6j9mkke711no",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "wall-street-chip-rebound-dec16",
+        "originalLang": "en",
+        "title": {
+          "zh": "美股创数周最佳单日表现：标普500涨1.17%，AI芯片股领涨",
+          "en": "Wall Street has its best day in weeks as AI chip stocks lead; S&P 500 up 1.17%"
+        },
+        "summary": {
+          "zh": "标普500收于6974.08点，纳指涨1.48%，道指涨0.43%。美光因苹果订单大涨7.9%，AMD涨约9%，英伟达涨3.4%，扭转了前一日跌至八个月低点的势头。",
+          "en": "The S&P 500 closed at 6,974.08, the Nasdaq rose 1.48% and the Dow 0.43%. Micron jumped 7.9% on the Apple deal, AMD about 9% and Nvidia 3.4%, a day after the indexes hit eight-month lows."
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-d65efabbc76f71cb4bac8486137c0aaf",
+            "lang": "en"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-06c2cab741b294aee574c10ebe5e6073",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "us-retail-sales-flat-nov",
+        "originalLang": "en",
+        "title": {
+          "zh": "美国11月零售销售环比持平，剔除汽油后增长0.5%",
+          "en": "US retail sales flat in November; ex-gas sales up 0.5%"
+        },
+        "summary": {
+          "zh": "11月零售和餐饮销售额为7487亿美元，与10月基本持平。加油站销售额因油价下跌减少5.3%；剔除加油站增0.5%，剔除汽车和汽油增0.7%，显示消费仍有韧性。",
+          "en": "Retail and food-services sales were essentially unchanged at $748.7 billion. Gas-station sales fell 5.3% on cheaper fuel; excluding gas they rose 0.5%, and excluding autos and gas 0.7%, pointing to resilient spending."
+        },
+        "sources": [
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/retail-sales-economy-inflation-0af8eb936993c334f83d380ce24efb1c",
+            "lang": "en"
+          },
+          {
+            "name": "U.S. Census Bureau",
+            "url": "https://www.census.gov/retail/sales.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "de-cos-ecb-president",
+        "originalLang": "en",
+        "title": {
+          "zh": "欧洲理事会正式任命德科斯为下任欧洲央行行长，2027年2月接替拉加德",
+          "en": "EU leaders formally appoint de Cos as next ECB president, succeeding Lagarde in February 2027"
+        },
+        "summary": {
+          "zh": "西班牙前央行行长巴勃罗·埃尔南德斯·德科斯获欧盟领导人最终批准，将于2027年2月8日上任。",
+          "en": "Former Bank of Spain governor Pablo Hernández de Cos won final approval from EU leaders and will take office on Feb. 8, 2027."
+        },
+        "sources": [
+          {
+            "name": "RTÉ",
+            "url": "https://www.rte.ie/news/2026/1216/1603185-ecb-de-cos/",
+            "lang": "en"
+          },
+          {
+            "name": "Xinhua",
+            "url": "https://english.news.cn/europe/20261217/bf047fb9d45942ebb17ef91f004923a2/c.html",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "trump-xi-ai-guardrails-taiwan",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：特朗普对路透称与习近平谈及AI护栏，中方称特朗普表示不支持赖清德言行",
+          "en": "Update: Trump tells Reuters he and Xi discussed AI guardrails; Beijing says Trump disavowed Lai"
+        },
+        "summary": {
+          "zh": "特朗普说习近平“倾向于做点什么”，若中方设AI护栏美方也会跟进。中方通报称，特朗普表示美国对台政策不变、不支持赖清德的言行，并愿向中国出口更多芯片。",
+          "en": "Trump said Xi was 'inclined to do something' on AI safeguards and the US would add guardrails if China did. Beijing's readout says Trump called US Taiwan policy unchanged, said he does not back Lai Ching-te, and offered more chip exports."
+        },
+        "body": {
+          "en": "**What is new:** yesterday's coverage focused on chips. Two more pieces of the Doral dinner surfaced on Wednesday.\n\n- **AI guardrails.** In an interview with Reuters, Trump said he and Xi discussed guardrails on AI. He said Xi was \"inclined to do something\", that the two countries could act together or separately, and that he would want guardrails if China adopted them ([CNBC](https://www.cnbc.com/2026/12/16/trump-tells-reuters-that-he-and-xi-discussed-ai-guardrails.html)).\n- **Taiwan.** China's foreign ministry readout says Trump told Xi US Taiwan policy is unchanged and that he does not support Taiwan leader Lai Ching-te's views and actions. It also says Trump offered to export more chips and the two agreed to cooperate on chips ([POLITICO](https://www.politico.com/news/2026/12/16/china-trump-semiconductors-taiwan-xi-dinner-01214203)). The White House had not echoed the Taiwan wording in the reports.\n\nA Reuters analysis from Beijing argues China enters 2027 with the upper hand: tariffs did not derail exports and Beijing still controls rare-earth supply, though the summit produced no major breakthrough.",
+          "zh": "**新在哪里：** 昨天的报道聚焦芯片，周三又披露了多拉尔晚宴的另外两部分内容。\n\n- **AI护栏。** 特朗普接受路透专访时说，他与习近平讨论了人工智能护栏。他说习近平“倾向于做点什么”，两国可以一起做也可以各自做；如果中方设置护栏，他也愿意设置（[CNBC](https://www.cnbc.com/2026/12/16/trump-tells-reuters-that-he-and-xi-discussed-ai-guardrails.html)）。\n- **台湾。** 中国外交部通报称，特朗普对习近平表示美国对台政策没有改变，不支持台湾地区领导人赖清德的主张和行为；通报还说特朗普愿向中国出口更多芯片，双方同意在芯片领域合作（[POLITICO](https://www.politico.com/news/2026/12/16/china-trump-semiconductors-taiwan-xi-dinner-01214203)）。报道称白宫方面并未复述涉台表述。\n\n路透一篇北京发出的分析认为，中国带着优势进入2027年：关税没有打乱出口，北京仍掌握稀土供应，但这次峰会没有取得重大突破。"
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/16/trump-tells-reuters-that-he-and-xi-discussed-ai-guardrails.html",
+            "lang": "en"
+          },
+          {
+            "name": "POLITICO",
+            "url": "https://www.politico.com/news/2026/12/16/china-trump-semiconductors-taiwan-xi-dinner-01214203",
+            "lang": "en"
+          },
+          {
+            "name": "外交部",
+            "url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202612/t20261216_12080827.html",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/3fec1b0a85a0/world/china/china-enters-2027-with-upper-hand-us-trade-tensions-rumble-2026-12-16/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "xi-university-ideological-work",
+        "originalLang": "zh",
+        "title": {
+          "zh": "习近平对高校思想政治工作作出重要指示，强调实施新时代立德树人工程",
+          "en": "Xi issues instructions on ideological and political work at universities"
+        },
+        "summary": {
+          "zh": "习近平要求全面贯彻党的教育方针，用党的创新理论铸魂育人，推动思政课内涵式发展，拓展实践和网络育人阵地，建强思政队伍，完善全员、全过程、全方位育人机制。",
+          "en": "Xi called for fully implementing the Party's education policy, shaping students with its theory, deepening ideology courses, expanding practical and online education, strengthening staff, and building education across all people, stages and settings."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/politics/leaders/20261216/4c9a4195efef4a469f1a982abd4f0f94/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "中国政府网",
+            "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089170.htm",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "sse-counter-cyclical-ipo",
+        "originalLang": "zh",
+        "title": {
+          "zh": "上交所：加强IPO、再融资、融资融券等逆周期调节，推动中长期资金入市",
+          "en": "SSE to step up counter-cyclical controls on IPOs, refinancing and margin trading"
+        },
+        "summary": {
+          "zh": "上交所表示将加强市场监测监控，对IPO、再融资和融资融券实施逆周期调节，积极推动中长期资金入市，引导上市公司加大回购增持。11月27日以来沪市已有近80家次公司披露增持回购计划。",
+          "en": "The Shanghai Stock Exchange said it will tighten market monitoring, apply counter-cyclical adjustments to IPOs, refinancing and margin trading, draw in long-term funds and push buybacks. Nearly 80 SSE firms have announced buyback or stake plans since Nov. 27."
+        },
+        "sources": [
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34712488",
+            "lang": "zh"
+          },
+          {
+            "name": "第一财经",
+            "url": "https://www.yicai.com/news/103493150.html",
+            "lang": "zh"
+          },
+          {
+            "name": "金十数据",
+            "url": "https://flash.jin10.com/detail/20261217063302835800",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "trump-xi-ai-guardrails-taiwan",
+        "angle": {
+          "zh": "同一顿晚宴，中美两边各自讲了不同的重点：一边是AI护栏，一边是台湾和芯片。可以对照两份说法写“谁在说什么”。",
+          "en": "One dinner, two readouts: Washington stresses AI guardrails, Beijing stresses Taiwan and chips. Compare who said what."
+        }
+      },
+      {
+        "storyId": "google-gemini-titanium",
+        "angle": {
+          "zh": "最强的黑客模型只卖给“防守方”：AI网络安全正在走向许可制，谁有资格拿到？",
+          "en": "The strongest hacking model is sold only to defenders. Cyber AI is moving to a licensing model; who qualifies?"
+        }
+      }
+    ]
+  }
+}

@@ -392,5 +392,350 @@
         }
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "google-ftc-1b-coppa-ai-mode",
+        "originalLang": "en",
+        "title": {
+          "zh": "谷歌与美国联邦贸易委员会就儿童隐私达成10亿美元和解，学校和家长可关闭搜索中的AI功能",
+          "en": "Google agrees to record $1 billion FTC settlement; schools and parents can turn off AI in Search"
+        },
+        "summary": {
+          "zh": "美国联邦贸易委员会称谷歌在未经家长同意的情况下默认向13岁以下儿童开启Gemini，谷歌将支付创纪录的10亿美元。和解后，K-12学校和家长可以使用不含AI概览、AI模式和Lens的搜索版本。",
+          "en": "The FTC alleged Google turned on Gemini by default for children under 13 without parental consent. Google will pay a record $1 billion, and K-12 schools and parents will be able to use Search without AI Overviews, AI Mode or Lens."
+        },
+        "body": {
+          "zh": "这是美国《儿童在线隐私保护法》（COPPA）实施以来最大的一笔和解。谷歌上月曾表示，如果学校关闭其AI功能，K-12学生账户将无法使用搜索；现在这一政策被推翻。\n\n- **无AI版本保留什么：** 网页、图片、视频、新闻和图书等常规搜索标签仍可使用。\n- **谁能用：** K-12学校，以及在家限制孩子账户Gemini访问的家长。\n- **监管方说法：** 联邦贸易委员会消费者保护局局长Christopher Mufarrige称，谷歌把AI工具深度嵌入搜索，以至于家长无法关闭。\n\n谷歌表示，约有1.5亿师生使用Google Classroom。\n\n来源：[CBS News](https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/)、[BBC](https://www.bbc.com/news/articles/cr782p8756ggo)。",
+          "en": "It is the largest settlement ever under the US Children's Online Privacy Protection Act (COPPA). Last month Google had said K-12 student accounts would lose Search if schools disabled its AI features; that policy is now reversed.\n\n- **What the AI-free version keeps:** standard tabs such as Web, Images, Videos, News and Books.\n- **Who can use it:** K-12 schools, and parents restricting Gemini on their children's accounts at home.\n- **The regulator:** FTC consumer protection chief Christopher Mufarrige said Google had embedded its AI tools so completely in Search that parents could not disable them.\n\nGoogle says about 150 million students and teachers use Google Classroom.\n\nSources: [CBS News](https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/), [BBC](https://www.bbc.com/news/articles/cr782p8756ggo)."
+        },
+        "sources": [
+          {
+            "name": "CBS News",
+            "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/",
+            "lang": "en"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/articles/cr782p8756ggo",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "meta-muse-video-2-image-2",
+        "originalLang": "en",
+        "title": {
+          "zh": "Meta发布Muse Video 2和Muse Image 2，可生成最长30秒、带同步音频的视频",
+          "en": "Meta launches Muse Video 2 and Muse Image 2, with clips up to 30 seconds and synced audio"
+        },
+        "summary": {
+          "zh": "Muse Video 2可生成最长30秒的单个片段，音频与画面同步；Muse还能把一次请求拆成多个场景再拼接。开发者可通过Meta Model API和Muse Code调用这两个模型。",
+          "en": "Muse Video 2 generates single clips up to 30 seconds long with audio synced to the action, and Muse can turn one request into several scenes stitched together. Developers can use both models through the Meta Model API and Muse Code."
+        },
+        "body": {
+          "zh": "Meta把Muse定位为“创作伙伴”：用户给出方向，Muse负责生成和修改。\n\n- **视频：** 可以延长片段，让新画面延续原有的运动、光线和音频；生成新场景时可提供图片或视频作参考，以保持人物和风格一致。编辑时可以选中某一关键帧，按时间点提出修改。\n- **图像：** Muse Image 2改进了人像、产品、海报等的真实感。\n- **覆盖范围：** 新功能进入Muse、Meta AI、Instagram、Edits和WhatsApp；广告方面将用于Advantage+创意和Ads Creative Studio。\n\n来源：[Meta Newsroom](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/)。",
+          "en": "Meta casts Muse as a creative partner: the user sets the direction and Muse generates and revises.\n\n- **Video:** clips can be extended so new footage carries forward motion, lighting and audio; an image or video can be given as a reference for a new scene to keep characters and style consistent. While editing, users can pick a keyframe and ask for a change at that timestamp.\n- **Images:** Muse Image 2 improves realism for portraits, products, posters and more.\n- **Where:** new features arrive in Muse, Meta AI, Instagram, Edits and WhatsApp; for ads, the models will power Advantage+ creative and Ads Creative Studio.\n\nSource: [Meta Newsroom](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/)."
+        },
+        "sources": [
+          {
+            "name": "Meta Newsroom",
+            "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "spacex-broadcom-ai-chip-musk-denies",
+        "originalLang": "en",
+        "title": {
+          "zh": "路透：SpaceX正与博通合作开发自研AI芯片，马斯克称报道“不属实”",
+          "en": "Reuters: SpaceX is developing an in-house AI chip with Broadcom; Musk says the report is 'not true'"
+        },
+        "summary": {
+          "zh": "两名知情人士称，SpaceX计划最早在2028年年中生产该芯片，由台积电代工，用于地面数据中心。报道发布后，马斯克在X上回应称“不属实”，未作进一步说明。",
+          "en": "Two people briefed on the plans said SpaceX aims to produce the chip as early as mid-2028, with TSMC handling fabrication, for use in data centers on Earth. After publication, Musk replied on X that the story was 'not true,' without elaborating."
+        },
+        "body": {
+          "zh": "据路透报道，这款芯片可能降低SpaceX对英伟达的依赖。两名知情人士称，设计和制造准备可能要到2029年，计划不包括使用特斯拉和SpaceX在得州建设的Terafab芯片厂。知情人士还说，计划处于早期阶段，可能变化。\n\n背景是，马斯克8月曾表示SpaceX决定只与英伟达合作开发芯片；本月SpaceX还与阿波罗全球管理相关实体敲定协议，租赁价值最高513亿美元的英伟达Vera Rubin芯片及配套硬件。SpaceX、博通和英伟达未立即回应置评。\n\n来源：[路透/Investing.com](https://www.investing.com/news/stock-market-news/exclusivespacex-developing-inhouse-ai-chip-with-broadcom-sources-say-5090932)。",
+          "en": "Reuters reported the chip could reduce SpaceX's reliance on Nvidia. The two people said the design might not be ready for fabrication until 2029, and that the plans do not include Terafab, the Texas chip plant Tesla and SpaceX are building. They added that the plan is at an early stage and could change.\n\nFor context, Musk said in August that SpaceX had decided to build chips exclusively with Nvidia, and this month SpaceX finalized a deal with an Apollo Global Management-affiliated entity to lease up to $51.3 billion of Nvidia Vera Rubin chips and related hardware. SpaceX, Broadcom and Nvidia did not immediately respond to requests for comment.\n\nSource: [Reuters via Investing.com](https://www.investing.com/news/stock-market-news/exclusivespacex-developing-inhouse-ai-chip-with-broadcom-sources-say-5090932)."
+        },
+        "sources": [
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/exclusivespacex-developing-inhouse-ai-chip-with-broadcom-sources-say-5090932",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "hormuz-fujairah-mulberry-missing",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：海湾多艘商船遇袭，富查伊拉附近油轮成重点目标，Mulberry号三名船员失踪",
+          "en": "Update: Gulf shipping attacks spread to Fujairah; three crew missing from tanker Mulberry"
+        },
+        "summary": {
+          "zh": "与上午相比的新进展：海事安全公司汇总显示，15日至16日至少六艘商船在海湾、霍尔木兹海峡和阿曼湾被无人机或不明抛射物击中，其中四艘在富查伊拉附近锚泊或作业。香港旗油轮Mulberry号遭袭后三名船员失踪。",
+          "en": "What's new: Marisks counts at least six ships hit by drones or projectiles on Dec. 15-16 across the Gulf, Hormuz and Gulf of Oman, four of them off Fujairah. Three crew are missing from the tanker Mulberry."
+        },
+        "body": {
+          "zh": "**与今日早报相比的新进展：** 早报报道的是伊朗革命卫队所称的“四艘油轮起火”及其宣布的海峡“管理新阶段”；最新汇总把遇袭范围扩展到阿联酋富查伊拉外海和伊拉克水域，并首次出现船员失踪。\n\n- **Mulberry号：** 香港旗原油轮16日在海湾航行时遭不明抛射物击中，机舱起火，三名船员失踪。\n- **富查伊拉：** 马绍尔群岛旗Ocean Loyalty号16日锚泊时遭四架无人机击中，一名船员受伤；利比里亚旗Plata Singapore号船首受损；安提瓜和巴布达旗Mooni号在过驳区遭无人机击中起火。\n- **伊拉克：** 圣基茨和尼维斯旗成品油轮Pure Point号15日在乌姆盖斯尔锚地遭无人机袭击，船首轻微受损。\n\nMarisks认为伊朗参与“有可能”，但责任方仍未确认。周四早盘油价上涨约2%。\n\n来源：[World Ports Organization](https://www.worldports.org/three-missing-after-tankers-hit-in-wave-of-attacks-across-the-middle-east-gulf/)、[the noise](https://thenoise.news/daily/2026-12-17)。",
+          "en": "**What's new since this morning's edition:** the morning covered the IRGC's claim of four tankers on fire and its declared new 'phase of management' of the strait. The latest tally extends the attacks to waters off Fujairah in the UAE and Iraqi waters, and reports missing crew for the first time.\n\n- **Mulberry:** the Hong Kong-flagged crude tanker was hit by unknown projectiles in the Gulf on Dec. 16, starting an engine-room fire; three crew are missing.\n- **Fujairah:** the Marshall Islands-flagged Ocean Loyalty was hit by four drones while anchored on Dec. 16, injuring one crew member; the Liberia-flagged Plata Singapore suffered bow damage; the Antigua and Barbuda-flagged Mooni caught fire after a drone strike in the ship-to-ship transfer area.\n- **Iraq:** the Saint Kitts and Nevis-flagged products tanker Pure Point was targeted by drones at Umm Qasr anchorage on Dec. 15, with minor bow damage.\n\nMarisks assessed Iranian involvement as plausible, but said responsibility remained unconfirmed. Oil rose about 2% in early Thursday trade.\n\nSources: [World Ports Organization](https://www.worldports.org/three-missing-after-tankers-hit-in-wave-of-attacks-across-the-middle-east-gulf/), [the noise](https://thenoise.news/daily/2026-12-17)."
+        },
+        "sources": [
+          {
+            "name": "World Ports Organization",
+            "url": "https://www.worldports.org/three-missing-after-tankers-hit-in-wave-of-attacks-across-the-middle-east-gulf/",
+            "lang": "en"
+          },
+          {
+            "name": "the noise",
+            "url": "https://thenoise.news/daily/2026-12-17",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      },
+      {
+        "id": "trump-vetoes-epstein-files-act-ii",
+        "originalLang": "en",
+        "title": {
+          "zh": "特朗普否决《爱泼斯坦档案透明法II》，众议院周四表决是否推翻否决",
+          "en": "Trump vetoes the Epstein Files Transparency Act II; House votes Thursday on an override"
+        },
+        "summary": {
+          "zh": "特朗普在法案即将在未经签署的情况下自动生效前几分钟将其否决，称其“明显违宪”，并会伤害受害者和证人。该法案此前在众议院以419比4通过、在参议院一致通过；众议院周四就推翻否决进行表决。",
+          "en": "Trump vetoed the bill minutes before it would have become law without his signature, calling it 'patently unconstitutional' and harmful to victims and witnesses. It had passed the House 419-4 and the Senate unanimously; the House votes Thursday on overriding the veto."
+        },
+        "body": {
+          "zh": "在否决声明中，特朗普说司法部已在其网站公布超过350万页爱泼斯坦相关文件，是美国历史上针对单一案件最大规模的披露；他认为司法部已发布所有在不侵犯受害者隐私前提下可以发布的文件。\n\n他列出的反对理由包括：法案会要求公开受害者的敏感信息；允许各州总检察长和大量地方检察官在联邦法院起诉司法部长以获取记录；对证人保护不足；以及国会不能通过立法剥夺总统控制行政部门机密信息的权力。\n\n来源：[白宫](https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/)、[the noise](https://thenoise.news/daily/2026-12-17)。",
+          "en": "In his veto message, Trump said the Justice Department has posted more than 3.5 million pages of Epstein-related documents, the largest disclosure about a single case in US history, and that it has released every document permissible without violating victims' privacy.\n\nHis objections include that the bill would force disclosure of sensitive victim information, let state attorneys general and many local prosecutors sue the attorney general in federal court for records, insufficiently protect witnesses, and that Congress cannot legislate away the president's authority over confidential executive branch information.\n\nSources: [The White House](https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/), [the noise](https://thenoise.news/daily/2026-12-17)."
+        },
+        "sources": [
+          {
+            "name": "The White House",
+            "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",
+            "lang": "en"
+          },
+          {
+            "name": "the noise",
+            "url": "https://thenoise.news/daily/2026-12-17",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "eu-summit-delays-ukraine-funding-accession",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：欧盟峰会把乌克兰2027年资金和七年预算留到1月21日，同时推进乌克兰入盟谈判",
+          "en": "Update: EU puts off Ukraine's 2027 funding to Jan. 21, but moves Kyiv's membership talks forward"
+        },
+        "summary": {
+          "zh": "布鲁塞尔峰会不到一小时就结束，乌克兰资金和欧盟下一个七年预算的谈判推迟到1月21日。另一方面，领导人同意开启乌克兰入盟谈判中关于绿色议题和农业的两个“集群”，匈牙利和斯洛伐克放弃了反对。",
+          "en": "The Brussels summit ended in under an hour, postponing talks on funding Ukraine and the EU's next seven-year budget to Jan. 21. Leaders did agree to open two accession 'clusters' for Ukraine, on green issues and agriculture, after Hungary and Slovakia dropped their opposition."
+        },
+        "body": {
+          "zh": "**新在哪里：** 今日早报关注俄乌换俘和节日停火磋商；这次峰会的焦点是欧盟对乌克兰的资金和政治支持。\n\n- **资金悬而未决。** 瑞典首相克里斯特松说，最大的问题仍是2027年有没有资金，并称一些成员国“把乌克兰当作人质”。冯德莱恩表示推迟四周“可控”。\n- **入盟信号。** 泽连斯基未被邀请参加迈阿密G20，但在最后时刻获邀出席欧盟峰会。欧洲理事会主席科斯塔说，欧盟有望在年底前开启所有入盟谈判集群。\n\n来源：[POLITICO](https://www.politico.eu/article/eu-summit-tough-stuff-next-year/)。",
+          "en": "**What's new:** this morning's edition focused on the POW swap and holiday-truce talks; this summit was about the EU's money and political backing for Ukraine.\n\n- **Funding unresolved.** Swedish Prime Minister Ulf Kristersson said the big question is still whether there is financing for 2027, and that some governments are 'holding Ukraine hostage.' Ursula von der Leyen called the four-week delay manageable.\n- **Membership signal.** Zelensky was not invited to the Miami G20 but was invited to the EU summit at the last moment. European Council President António Costa said the EU is on track to open all accession clusters by the end of the year.\n\nSource: [POLITICO](https://www.politico.eu/article/eu-summit-tough-stuff-next-year/)."
+        },
+        "sources": [
+          {
+            "name": "POLITICO",
+            "url": "https://www.politico.eu/article/eu-summit-tough-stuff-next-year/",
+            "lang": "en"
+          }
+        ],
+        "thread": "ukraine-talks"
+      }
+    ],
+    "business": [
+      {
+        "id": "anthropic-17b-financing-nvidia-chips",
+        "originalLang": "en",
+        "title": {
+          "zh": "路透：Anthropic正与黑石、阿波罗、高盛洽谈约170亿美元融资，用于购买英伟达芯片",
+          "en": "Anthropic in talks for about $17 billion to buy Nvidia chips, Reuters says"
+        },
+        "summary": {
+          "zh": "一名知情人士称，这笔融资属于英伟达8月宣布的5000亿美元融资平台下的首批交易之一，预计新年后敲定。此类供应商资助客户采购自家产品的安排，加剧了投资者对“循环融资”的担忧。",
+          "en": "A source said the deal, likely among the first under Nvidia's $500 billion financing platform, may be finalized in the new year. Such supplier-funded purchases have fueled worries about 'circular financing.'"
+        },
+        "body": {
+          "zh": "英伟达8月与包括高盛、阿波罗和黑石在内的六家金融机构宣布该计划，目标是为基于其硬件的AI基础设施筹集超过5000亿美元外部资本。黄仁勋曾表示，英伟达可以选择为最多25%的交易提供兜底。\n\nAnthropic上月上市时，英伟达参与了其260亿美元的私募配售，认购约100亿美元。Anthropic还披露了约8954亿美元的未来承诺，几乎全部用于算力和AI基础设施。10月，美国银行、黑石、花旗和摩根士丹利同意向Anthropic提供630亿美元，用于采购博通AI芯片和网络设备。\n\nAnthropic拒绝置评。周四美股期货上涨，纳斯达克100期货早盘涨约1.3%，市场把这笔融资和苹果—美光、三星得州投资等交易视为AI情绪回暖的信号。\n\n来源：[路透/Investing.com](https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601)、[Investing.com](https://www.investing.com/news/economy-news/renewed-ai-optimism-boosts-stocks-micron-to-report--whats-moving-markets-5091915)。",
+          "en": "Nvidia announced the platform in August with six financial firms, including Goldman, Apollo and Blackstone, aiming to raise more than $500 billion in outside capital for AI infrastructure built on its hardware. Jensen Huang has said Nvidia could backstop up to 25% of the deals.\n\nWhen Anthropic went public last month, Nvidia was among buyers of $26 billion in shares in a private placement, taking about $10 billion. Anthropic has disclosed about $895.4 billion in future commitments, substantially all for computing and AI infrastructure. In October, Bank of America, Blackstone, Citigroup and Morgan Stanley agreed to provide $63 billion to Anthropic for Broadcom AI chips and networking gear.\n\nAnthropic declined to comment. US stock futures rose Thursday, with Nasdaq 100 futures up about 1.3% early, as markets read the financing and deals such as Apple-Micron and Samsung's Texas investment as signs of renewed AI optimism.\n\nSources: [Reuters via Investing.com](https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601), [Investing.com](https://www.investing.com/news/economy-news/renewed-ai-optimism-boosts-stocks-micron-to-report--whats-moving-markets-5091915)."
+        },
+        "sources": [
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601",
+            "lang": "en"
+          },
+          {
+            "name": "Investing.com",
+            "url": "https://www.investing.com/news/economy-news/renewed-ai-optimism-boosts-stocks-micron-to-report--whats-moving-markets-5091915",
+            "lang": "en"
+          }
+        ],
+        "thread": "nvidia-chips"
+      },
+      {
+        "id": "a-shares-close-dec17",
+        "originalLang": "zh",
+        "title": {
+          "zh": "A股三大指数冲高回落：沪指跌0.17%，机器人、网络安全、消费电子走强",
+          "en": "A-shares fade from early gains: Shanghai down 0.17%, robots and consumer electronics lead"
+        },
+        "summary": {
+          "zh": "截至收盘，沪指跌0.17%报3616.04点，深证成指涨0.07%，创业板指涨0.31%。三市成交额1.36万亿元，较前一日缩量503亿元；全市场超2700只个股上涨，50只涨停。",
+          "en": "The Shanghai Composite fell 0.17% to 3,616.04, the Shenzhen Component rose 0.07% and the ChiNext gained 0.31%. Turnover was 1.36 trillion yuan, down 50.3 billion from the previous day; more than 2,700 stocks rose and 50 hit their daily limit."
+        },
+        "body": {
+          "zh": "盘面上，机器人概念走强，首开股份、鸣志电器等涨停；网络安全概念反弹，二六三、电科网安涨停；消费电子延续昨日强势，国光电器、慧为智能涨停；可控核聚变概念异动，百利电气、兰石重装涨停。国内能化期货掀涨停潮，原油涨超8%。\n\n来源：[新华财经](https://www.cnfin.com/yw-lb/detail/20261217/4510397_1.html)。",
+          "en": "Robotics stocks rallied, with Shoukai and Moons' Electric among limit-up names; cybersecurity rebounded, with 263 Network and CETC Cyberspace Security hitting limits; consumer electronics extended the prior day's strength; and nuclear fusion names jumped. Domestic energy and chemical futures saw a wave of limit-up moves, with crude up more than 8%.\n\nSource: [Xinhua Finance](https://www.cnfin.com/yw-lb/detail/20261217/4510397_1.html)."
+        },
+        "sources": [
+          {
+            "name": "新华财经",
+            "url": "https://www.cnfin.com/yw-lb/detail/20261217/4510397_1.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "senate-bans-chinese-cars-2042",
+        "originalLang": "en",
+        "title": {
+          "zh": "美国参议院一致通过法案，禁止中国汽车在美进口、销售或生产至至少2042年",
+          "en": "US Senate unanimously passes bill banning Chinese vehicles through at least 2042"
+        },
+        "summary": {
+          "zh": "《2026年联网汽车安全法》限制与中国等“外国对手”相关的联网汽车及技术。参议院版本调整了外资持股门槛，预计将送回众议院表决；特朗普是否会签署仍不确定。",
+          "en": "The Connected Vehicle Security Act of 2026 restricts connected vehicles and technology tied to China and other 'foreign adversaries.' The Senate version changed foreign ownership thresholds and is expected to go back to the House; it is unclear whether Trump would sign it."
+        },
+        "body": {
+          "zh": "- **门槛调整：** 众议院上周通过的版本规定，到2029年前中国持股超过20%、2030年起超过15%的车企受限。参议院版本把门槛各提高5个百分点，即2029年底前超过25%、2030年1月1日起超过20%。\n- **为何重要：** CNBC此前报道，较低门槛可能影响中国持股略低于20%的奔驰。\n- **时间安排：** 法案通过快速程序推进，拟于1月1日生效，赶在民主党控制的新一届国会开始前。\n\n中国外交部17日回应称，敦促美方停止泛化国家安全概念、停止将经贸问题政治化，并将采取措施维护中国企业合法权益。\n\n来源：[CNBC](https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html)、[外交部](https://www.fmprc.gov.cn/fyrbt_673021/202612/t20261217_12081789.shtml)。",
+          "en": "- **Threshold change:** the House version passed last week covered automakers with more than 20% Chinese ownership until 2029 and more than 15% from 2030. The Senate version raised each threshold by 5 points, to more than 25% by Dec. 31, 2029, and more than 20% from Jan. 1, 2030.\n- **Why it matters:** CNBC previously reported that the lower thresholds could affect Mercedes-Benz, which has just under 20% Chinese ownership.\n- **Timing:** the bill is being fast-tracked to take effect Jan. 1, before the new Democratic-controlled Congress starts.\n\nChina's foreign ministry said on Dec. 17 that it urges the US to stop overstretching national security and politicizing trade, and will act to protect Chinese companies' rights.\n\nSources: [CNBC](https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html), [China MFA](https://www.fmprc.gov.cn/fyrbt_673021/202612/t20261217_12081789.shtml)."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+            "lang": "en"
+          },
+          {
+            "name": "外交部",
+            "url": "https://www.fmprc.gov.cn/fyrbt_673021/202612/t20261217_12081789.shtml",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "mofcom-truce-further-extension",
+        "originalLang": "zh",
+        "title": {
+          "zh": "更新：商务部称中美将落实吉隆坡经贸磋商联合安排进一步延期",
+          "en": "Update: Beijing says China and the US will carry out a further extension of their trade truce"
+        },
+        "summary": {
+          "zh": "商务部发言人黄玲12月17日回应关税休战是否已延长时表示，双方经贸团队将落实吉隆坡经贸磋商联合安排进一步延期，为双方企业提供稳定预期。商务部未公布延期期限；现有安排原定2027年1月10日到期。",
+          "en": "Commerce ministry spokesperson Huang Ling said on Dec. 17 that both sides will carry out a further extension of the Kuala Lumpur trade arrangements. No new end date was given; the truce now runs to Jan. 10, 2027."
+        },
+        "body": {
+          "zh": "**与此前相比的新进展：** 此前美方贸易代表格里尔称休战大概率短期延长，北京一直未置可否；这是中方首次明确表示将落实进一步延期。美联社称，这也是特朗普上周表示休战将延长以来，中方首次正式确认。\n\n黄玲还表示，双方将加强分歧管控、扩大互利合作，找到妥善解决双方关切的办法。\n\n来源：[中新网](https://www.chinanews.com.cn/gn/2026/12-17/10750366.shtml)、[美联社](https://apnews.com/article/china-us-trade-truce-4dc825c0b0ee818de07c81272f585936)。",
+          "en": "**What's new:** US Trade Representative Greer had said the truce would likely be extended briefly, while Beijing stayed noncommittal; this is the first time the Chinese side has said explicitly that a further extension will be carried out. AP called it the first official confirmation from Beijing since Trump said last week that the truce would be extended.\n\nHuang added that the two sides would manage differences, expand mutually beneficial cooperation and find ways to properly address each other's concerns.\n\nSources: [China News Service](https://www.chinanews.com.cn/gn/2026/12-17/10750366.shtml), [AP](https://apnews.com/article/china-us-trade-truce-4dc825c0b0ee818de07c81272f585936)."
+        },
+        "sources": [
+          {
+            "name": "中新网",
+            "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750366.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "AP",
+            "url": "https://apnews.com/article/china-us-trade-truce-4dc825c0b0ee818de07c81272f585936",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "hainan-visa-free-20-countries",
+        "originalLang": "zh",
+        "title": {
+          "zh": "国家移民管理局推出6项措施支持海南自贸港，新增20国免签入境海南",
+          "en": "China adds 20 countries to Hainan's visa-free entry list as part of six new immigration measures"
+        },
+        "summary": {
+          "zh": "新增摩尔多瓦、老挝、尼泊尔、约旦、牙买加等20国后，适用海南入境免签政策的国家增至81个。相关国家公民可在海南免签停留不超过30天。第一至四项措施12月18日起实施。",
+          "en": "With Moldova, Laos, Nepal, Jordan, Jamaica and 15 other countries added, 81 countries now qualify for visa-free entry to Hainan. Their citizens may stay in Hainan visa-free for up to 30 days. The first four measures take effect Dec. 18."
+        },
+        "body": {
+          "zh": "其他措施包括：\n\n- 已留存生物信息的外国人，以及符合条件的港澳台居民和内地居民，可在海南口岸使用快捷通道或“刷脸”通行。\n- 外籍船员在海南异地换班、24小时内离境的，可凭临时入境许可出境。\n- 到博鳌乐城等医疗机构就医体检的外国人，可办理与诊疗期限一致的停留证件，单次不超过180天，最多2名陪护可随同办理。\n- 2027年2月1日起，适用免签政策的外国人可经广州白云机场中转进出海南；同时试点出入境证件服务码。\n\n来源：[国家移民管理局](https://www.nia.gov.cn/n794014/n1050181/n1050489/c1832135/content.html)。",
+          "en": "Other measures:\n\n- Foreigners who have registered biometric data, and eligible Hong Kong, Macao, Taiwan and mainland residents, can use fast-track or face-scan lanes at Hainan ports.\n- Foreign crew changing shifts in Hainan and leaving within 24 hours can depart on a temporary entry permit.\n- Foreigners seeking treatment or check-ups at Boao Lecheng and other designated hospitals can get stay permits matching their treatment period, up to 180 days at a time, with up to two companions.\n- From Feb. 1, 2027, visa-free travelers can transit via Guangzhou Baiyun airport to and from Hainan, and a pilot entry-exit document service code begins.\n\nSource: [National Immigration Administration](https://www.nia.gov.cn/n794014/n1050181/n1050489/c1832135/content.html)."
+        },
+        "sources": [
+          {
+            "name": "国家移民管理局",
+            "url": "https://www.nia.gov.cn/n794014/n1050181/n1050489/c1832135/content.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "nuclear-tech-application-guidance-2030",
+        "originalLang": "zh",
+        "title": {
+          "zh": "十三部门发布《核技术应用产业发展指导意见》，提出到2030年的发展目标",
+          "en": "China sets 2030 goals for its nuclear technology application industry"
+        },
+        "summary": {
+          "zh": "国家原子能机构等十三部门12月17日联合发布指导意见，提出到2030年核技术应用产业基础供给实现稳定自主可控，一批关键核心技术及高端产品取得重大突破，部分领域达到国际领先水平。",
+          "en": "Thirteen departments issued guidance on Dec. 17 aiming, by 2030, for self-reliant basic supply in nuclear technology applications, breakthroughs in core technologies and high-end products, and world-leading status in some fields."
+        },
+        "body": {
+          "zh": "意见还提出，培育一批具有全球影响力的领军企业和高价值品牌，形成多个特色产业集群，使该产业成为新质生产力的重要增长极。据新华财经，意见支持设立核技术应用产业基金，引导社会资本投向高价值应用场景，并聚焦同位素保供、基础核医疗等领域。\n\n来源：[新华网](https://www.xinhuanet.com/politics/20261217/0ebb3807fdbf4e0ba2f77046e2248393/c.html)、[新华财经](https://www.cnfin.com/yw-lb/detail/20261217/4510516_1.html)。",
+          "en": "The guidance also calls for globally influential leading companies and brands and distinctive industrial clusters, making the sector an important growth engine of new quality productive forces. According to Xinhua Finance, it supports setting up an industry fund for nuclear technology applications, steering private capital to high-value uses, and focuses on isotope supply and basic nuclear medicine.\n\nSources: [Xinhua](https://www.xinhuanet.com/politics/20261217/0ebb3807fdbf4e0ba2f77046e2248393/c.html), [Xinhua Finance](https://www.cnfin.com/yw-lb/detail/20261217/4510516_1.html)."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.xinhuanet.com/politics/20261217/0ebb3807fdbf4e0ba2f77046e2248393/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "新华财经",
+            "url": "https://www.cnfin.com/yw-lb/detail/20261217/4510516_1.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "google-ftc-1b-coppa-ai-mode",
+        "angle": {
+          "zh": "学校曾被告知“关掉AI就没有搜索”：梳理谷歌一个月内的政策反转，讨论家长和学校对儿童AI的选择权。",
+          "en": "Schools were told turning off AI meant losing Search: trace Google's reversal within a month and who should decide how children meet AI."
+        }
+      },
+      {
+        "storyId": "anthropic-17b-financing-nvidia-chips",
+        "angle": {
+          "zh": "英伟达投钱给Anthropic，Anthropic借钱买英伟达芯片：用一张关系图讲清“循环融资”是什么、风险在哪。",
+          "en": "Nvidia invests in Anthropic, which borrows to buy Nvidia chips: a simple diagram of what 'circular financing' means and where the risk sits."
+        }
+      }
+    ]
   }
 }

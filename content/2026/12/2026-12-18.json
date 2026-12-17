@@ -1,0 +1,320 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-18",
+  "am": {
+    "tech": [
+      {
+        "id": "microsoft-amazon-white-house-ai-pact",
+        "originalLang": "en",
+        "title": {
+          "zh": "微软与亚马逊加入白宫自愿AI安全协议，签约科技巨头增至八家",
+          "en": "Microsoft and Amazon join White House voluntary AI safety pact, bringing signatories to eight"
+        },
+        "summary": {
+          "zh": "经特朗普批准，微软和亚马逊正式加入《白宫超级智能协议》，与9月首批签约的谷歌、Anthropic、Meta、OpenAI、英伟达及SpaceX旗下AI部门同列。",
+          "en": "With President Trump's go-ahead, Microsoft and Amazon joined the voluntary White House Accord on Super Intelligence alongside the six tech giants that signed in September."
+        },
+        "body": {
+          "zh": "据CNBC和BBC报道，亚马逊与微软已正式加入白宫主导的自愿性AI安全协议《白宫超级智能协议》（White House Accord on Super Intelligence）。此前在9月29日，谷歌、Anthropic、Meta、OpenAI、英伟达以及马斯克代表SpaceX旗下AI部门率先签署了该协议。\n\n该协议不具法律约束力，但要求开发前沿AI模型的企业在训练和部署阶段持续监测安全风险，设立专门的内部风险处置团队，引入独立第三方审计机构，并建立董事会层面的专门监督委员会。\n\n此次扩容之际，美国多个州的总检察长正就前沿模型安全风险向主要AI公司发起诉讼，科技界也在警告AI驱动的网络攻击威胁持续升级。",
+          "en": "Amazon and Microsoft have joined the voluntary White House Accord on Super Intelligence after President Donald Trump gave both companies the go-ahead, CNBC and the BBC reported. They join Google, Anthropic, Meta, OpenAI, Nvidia, and Elon Musk's SpaceX AI unit, which signed the pact on September 29.\n\nAlthough not legally binding, the accord calls on developers of advanced AI models to monitor safety risks during training and deployment, establish dedicated internal teams to address issues, bring in independent auditors, and place oversight under a board committee.\n\nThe expansion comes as state attorneys general press legal challenges over frontier model safety and tech executives warn of escalating AI-enabled cyberattacks."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+            "lang": "en"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/articles/cq98xxl48wy6o",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "mistral-nano-flash-5",
+        "originalLang": "en",
+        "title": {
+          "zh": "Mistral发布开源权重模型Nano与Flash 5，直接对标DeepSeek与Kimi",
+          "en": "Mistral releases open-weight Nano and Flash 5 models to challenge DeepSeek and Kimi"
+        },
+        "summary": {
+          "zh": "法国AI初创公司Mistral联合英伟达从零预训练两款新开源权重模型，称422B参数的Flash 5性能追平DeepSeek最新模型，Nano单张H100即可运行。",
+          "en": "French AI startup Mistral released Mistral Nano and 422B-parameter Flash 5, co-trained with Nvidia, claiming Flash 5 matches DeepSeek's latest model at lower serving cost."
+        },
+        "body": {
+          "zh": "据TechCrunch报道，法国AI公司Mistral于周四发布两款全新开源权重模型——Mistral Nano与Mistral Flash 5，距其上一代旗舰模型Flash 4仅隔四个月。两款模型均与英伟达合作从零预训练，重点优化了面向长上下文和智能体任务的注意力机制。\n\n- **Mistral Flash 5**：参数规模422B，Mistral科学副总裁皮埃尔·斯托克（Pierre Stock）称其表现与DeepSeek本周早些时候发布的V4.1 Flash持平；虽然在绝对能力上尚未超过月之暗面的Kimi K3.1，但参数量仅为后者的七分之一，部署需8张H100、4张H200或2张B200/B300，主打金融、智能体工程与网络防御场景。\n- **Mistral Nano**：体积仅为标准前沿模型的十分之一，单张英伟达H100即可本地运行，表现对标Anthropic的Claude Haiku 5.5，适合文档分析等高频大吞吐任务。\n\n斯托克直言，两款模型在性能与成本上的突破，意味着欧洲企业“已没有理由再使用中国开源模型”，并强调开源并不自动等于安全，企业更看重本地部署以保护数据与知识产权。",
+          "en": "French AI startup Mistral released two open-weight models on Thursday — Mistral Nano and Mistral Flash 5 — just four months after Mistral Flash 4, TechCrunch reported. Both were pre-trained from scratch in collaboration with Nvidia with a revamped attention mechanism tuned for long, agentic workflows.\n\n- **Mistral Flash 5**: At 422B parameters, VP of Science Pierre Stock said Flash 5 matches DeepSeek's V4.1 Flash released earlier this week. While still trailing Moonshot's Kimi K3.1 on raw capability, it is seven times smaller and runs on eight H100s, four H200s, or two B200/B300 GPUs, targeting finance, agentic engineering, and cyber defense.\n- **Mistral Nano**: Roughly a tenth the size of standard frontier models, Nano runs on a single Nvidia H100 GPU and matches Anthropic's Claude Haiku 5.5, aimed at high-frequency, token-heavy workloads like document analysis.\n\nStock argued the efficiency gains leave European enterprises with no reason to rely on Chinese open-weight models, noting that many customers prioritize on-premises deployment to keep data and IP inside their own infrastructure."
+        },
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "anthropic-claude-voice-quick-write",
+        "originalLang": "en",
+        "title": {
+          "zh": "Anthropic升级Claude语音模式：支持语音触发任务、跨应用听写与实时翻译",
+          "en": "Anthropic upgrades Claude voice mode with task triggers, cross-app dictation, and live translation"
+        },
+        "summary": {
+          "zh": "Claude新增语音触发文档/表格/演示文稿任务、桌面端跨应用听写与Quick Write邮件草拟，并推出60语种听写及移动端实时互译测试版。",
+          "en": "Claude's upgraded voice mode now lets users trigger document and spreadsheet tasks, dictate across desktop apps with Quick Write, and use mobile live translation in beta."
+        },
+        "body": {
+          "zh": "据TechCrunch与The Verge报道，在OpenAI推出Skydive、Meta开放Muse实时语音模型的同一周，Anthropic也对Claude语音功能进行了大幅升级，从单纯对话扩展至生产力执行与跨应用输入。\n\n- **语音触发任务**：用户可直接用语音让Claude制作演示文稿、撰写文档或更新电子表格，且在Claude后台执行任务期间仍可继续对话（面向Pro、Max、Ultra和Team用户）。\n- **跨应用听写与Quick Write**：覆盖Mac、Windows与Linux桌面端，支持60种语言听写（含免费版）；Quick Write允许用户通过口头指令在邮件或其他应用中快速生成并润色回复。\n- **实时翻译与隐私承诺**：Android与iOS端上线实时对话翻译测试版（支持50语种语音对话）。Anthropic强调该功能不进行截屏，读取屏幕文字前会征求权限，且不存储音频、不用于模型训练。",
+          "en": "Anthropic rolled out a major upgrade to Claude's voice capabilities on Thursday, joining a pre-holiday wave of voice releases alongside OpenAI's Skydive and Meta's Muse Realtime Speech-to-Speech model, TechCrunch and The Verge reported.\n\n- **Voice-triggered tasks**: Users on Pro, Max, Ultra, and Team plans can now ask Claude by voice to build presentations, draft documents, or update spreadsheets while continuing to talk as it works.\n- **Cross-app dictation and Quick Write**: Available across Mac, Windows, and Linux in 60 languages (including Free plans for dictation), Quick Write lets users speak short instructions to draft and refine replies directly inside other apps and websites.\n- **Live Translate and privacy**: A beta Live Translate feature is rolling out on Android and iOS for Pro, Max, and Ultra subscribers. Anthropic said the feature does not take screenshots, asks permission before reading on-screen text, stores no audio, and does not train models on the data."
+        },
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+            "lang": "en"
+          },
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "epstein-files-veto-override",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：美国国会以压倒性票数推翻特朗普否决，《爱泼斯坦档案透明法II》正式生效",
+          "en": "Update: Congress overwhelmingly overrides Trump's veto, making Epstein Files Transparency Act II law"
+        },
+        "summary": {
+          "zh": "继特朗普前夜否决后，美众议院以415比5、参议院以98比1在不到一天内迅速推翻否决，成为特朗普第二任期首次被国会推翻的否决。",
+          "en": "Less than a day after Trump's veto, the House voted 415-5 and the Senate 98-1 to override it, marking the first veto override of his second term."
+        },
+        "body": {
+          "zh": "据美联社和NBC新闻报道，美国国会周四在不到24小时内以跨党派压倒性票数推翻总统特朗普对《爱泼斯坦档案透明法II》（Epstein Files Transparency Act II）的否决，使该法案正式成为法律。\n\n众议院率先以415票赞成、5票反对（12人未投票）通过推翻否决的表决；随后参议院以98票赞成、1票反对跟进，仅阿拉巴马州共和党参议员汤米·图伯维尔（Tommy Tuberville）投下反对票。\n\n这是特朗普第二任期内首次遭到国会推翻否决。该法案旨在强制公开更多与杰弗里·爱泼斯坦调查相关的联邦档案，此前特朗普于周三晚间最后一刻动用否决权，但未能在共和党占多数的国会两院阻挡该案。",
+          "en": "A bipartisan Congress swiftly overrode President Donald Trump's veto of the Epstein Files Transparency Act II on Thursday, enacting the disclosure bill into law less than a day after his veto message arrived, AP and NBC News reported.\n\nThe House voted 415-5 to override (with 12 members not voting), and the Senate followed 98-1, with Republican Sen. Tommy Tuberville of Alabama casting the lone dissenting vote.\n\nThe rebuke marks the first veto override of Trump's second term, underscoring intense bipartisan pressure in both chambers to force the release of additional federal records tied to the Jeffrey Epstein investigation."
+        },
+        "sources": [
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105",
+            "lang": "en"
+          },
+          {
+            "name": "NBC News",
+            "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "philippines-sara-duterte-ousted",
+        "originalLang": "en",
+        "title": {
+          "zh": "菲律宾参议院弹劾定罪，罢免副总统莎拉·杜特尔特并终身禁止其担任公职",
+          "en": "Philippine Senate convicts and ousts VP Sara Duterte, barring her from public office for life"
+        },
+        "summary": {
+          "zh": "菲参议院弹劾法庭以15票赞成、4票反对、1票弃权裁定副总统莎拉·杜特尔特坐拥不明巨额财产罪名成立，剥夺其2028年参选总统资格。",
+          "en": "Acting as an impeachment court, the Philippine Senate voted 15-4 with one abstention to convict Sara Duterte over unexplained wealth, ending her 2028 presidential prospects."
+        },
+        "body": {
+          "zh": "据美联社和BBC报道，菲律宾参议院周四作为弹劾法庭作出裁决，以15票赞成、4票反对、1票弃权认定副总统莎拉·杜特尔特（Sara Duterte）在不明巨额财产指控上罪名成立，正式将其罢免并终身禁止担任任何公职。\n\n现年48岁的莎拉·杜特尔特未出席宣判听证会。她成为菲律宾历史上首位经弹劾审判被定罪罢免的副总统，且菲律宾宪法对弹劾定罪不设上诉程序。这一裁决彻底粉碎了她作为热门人选角逐2028年总统大选的前景。\n\n菲律宾总统马科斯（Ferdinand Marcos Jr.）发表视频声明称“宪法取得了胜利”，并表示将在近期提名新任副总统人选。马科斯与莎拉曾在2022年大选中搭档胜选，但两大家族联盟此后公开决裂。",
+          "en": "The Philippine Senate, sitting as an impeachment court, voted 15-4 with one abstention on Thursday to convict Vice President Sara Duterte of amassing unexplained wealth, removing her from office and perpetually barring her from public office, AP and the BBC reported.\n\nDuterte, 48, did not attend the verdict hearing. She becomes the first Philippine vice president to be ousted through an impeachment conviction — a ruling with no constitutional appeal path — dealing a fatal blow to her status as the early frontrunner for the 2028 presidential race.\n\nPresident Ferdinand Marcos Jr., whose 2022 electoral alliance with Duterte later collapsed into an open feud, said in a video statement that 'our constitution has triumphed' and pledged to nominate a replacement soon."
+        },
+        "sources": [
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/philippines-vice-president-sara-duterte-impeachment-3e24aae8219f869dcdb1104a45ee12f8",
+            "lang": "en"
+          },
+          {
+            "name": "BBC",
+            "url": "https://www.bbc.com/news/articles/ck9d77qdlw15o",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "iran-no-serious-us-talks-hormuz",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "zh": "更新：伊朗外长称美伊无严肃谈判进程，重申满足七项条件才重开霍尔木兹",
+          "en": "Update: Iran says no serious US talks underway, insists seven conditions be met for Hormuz"
+        },
+        "summary": {
+          "zh": "伊朗外长阿拉格齐接受国家电视台采访时承认美伊之间有信息往来，但否认存在严肃谈判，并警告若美方施压升级伊方将提出更严苛条件。",
+          "en": "Iranian Foreign Minister Abbas Araqchi confirmed message exchanges with Washington but said no serious talks are underway, warning Tehran could toughen its conditions."
+        },
+        "body": {
+          "zh": "据路透社报道，伊朗外交部长阿巴斯·阿拉格齐（Abbas Araqchi）周四在接受伊朗国家电视台采访时表示，尽管德黑兰与华盛顿之间存在信息往来，但目前并不存在任何“严肃的谈判进程”。\n\n面对美国的海上封锁，阿拉格齐重申，除非德黑兰的条件得到满足，否则美伊冲突无法得到解决；如果美方继续加大施压，伊朗可能提出更加严苛的条件。伊朗一直坚持，美方必须满足6月临时协议中列出的七项条件，霍尔木兹海峡才会重新开放、谈判才会恢复。\n\n自2月28日美以对伊朗发动打击以来，冲突已外溢至海湾多国并持续扰乱霍尔木兹航运与全球能源供应。阿拉格齐指出，美方在很大程度上仍寄望于制裁施压，“很快就会对此感到失望”。",
+          "en": "Messages have been exchanged between Tehran and Washington, but no serious negotiation process is currently underway, Iranian Foreign Minister Abbas Araqchi told state television on Thursday, Reuters reported.\n\nFacing a US naval blockade, Araqchi reiterated that the conflict cannot be resolved unless Iran's demands are met and warned Tehran could adopt stricter conditions if pressure intensifies. Iran insists Washington must fulfill seven conditions from a June interim agreement before the Strait of Hormuz reopens and talks resume.\n\nThe war, which began with US and Israeli strikes on Iran on February 28, has disrupted Gulf shipping and pushed up global energy prices. Araqchi said talks remain stalled in part because Washington still leans heavily on sanctions, 'in which they will soon be disappointed.'"
+        },
+        "sources": [
+          {
+            "name": "Reuters (via Investing.com)",
+            "url": "https://www.investing.com/news/world-news/iran-says-no-serious-negotiation-process-with-us-underway-5093420",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "wall-street-ai-rally-dec17",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "zh": "美股强势反弹：道指涨逾千点、纳指飙升4.14%，英伟达大涨11.9%领跑AI板块",
+          "en": "Wall Street surges: Dow jumps 1,057 points, Nasdaq rallies 4.14% as Nvidia climbs 11.9%"
+        },
+        "summary": {
+          "zh": "周四美股连续第二个交易日大涨，标普500涨3.19%创年内第二大单日涨幅，英伟达飙升11.9%成为拉动大盘的最大引擎。",
+          "en": "US stocks jumped for a second straight session Thursday, with the S&P 500 up 3.19% for its second-best day of the year as Nvidia's 11.9% surge led AI chips."
+        },
+        "body": {
+          "zh": "据美联社和CNBC报道，受英伟达及AI芯片板块强势反攻带动，美股周四全线飙升，录得自今年8月以来首次连续两个交易日涨幅均超1%的表现。\n\n- **标普500指数**：上涨3.19%，收于7,196.60点，创今年以来第二大单日涨幅，距离历史高点缩小至8%以内。\n- **纳斯达克综合指数**：大涨4.14%，收于24,420.18点。\n- **道琼斯工业平均指数**：劲升1,057.37点（涨幅2.21%），收于48,973.79点。\n\n个股方面，英伟达股价单日大涨11.9%，成为推动标普500走高的最大单一力量，AMD等半导体与AI基础设施板块同步大涨，收复了此前数日因市场担忧AI资本开支过热而造成的相当一部分失地。",
+          "en": "Wall Street rocketed higher on Thursday as Nvidia and AI-linked chipmakers extended their rebound, giving the S&P 500 its first back-to-back gains of at least 1% since August, AP and CNBC reported.\n\n- **S&P 500**: Surged 3.19% to close at 7,196.60, its second-best day of the year and back within 8% of its all-time high.\n- **Nasdaq Composite**: Jumped 4.14% to 24,420.18.\n- **Dow Jones Industrial Average**: Climbed 1,057.37 points, or 2.21%, to 48,973.79.\n\nNvidia's 11.9% rally was the single biggest driver lifting the S&P 500, with AMD and broader AI hardware names rebounding sharply from earlier week losses."
+        },
+        "sources": [
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/stocks-markets-ai-oil-rates-6594b5c3c6efd1493441d36fc1199bab",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "ecb-hikes-boe-holds-dec17",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：欧洲央行加息25基点至2.75%，英国央行5比4意外按兵不动",
+          "en": "Update: ECB hikes deposit rate 25 bps to 2.75% while Bank of England surprises with 5-4 hold"
+        },
+        "summary": {
+          "zh": "欧洲央行因伊朗战事推升能源通胀而加息至2.75%；英国央行意外将基准利率维持在4.00%，全球四大央行同月齐加息仅差一票。",
+          "en": "The ECB raised its deposit rate to 2.75% to curb energy-driven inflation from the Iran war, while the Bank of England unexpectedly held at 4.00% on a 5-4 vote."
+        },
+        "body": {
+          "zh": "据美联社和路透社报道，在“超级央行周”的关键交易日，欧洲两大央行周四交出分化答卷，市场目光随即转向周五公布利率决议的日本央行。\n\n- **欧洲央行（ECB）**：如期将存款机制利率上调25个基点，从2.50%升至2.75%（12月23日生效），以遏制伊朗战事推高能源价格带来的通胀反弹。不过分析人士指出，鉴于欧洲经济增长放缓，这可能是本轮加息周期的最后一步。\n- **英国央行（BoE）**：出乎市场此前普遍预期的连续第二次加息，货币政策委员会以5票赞成、4票反对的微弱多数将基准利率维持在4.00%。会议纪要同时保留了明年2月再次加息的可能。\n\n随着英国央行以一票之差按兵不动，市场原本预期的“美联储、欧央行、英央行与日央行有史以来首次同月齐加息”落空；日本央行预计将于周五加息25个基点至1.50%，创1995年以来新高。",
+          "en": "Europe's two major central banks diverged on Thursday during a pivotal central-bank week, turning market focus to the Bank of Japan's decision on Friday, AP and Reuters reported.\n\n- **European Central Bank**: Raised its deposit rate by 25 basis points from 2.50% to 2.75% (effective Dec. 23) to contain inflation intensified by higher energy prices from the Iran war, though analysts noted slowing growth could make it the final hike of the cycle.\n- **Bank of England**: Surprised markets expecting a back-to-back hike by holding Bank Rate at 4.00% in a tight 5-4 vote, citing easing energy pressures while leaving the door open in its minutes to a February hike.\n\nThe BoE's one-vote hold narrowly prevented December from becoming the first month on record in which the Fed, ECB, BoE, and BoJ all raised rates; the BoJ is widely expected Friday to lift its policy rate 25 bps to 1.50%, a 31-year high."
+        },
+        "sources": [
+          {
+            "name": "AP News (ECB)",
+            "url": "https://apnews.com/article/europe-economy-interest-rates-inflation-59351b1c2d7fcb6d5c946516bd9c9164",
+            "lang": "en"
+          },
+          {
+            "name": "AP News (BoE)",
+            "url": "https://apnews.com/article/britain-interest-rates-inflation-bank-of-england-e59bc5a2204dde2a0505c7ff15b7b144",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "kuaishou-417m-ghost-takeout-fine",
+        "originalLang": "zh",
+        "title": {
+          "zh": "市场监管总局通报快手“幽灵外卖”案：罚没4.17亿元并暂停新增外卖店铺3个月",
+          "en": "China's market regulator fines Kuaishou 417 million yuan over 'ghost takeout' vetting failures"
+        },
+        "summary": {
+          "zh": "快手因未对3740家入网餐饮店铺履行资质审查义务被罚没4.17亿元，法定代表人及食品安全总监合计被罚327.29万元，涉事假证团伙6人落网。",
+          "en": "SAMR fined Kuaishou 417 million yuan and suspended new food-delivery merchant sign-ups for three months after finding 3,740 restaurants lacked proper licensing checks."
+        },
+        "body": {
+          "zh": "据新华社报道，国家市场监督管理总局12月17日通报快手平台“幽灵外卖”案行政处罚结果：对快手平台处以罚没款4.17亿元，责令暂停新增网络餐饮外卖店铺3个月；同时对平台法定代表人和食品安全总监合计罚款327.29万元。\n\n此案源于2026年3月吉林市消费者投诉在快手购买的牛骨外卖实物与宣传严重不符，执法人员核查发现涉事店铺使用伪造公章与虚假证照，扩大排查后上报总局并于6月29日立案调查。\n\n经查，快手对入网食品经营者许可证审核把关不严，对3740家入网餐饮店铺未依法履行资质审查义务。目前涉事资质不符店铺已全部下架，公安机关顺藤摸瓜打掉一个制售假证团伙并抓获6名嫌疑人，涉案线下门店已移送属地逐家核查。",
+          "en": "China's State Administration for Market Regulation (SAMR) announced on Dec. 17 a 417 million yuan penalty against short-video platform Kuaishou over 'ghost takeout' violations, suspending new online food-delivery merchant registrations on the platform for three months and fining its legal representative and food-safety director a combined 3.27 million yuan, Xinhua reported.\n\nThe probe began after a March 2026 consumer complaint in Jilin city uncovered a restaurant operating with forged seals and business licenses, leading SAMR to open a formal investigation on June 29.\n\nInvestigators found Kuaishou failed to carry out legally required licensing checks on 3,740 food-delivery merchants. All non-compliant storefronts have been removed, police dismantled a fake-license ring with six arrests, and local regulators are inspecting the underlying physical outlets."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.xinhuanet.com/politics/20261217/2a02f77e5b084a62833505ad4118c22b/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "国家市场监督管理总局",
+            "url": "https://www.samr.gov.cn/xw/mtjj/art/2026/art_8cd191108a94428587c728eb4a78eab4.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "mofcom-eu-foreign-subsidy-probe",
+        "originalLang": "en",
+        "title": {
+          "zh": "商务部对三家在华欧盟企业实体启动外国补贴影响初步调查",
+          "en": "China's Commerce Ministry launches preliminary foreign-subsidy probe into three EU firms"
+        },
+        "summary": {
+          "zh": "商务部表示已向三家在华欧盟企业实体发放调查问卷，评估欧盟出口信贷与优惠贷款等补贴是否对中国外贸秩序与公平竞争造成不利影响。",
+          "en": "MOFCOM issued questionnaires to three EU corporate entities in China to assess whether EU export credits and preferential loans distort fair competition."
+        },
+        "body": {
+          "zh": "据新华社报道，中国商务部发言人黄玲在12月17日例行新闻发布会上证实，商务部已对三家在华经营的欧盟企业实体开展外国补贴影响初步调查，并向相关企业发放了调查问卷。\n\n黄玲指出，公开信息显示，欧盟及其成员国为维持和扩张制造业，向部分行业提供了包括出口信贷和优惠贷款在内的大规模支持。部分欧盟企业获得的此类补贴可能传导至其在华实体，从而对中国对外贸易秩序和公平竞争环境造成实际或潜在不利影响。\n\n商务部表示，将根据初步调查结果决定是否启动正式立案调查。",
+          "en": "China's Ministry of Commerce (MOFCOM) has launched a preliminary foreign-subsidy impact investigation into three European Union corporate entities operating in China and issued questionnaires to them, spokesperson Huang Ling said at a regular press briefing on Dec. 17, Xinhua reported.\n\nHuang said public information shows the EU and its member states have provided substantial support — including export credits and preferential loans — to maintain and expand manufacturing sectors, and that such subsidies may be passed through to EU firms' China-based entities, creating actual or potential adverse effects on China's foreign trade order and fair competition.\n\nMOFCOM said it will decide whether to initiate a formal investigation based on its preliminary findings."
+        },
+        "sources": [
+          {
+            "name": "Xinhua",
+            "url": "https://english.news.cn/20261217/73c29ed588c842ed8afa494cbb27312a/c.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "ndrc-private-enterprise-scenarios",
+        "originalLang": "zh",
+        "title": {
+          "zh": "国家发改委发布首批10个支持民企参与的标志性重大应用场景，涵盖脑机接口与具身智能",
+          "en": "NDRC unveils first 10 landmark application scenarios open to private firms, from BCIs to embodied AI"
+        },
+        "summary": {
+          "zh": "发改委召开民企场景建设对接会，发布新型储能、脑机接口、化工园区具身智能及雄安数字治理等10个重大场景，工行、中行同步推介融资支持。",
+          "en": "China's top economic planner released 10 flagship scenarios including energy storage, brain-computer interfaces, and embodied AI in chemical parks, backed by state bank financing."
+        },
+        "body": {
+          "zh": "据新华社报道，国家发展改革委近日召开支持民营企业参与场景建设对接会，发布首批共计10个支持民营企业参与的标志性重大应用场景项目，以落实中央经济工作会议精神。\n\n首批项目涵盖新型储能安全高效可靠应用场景、全球医药健康全链融合创新场景、脑机接口全生态验证场景、城市化工园区具身智能与数字融合场景，以及雄安新区全域数字化社会治理场景等。\n\n会上，南方电网、中国移动、中国矿产、浙江远程新能源商用车、华为终端、宁德时代等6家企业展示了场景机会与技术能力，中国工商银行、中国银行介绍了配套融资支持举措。发改委表示，下一步将会同有关部门进一步破除准入壁垒，加大政府部门和国有企业场景开放力度。",
+          "en": "China's National Development and Reform Commission (NDRC) held a matchmaking conference and released its first batch of 10 flagship application-scenario projects open to private enterprises, Xinhua reported on Dec. 17.\n\nThe projects span safe and efficient new energy storage, full-chain global healthcare innovation, full-ecosystem brain-computer interface validation, embodied AI and digital integration in urban chemical parks, and territory-wide digital governance in Xiong'an New Area.\n\nSix major companies — China Southern Power Grid, China Mobile, China Mineral Resources, Farizon New Energy Commercial Vehicle, Huawei Device, and CATL — showcased scenario openings and technical capabilities, while ICBC and Bank of China outlined financing support. The NDRC pledged to further remove market-access barriers and expand scenario openings from government bodies and state-owned enterprises."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/20261217/5462d6d518f3497d90e1b5a9f1cc5e30/c.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "mistral-nano-flash-5",
+        "angle": {
+          "zh": "Mistral点名对标DeepSeek与Kimi，还喊出欧洲企业不再需要中国开源模型：对比中美欧开源路线的参数效率、单卡成本与地缘安全叙事。",
+          "en": "Mistral directly targets DeepSeek and Kimi, telling European firms they no longer need Chinese open models: compare US-China-EU open-weight efficiency, GPU costs, and sovereignty framing."
+        }
+      },
+      {
+        "storyId": "kuaishou-417m-ghost-takeout-fine",
+        "angle": {
+          "zh": "快手因3740家“幽灵外卖”被罚没4.17亿元且高管个人被罚327万：拆解短视频跨界做本地生活的审核短板，以及监管追责到个人的信号。",
+          "en": "Kuaishou fined 417M yuan plus 3.27M yuan on executives over 3,740 'ghost takeout' shops: unpack vetting gaps as short-video apps enter local services and personal liability signals."
+        }
+      }
+    ]
+  }
+}

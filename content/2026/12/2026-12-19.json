@@ -1,0 +1,392 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-19",
+  "lead": {
+    "zh": "美商务部拉黑47家涉AI芯片转运实体，纽约联储警示AI投资推升通胀；日本提前通过新版“安保三文件”，中央农村工作会议部署2027年“三农”工作。",
+    "en": "U.S. blacklists 47 entities over AI chip diversion as NY Fed warns AI spending fuels inflation; Japan approves revised security documents and Beijing sets 2027 rural priorities."
+  },
+  "am": {
+    "tech": [
+      {
+        "id": "us-blacklists-47-entities-nvidia-cloud-vetting",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "zh": "更新：美商务部拉黑47家涉AI芯片转运实体，英伟达要求云厂商审查下游客户",
+          "en": "Update: U.S. blacklists 47 entities over chip diversion as Nvidia tightens cloud vetting"
+        },
+        "summary": {
+          "zh": "继商务部长卢特尼克在参议院接受质询次日，美商务部将含Megaspeed印尼子公司在内的47家实体列入黑名单；同日英伟达开始要求海外AI云厂商审查下游客户并探讨租赁保留所有权模式。",
+          "en": "A day after Commerce Secretary Howard Lutnick's Senate hearing, the U.S. added 47 entities—including Megaspeed's Indonesian unit—to its Entity List over Nvidia chip diversion, while Nvidia pressed AI cloud firms to vet downstream users."
+        },
+        "body": {
+          "zh": "据CNBC与半岛电视台12月18日报道，美国商务部工业与安全局（BIS）以国家安全为由，将分布于约十余个司法管辖区的47家企业与实体列入“实体清单”，其中包括新加坡云算力企业Megaspeed的印尼子公司（Megaspeed International Indonesia）以及在马来西亚、新加坡运营数据中心的多家云服务商和空壳公司。\n\n此前一天（12月17日），美国商务部长霍华德·卢特尼克在参议院银行委员会听证会上遭到民主党参议员克里斯·范霍伦严厉质询。范霍伦指出，2026年全年BIS此前仅新增7家实体，远低于拜登政府最后一年的494家，并追问美方对先进英伟达芯片经东南亚流向中国的监管缺位。\n\n同日，CNBC与《联合早报》等媒体披露，英伟达自身也在收紧海外算力合规机制：\n\n- 要求新兴AI云厂商（neoclouds）对下游租户进行尽职调查，并直接向英伟达报告疑似违反美国出口管制的行为；\n- 向部分区域云服务商提出新条款，探讨以租赁及收入分成模式由英伟达保留AI服务器硬件所有权，以防止高端芯片被转运至中国。",
+          "en": "The U.S. Commerce Department's Bureau of Industry and Security (BIS) added 47 entities across roughly a dozen jurisdictions to its trade blacklist on December 18 on national security grounds, CNBC and Al Jazeera reported. The additions include Megaspeed International Indonesia—an affiliate of Singapore-based cloud firm Megaspeed, which was blacklisted in November—along with cloud operators and shell companies tied to data centers in Malaysia and Singapore.\n\nThe action came one day after Commerce Secretary Howard Lutnick faced sharp questioning at a Senate Banking Committee hearing over the diversion of advanced Nvidia AI chips to China. Sen. Chris Van Hollen pressed Lutnick over BIS having added only seven companies to the Entity List earlier in 2026, compared with 494 in 2024.\n\nSeparately on December 18, CNBC reported that Nvidia has begun tightening its own overseas compliance:\n\n- Requiring AI cloud providers (\"neoclouds\") to vet downstream customers and report suspected export-control violations directly to Nvidia;\n- Proposing new terms to regional cloud providers under which Nvidia could retain hardware ownership via leasing or revenue-sharing structures to curb chip smuggling."
+        },
+        "sources": [
+          {
+            "name": "CNBC (Entity List)",
+            "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC (Nvidia Cloud Vetting)",
+            "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+            "lang": "en"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "huawei-2m-ascend-ai-chips-2027",
+        "originalLang": "en",
+        "title": {
+          "zh": "路透：华为拟2027年出货超200万颗昇腾AI芯片，高带宽内存短缺成瓶颈",
+          "en": "Reuters: Huawei targets over 2 million Ascend AI chips in 2027 amid memory crunch"
+        },
+        "summary": {
+          "zh": "路透援引知情人士称，华为已向供应链传递规划目标，计划2027年将昇腾AI芯片出货量提升至200万颗以上，较2026年翻倍以扩大中国本土份额，但高带宽内存（HBM）供应吃紧可能制约目标兑现。",
+          "en": "Huawei has set a planning target to ship more than 2 million Ascend AI chips in 2027—roughly double its 2026 volume—to capture domestic share from Nvidia, though high-bandwidth memory shortages threaten the goal, Reuters reported."
+        },
+        "body": {
+          "zh": "据路透社12月18日独家报道，知情人士透露，华为已向供应商传达2027年产能规划指引，力争全年出货超过200万颗昇腾（Ascend）系列AI芯片。这一数字约为华为2026年逾100万颗出货量的两倍。\n\n报道称，在美国持续收紧高端GPU对华出口管制的背景下，华为正加速填补国内算力需求缺口，争取从英伟达手中夺取更多中国本土市场份额。不过，消息人士同时指出，200万颗属于供应链规划目标而非最终承诺，全球及本土高带宽内存（HBM）产能持续短缺仍是制约昇腾芯片放量的核心瓶颈。",
+          "en": "Huawei aims to ship more than 2 million Ascend AI chips in 2027—roughly double the 1 million-plus units shipped in 2026—Reuters reported exclusively on December 18, citing people familiar with the matter.\n\nThe figure was communicated to suppliers as planning guidance rather than a firm commitment as Huawei pushes to expand its domestic share against Nvidia under tightening U.S. export curbs. Sources cautioned, however, that persistent shortages of high-bandwidth memory (HBM) remain a major bottleneck that could threaten the target."
+        },
+        "sources": [
+          {
+            "name": "Reuters (via Investing.com)",
+            "url": "https://www.investing.com/news/stock-market-news/exclusivehuawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sourcessay-5094266",
+            "lang": "en"
+          },
+          {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/technology/ai/articles/huawei-targets-doubling-ai-chip-063224588.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "nvidia-supersonic-humanoid-foundation-model",
+        "originalLang": "en",
+        "title": {
+          "zh": "英伟达发布人形机器人统一基础模型SuperSONIC，单套视觉策略打通多任务",
+          "en": "Nvidia unveils SuperSONIC, a unified vision-based foundation model for humanoids"
+        },
+        "summary": {
+          "zh": "英伟达GEAR实验室发布人形机器人统一控制系统SuperSONIC，在宇树G1硬件上仅凭RGB摄像头即可在陌生建筑内零样本完成爬楼梯（97.2%）、桌面抓取（94%）及开关门等复合任务。",
+          "en": "Nvidia's GEAR lab introduced SuperSONIC, a unified humanoid control system demonstrated on a Unitree G1 that handles stair climbing (97.2%), tabletop pickup (94%), and door opening zero-shot in unseen buildings from RGB cameras."
+        },
+        "body": {
+          "zh": "英伟达GEAR实验室12月18日发布人形机器人统一感知与操控基础模型**SuperSONIC**。该系统采用分层架构，底层以50Hz频率控制29个关节，高层基于视觉语言规划模型直接解析RGB摄像头输入，无需针对单一任务单独切换控制器。\n\n在基于宇树G1（Unitree G1）的真实陌生建筑零样本测试中，SuperSONIC展示出较高的跨技能泛化表现：\n\n- 爬楼梯成功率达97.2%；\n- 杂乱房间穿行成功率97%；\n- 桌面物体抓取成功率94%；\n- 开关门与抽屉成功率78%。",
+          "en": "Nvidia's GEAR lab unveiled **SuperSONIC** on December 18, a unified perceptive loco-manipulation system designed to let humanoid robots perform diverse household and indoor tasks under a single camera-based policy.\n\nUsing a hierarchical architecture—with a low-level controller driving 29 joints at 50 Hz and a vision-based high-level planner—SuperSONIC was evaluated zero-shot in unseen buildings on a Unitree G1 humanoid, achieving:\n\n- 97.2% success on stair climbing;\n- 97% success navigating cluttered rooms;\n- 94% success on tabletop object pickup;\n- 78% success opening doors and drawers."
+        },
+        "sources": [
+          {
+            "name": "NVLabs SuperSONIC",
+            "url": "https://nvlabs.github.io/SuperSONIC/",
+            "lang": "en"
+          },
+          {
+            "name": "Neural Daily News",
+            "url": "https://neuraldailynews.com/nvidia-unveils-supersonic-open-source-humanoid-foundation-model.html",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "japan-revises-three-security-documents",
+        "originalLang": "en",
+        "title": {
+          "zh": "日本内阁提前一年通过新版“安保三文件”，五年防卫预算增至66.3万亿日元",
+          "en": "Japan approves revised security documents with ¥66.3 trillion five-year defense plan"
+        },
+        "summary": {
+          "zh": "日本内阁12月18日提前一年批准新版《国家安全保障战略》等“安保三文件”，将2027至2031财年防卫支出规划大幅上调至66.3万亿日元（约4100亿美元），并沿用将中国定性为“最大战略挑战”的表述。",
+          "en": "Japan's Cabinet approved revised versions of its three core national security documents a year ahead of schedule on Dec. 18, lifting FY2027–31 defense spending to ¥66.3 trillion (about $410 billion) while keeping its framing of China as its greatest strategic challenge."
+        },
+        "body": {
+          "zh": "据NHK与《日本时报》12月18日报道，日本内阁当天正式批准修订后的《国家安全保障战略》《国家防卫战略》及《防卫力整备计划》三份核心安保文件（简称“安保三文件”），较原定修订周期提前一年。\n\n新版文件将2027至2031财年的五年防卫费总额大幅提高至约66.3万亿日元（约合4100亿美元），显著高于2022年版43万亿日元的规划，并重点强化远程防区外打击、防空反导以及太空、网络与无人作战能力。文件继续沿用将中国定位为“前所未有的最大战略挑战”的表述，随即引发中方及部分邻国批评。",
+          "en": "Japan's Cabinet approved revised versions of its three foundational security documents—the National Security Strategy, National Defense Strategy, and Defense Buildup Program—on December 18, one year ahead of the originally scheduled review, NHK World and The Japan Times reported.\n\nThe overhaul sets defense spending for FY2027–2031 at ¥66.3 trillion (roughly $410 billion), a steep increase from the ¥43 trillion plan adopted in 2022, prioritizing long-range standoff capabilities, missile defense, unmanned systems, and cyber/space readiness. The documents retain language characterizing China as Japan's \"unprecedented and greatest strategic challenge,\" drawing criticism from Beijing."
+        },
+        "sources": [
+          {
+            "name": "NHK World",
+            "url": "https://www3.nhk.or.jp/nhkworld/news/20261218de93467/",
+            "lang": "en"
+          },
+          {
+            "name": "The Japan Times",
+            "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
+            "lang": "en"
+          },
+          {
+            "name": "MOFA Japan",
+            "url": "https://www.mofa.go.jp/fp/nsp/pageite_000001_01999.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "ukraine-strikes-kerch-bridge-ceasefire-push",
+        "originalLang": "en",
+        "thread": "ukraine-talks",
+        "title": {
+          "zh": "更新：乌军再度空袭克里米亚刻赤大桥致铁路中断，泽连斯基呼吁延长停火",
+          "en": "Update: Ukraine strikes Crimea's Kerch Bridge again as Zelenskyy urges longer truce"
+        },
+        "summary": {
+          "zh": "乌克兰12月18日再度空袭连接俄罗斯与克里米亚的刻赤大桥，迫使铁路停运数小时；俄方称未造成关键结构损毁并恢复通车。泽连斯基同日敦促延长节日停火，并表示和平谈判有望在节后重启。",
+          "en": "Ukraine launched another air attack on the Kerch Bridge linking Russia to occupied Crimea on Friday, halting rail traffic for hours before Russian officials reported no critical damage and resumed service, as Zelenskyy urged an extended ceasefire."
+        },
+        "body": {
+          "zh": "据美联社12月18日报道，乌克兰当天再度对长约19公里的克里米亚刻赤大桥发动空袭，导致桥面铁路交通被迫中断数小时。俄罗斯副总理马拉特·胡斯努林对俄国家电视台表示，经现场勘察，大桥主体未遭受关键性结构损毁，“虽然存在风险，但大桥将继续保持通行能力”；克里米亚客运铁路运营方随后于周五晚间宣布恢复通车。\n\n乌方尚未就此次袭击发表直接评论。此前一天，俄方提出三段节日停火方案，乌克兰总统泽连斯基12月18日进一步呼吁实施更长周期的停火，并表示俄乌和平谈判有望在年底假期后重启。",
+          "en": "Ukraine launched another air strike on the 19-kilometer Kerch Bridge linking mainland Russia to the occupied Crimean Peninsula on December 18, suspending rail traffic for several hours, the Associated Press reported. Russian Deputy Prime Minister Marat Khusnullin told state television that inspections found \"no critical damage\" and that the bridge would remain operational; rail passenger service resumed later Friday.\n\nUkrainian officials made no immediate comment on the strike. Following Moscow's proposal of three holiday ceasefires a day earlier, Ukrainian President Volodymyr Zelenskyy urged a more extended truce on Friday and said peace talks could resume after the holidays."
+        },
+        "sources": [
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/russia-ukraine-war-crimea-kerch-bridge-67b475736dba82ecbfade32f78d77e52",
+            "lang": "en"
+          },
+          {
+            "name": "Devdiscourse",
+            "url": "https://www.devdiscourse.com/article/international/4023079-ukraines-zelenskiy-says-peace-talks-could-resume-after-holidays",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "house-democrats-first-100-hours-agenda",
+        "originalLang": "en",
+        "title": {
+          "zh": "美众院民主党公布新国会“前100小时”议程：直指结束对伊战事与撤销关税",
+          "en": "House Democrats unveil 'first 100 hours' agenda targeting Iran war and Trump tariffs"
+        },
+        "summary": {
+          "zh": "即将出任第120届国会众议长的民主党领袖杰弗里斯周五公布“前100小时”立法议程，聚焦逆转医保削减、结束对伊战事与撤销特朗普关税；同日民主党推出新院规，拟禁止议员及幕僚参与预测市场交易。",
+          "en": "Incoming House Speaker Hakeem Jeffries unveiled Democrats' \"first 100 hours\" agenda for the 120th Congress starting Jan. 3—targeting Medicaid cuts, the Iran war, and Trump's tariffs—alongside new House rules barring lawmaker prediction-market trading."
+        },
+        "body": {
+          "zh": "据美联社与《政治报》（POLITICO）12月18日报道，即将在1月3日第120届美国国会开幕后接任众议长的民主党领袖哈基姆·杰弗里斯，在党团内部电话会议上公布了“前100小时”15点立法议程与首月施政计划。\n\n核心优先事项包括：\n\n- 逆转共和党此前通过的医疗补助计划（Medicaid）削减，并恢复《平价医疗法案》补贴；\n- 推动结束美国对伊朗的军事冲突；\n- 撤销特朗普政府实施的关税措施；\n- 推进国会议员股票交易禁令。\n\n同日，众议院民主党人还公布了一揽子新院规草案，拟明确禁止国会议员及幕僚参与预测市场（prediction markets）交易以防内幕交易和利益冲突，同时禁止议员与下属幕僚发生性关系并允许新生儿父母议员实行代理投票。",
+          "en": "Incoming House Speaker Hakeem Jeffries outlined Democrats' 15-point \"first 100 hours\" legislative agenda on a private caucus call Friday ahead of the 120th Congress convening on January 3, the Associated Press and POLITICO reported.\n\nTop priorities include:\n\n- Reversing Republican cuts to Medicaid and reinstating Affordable Care Act subsidies;\n- Moving to end the war in Iran;\n- Repealing President Donald Trump's tariffs;\n- Advancing a ban on congressional stock trading.\n\nSeparately on Friday, House Democrats unveiled a proposed chamber rules package that would bar members and staff from participating in prediction markets to curb conflicts of interest and insider trading, prohibit sexual relationships between lawmakers and staff, and allow proxy voting for new parents."
+        },
+        "sources": [
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/jeffries-house-democrats-agenda-d34e282bba04d5ba3f165959ab3c931a",
+            "lang": "en"
+          },
+          {
+            "name": "POLITICO",
+            "url": "https://www.politico.com/news/2026/12/18/democats-congress-first-100-days-01221196",
+            "lang": "en"
+          },
+          {
+            "name": "The Hill",
+            "url": "https://thehill.com/homenews/house/6292051-house-democrats-unveil-new-rules/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "ny-fed-williams-ai-inflation-higher-rates",
+        "originalLang": "en",
+        "title": {
+          "zh": "纽约联储主席威廉姆斯：AI投资潮推升通胀，未来可能需要更高利率",
+          "en": "NY Fed's Williams warns AI-driven demand pressures likely require higher rates"
+        },
+        "summary": {
+          "zh": "纽约联储主席约翰·威廉姆斯周五接受CNBC采访时称，AI相关投资与支出正形成持续的需求冲击并推高物价，未来一两年通胀压力偏强，美联储可能需要“略高一些的利率”，与白宫宽松呼声形成直接分歧。",
+          "en": "New York Fed President John Williams told CNBC on Friday that heavy AI investment and spending are creating a persistent demand shock pushing up prices, signaling \"somewhat higher rates\" may be needed over the next couple of years."
+        },
+        "body": {
+          "zh": "纽约联储主席、联邦公开市场委员会（FOMC）永久票委约翰·威廉姆斯12月18日在CNBC《Squawk Box》节目中表示，人工智能领域的巨额资本开支与消费支出正在经济中形成“相当显著且更持久的需求冲击”，明显推高了消费者和企业面临的价格水平。\n\n威廉姆斯指出，这一通胀压力预计将在未来一两年内持续存在，因此美联储很可能需要采取“略高一些的利率”来平衡供需。他的表态与芝加哥联储主席古尔斯比前一日的鹰派信号相呼应，却与白宫立场针锋相对——国家经济委员会主任凯文·哈塞特当天早些时候在同一节目中称，美伊战事与关税带来的供给冲击正在消退，应为美联储放松货币政策打开空间。",
+          "en": "New York Federal Reserve President John Williams, a permanent FOMC voter, told CNBC's \"Squawk Box\" on December 18 that AI-related investment and spending are generating \"a pretty significant and more persistent demand shock\" that is pushing up both consumer and business prices.\n\nWilliams said he expects those inflationary pressures to persist over the next couple of years, implying \"somewhat higher rates\" will likely be needed to keep supply and demand balanced. His remarks echoed hawkish comments a day earlier from Chicago Fed President Austan Goolsbee and clashed directly with the White House: National Economic Council Director Kevin Hassett, appearing on CNBC just before Williams, argued that waning energy and tariff shocks should give the Fed room to ease."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters (via Investing.com)",
+            "url": "https://www.investing.com/news/economy-news/feds-williams-says-demanddriven-inflation-calls-for-tighter-monetary-policy--cnbc-5095302",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "wall-street-three-day-rally-dec18",
+        "originalLang": "en",
+        "title": {
+          "zh": "美股三连涨：标普500收涨1.46%报7301点，创近两年最佳三日连涨",
+          "en": "Wall Street extends rally to third day as S&P 500 jumps 1.46% to 7,301.33"
+        },
+        "summary": {
+          "zh": "美股周五连续第三个交易日收高，标普500涨1.46%报7301.33点，道指涨600.84点报49574.63点，纳指大涨1.92%报24888.18点；三日内标普累涨5.9%、纳指累涨7.7%，大幅收复12月早盘失地。",
+          "en": "U.S. stocks rose for a third straight session Friday, with the S&P 500 climbing 1.46% to 7,301.33, the Dow adding 600.84 points (+1.23%) to 49,574.63, and the Nasdaq jumping 1.92% to 24,888.18—capping the S&P's best three-day stretch in nearly two years."
+        },
+        "body": {
+          "zh": "12月18日周五，华尔街股市延续强劲反弹势头，三大指数连续第三个交易日显著收高：\n\n- **标普500指数**：上涨104.73点（+1.46%），收于7301.33点；\n- **道琼斯工业平均指数**：上涨600.84点（+1.23%），收于49574.63点；\n- **纳斯达克综合指数**：大涨468.00点（+1.92%），收于24888.18点；\n- **罗素2000指数**：上涨0.72%，收于2687.17点。\n\n据美联社与路透社统计，标普500在过去三个交易日累计上涨5.9%，创下近两年来最佳三日连涨表现；纳指同期累计反弹7.7%。尽管美光科技（Micron）对芯片板块构成一定拖累，大型科技股整体走强仍推动大盘大幅收复12月初的跌幅。",
+          "en": "U.S. equities extended their sharp rebound on Friday, December 18, posting a third consecutive day of broad gains:\n\n- **S&P 500**: +104.73 points (+1.46%) to 7,301.33;\n- **Dow Jones Industrial Average**: +600.84 points (+1.23%) to 49,574.63;\n- **Nasdaq Composite**: +468.00 points (+1.92%) to 24,888.18;\n- **Russell 2000**: +0.72% to 2,687.17.\n\nOver the three-session stretch, the S&P 500 gained 5.9%—its strongest three-day advance in nearly two years—while the Nasdaq climbed 7.7%, erasing much of December's earlier selloff even as Micron weighed on parts of the semiconductor rally."
+        },
+        "sources": [
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-d4b680a5fa081093dd08a4b022ae55ac",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "volvo-sells-ghent-plant-stake-to-geely",
+        "originalLang": "en",
+        "title": {
+          "zh": "沃尔沃拟以3.43亿欧元向吉利出售比利时根特工厂75%股权，共建欧洲制造枢纽",
+          "en": "Volvo Cars to sell 75% stake in Belgian Ghent plant to Geely for €343M"
+        },
+        "summary": {
+          "zh": "沃尔沃汽车12月18日宣布与吉利控股、吉利汽车成立合资公司，以约3.43亿欧元初步估值转让比利时根特工厂75%股权（吉利系合计持股75%），并同步出售成都工厂，将根特打造为欧洲多品牌制造枢纽。",
+          "en": "Volvo Cars announced on Dec. 18 it will divest a 75% stake in its Ghent, Belgium factory for €343 million into a joint venture with Geely Holding (40%) and Geely Auto (35%), turning Ghent into a multi-brand European manufacturing hub while also selling its Chengdu plant."
+        },
+        "body": {
+          "zh": "沃尔沃汽车（Volvo Cars）12月18日发布官方公告，宣布与浙江吉利控股集团及吉利汽车（Geely Auto）达成协议，共同组建合资公司运营位于比利时的沃尔沃根特工厂（Volvo Car Gent）。\n\n根据交易安排，沃尔沃将以约3.43亿欧元（约合38.8亿瑞典克朗）的初步股权估值出售根特工厂75%股权。交易完成后，合资公司股权结构为：**吉利控股40%、吉利汽车35%、沃尔沃汽车25%**。沃尔沃表示，出售所得将用于与吉利汽车合作开发一款高销量细分市场的沃尔沃新车型，并由根特工厂代工生产。\n\n另据CnEVPost报道，沃尔沃同时计划将成都工厂出售给吉利。对吉利而言，控股根特工厂将大幅提升其在欧洲本土的整车制造与产能利用率，有助于规避关税壁垒并导入更多集团旗下品牌车型。",
+          "en": "Volvo Cars announced on December 18 an agreement with Zhejiang Geely Holding Group and Geely Automobile Holdings to form a joint venture to own and operate the Volvo Car Gent factory in Ghent, Belgium.\n\nUnder the deal, Volvo Cars will divest a 75% stake in the plant for a preliminary equity value of €343 million (approximately SEK 3.88 billion), leaving ownership split between **Geely Holding (40%), Geely Auto (35%), and Volvo Cars (25%)**. Volvo said it will use the proceeds to co-develop a new high-volume model with Geely Auto to be built at Ghent under contract manufacturing.\n\nAccording to CnEVPost, Volvo is also selling its Chengdu plant to Geely. Taking majority control of Ghent turns the Belgian facility into a multi-brand European production hub for Geely while boosting plant utilization."
+        },
+        "sources": [
+          {
+            "name": "Volvo Cars Media",
+            "url": "https://www.volvocars.com/intl/media/press-releases/BED10A5F95CC3267/",
+            "lang": "en"
+          },
+          {
+            "name": "CnEVPost",
+            "url": "https://cnevpost.com/2026/12/18/volvo-sell-chengdu-plant-ghent-stake-geely/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "us-disputes-china-readout-trump-xi-taiwan",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：美国务院反驳中方“习特晚宴”涉台通稿，称对特朗普言论引述不准确",
+          "en": "Update: U.S. State Department disputes Beijing's account of Trump's Taiwan remarks to Xi"
+        },
+        "summary": {
+          "zh": "针对中国外交部称特朗普在迈阿密G20晚宴上向习近平表示美方“不支持台湾地区领导人赖清德的言行”，美国国务院12月18日公开反驳，称中方通稿引述“不准确”，引发美中台三方围绕会晤表述的激烈交锋。",
+          "en": "The U.S. State Department on Friday publicly disputed Beijing's readout of President Trump's G20 dinner with Xi Jinping, calling China's claim that Trump said the U.S. \"does not support the views and actions\" of Taiwan President Lai Ching-te inaccurate."
+        },
+        "body": {
+          "zh": "据美联社、NBC新闻与《卫报》12月18日报道，美国国务院当天正式对中方关于中美领导人迈阿密G20晚宴的通稿提出异议。\n\n此前在12月16日特朗普于佛罗里达多拉尔高尔夫度假村宴请习近平后，中国外交部发布的通稿称，特朗普在席间表示美方“不支持台湾地区领导人赖清德的言行”。该表述在台湾引发强烈震动。美国国务院发言人周五回应称，中方对特朗普涉台言论的转述“不准确”（an inaccurate account），但美方并未进一步公布晚宴上涉台对话的逐字内容。",
+          "en": "The U.S. State Department on December 18 formally pushed back against China's official readout of President Donald Trump's private G20 dinner with Chinese President Xi Jinping in Florida earlier in the week, AP News, NBC News, and The Guardian reported.\n\nFollowing the December 16 dinner at Trump National Doral Miami, China's Foreign Ministry claimed Trump told Xi that the United States \"does not support the views and actions\" of Lai Ching-te, referring to him as the \"leader of the Taiwan region.\" The remarks sparked outrage in Taiwan, prompting the State Department on Friday to label Beijing's characterization \"an inaccurate account,\" without releasing a verbatim transcript of the exchange."
+        },
+        "sources": [
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/us-china-taiwan-trump-xi-jinping-dinner-c42ac54fca202e2cbcd396376d0d84ff",
+            "lang": "en"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+            "lang": "en"
+          },
+          {
+            "name": "NBC News",
+            "url": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "central-rural-work-conference-2026",
+        "originalLang": "zh",
+        "title": {
+          "zh": "中央农村工作会议在京召开，习近平对2027年“三农”工作作出重要指示",
+          "en": "Central Rural Work Conference concludes in Beijing as Xi sets 2027 rural priorities"
+        },
+        "summary": {
+          "zh": "中央农村工作会议12月17日至18日在京召开。习近平作出重要指示，要求2027年抓好粮食稳产保供、巩固拓展脱贫攻坚成果、落实强农惠农富农政策，扎实推进乡村全面振兴；李强出席会议并部署明年重点任务。",
+          "en": "China's annual Central Rural Work Conference wrapped up in Beijing on Dec. 18, with President Xi Jinping stressing stable grain supply, poverty-alleviation consolidation, and rural revitalization for 2027, while Premier Li Qiang outlined implementation tasks."
+        },
+        "body": {
+          "zh": "据新华社12月18日报道，中央农村工作会议12月17日至18日在北京召开。中共中央总书记、国家主席、中央军委主席习近平对做好“三农”工作作出重要指示，国务院总理李强出席会议并讲话。\n\n习近平指出，做好2027年“三农”工作要持续筑牢农业农村发展基础、扎实推进乡村全面振兴，重点抓好以下方向：\n\n- 抓好粮食稳产保供，守牢国家粮食安全底线；\n- 巩固拓展脱贫攻坚成果，防止规模性返贫；\n- 落实强农惠农富农政策，拓宽农民增收渠道；\n- 推进宜居宜业和美乡村建设，建好建强农村基层党组织。\n\n会议对照中央经济工作会议精神，对明年农业生产、农田水利与农村改革等重点工作作出具体部署。",
+          "en": "China's Central Rural Work Conference was held in Beijing on December 17–18, Xinhua reported. President Xi Jinping issued instructions for 2027 agriculture and rural policy, while Premier Li Qiang addressed the meeting to lay out next year's priorities.\n\nXi emphasized strengthening the foundations of rural development and advancing comprehensive rural revitalization across four pillars:\n\n- Ensuring stable grain production and national food security;\n- Consolidating poverty-alleviation gains to prevent large-scale relapse;\n- Implementing policies that strengthen agriculture and boost rural incomes;\n- Building livable, prosperous villages and reinforcing rural grassroots governance."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.xinhuanet.com/politics/leaders/20261218/fa078f12e86647a9a5cb3d041a25d10e/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "中国政府网",
+            "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7089290.htm",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "csrc-fines-zhonghao-xinying-tianpu-390m",
+        "originalLang": "zh",
+        "title": {
+          "zh": "证监会严查中昊芯英收购天普股份重大违法案：涉虚增营收8.51亿，拟罚没3.9亿",
+          "en": "CSRC moves to fine Zhonghao Xinying and Tianpu Shares ¥390M over fraud and insider trading"
+        },
+        "summary": {
+          "zh": "证监会12月18日通报查处中昊芯英收购天普股份重大违法案：中昊芯英涉嫌2023—2024年合计虚增营收8.51亿元，相关方隐瞒控制权变更后资产置出及芯片业务安排并涉巨额内幕交易，拟罚没3.9亿元并移送公安。",
+          "en": "China's CSRC proposed a ¥390M penalty on Dec. 18 against AI chip startup Zhonghao Xinying, Tianpu Shares, and related parties for allegedly inflating 2023–2024 revenue by ¥851M and insider trading, referring criminal leads to police."
+        },
+        "body": {
+          "zh": "中国证监会12月18日通报，严肃查处AI芯片企业中昊芯英收购上市公司天普股份（605255）及相关主体重大违法案件。\n\n经监管调查查明，该案涉及多重严重资本市场违法行为：\n\n- **财务造假**：中昊芯英涉嫌虚增2023年营业收入4.66亿元、2024年营业收入3.84亿元，两年合计虚增营收8.51亿元；\n- **信披违规与违法收购**：相关各方未按规定披露控制权变更后的资产置出及芯片业务安排等重大事项；\n- **内幕交易**：相关主体利用并购内幕信息进行交易，获利巨大。\n\n证监会拟对相关主体合计罚没3.9亿元，责令改正违法收购行为并在改正前限制中昊芯英及其一致行动人表决权，同时将涉嫌犯罪线索移送公安机关追究刑事责任。此外，宁波证监局向天普股份及相关方下发行政处罚事先告知书，拟对核心责任人杨龚轶凡罚款750万元并采取3年证券市场禁入措施。",
+          "en": "The China Securities Regulatory Commission (CSRC) announced on December 18 a major enforcement action against AI chip startup Zhonghao Xinying, Shanghai-listed Tianpu Shares (605255), and related parties over their takeover deal.\n\nRegulators found multiple serious violations:\n\n- **Financial fraud**: Zhonghao Xinying allegedly inflated revenue by ¥466 million in 2023 and ¥384 million in 2024, totaling ¥851 million;\n- **Disclosure violations**: Parties failed to disclose post-takeover asset divestments and chip-business arrangements;\n- **Insider trading**: Related parties reaped substantial illegal profits trading ahead of the acquisition.\n\nThe CSRC plans to impose ¥390 million in fines and confiscations, order rectification of the unlawful acquisition while restricting Zhonghao Xinying's voting rights, and refer criminal leads to police. Separately, the Ningbo CSRC bureau proposed a ¥7.5 million fine and a three-year securities market ban on key executive Yang Gongyifan."
+        },
+        "sources": [
+          {
+            "name": "中国证监会",
+            "url": "https://www.csrc.gov.cn/csrc/c100028/c7678394/content.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "中新网",
+            "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751289.shtml",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "ny-fed-williams-ai-inflation-higher-rates",
+        "angle": {
+          "zh": "纽约联储主席明确把“AI资本开支潮”定性为推升通胀、需要更高利率的需求冲击：从“AI通缩论”转向“AI基建通胀论”，拆解算力投资如何改写美联储利率路径。",
+          "en": "NY Fed's Williams explicitly frames the AI capex boom as an inflationary demand shock requiring higher rates—a pivot from 'AI is deflationary' worth unpacking for macro and tech readers."
+        }
+      },
+      {
+        "storyId": "us-blacklists-47-entities-nvidia-cloud-vetting",
+        "angle": {
+          "zh": "美国一日拉黑47家算力转运实体、英伟达试水“只租不卖”管海外云，同日华为喊出2027年200万颗昇腾芯片目标但受制HBM：串联中美AI算力攻防的下一阶段。",
+          "en": "Pair the U.S. blacklisting 47 AI-chip diversion entities and Nvidia's cloud-vetting pivot with Huawei's 2M Ascend target (and HBM bottleneck) on the next phase of the U.S.–China compute race."
+        }
+      }
+    ]
+  }
+}

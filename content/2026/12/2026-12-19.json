@@ -388,5 +388,355 @@
         }
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "foundation-friday-gpt-live-gemini-helium-muse-glimmer",
+        "originalLang": "en",
+        "title": {
+          "zh": "硅谷“模型周五”齐发新品：OpenAI上线实时视频语音，谷歌、Meta同步出牌",
+          "en": "OpenAI ships live video voice as Google drops Gemini Helium and Meta open-sources Muse Glimmer 1.5"
+        },
+        "summary": {
+          "zh": "12月18日三大AI巨头同日发布新模型：OpenAI推出支持全双工实时视频与屏幕共享的GPT-Live-1.2，谷歌上线高性价比中端模型Gemini Helium，Meta开源300亿参数多模态模型Muse Glimmer 1.5。",
+          "en": "On Dec. 18, OpenAI rolled out GPT-Live-1.2 with full-duplex live video in ChatGPT, Google launched cost-efficient midrange model Gemini Helium, and Meta open-sourced 30B multimodal model Muse Glimmer 1.5 under Apache 2.0."
+        },
+        "body": {
+          "zh": "硅谷三大前沿AI实验室在12月18日同步放出新一轮产品与模型更新，覆盖实时多模态交互、低成本推理与本地端侧开源三条战线。\n\n- **OpenAI**：发布语音模型 **GPT-Live-1.2**，原生支持全双工实时视频与屏幕共享——模型可同时“听、说、看”并在对话中即时响应画面变化，现已面向ChatGPT付费用户设为默认语音体验。\n- **Google**：推出面向成本敏感场景的中端模型 **Gemini Helium**（接替此前Hydrogen），API定价为每百万输入token 1.50美元、输出7.50美元，拥有100万token上下文，在AutomationBench v1.5测试中得分52%，且输出token消耗较前代降低40%以上。\n- **Meta**：以Apache 2.0协议开源300亿参数多模态模型 **Muse Glimmer 1.5**，可在单张消费级GPU及32GB以内显存/内存环境下运行编程智能体，并配套开源多款轻量辅助工具以进一步压缩硬件开销。\n\n集中发布折射出年末AI竞争重心正从单纯堆砌参数，转向实时交互体验、单位推理成本与消费级硬件可用性。",
+          "en": "Three major AI labs shipped coordinated releases on December 18 across real-time interaction, midrange API efficiency, and local open-weight models.\n\n- **OpenAI** introduced **GPT-Live-1.2**, a voice model with native full-duplex video and screen-sharing capabilities—allowing ChatGPT to listen, speak, and see simultaneously as the new default for paid tiers.\n- **Google** launched **Gemini Helium**, a cost-efficient midrange successor to Hydrogen featuring a 1-million-token context window, API pricing of $1.50 per million input tokens and $7.50 per million output tokens, a 52% score on AutomationBench v1.5, and over 40% fewer output tokens than its predecessor.\n- **Meta** open-sourced **Muse Glimmer 1.5**, a 30-billion-parameter Apache 2.0 multimodal model capable of running coding agents on a single consumer GPU under 32GB of RAM, alongside lightweight companion models that offload tasks to further reduce hardware overhead.\n\nTogether, the launches highlight how year-end AI competition is pivoting toward real-time multimodality, lower inference cost, and consumer-hardware deployment."
+        },
+        "sources": [
+          {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/introducing-gpt-live-1-2",
+            "lang": "en"
+          },
+          {
+            "name": "SiliconANGLE",
+            "url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/",
+            "lang": "en"
+          },
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1059822/chatgpts-voice-mode-can-now-respond-to-live-video",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "google-deepmind-neel-nanda-resigns-ai-safety",
+        "originalLang": "en",
+        "title": {
+          "zh": "谷歌DeepMind可解释性负责人尼尔·南达辞职，警示“AI切尔诺贝利”风险并加入METR",
+          "en": "Google DeepMind interpretability lead Neel Nanda resigns, warns of 'AI Chernobyl' and joins METR"
+        },
+        "summary": {
+          "zh": "领导谷歌DeepMind机制可解释性团队三年的核心研究员尼尔·南达宣布辞职，直言AI能力演进远超安全研究进度，恐引发“AI切尔诺贝利”，呼吁行业放缓节奏并转投第三方评估机构METR。",
+          "en": "Neel Nanda, who led Google DeepMind's mechanistic interpretability team for three years, resigned on Dec. 18, warning AI capabilities are outpacing safety research and risking an 'AI Chernobyl' as he moves to evaluation nonprofit METR."
+        },
+        "body": {
+          "zh": "曾执掌谷歌DeepMind机制可解释性（mechanistic interpretability）团队三年的知名安全研究员 **尼尔·南达（Neel Nanda）** 于12月18日公开宣布辞职。据《卫报》与美联社报道，这是近期第二位因AI安全忧虑公开离职的谷歌工程师。\n\n南达在告别声明中表示，前沿AI能力的迭代速度已远远甩开安全与可解释性研究，他不再相信学界与产业界能及时攻克AI安全难题，并警告失控风险可能演变为一场“AI切尔诺贝利（AI Chernobyl）”，呼吁各方放缓模型竞速。\n\n离开谷歌后，南达将加入非营利AI安全评估机构 **METR**，把工作重心从基础可解释性转向更直接的模型风险评估与治理。随着头部实验室在年末密集推出新一代智能体与多模态模型，核心安全研究者的接连出走再次引发硅谷关于“能力与安全失衡”的争论。",
+          "en": "**Neel Nanda**, who led Google DeepMind's mechanistic interpretability team for three years, publicly resigned on December 18—becoming the second Google engineer in recent weeks to step down publicly over AI safety concerns, according to The Guardian and the Associated Press.\n\nIn his departure statement, Nanda warned that AI development is advancing far faster than safety research can keep up, risking an \"AI Chernobyl.\" He said he no longer believes the field will solve AI safety or interpretability in time and called for a slowdown.\n\nNanda is joining **METR**, an independent AI evaluation organization, shifting his focus toward direct frontier-model risk evaluation. His exit amid a wave of year-end model launches underscores deepening unease among safety researchers over the gap between commercial deployment speed and technical safeguards."
+        },
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+            "lang": "en"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "hormuz-two-tankers-on-fire-mines-dispute",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "zh": "更新：霍尔木兹两艘油轮起火弃船，伊方称触雷、法新社分析质疑系外部打击",
+          "en": "Update: Two oil tankers catch fire in Strait of Hormuz as Iran cites mines and AFP points to strikes"
+        },
+        "summary": {
+          "zh": "12月19日伊朗革命卫队称两艘违规航行油轮在霍尔木兹海峡触雷起火，船员弃船撤离；过去一周海湾遇袭船只已达14艘。但法新社援引海事安全专家分析称，受损特征更像外部打击而非水雷。",
+          "en": "Iran's IRGC said two oil tankers caught fire after hitting naval mines in the Strait of Hormuz on Dec. 19, bringing vessels hit since Sunday to 14; AFP analysis cites maritime experts saying damage looks like strikes, not mines."
+        },
+        "body": {
+          "zh": "霍尔木兹海峡航运危机12月19日进一步升级。伊朗伊斯兰革命卫队（IRGC）通报称，两艘油轮分别在阿曼加纳姆岛（Ghanam Island）以北及海峡东部水域“触及水雷”起火，船员已全部弃船，截至发稿船体仍在燃烧。伊方指责两艘油轮关闭识别系统并驶入“未经授权航道”。\n\n据《华盛顿邮报》统计，自上周日以来该海域已有 **14艘船只** 遇袭，显示在打破美方封锁进展有限的背景下，伊朗正持续加大对海峡航运的施压。\n\n不过，关于遇袭原因各方说法出现明显分歧。法新社（AFP）对近期约200起涉海事件的综合分析指出，目前并无确凿证据显示存在水雷触爆，多名海事安全专家认为船体受损形态更符合外部火力打击特征。前一日欧亚八国外长在柏林的斡旋未能取得突破，海峡航运风险正直接传导至国际油价。",
+          "en": "Shipping disruptions in the Strait of Hormuz escalated further on December 19 after Iran's Islamic Revolutionary Guard Corps (IRGC) announced that two oil tankers caught fire after allegedly striking naval mines—one north of Oman's Ghanam Island and another in the eastern strait. Both vessels were abandoned and remained burning, with Tehran claiming they had disabled transponders and entered \"unauthorized routes.\"\n\nAccording to The Washington Post, **14 vessels** have been struck in the area since Sunday as Iran intensifies pressure amid little progress against the U.S. blockade.\n\nDisputes over the cause of the blasts have widened. An AFP analysis reviewing roughly 200 recent maritime incidents found no confirmed evidence of naval mine strikes, with maritime security experts saying the damage patterns are consistent with direct strikes instead. The latest attacks follow stalled diplomatic talks in Berlin and continue to push global crude prices higher."
+        },
+        "sources": [
+          {
+            "name": "Anadolu Agency",
+            "url": "https://www.aa.com.tr/en/middle-east/iran-says-2-oil-tankers-catch-fire-after-hitting-naval-mines-in-strait-of-hormuz/4164434",
+            "lang": "en"
+          },
+          {
+            "name": "AFP",
+            "url": "https://www.afp.com/en/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis",
+            "lang": "en"
+          },
+          {
+            "name": "The Washington Post",
+            "url": "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "trump-south-korea-troop-pullout-threat-kim",
+        "originalLang": "en",
+        "title": {
+          "zh": "特朗普会晤李在明威胁撤出驻韩美军施压贸易逆差，同时预告明年或见金正恩",
+          "en": "Trump threatens to pull U.S. troops from South Korea over trade deficit, flags 2027 Kim meeting"
+        },
+        "summary": {
+          "zh": "特朗普在海湖庄园会见韩国总统李在明时警告，若韩方不削减约900亿美元对美贸易顺差并增加防卫分摊，美方将撤回约2.85万名驻韩美军；他同时宣称计划明年与朝鲜领导人金正恩会晤。",
+          "en": "Meeting South Korean President Lee Jae Myung at Mar-a-Lago, Trump threatened to withdraw roughly 28,500 U.S. troops unless Seoul cuts its $90B trade surplus and pays more for defense, while saying he plans to meet Kim Jong Un next year."
+        },
+        "body": {
+          "zh": "美国总统特朗普于12月18日在佛罗里达海湖庄园会晤韩国总统李在明，公开将美韩同盟驻军与双边经贸谈判直接挂钩。据美联社与《卫报》报道，特朗普向韩方施压称，除非首尔方面大幅削减约 **900亿美元** 的对美贸易顺差并承担更高比例的防卫开支，否则美国将撤出目前驻扎在韩国的约 **2.85万名** 美军官兵。\n\n与此同时，特朗普在会晤期间透露，他计划于 **2027年** 与朝鲜最高领导人金正恩再次举行会晤。这一表态立即引发东北亚安全格局震动——美方一边以撤军威胁传统盟友韩国，一边释放直接接触平壤的信号，令外界高度关注美韩同盟稳定性与半岛核问题走向。",
+          "en": "President Donald Trump directly tied the U.S. military presence in South Korea to trade talks during a December 18 meeting with South Korean President Lee Jae Myung at Mar-a-Lago. According to the Associated Press and The Guardian, Trump warned that he would pull roughly **28,500 U.S. troops** from South Korea unless Seoul reduces a **$90 billion** bilateral trade deficit and pays significantly more for defense costs.\n\nIn the same remarks, Trump said he plans to meet North Korean leader **Kim Jong Un** next year. Pairing a troop-withdrawal ultimatum to a treaty ally with an overture to Pyongyang has raised immediate questions across Northeast Asia about the durability of the U.S.–South Korea alliance and deterrence on the Korean Peninsula."
+        },
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/trump-north-korea-kim-jong-un-55b3f6798eb2913e829684806f891f6",
+            "lang": "en"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "unsc-unifil-lebanon-phased-withdrawal-2027",
+        "originalLang": "en",
+        "title": {
+          "zh": "安理会通过2844号决议，批准联黎部队自2027年起分阶段撤出黎巴嫩",
+          "en": "UN Security Council adopts Resolution 2844 for phased withdrawal of UNIFIL from Lebanon in 2027"
+        },
+        "summary": {
+          "zh": "联合国安理会通过第2844号决议，为驻扎近50年的联合国驻黎巴嫩临时部队（约7500名维和人员）设定退出路径：授权于今年底到期，2027年1月1日起启动为期一年的分阶段撤离。",
+          "en": "The UN Security Council adopted Resolution 2844 setting a one-year phased drawdown starting Jan. 1, 2027 for UNIFIL's ~7,500 peacekeepers in Lebanon, winding down a mission that has operated for nearly 50 years."
+        },
+        "body": {
+          "zh": "联合国安理会正式通过 **第2844（2026）号决议**，批准联合国驻黎巴嫩临时部队（UNIFIL）在2027年实施分阶段撤离，标志着这支自1978年部署、已运行近半个世纪的维和任务进入收尾阶段。\n\n根据决议与联黎部队新闻稿，现有授权将于 **2026年12月31日** 届满，约 **7500名** 维和人员将自 **2027年1月1日** 起展开为期一年的有序撤出。在撤离过渡期内，联黎部队仅保留有限职能，包括人道主义车队护航、排雷作业以及对黎巴嫩海军的有限支持。\n\n随着以黎边境局势持续紧张、多国对维和部队安全与实际约束力产生分歧，安理会此次决议将实质性改写黎巴嫩南部的国际安全监督架构。",
+          "en": "The UN Security Council adopted **Resolution 2844 (2026)**, establishing a yearlong phased withdrawal for the United Nations Interim Force in Lebanon (UNIFIL) and bringing a nearly 50-year peacekeeping mission toward a close.\n\nUnder the resolution, UNIFIL's current mandate expires on **December 31, 2026**, with the drawdown of roughly **7,500 peacekeepers** beginning on **January 1, 2027**. During the one-year exit phase, the mission will retain only limited duties, including demining, humanitarian escorts, and support for the Lebanese Navy.\n\nThe decision reshapes the security architecture along the Israel–Lebanon border amid persistent regional hostilities and growing debate over the safety and effectiveness of international peacekeeping."
+        },
+        "sources": [
+          {
+            "name": "UNIFIL",
+            "url": "https://unifil.unmissions.org/en/press-releases/security-council-adopts-resolution-2844-2026",
+            "lang": "en"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/unifil-peacekeeping-force-lebanon-humanitarian-israel-border-762e1fe6b3b99f9b93eb2a7f7686ba4a",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "us-10y-treasury-yield-nears-5pct-brent-90",
+        "originalLang": "en",
+        "title": {
+          "zh": "10年期美债收益率逼近5%大关，美元八连阳、布油站上90美元",
+          "en": "10-year U.S. Treasury yield nears 5% as dollar extends 8-week streak and Brent tops $90"
+        },
+        "summary": {
+          "zh": "美股三连涨与顽固通胀预期共同施压债市，10年期美债收益率周五收报4.98%，逼近5%心理关口；美元指数录得连续第八周上涨，同时海湾油轮遇袭推动布伦特原油全周涨6.18%至90.01美元。",
+          "en": "Equity gains and sticky inflation pushed the 10-year Treasury yield to 4.98% on Friday as the U.S. dollar logged an eighth straight weekly gain and Gulf tanker attacks lifted Brent crude 6.18% on the week to $90.01."
+        },
+        "body": {
+          "zh": "尽管美股在AI板块带动下录得三连涨，全球债市与大宗商品市场却释放出更紧绷的宏观信号。12月18日（周五）收盘，**10年期美国国债收益率** 上行至 **4.98%**，单周走高10个基点，距离5%的关键心理关口仅一步之遥。\n\n据CNBC与Yahoo Finance分析，在美联储近期将利率上调至4%—4.25%区间、且市场预期2027年仍可能再加息两次的背景下，AI资本开支热潮与顽固通胀数据共同削弱了美债买盘；**美元指数** 则借势录得连续第八周上涨。\n\n能源市场方面，霍尔木兹海峡多艘油轮遇袭直接推高地缘风险溢价，**布伦特原油** 收报每桶 **90.01美元**（全周大涨6.18%），WTI原油报81.25美元。高油价叠加近5%的长端美债收益率，正成为2027年初全球风险资产面临的双重约束。",
+          "en": "While U.S. equities rallied for a third straight session on AI momentum, bond and commodity markets signaled tighter macro conditions heading into year-end. The **10-year U.S. Treasury yield** closed at **4.98%** on Friday, December 18—up 10 basis points on the week and just shy of the 5% threshold.\n\nAccording to CNBC and Yahoo Finance, resilient inflation data and heavy AI-related capital demand have weighed on Treasuries following the Federal Reserve's recent hike to a 4%–4.25% target range, with markets pricing in two more increases in 2027. The **U.S. dollar** extended its winning streak to eight consecutive weeks.\n\nMeanwhile, tanker attacks in the Strait of Hormuz pushed **Brent crude** up 6.18% on the week to **$90.01 a barrel** (WTI at $81.25), adding an energy-price headwind alongside near-5% long-term yields."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/18/treasury-yields-bonds-fed.html",
+            "lang": "en"
+          },
+          {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/articles/weekly-bond-spread-ai-rebound-001836444.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "amazon-vistra-pennsylvania-small-nuclear-reactors",
+        "originalLang": "en",
+        "title": {
+          "zh": "亚马逊拟投资宾州Vistra核电站12座小型模块化反应堆，加码AI算力供电",
+          "en": "Amazon plans to back 12 small modular reactors at Vistra's Pennsylvania nuclear plant for AI power"
+        },
+        "summary": {
+          "zh": "据彭博等媒体报道，亚马逊计划在Vistra位于宾夕法尼亚州的Beaver Valley核电站投资建设12座X-Energy小型模块化反应堆，总装机最高960兆瓦，并同步洽谈20年现有核电长期购电协议。",
+          "en": "Amazon plans to invest in a dozen X-Energy Xe-100 small modular reactors totaling up to 960 MW at Vistra's Beaver Valley nuclear plant in Pennsylvania to power AI operations, while also seeking a 20-year power deal from two existing reactors."
+        },
+        "body": {
+          "zh": "科技巨头围绕AI数据中心零碳基荷电力的争夺继续向核电纵深推进。据彭博与Business Standard 12月19日报道，**亚马逊（Amazon）** 计划在能源公司 **Vistra** 位于美国宾夕法尼亚州的Beaver Valley核电厂址，投资建设 **12座小型模块化反应堆（SMR）**。\n\n该项目拟采用核电初创公司 **X-Energy** 的Xe-100反应堆技术，12座机组总装机容量最高可达 **960兆瓦（MW）**，专门用于支撑亚马逊云科技（AWS）不断扩张的AI算力集群。此外，亚马逊还在与Vistra商谈一项为期 **20年** 的购电协议，以锁定该电厂现有两座反应堆的电力输出。\n\n随着AI数据中心用电需求持续飙升，直接绑定现有核电厂址并前置投资SMR，正成为头部云厂商破解电网接入瓶颈与长期碳排约束的主流路径。",
+          "en": "Big Tech's race to secure carbon-free baseload power for AI data centers is moving deeper into nuclear infrastructure. According to Bloomberg and Business Standard on December 19, **Amazon** plans to back the construction of **12 small modular reactors (SMRs)** at **Vistra's** Beaver Valley nuclear power plant in Pennsylvania.\n\nThe project would deploy **X-Energy's** Xe-100 reactor design for up to **960 megawatts** of combined capacity dedicated to Amazon's expanding AI operations. In parallel, Amazon is pursuing a **20-year power purchase agreement** to buy electricity from Vistra's two existing reactors at the site.\n\nCo-locating SMR investments with existing nuclear facilities highlights how hyperscalers are trying to lock in multi-decade power supply amid grid constraints and surging AI compute demand."
+        },
+        "sources": [
+          {
+            "name": "Business Standard",
+            "url": "https://www.business-standard.com/world-news/amazon-plans-to-back-nuclear-project-at-vistra-s-pennsylvania-plant-126121900086_1.html",
+            "lang": "en"
+          },
+          {
+            "name": "GuruFocus",
+            "url": "https://www.gurufocus.com/news/9265087/amazon-amzn-plans-small-reactors-at-vistra-nuclear-plant",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "tesla-california-dmv-autopilot-marketing-ruling",
+        "originalLang": "en",
+        "title": {
+          "zh": "加州法官初步驳回特斯拉上诉，维持DMV对Autopilot与FSD命名误导性认定",
+          "en": "California judge tentatively rejects Tesla's bid to overturn DMV Autopilot marketing ruling"
+        },
+        "summary": {
+          "zh": "美国加州一名法官作出初步裁定，驳回特斯拉试图推翻加州机动车辆管理局（DMV）关于“Autopilot”与“Full Self-Driving”营销命名具有误导性认定的诉讼请求。",
+          "en": "A California judge tentatively rejected Tesla's challenge to a state DMV finding that its 'Autopilot' and 'Full Self-Driving' branding misled consumers about vehicle autonomy."
+        },
+        "body": {
+          "zh": "特斯拉在自动驾驶营销合规战线上遭遇新挫败。据彭博法律（Bloomberg Law）报道，加州一名法官近日作出初步裁定，驳回特斯拉要求推翻加州机动车辆管理局（DMV）行政认定的诉求——DMV此前认定特斯拉使用 **“Autopilot（自动辅助驾驶）”** 与 **“Full Self-Driving（完全自动驾驶）”** 等名称对消费者构成误导。\n\n加州是特斯拉在北美最核心的电动车市场，DMV针对误导性营销的执法程序若最终落地，不仅可能迫使特斯拉调整产品命名与宣传口径，还将对其在加州的销售与制造牌照合规带来直接压力。该初步裁定也再次折射出监管机构对辅助驾驶与真正自动驾驶边界的从严界定。",
+          "en": "Tesla suffered a legal setback in California's long-running dispute over how it markets driver-assistance features. According to Bloomberg Law, a California judge tentatively rejected Tesla's bid to overturn a state Department of Motor Vehicles (DMV) finding that the **\"Autopilot\"** and **\"Full Self-Driving\"** names are misleading to consumers.\n\nBecause California is Tesla's largest U.S. market, an adverse final ruling could force changes to the automaker's marketing language and heighten regulatory scrutiny over its state dealer and manufacturing licenses. The tentative decision underscores tightening U.S. regulatory enforcement around the line between driver assistance and full autonomy."
+        },
+        "sources": [
+          {
+            "name": "Bloomberg Law",
+            "url": "https://news.bloomberglaw.com/california-brief/tesla-falters-in-california-dmv-fight-over-autopilot-marketing",
+            "lang": "en"
+          },
+          {
+            "name": "Daily Volt",
+            "url": "https://dailyvolt.se/california-judge-tentatively-rejects-teslas-bid-to-overturn-dmv-finding-that-autopilot-and-full-self-driving-names-are-misleading/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "maextro-v800-brake-pedal-probe-jac-recall-25321",
+        "originalLang": "zh",
+        "title": {
+          "zh": "三部门通报“尊界V800”制动踏板支架断裂调查结论，江淮召回25321辆尊界",
+          "en": "Chinese regulators conclude Maextro V800 brake-pedal probe as JAC recalls 25,321 vehicles"
+        },
+        "summary": {
+          "zh": "12月19日三部门联合调查组通报，尊界V800制动踏板支架断裂系江淮汽车未充分评估结构变化影响、支架强度设计存在缺陷所致；江淮即日起召回S800、V800、V680共25321辆并免费更换总成。",
+          "en": "A three-ministry probe concluded on Dec. 19 that Maextro V800 brake-pedal bracket fractures stemmed from structural design flaws; JAC Motors immediately recalled 25,321 Maextro S800, V800, and V680 vehicles for free replacements."
+        },
+        "body": {
+          "zh": "备受关注的“尊界V800”制动踏板总成支架断裂事件12月19日迎来权威调查结论。三部门联合调查组通报称，经技术鉴定与核查，事故原因系 **安徽江淮汽车集团股份有限公司** 在产品变更过程中未充分评估结构变化对支架承载能力的影响，导致制动踏板支架结构强度设计存在缺陷。\n\n同日，国家市场监督管理总局发布召回公告：江淮汽车自即日起召回部分尊界品牌汽车共计 **25,321辆**，具体包括 **尊界S800（21,161辆）**、**尊界V800（3,667辆）** 及 **尊界V680（493辆）**，将为召回范围内车辆免费更换优化后的制动踏板总成，以消除安全隐患。\n\n江淮汽车随后致歉并启动召回服务，同时公告初步评估称本次召回不会对公司当期经营业绩产生重大影响。作为国产超豪华新能源合作品牌，尊界此次大规模安全召回也引发行业对高端智能电动车机械基础件验证周期的反思。",
+          "en": "Chinese regulators released the official findings of a three-agency investigation on December 19 into brake-pedal assembly bracket fractures on the **Maextro V800**, concluding that **JAC Motors** failed to adequately evaluate how structural modifications affected load-bearing capacity, resulting in a structural strength design defect.\n\nIn a concurrent notice from the State Administration for Market Regulation (SAMR), JAC announced an immediate recall of **25,321 Maextro vehicles**—comprising **21,161 S800s**, **3,667 V800s**, and **493 V680s**—to replace the brake-pedal assembly with a redesigned component free of charge.\n\nJAC issued a public apology and said a preliminary assessment indicates the recall will not have a material impact on current-period financial results. The recall highlights heightened scrutiny over core mechanical safety validation across China's rapidly iterating luxury EV segment."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.xinhuanet.com/fortune/20261219/7ac0ffce2f454eaa8f51380fd77a74c8/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "国家市场监督管理总局",
+            "url": "https://www.samr.gov.cn/zw/zh/art/2026/art_c149d770cdfe410d8734b52ec7fcb5b3.html",
+            "lang": "zh"
+          },
+          {
+            "name": "财新",
+            "url": "https://mini.caixin.com/2026-12-19/102516924.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-2027-grad-exam-347m-applicants-rebound",
+        "originalLang": "zh",
+        "title": {
+          "zh": "2027年全国硕士研究生招生考试开考，报名人数347万结束三连降",
+          "en": "China's 2027 national postgraduate entrance exam begins as applicants rebound to 3.47 million"
+        },
+        "summary": {
+          "zh": "2027年全国硕士研究生招生考试于12月19日至20日举行，全国报名人数达347万人，较上年增加4万人，结束了此前连续三年的下滑趋势。",
+          "en": "China's 2027 national graduate school entrance exam opened Dec. 19–20 with 3.47 million applicants, up 40,000 from a year earlier and ending a three-year streak of declines."
+        },
+        "body": {
+          "zh": "2027年全国硕士研究生招生考试于 **12月19日至20日** 正式开考。据新华社与财新报道，本届考研全国报名人数达 **347万人**，较上一年小幅增加 **4万人**，在经历连续三年人数回落后首次止跌回升。\n\n近年来，随着高校毕业生规模维持高位、就业市场结构调整以及专业学位扩招与学术学位分流并行，考研报名人数一度从高位连续回调。此次报名规模企稳回升，折射出在AI重构部分白领岗位与细分产业对高层次研发人才需求上升的背景下，青年群体对学历投资与专业技能深造的权衡正进入新阶段。",
+          "en": "China's **2027 national postgraduate entrance examination** began on **December 19–20** with **3.47 million** registered applicants, according to Xinhua and Caixin—an increase of **40,000** from the previous year, ending three consecutive years of declining registrations.\n\nFollowing a multi-year pullback from peak enrollment numbers amid shifting labor-market expectations and expanded professional master's tracks, the rebound signals renewed demand for advanced credentials as graduates weigh tighter entry-level white-collar hiring against rising demand for specialized technical talent."
+        },
+        "sources": [
+          {
+            "name": "财新",
+            "url": "https://photos.caixin.com/m/2026-12-19/102517168.html",
+            "lang": "zh"
+          },
+          {
+            "name": "新华网",
+            "url": "https://www.news.cn/20261113/e6f30d59912540ba849188500fc9420b/c.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "icbc-abc-15b-china-internet-investment-fund",
+        "originalLang": "zh",
+        "title": {
+          "zh": "工行、农行合计出资150亿元投向中国互联网投资基金，重点布局AI与网安",
+          "en": "ICBC and Agricultural Bank of China commit 15 billion yuan to China Internet Investment Fund"
+        },
+        "summary": {
+          "zh": "工商银行与农业银行公告拟以自有资金分别出资100亿元和50亿元，合计150亿元投向由中央网信办与财政部联合发起的中国互联网投资基金，重点投向人工智能、云计算与网络安全领域。",
+          "en": "ICBC and Agricultural Bank of China announced 10 billion yuan and 5 billion yuan commitments, respectively, totaling 15 billion yuan for the state-backed China Internet Investment Fund focused on AI, cloud computing, and cybersecurity."
+        },
+        "body": {
+          "zh": "国有大行继续加码国家级科技产业母基金。12月18日盘后，**中国工商银行** 与 **中国农业银行** 同步公告，拟调整出资主体，以母行自有资金分别向 **中国互联网投资基金** 出资 **100亿元** 和 **50亿元**，合计达 **150亿元**，用于置换前期子公司已实缴份额并补足剩余认缴出资。\n\n公开资料显示，中国互联网投资基金由中央网信办与财政部联合发起设立，规划总规模1,000亿元、首期认缴301亿元，重点围绕 **人工智能、网络安全、云计算** 及新一代信息技术等战略方向开展股权投资。\n\n在国有大行强化科技金融布局的背景下，母行直接承接百亿级产业基金出资，有助于打通长期耐心资本与国产算力、网安及AI生态企业的对接通道。",
+          "en": "Two of China's largest state-owned banks have stepped up direct backing for a flagship state tech fund. After market close on December 18, **ICBC** and **Agricultural Bank of China** announced plans to commit **10 billion yuan** and **5 billion yuan** of their own funds, respectively—totaling **15 billion yuan**—to the **China Internet Investment Fund**, replacing earlier subsidiary contributions and completing remaining capital commitments.\n\nJointly initiated by the Cyberspace Administration of China and the Ministry of Finance with a planned total size of 100 billion yuan (30.1 billion yuan in its initial phase), the fund invests in **artificial intelligence, cybersecurity, cloud computing**, and core digital infrastructure.\n\nShifting the 15-billion-yuan commitment onto the parent banks' balance sheets reflects Beijing's push to channel long-term \"patient capital\" into domestic AI and cybersecurity ecosystems."
+        },
+        "sources": [
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34732382",
+            "lang": "zh"
+          },
+          {
+            "name": "中国金融信息网",
+            "url": "https://www.cnfin.com/gs-lb/detail/20261218/4511339_1.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "foundation-friday-gpt-live-gemini-helium-muse-glimmer",
+        "angle": {
+          "zh": "把“模型周五”三大发布与DeepMind可解释性负责人尼尔·南达同日辞职并置：一边是实时视频、低价API与消费级开源狂飙，一边是安全领军者喊停，构成年末AI最尖锐的对照切片。",
+          "en": "Pair 'Foundation Friday' releases from OpenAI, Google, and Meta with DeepMind safety lead Neel Nanda's same-day resignation—a sharp year-end clash between speed and safety."
+        }
+      },
+      {
+        "storyId": "maextro-v800-brake-pedal-probe-jac-recall-25321",
+        "angle": {
+          "zh": "从尊界V800踏板支架断裂召回2.5万辆，切入中国超豪华新能源车的“快迭代与机械安全底线”：智能化卷到极致后，底盘、制动等传统工程验证反而成了决定高端心智的胜负手。",
+          "en": "Use the 25,321-vehicle Maextro recall over brake-pedal bracket flaws to examine the tension between rapid iteration and foundational mechanical engineering in China's luxury EV race."
+        }
+      }
+    ]
   }
 }

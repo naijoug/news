@@ -1,0 +1,385 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-20",
+  "lead": {
+    "zh": "Anthropic市值首破2万亿美元却宣布封锁外部预训练研究；美情报指俄格鲁乌策动塞尔维亚炸药厂爆炸；世界AI合作组织在沪实体化运行，东航Wi-Fi版C919首航澳门。",
+    "en": "Anthropic tops $2T even as it blocks external LLM pretraining research; U.S. intel links Russia's GRU to a deadly Serbian blast; WAICO launches in Shanghai as Wi-Fi C919 flies to Macau."
+  },
+  "am": {
+    "tech": [
+      {
+        "id": "anthropic-opus-block-llm-pretraining-research",
+        "originalLang": "en",
+        "title": {
+          "zh": "Anthropic宣布下一代Opus起默认封锁大模型预训练研究，引发开发者强烈反弹",
+          "en": "Anthropic to block LLM pretraining research on next Opus model, sparking backlash"
+        },
+        "summary": {
+          "zh": "Anthropic联合创始人Sam McCandlish宣布，自下一代Opus模型起将默认拦截所有规模的大模型预训练研究并回退至旧版Claude，同时放缓公开发布模型的AI研发能力增速，但内部研究模型豁免。",
+          "en": "Anthropic announced that starting with its next Opus model, Claude will block LLM pretraining research at all model sizes by default and slow AI R&D gains in public releases, while exempting internal research models."
+        },
+        "body": {
+          "zh": "据Anthropic官方博客及路透社12月18日报道，Anthropic联合创始人兼负责任扩展官（Responsible Scaling Officer）Sam McCandlish宣布扩大对AI研发用途的安全护栏：自下一代Opus模型起，Claude将对所有用户默认拦截与大语言模型预训练（pretraining）相关的研究请求。\n\n具体限制与调整包括：\n\n- 拦截范围覆盖训练数据、分词器（tokenizers）、模型架构、优化器与扩展律（scaling）研究，且适用于所有参数规模，甚至包括小型实验模型；\n- 请求触发拦截后将自动回退至较早版本的Claude模型处理；\n- 自Claude Fable 5.2发布以来，Anthropic已针对公开发布模型的训练方式作出定向调整，以放缓新一代模型在AI研发能力上的提升速度，将其大致限制在Opus 5.5附近水平；\n- Anthropic内部用于科研的模型不在上述封锁之列。\n\n该公告迅速在开发者与开源社区引发争议。批评者认为，对外全面封锁预训练辅助、对内保留豁免权存在明显的“内外不对称”，质疑此举借AI安全之名行“过河拆桥”与巩固护城河之实。",
+          "en": "Anthropic co-founder and Responsible Scaling Officer Sam McCandlish announced on December 18 that the company is expanding safeguards on using Claude for AI research, according to Anthropic's blog and Reuters. Starting with its next Opus model, Claude will block requests tied to large language model pretraining by default for all users.\n\nKey elements of the policy shift include:\n\n- Blocks apply across training data, tokenizers, model architectures, optimizers, and scaling research at every model size, including small experimental models;\n- Blocked requests fall back to an earlier Claude model;\n- Since Claude Fable 5.2, Anthropic has also altered how it trains publicly released models to slow improvements in AI R&D capabilities, capping progress near Opus 5.5 levels;\n- Internal Anthropic research models remain exempt from the restrictions.\n\nThe move triggered swift pushback across developer and open-source forums, where critics attacked the internal-versus-external asymmetry and accused Anthropic of using safety framing to pull up the ladder on smaller labs."
+        },
+        "sources": [
+          {
+            "name": "Anthropic",
+            "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "openai-codex-oversight-study-16x-decisions",
+        "originalLang": "en",
+        "title": {
+          "zh": "OpenAI研究：Codex智能体研究决策七个月暴增16倍，人类仅识别出51%关键节点",
+          "en": "OpenAI study: Codex research decisions jump 16x as humans spot only 51% of key calls"
+        },
+        "summary": {
+          "zh": "OpenAI审计15万次内部Codex会话发现，今年4月至11月智能体自主作出的研究设计决策增长16倍、达流量增速两倍，但研究员仅在51%的情况下准确识别出智能体最关键的决策。",
+          "en": "An OpenAI audit of 150,000 internal Codex sessions found agent-made research design decisions grew 16x between April and November—double traffic growth—while researchers spotted their agent's most consequential calls just 51% of the time."
+        },
+        "body": {
+          "zh": "据OpenAI官网12月18日发布的研究报告《Staying in the loop: Measuring human oversight of agent-mediated AI research》，OpenAI对其内部15万次Codex编程与研究智能体会话进行了系统性审计，评估人类科研人员在“智能体介导研究”中的实际监督能力。\n\n研究核心发现显示：\n\n- 今年4月至11月期间，由Codex自主作出的研究设计决策数量激增16倍，远超同期8倍的整体调用流量增速；\n- 当要求参与实验的研究人员指出自己所用智能体作出的“最重要设计决策”时，人类仅有51%的概率能够准确识别。\n\nOpenAI指出，随着编程与科研智能体承担越来越长的自主执行链路，人类监督工具与审核机制的演进明显滞后，如何衡量并维持“人在回路中（human-in-the-loop）”正成为前沿实验室共同面临的治理难题。",
+          "en": "In a study published December 18 titled \"Staying in the loop: Measuring human oversight of agent-mediated AI research,\" OpenAI audited 150,000 internal Codex sessions to measure how closely human researchers track consequential choices made by coding and research agents.\n\nThe report highlighted a widening oversight gap:\n\n- Between April and November, research design decisions made by Codex jumped 16x, outpacing an 8x increase in overall session traffic;\n- Researchers correctly identified their own agent's most important design decisions only 51% of the time.\n\nThe findings underscore growing concern across frontier labs that as AI agents handle longer, more autonomous research workflows, human review tooling is struggling to keep pace."
+        },
+        "sources": [
+          {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/human-oversight-of-ai-research",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "anthropic-rattle-formally-verified-language",
+        "originalLang": "en",
+        "title": {
+          "zh": "Anthropic开源形式化验证编程语言Rattle，力图从机器码层面保证AI生成代码正确性",
+          "en": "Anthropic releases Rattle, a formally verified language for AI-written code"
+        },
+        "summary": {
+          "zh": "Anthropic在GitHub以研究预览版发布受Rust启发的编程语言Rattle，内置基于AnTT证明助手的形式化验证能力，目标让AI编写的代码在编译至机器码层面即可自证正确性。",
+          "en": "Anthropic published an unaudited research preview of Rattle on GitHub—a Rust-inspired language with built-in formal verification via the AnTT proof assistant to verify AI-generated code down to machine level."
+        },
+        "body": {
+          "zh": "据The Decoder与Fervor AI 12月18日报道，Anthropic在GitHub发布了名为Rattle的新型编程语言研究预览版。该语言在语法与内存安全理念上受Rust启发，但核心目标直指AI编程时代的代码可靠性瓶颈。\n\nRattle的技术特点包括：\n\n- 原生集成基于AnTT证明助手的形式化验证机制，使代码在编译阶段即可对关键属性给出数学级证明；\n- 旨在将验证链条一路延伸至机器码层面，确保AI生成或修改的软件严格兑现其规范承诺；\n- 目前以未经安全审计的研究预览版形态开源，主要面向编程语言与形式化验证研究者探索。\n\n业内观察认为，结合OpenAI同日披露的Codex监督盲区，前沿AI公司正从“单靠人工代码审查”转向“以形式化语言约束智能体输出”的新路径。",
+          "en": "Anthropic released Rattle as an unaudited research preview on GitHub on December 18, according to The Decoder and Fervor AI. Inspired by Rust, the language embeds formal verification directly into the programming workflow to address reliability risks in AI-generated software.\n\nKey details of Rattle include:\n\n- Built-in formal verification powered by the AnTT proof assistant, allowing developers and AI agents to prove code satisfies formal specifications;\n- Designed to carry verification guarantees all the way down to machine-level execution;\n- Released as an early, unaudited research preview aimed at verification researchers and tooling builders.\n\nPaired with OpenAI's Codex oversight findings the same day, Rattle reflects a broader push among frontier labs to backstop AI-authored code with machine-checkable proofs rather than human review alone."
+        },
+        "sources": [
+          {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+            "lang": "en"
+          },
+          {
+            "name": "Fervor AI",
+            "url": "https://fervorai.dev/articles/anthropic-rattle-ai-written-code-prove-it-keeps-its-promises/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "us-intel-links-russia-gru-serbia-factory-blast",
+        "originalLang": "en",
+        "title": {
+          "zh": "美情报评估指俄军情总局策动塞尔维亚炸药厂爆炸，事故已致16死逾1700伤",
+          "en": "U.S. intelligence links Russia's GRU to deadly Serbian explosives plant blast"
+        },
+        "summary": {
+          "zh": "美媒援引美国及盟友官员称，美情报界评估俄罗斯军事情报局（GRU）蓄意破坏塞尔维亚巴里奇国有炸药厂引发12月12日连环爆炸，目前已致16人遇难、逾1700人受伤，俄方否认涉案。",
+          "en": "U.S. intelligence assesses Russia's GRU sabotaged Serbia's state-owned Prva Iskra TNT plant in Barič, where Dec. 12 blasts killed 16 and injured over 1,700, according to U.S. media; Moscow denies involvement."
+        },
+        "body": {
+          "zh": "据《新闻周刊》、自由欧洲电台（RFE/RL）及美联社报道，美国情报机构经评估认为，俄罗斯军事情报总局（GRU）是12月12日塞尔维亚巴里奇（Barič）国有Prva Iskra三硝基甲苯（TNT）炸药厂连环爆炸案的幕后黑手。该评估最早由《纽约时报》援引美国及盟国官员披露。\n\n事件最新进展包括：\n\n- 塞尔维亚官方已将爆炸遇难人数上调至16人（含15名平民与1名消防员），另有超过1700人受伤；爆炸引发2.8级震动，重创贝尔格莱德西南部的巴里奇镇；\n- 塞尔维亚当局尚未正式公布起火或爆炸原因，但正推动调查国际化，检方已查扣厂区服务器与危险品样本；\n- 俄罗斯方面否认与此次爆炸存在任何关联。",
+          "en": "U.S. intelligence agencies assess that Russia's military intelligence service, the GRU, carried out deliberate sabotage behind the December 12 explosions at Serbia's state-owned Prva Iskra TNT factory in Barič, according to Newsweek and RFE/RL citing a New York Times report based on U.S. and allied officials.\n\nLatest developments:\n\n- Serbian authorities raised the death toll to 16—15 civilians and one firefighter—with more than 1,700 injured; the blasts triggered a magnitude 2.8 tremor and devastated Barič, southwest of Belgrade, AP reported;\n- Serbia has not formally confirmed a cause but is seeking international assistance for the probe, with prosecutors seizing plant servers and hazardous material samples;\n- Russia has denied any involvement."
+        },
+        "sources": [
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/serbia-blast-victims-factory-explosives-death-toll-9aa2cfcf4601081ba53e9f8a0533304c",
+            "lang": "en"
+          },
+          {
+            "name": "RFE/RL",
+            "url": "https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html",
+            "lang": "en"
+          },
+          {
+            "name": "Newsweek",
+            "url": "https://www.newsweek.com/us-officials-link-russia-to-deadly-serbia-explosions-report-12843074",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "france-deploys-70000-police-cost-of-living-protests",
+        "originalLang": "en",
+        "title": {
+          "zh": "法国部署7万警力应对生活成本抗议，全法7.3万人上街、662人被捕",
+          "en": "France deploys 70,000 police, arrests 662 in nationwide cost-of-living protests"
+        },
+        "summary": {
+          "zh": "法国12月19日爆发全国性生活成本抗议，政府在多城禁行并出动7万名警察与宪兵戒备；约7.3万人走上街头（巴黎5500人），警方施放催泪瓦斯并逮捕662人，但规模较10月高峰大幅回落。",
+          "en": "France deployed 70,000 police and banned marches in several city centers on Dec. 19 as roughly 73,000 people protested rising living costs; police used tear gas and made 662 arrests, though turnout fell sharply from October's peak."
+        },
+        "body": {
+          "zh": "据美联社、法兰西24台与CNBC 12月19日报道，法国工会与学生团体当天在全法发起抗议生活成本高企的示威活动。法国政府提前在全国部署7万名警察与宪兵，并在多个城市中心颁布游行禁令。\n\n现场与官方通报要点：\n\n- 全法约7.3万人参与抗议，其中巴黎约5500人，规模明显低于此前10月17日峰值（约55万人）；\n- 巴黎、马赛、里昂、波尔多、雷恩与蒙彼利埃等地爆发局部冲突，警方动用催泪瓦斯驱散人群，全法共逮捕662人；\n- 法国内政部长洛朗·努涅斯（Laurent Nuñez）称“任务完成”，表示严密安保避免了类似10月17日的大规模打砸抢烧事件。",
+          "en": "France deployed 70,000 police and gendarmes nationwide and banned city-center marches in several cities on December 19 as labor unions and student groups staged cost-of-living protests, according to AP, France 24, and CNBC.\n\nKey figures from the demonstrations:\n\n- An estimated 73,000 people turned out across France, including 5,500 in Paris—down sharply from the October 17 peak of roughly 550,000;\n- Police fired tear gas to disperse crowds in Paris, Marseille, Lyon, Bordeaux, Rennes, and Montpellier, making 662 arrests nationwide;\n- Interior Minister Laurent Nuñez declared \"mission accomplished,\" saying heavy security prevented a repeat of the widespread violence and looting seen on October 17."
+        },
+        "sources": [
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/france-protests-ban-living-costs-c08e016b4dfd0b7dc234bdb1b4d6c3e7",
+            "lang": "en"
+          },
+          {
+            "name": "France 24",
+            "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "trump-approves-6b-israel-arms-sale-over-democrat-objections",
+        "originalLang": "en",
+        "title": {
+          "zh": "特朗普政府不顾民主党反对批准60亿美元对以军售，含4万枚重型炸弹",
+          "en": "Trump administration approves $6B arms sale to Israel over Democratic objections"
+        },
+        "summary": {
+          "zh": "《华盛顿邮报》12月19日披露，特朗普政府不顾民主党阻挠批准约60亿美元对以色列军售，含4万枚2000磅炸弹与2万枚钻地弹头；众院民主党领袖杰弗里斯斥其“不可接受”。",
+          "en": "The Trump administration approved a roughly $6 billion arms package for Israel—including 40,000 2,000-pound bombs and 20,000 bunker-busting warheads—over Democratic objections, the Washington Post reported."
+        },
+        "body": {
+          "zh": "据《华盛顿邮报》与半岛电视台12月19日报道，特朗普政府已批准一项总额约60亿美元的对以色列军售方案，其中包括4万枚2000磅重型炸弹以及2万枚钻地弹头。\n\n双方表态与背景：\n\n- 民主党议员此前因担忧以色列在加沙的军事行动而试图阻挡该批采购，指责白宫绕过国会常规审查；众议院少数党领袖哈基姆·杰弗里斯（Hakeem Jeffries）称此举“不可接受”，违背保护巴勒斯坦平民的护栏原则；\n- 美国国务院则为军售辩护，重申美国对以色列安全的承诺“坚如磐石、毫不动摇”；\n- 与此同时，以色列国内政治持续动荡：数千名右翼抗议者12月19日在特拉维夫集会反对新任总理加迪·埃森科特（Gadi Eisenkot）政府，前总理内塔尼亚胡通过视频连线呼吁继续抗议直至推翻现政府。",
+          "en": "The Trump administration has approved an approximately $6 billion arms sale to Israel over Democratic objections, the Washington Post and Al Jazeera reported on December 19. The package includes 40,000 2,000-pound bombs and 20,000 bunker-penetrating warheads.\n\nKey reactions and context:\n\n- House Minority Leader Hakeem Jeffries called the sale \"unacceptable,\" arguing it breaches guardrails meant to protect Palestinian civilians, while Democrats accused the White House of bypassing congressional scrutiny over Gaza concerns;\n- The State Department defended the transfer, describing the U.S. commitment to Israel's security as \"ironclad and unwavering\";\n- The approval comes amid rising political turmoil inside Israel, where thousands rallied in Tel Aviv on December 19 against new Prime Minister Gadi Eisenkot's government after former PM Benjamin Netanyahu urged supporters via livestream to keep protesting until the coalition falls."
+        },
+        "sources": [
+          {
+            "name": "The Washington Post",
+            "url": "https://www.washingtonpost.com/politics/2026/12/19/trump-officials-approve-6b-arms-sale-israel-over-democratic-objections/",
+            "lang": "en"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel",
+            "lang": "en"
+          },
+          {
+            "name": "AP News (Tel Aviv Protests)",
+            "url": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "anthropic-closes-above-2-trillion-market-cap",
+        "originalLang": "en",
+        "title": {
+          "zh": "Anthropic市值首次收于2万亿美元上方，跻身全球第七大上市公司",
+          "en": "Anthropic closes above $2 trillion market cap for first time ahead of Nasdaq-100 entry"
+        },
+        "summary": {
+          "zh": "12月18日Anthropic（NASDAQ: ANT）股价单日大涨12.78%收报155.07美元，市值约2.07万亿美元、首次突破2万亿美元关口，自11月25日低点已累计反弹112%，并将于12月21日纳入纳斯达克100指数。",
+          "en": "Anthropic (NASDAQ: ANT) surged 12.78% to $155.07 on Dec. 18 to close at roughly $2.07 trillion—its first finish above $2 trillion—ahead of its Dec. 21 Nasdaq-100 inclusion, ranking seventh among global public companies."
+        },
+        "body": {
+          "zh": "据CNBC与MarketWatch报道，12月18日Anthropic（NASDAQ: ANT）股价大涨12.78%至155.07美元，收盘总市值约2.07万亿美元，历史上首次收于2万亿美元上方，成为全球市值第七大上市公司。\n\n市场关注的核心催化包括：\n\n- 指数纳入：Anthropic将于12月21日正式纳入纳斯达克100指数，被动资金提前布局推升买盘；\n- 强势反弹：自11月25日阶段性低点以来，Anthropic股价已累计上涨112%；\n- 华尔街评级：投行Piper Sandler给予“增持”评级并将目标价定在170美元，理由是企业级AI需求持续强劲。\n\n值得注意的是，就在市值创下里程碑同日，Anthropic宣布封锁外部预训练研究引发社区热议，显示资本市场对其商业壁垒的定价与开源社区的情绪正出现明显分化。",
+          "en": "Anthropic (NASDAQ: ANT) closed above a $2 trillion market capitalization for the first time on December 18, climbing 12.78% to $155.07 for a valuation of roughly $2.07 trillion, according to CNBC and MarketWatch. The milestone makes Anthropic the seventh most valuable publicly traded company worldwide.\n\nKey drivers behind the rally:\n\n- Index inclusion: Anthropic is set to join the Nasdaq-100 on December 21, drawing passive fund inflows ahead of the rebalance;\n- Sharp rebound: Shares have gained 112% since their November 25 low;\n- Analyst backing: Piper Sandler issued an overweight rating with a $170 price target, citing broad enterprise AI tailwinds.\n\nThe market milestone landed the same day Anthropic faced developer backlash over its new LLM pretraining research blocks, underscoring a widening divide between Wall Street enthusiasm and open-source sentiment."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+            "lang": "en"
+          },
+          {
+            "name": "MarketWatch",
+            "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "bouygues-free-orange-21-7b-deal-buy-sfr",
+        "originalLang": "en",
+        "title": {
+          "zh": "法国三大电信巨头联手217亿美元收购SFR，法国电信市场迎重塑",
+          "en": "Bouygues, Free-Iliad, and Orange sign $21.7B binding deal to buy SFR"
+        },
+        "summary": {
+          "zh": "布伊格电信、Free-Iliad与Orange 12月19日与Altice France签署约束性协议，以203.5亿欧元（217亿美元）企业价值联合收购SFR，预计2027年底完成交割并承诺保留全部8000名受影响员工岗位。",
+          "en": "Bouygues Telecom, Free-Iliad Group, and Orange signed a binding €20.35B ($21.7B) enterprise-value deal on Dec. 19 to jointly acquire SFR from Altice France, targeting a late-2027 close with job guarantees for 8,000 staff."
+        },
+        "body": {
+          "zh": "据Orange官方新闻室与泛欧交易所（Euronext）12月19日公告，法国三大电信运营商布伊格电信（Bouygues Telecom）、Free-Iliad集团与Orange已与Altice France签署具有约束力的收购协议，以203.5亿欧元（约合217亿美元）的企业价值联合收购法国第二大电信商SFR。\n\n交易结构与保障条款如下：\n\n- 出资比例大致按布伊格42%、Free-Iliad 31%、Orange 27%分摊，其中先期支付7.5亿欧元；\n- 交易仍需反垄断与监管部门批准，预计于2027年底前完成交割；\n- 财团同步与工会达成集体协议，承诺保障全部8000名受影响SFR员工的就业岗位。\n\n该交易标志着欧洲长期呼吁的电信行业“四合三”整合迈出关键一步，有望缓解法国电信市场持续多年的价格战压力。",
+          "en": "Bouygues Telecom, Free-Iliad Group, and Orange signed a binding agreement with Altice France on December 19 to jointly acquire French telecom operator SFR at an enterprise value of €20.35 billion ($21.70 billion), according to Orange's newsroom and Euronext.\n\nKey deal terms include:\n\n- The purchase price is split roughly 42% Bouygues, 31% Free-Iliad, and 27% Orange, with €750 million paid upfront;\n- Completion is expected by the end of 2027, subject to regulatory and antitrust clearances;\n- Alongside the deal, the consortium signed a collective agreement with trade unions guaranteeing employment for all 8,000 affected SFR workers.\n\nThe transaction represents a landmark step in European telecom consolidation, potentially easing years of cutthroat four-player pricing pressure in France."
+        },
+        "sources": [
+          {
+            "name": "Orange Newsroom",
+            "url": "https://newsroom.orange.com/acquisition-of-sfr-bouygues-telecom-free-iliad-group-and-orange-sign-a-binding-agreement-with-altice-france-and-a-collective-agreement-with-trade-unions/?lang=eng",
+            "lang": "en"
+          },
+          {
+            "name": "Euronext",
+            "url": "https://live.euronext.com/en/financial-news/bouygues-led-consortium-signs-2170-billion-deal-buy-sfr-altice-france",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "iren-3-2gw-texas-ercot-base-load-ai-power",
+        "originalLang": "en",
+        "title": {
+          "zh": "算力基建商IREN获德州电网3.2吉瓦基荷分类，锁定AI数据中心巨量供电",
+          "en": "IREN confirms 3.2 GW of Texas AI data center sites in ERCOT Base Load tier"
+        },
+        "summary": {
+          "zh": "数据中心运营商IREN确认旗下四个德州项目共3.2吉瓦获ERCOT“Batch Zero”基荷（Base Load）分类，涵盖Sweetwater 1/2、Childress及新披露的600兆瓦Roscoe园区，免于参与容量竞标。",
+          "en": "IREN confirmed four Texas projects totaling 3.2 GW—Sweetwater 1 and 2, Childress, and a newly disclosed 600 MW Roscoe site—were classified as Base Load under ERCOT's Batch Zero process, shielding them from capacity auctions."
+        },
+        "body": {
+          "zh": "据GlobeNewswire与Converge Digest 12月18日报道，AI数据中心基建运营商IREN确认，其在德克萨斯州的四个大型算力园区合计3.2吉瓦（GW）电力容量已被德州电力可靠性委员会（ERCOT）列入“Batch Zero”并网流程的基荷（Base Load）类别。\n\n项目明细与影响包括：\n\n- 四个园区分别为Sweetwater 1（1.4 GW）、Sweetwater 2（0.6 GW）、已投运的Childress（0.6 GW）以及新披露的Roscoe园区（0.6 GW）；\n- Childress另有150兆瓦因行政手续问题暂被遗漏，解决后总容量将增至3.35 GW；\n- Childress园区自2023年投运，已承载微软约97亿美元五年期AI云合同中的首批50兆瓦算力；\n- 获基荷分类意味着上述项目无需在ERCOT容量分配中与其他申报方竞争，但仍需完成最终通电审批。",
+          "en": "AI data center operator IREN confirmed on December 18 that four Texas projects totaling 3.2 gigawatts (GW) were placed in the Base Load category under ERCOT's Batch Zero grid-interconnection process, according to GlobeNewswire and Converge Digest.\n\nProject breakdown and significance:\n\n- The four sites comprise Sweetwater 1 (1.4 GW), Sweetwater 2 (0.6 GW), the operating Childress campus (0.6 GW), and a newly disclosed Roscoe site (0.6 GW);\n- An additional 150 MW at Childress was omitted due to an administrative issue; resolving it would lift the total to 3.35 GW;\n- Childress, online since 2023, already hosts Microsoft's initial 50 MW under a five-year AI cloud deal valued at roughly $9.7 billion;\n- Base Load classification keeps the sites out of competitive ERCOT capacity allocations, though final energization approvals remain pending."
+        },
+        "sources": [
+          {
+            "name": "GlobeNewswire",
+            "url": "https://www.globenewswire.com/news-release/2026/12/18/3424290/0/en/iren-confirms-3-2gw-of-texas-projects-included-in-ercot-batch-zero-base-load.html",
+            "lang": "en"
+          },
+          {
+            "name": "Converge Digest",
+            "url": "https://convergedigest.com/iren-ercot-batch-zero-3-2-gw-texas-data-centers/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "waico-shanghai-operational-wang-yi-six-measures",
+        "originalLang": "zh",
+        "title": {
+          "zh": "世界人工智能合作组织在沪正式投入实体化运行，王毅宣布中方六项支持举措",
+          "en": "World AI Cooperation Organization launches operations in Shanghai with six China pledges"
+        },
+        "summary": {
+          "zh": "12月19日世界人工智能合作组织理事会首次全会在上海召开，王毅宣布该组织正式投入实体化运行，任命陈杰为首任秘书长，并宣布中方提供融资援助、主权大模型部署等六项支持。",
+          "en": "Foreign Minister Wang Yi announced the operational launch of the Shanghai-headquartered World AI Cooperation Organization on Dec. 19, naming Chen Jie as its first secretary-general and unveiling six Chinese support measures."
+        },
+        "body": {
+          "zh": "据外交部、新华社与第一财经12月19日报道，世界人工智能合作组织（WAICO）理事会首次全体会议当天在上海国家会展中心举行，中共中央政治局委员、外交部长王毅出席并宣布该组织正式投入实体化运行。\n\n会议核心成果包括：\n\n- 约300名创始成员国代表出席会议，审议通过议事规则等基础文件，并任命陈杰为首任秘书长；\n- 该组织总部设在上海，是人工智能领域首个政府间国际组织；\n- 王毅就全球AI治理提出“和衷共济、互利共赢、安全可控、能力建设”四点建议，并宣布中方将提供涵盖融资援助、主权大模型部署支持等在内的六项具体举措，帮助发展中国家弥合智能鸿沟。",
+          "en": "The inaugural council meeting of the World AI Cooperation Organization (WAICO) convened at Shanghai's National Exhibition and Convention Center on December 19, where Foreign Minister Wang Yi announced the body's formal operational launch, according to China's Foreign Ministry, Xinhua, and Yicai.\n\nKey outcomes from the launch:\n\n- Roughly 300 delegates from founding member states adopted procedural rules and appointed Chen Jie as the organization's first secretary-general;\n- Headquartered in Shanghai, WAICO is the first intergovernmental international organization dedicated to artificial intelligence;\n- Wang put forward four governance principles—solidarity, mutual benefit, controllable safety, and capacity building—and unveiled six Chinese support pledges, including financing assistance and sovereign LLM deployment support for developing nations."
+        },
+        "sources": [
+          {
+            "name": "中华人民共和国外交部",
+            "url": "https://www.mfa.gov.cn/wjb_673085/zzjg_673183/xws_674681/xgxw_674683/202612/t20261219_12082981.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "第一财经",
+            "url": "https://www.yicai.com/news/103498104.html",
+            "lang": "zh"
+          },
+          {
+            "name": "新华网",
+            "url": "https://www.xinhuanet.com/20261219/702dfe48483848c19c9c49e54d5b6854/c.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "nio-day-2026-new-et5t-278800-yuan",
+        "originalLang": "zh",
+        "title": {
+          "zh": "蔚来武汉NIO Day 2026发布全新ET5T：27.88万元起，标配900V与102度电池",
+          "en": "NIO unveils refreshed ET5T wagon at NIO Day 2026 from 278,800 yuan"
+        },
+        "summary": {
+          "zh": "蔚来12月19日在武汉举办NIO Day 2026并发布全新ET5T旅行车：整车购买27.88万元起、BaaS租电17.08万元起，升级900V架构与102kWh标配电池，续航最高805公里，2027年4月交付。",
+          "en": "NIO unveiled its larger, refreshed ET5T touring wagon in Wuhan at NIO Day 2026 on Dec. 19, priced from 278,800 yuan (170,800 yuan with battery rental) with a 900V platform, 102 kWh battery, and up to 805 km range."
+        },
+        "body": {
+          "zh": "据凤凰网科技12月19日报道，蔚来当天在武汉举办NIO Day 2026年度发布会，正式推出换代车型全新ET5T旅行车，预计将于2027年4月开启交付。\n\n新车定价与核心规格包括：\n\n- 整车购买起售价27.88万元，采用BaaS电池租用方案起售价17.08万元；\n- 全系标配102kWh大电池包与900V高压架构，CLTC工况最高续航达805公里；\n- 车身尺寸进一步加长，延续蔚来在高端纯电旅行车细分市场的产品布局。",
+          "en": "NIO hosted NIO Day 2026 in Wuhan on December 19, unveiling its refreshed ET5T electric touring wagon with deliveries slated to begin in April 2027, according to Phoenix Tech.\n\nPricing and headline specifications:\n\n- Starts at 278,800 yuan for full purchase, or 170,800 yuan under NIO's Battery-as-a-Service (BaaS) subscription plan;\n- Comes standard with a 102 kWh battery pack on a 900V high-voltage architecture, delivering up to 805 km of range;\n- Features larger body dimensions as NIO doubles down on China's premium electric wagon niche."
+        },
+        "sources": [
+          {
+            "name": "凤凰网科技",
+            "url": "https://tech.ifeng.com/c/8yzRsA2zH82",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "cea-c919-wifi-shanghai-macau-maiden-flight",
+        "originalLang": "zh",
+        "title": {
+          "zh": "东航全球首架空地互联版C919首航上海—澳门，实现港澳航点全覆盖",
+          "en": "China Eastern flies world's first Wi-Fi-equipped C919 on Shanghai–Macau debut"
+        },
+        "summary": {
+          "zh": "12月19日东航新开C919“上海浦东—澳门”定期航线，首航MU2007由编号B-65CS的全球首架空地互联版C919执飞，搭载国产相控阵卫星通信系统、免费提供最高100Mbps空中Wi-Fi。",
+          "en": "China Eastern launched a scheduled C919 Shanghai Pudong–Macau route on Dec. 19 using aircraft B-65CS, the first Wi-Fi-equipped C919 with a domestic phased-array satellite link offering free 100 Mbps connectivity."
+        },
+        "body": {
+          "zh": "据中新网、澎湃新闻与新京报12月19日报道，中国东方航空当天正式开通国产大飞机C919“上海浦东—澳门”定期商业航线，首航航班MU2007顺利飞抵澳门国际机场，标志着C919实现香港、澳门两大特别行政区航点全覆盖。\n\n此次首航的技术亮点包括：\n\n- 执飞飞机为编号B-65CS的全球首架空地互联版C919；\n- 机上搭载国产相控阵卫星通信系统，最高接入带宽可达100Mbps；\n- 东航在航程中向旅客免费开放空中Wi-Fi服务，展示国产民机在客舱数字化体验上的最新进展。",
+          "en": "China Eastern Airlines launched scheduled C919 service between Shanghai Pudong and Macau on December 19, with inaugural flight MU2007 landing in Macau to complete C919 route coverage across both Hong Kong and Macau, according to China News Service, The Paper, and Beijing News.\n\nTechnical highlights of the maiden flight:\n\n- Operated by aircraft B-65CS, the world's first in-flight-connectivity-equipped C919;\n- Outfitted with a domestically developed phased-array satellite communications system supporting peak bandwidth up to 100 Mbps;\n- Offers complimentary in-flight Wi-Fi to passengers, showcasing upgraded cabin connectivity on China's homegrown narrowbody jet."
+        },
+        "sources": [
+          {
+            "name": "中新网",
+            "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751592.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34745129",
+            "lang": "zh"
+          },
+          {
+            "name": "新京报",
+            "url": "https://www.bjnews.com.cn/detail/1797675148129004.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "anthropic-opus-block-llm-pretraining-research",
+        "angle": {
+          "zh": "同一天市值破2万亿美元、却封锁外部预训练研究且对内豁免：拆解“AI安全护栏”与“拉梯子筑护城河”的边界，适合中英双语平台做深度观点对比。",
+          "en": "Anthropic hit $2T on the exact day it blocked external LLM pretraining research while exempting internal models—a sharp hook on safety guardrails vs. moat-building."
+        }
+      },
+      {
+        "storyId": "waico-shanghai-operational-wang-yi-six-measures",
+        "angle": {
+          "zh": "上海落地全球首个AI政府间国际组织并主打主权大模型援助，对照美欧收紧芯片与研发管制：从“技术封锁”与“治理出海”双线切入2027年全球AI格局。",
+          "en": "Contrast Shanghai's WAICO launch and sovereign-LLM pledges for the Global South against tightening U.S. chip and R&D curbs as 2027's dual AI governance tracks."
+        }
+      }
+    ]
+  }
+}

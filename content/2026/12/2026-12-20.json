@@ -381,5 +381,384 @@
         }
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "openai-weak-bsd-lean-proofs-mit-verified",
+        "originalLang": "en",
+        "title": {
+          "zh": "OpenAI发布弱BSD猜想等Lean形式化证明，MIT数学家独立验证40项检查全通过",
+          "en": "OpenAI publishes Lean proofs of weak BSD conjecture; MIT mathematician verifies all 40 checks"
+        },
+        "summary": {
+          "zh": "OpenAI公布涵盖弱BSD猜想、Tate–Shafarevich群有限性及椭圆黎曼猜想的论文与Lean形式化代码。MIT数学家安德鲁·萨瑟兰12月20日发布独立导出文件，确认19775个模块的40项检查在隔离机器上全部通过。",
+          "en": "OpenAI published manuscripts and Lean formalizations claiming the weak Birch and Swinnerton-Dyer conjecture, finiteness of Tate–Shafarevich groups, and the elliptic Riemann hypothesis. On Dec 20, MIT's Andrew Sutherland confirmed all 40 independent verification checks passed."
+        },
+        "body": {
+          "zh": "12月19日，OpenAI在开源仓库 openai/math 提交了四篇数学手稿及配套的Lean 4形式化证明，宣称证明了有理数域上所有椭圆曲线的弱Birch与Swinnerton-Dyer（BSD）猜想（秩等于L函数在s=1处零点阶数）、Tate–Shafarevich群的有限性以及椭圆黎曼猜想。\n\n12月20日（UTC 05:50），麻省理工学院数学家安德鲁·萨瑟兰（Andrew Sutherland）公开了基于Lean v4.34.1与Mathlib的ndjson独立证明导出文件，供外界在不重编译全部19775个模块的前提下核验依赖树。他确认，仅依赖Lean标准公理（propext、Classical.choice、Quot.sound），所有五项挑战对应的40项检查已在独立隔离机器上全部通过。\n\n尽管形式化检查排除了底层逻辑推理漏洞，数学界仍需核查各定理的形式化表述是否与经典猜想完全等价，以及人类数学家如何消化和复审近两万个机器生成的证明模块。",
+          "en": "On December 19, OpenAI submitted four mathematics manuscripts and companion Lean 4 formalizations to its openai/math repository, claiming proofs of the weak Birch and Swinnerton-Dyer (BSD) conjecture for every elliptic curve over ℚ, the finiteness of Tate–Shafarevich groups, and the elliptic Riemann hypothesis.\n\nOn December 20 (05:50 UTC), MIT mathematician Andrew Sutherland published standalone ndjson Lean proof exports (built against Lean v4.34.1 and Mathlib v4.34.1) so outside researchers can audit every theorem dependency without compiling all 19,775 modules. He reported that all 40 verification checks across the five comparator challenges passed on separate isolated machines using only standard axioms (propext, Classical.choice, Quot.sound).\n\nWhile machine checking rules out logical gaps inside the formalized proofs, mathematicians must still verify that the formal statements match the classical conjectures verbatim and grapple with reviewing nearly 20,000 machine-generated modules."
+        },
+        "sources": [
+          {
+            "name": "Andrew Sutherland (MIT)",
+            "url": "https://math.mit.edu/~drew/openai-bsd/",
+            "lang": "en"
+          },
+          {
+            "name": "OpenAI (GitHub)",
+            "url": "https://github.com/openai/math/pull/10",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "github-fork-pr-ci-attack-gemini-cli-supabase",
+        "originalLang": "en",
+        "title": {
+          "zh": "单个GitHub账号借Fork PR劫持9大开源项目CI，Gemini CLI密钥遭公开泄露",
+          "en": "Single GitHub account hijacks CI via fork PRs across 9+ OSS repos, leaking Gemini CLI key"
+        },
+        "summary": {
+          "zh": "安全机构披露，单一GitHub账号在12月18至19日向Gemini CLI、Supabase、MUI、Excalidraw等9至11个知名开源仓库提交20个恶意Fork PR，篡改CI与预览构建脚本窃取密钥，导致Gemini CLI的API密钥暴露在公开构件中。",
+          "en": "Security researchers report a single GitHub account opened 20 malicious fork pull requests across 9 to 11 major open-source repos—including Gemini CLI, Supabase, MUI, and Excalidraw—hijacking CI and preview builds to steal secrets and leaking Gemini CLI's API key."
+        },
+        "body": {
+          "zh": "据安全公司SafeDep与OX Security披露，12月18日至19日期间，一名为 massimotest2028 的GitHub账号向9至11个高人气开源项目批量发起20个Fork Pull Request，波及Gemini CLI、Genesis、Supabase、MUI、Chakra UI、tRPC、Excalidraw、nodejs.org和Strapi。\n\n攻击者利用自动触发的CI工作流以及Vercel、Netlify预览构建配置漏洞，在PR中篡改构建命令执行任意代码，并通过 ntfy.sh 外传加密后的构建环境变量与云凭证。在Gemini CLI仓库中，该攻击直接将一枚Gemini API密钥写入了公开可下载的构建产物。\n\n研究人员指出，此次连环事件暴露了开源项目在外部PR自动预览构建与密钥隔离上的普遍短板，建议维护者对非受信任Fork默认关闭含密钥的CI与预览环境。",
+          "en": "Between December 18 and 19, security firms SafeDep and OX Security traced 20 malicious fork pull requests from a single GitHub account (massimotest2028) targeting 9 to 11 prominent open-source repositories, including Gemini CLI, Genesis, Supabase, MUI, Chakra UI, tRPC, Excalidraw, nodejs.org, and Strapi.\n\nBy rewiring build commands inside automatically triggered CI pipelines and Vercel/Netlify preview builds, the attacker executed arbitrary code and exfiltrated encrypted environment secrets via ntfy.sh. In the Gemini CLI repository, a Gemini API key was leaked directly inside a public build artifact.\n\nResearchers warned that the wave underscores widespread misconfigurations around untrusted fork PRs and preview deployments, urging maintainers to strip sensitive credentials from automatic PR preview workflows."
+        },
+        "sources": [
+          {
+            "name": "SafeDep",
+            "url": "https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase",
+            "lang": "en"
+          },
+          {
+            "name": "OX Security",
+            "url": "https://www.ox.security/blog/fork-pull-requests-build-secrets-aws-credentials/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "prime-intellect-intellect-4-open-rlm",
+        "originalLang": "en",
+        "title": {
+          "zh": "Prime Intellect开源284B递归语言模型INTELLECT-4，支持百万上下文长程智能体任务",
+          "en": "Prime Intellect open-sources 284B recursive language model INTELLECT-4 with 1M context"
+        },
+        "summary": {
+          "zh": "Prime Intellect以MIT协议开源INTELLECT-4，基于DeepSeek-V4-Flash基座后训练，总参284B、激活13B、支持100万token上下文，原生面向递归智能体与上下文自压缩设计，并同步开源全套训练与框架代码。",
+          "en": "Prime Intellect released INTELLECT-4 under an MIT license: a 284B-parameter MoE (13B active) with a 1M-token context window, post-trained on DeepSeek-V4-Flash as a native recursive language model for long-horizon agentic work alongside its full open stack."
+        },
+        "body": {
+          "zh": "Prime Intellect正式发布并开源了INTELLECT-4，该模型采用混合专家（MoE）架构，总参数284B、单次激活13B，具备100万token上下文窗口，采用MIT协议上线Hugging Face。\n\n团队以DeepSeek-V4-Flash为基座模型，通过自研Model Factory栈独立完成了数据生成、监督微调、异步强化学习与评测全流程，并将其原生训练为“递归语言模型（RLM）”。配合同步开源的Prime Agent框架，模型可在持久化Python内核中编写代码调用工具、将子任务分派给子智能体，并主动压缩自身上下文以持续执行超长周期任务。\n\nPrime Intellect一并公开了 prime-rl、verifiers 与Prime Agent等全部底层训练与运行工具链。",
+          "en": "Prime Intellect has open-sourced INTELLECT-4 on Hugging Face under an MIT license, offering a 284B-parameter Mixture-of-Experts architecture (13B active parameters) and a 1M-token context window.\n\nStarting from the DeepSeek-V4-Flash base model, the team ran full post-training—data generation, supervised fine-tuning, asynchronous reinforcement learning, and evaluation—on its Model Factory stack, natively training INTELLECT-4 as a recursive language model (RLM). Co-designed for Prime Agent, the model writes Python in a persistent kernel, invokes tools from code, delegates subtasks to sub-agents, and compacts its own context to run past context limits.\n\nThe release also includes the full open-source stack behind it: prime-rl, verifiers, and Prime Agent."
+        },
+        "sources": [
+          {
+            "name": "Prime Intellect",
+            "url": "https://www.primeintellect.ai/blog/intellect-4",
+            "lang": "en"
+          },
+          {
+            "name": "Crypto Briefing",
+            "url": "https://cryptobriefing.com/prime-intellect-releases-intellect-4-model/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "us-senate-blocks-ndaa-passes-fisa-702",
+        "originalLang": "en",
+        "title": {
+          "zh": "美参议院56比42否决1.15万亿美元国防授权法案，打破65年连年通过纪录",
+          "en": "U.S. Senate blocks $1.15T defense policy bill in 56–42 vote, breaking 65-year streak"
+        },
+        "summary": {
+          "zh": "美国参议院12月20日以56票赞成、42票反对未能推进1.15万亿美元《国防授权法案》（NDAA），因民主党反对特朗普对伊战事并要求设限，打破1961年以来连年通过惯例；参院另以73比25通过FISA第702条续期。",
+          "en": "The U.S. Senate voted 56–42 on Dec 20 to block the $1.15 trillion National Defense Authorization Act—ending an annual passage streak dating back to 1961—over Democratic opposition to Trump's Iran war; senators separately passed FISA Section 702 renewal 73–25."
+        },
+        "body": {
+          "zh": "当地时间12月20日，美国参议院以56比42的投票结果未能达到60票程序门槛，阻止了总规模达1.15万亿美元的《国防授权法案》（NDAA）继续推进。该法案自1961年以来已连续65年获国会通过。\n\n僵局核心在于对伊军事行动：民主党参议员反对特朗普政府针对伊朗的战事升级，坚持要求在法案中加入限制动武权限的条款。随着民主党将于明年1月3日接掌新一届国会控制权，NDAA预计将留待新国会重新审议。\n\n在另一项表决中，参议院以73比25的跨党派多数批准延长《外国情报监视法》（FISA）第702条授权，维持美国情报机构针对境外目标的无证电子监听权限。",
+          "en": "On December 20, the U.S. Senate voted 56–42 on a procedural hurdle, falling four votes short of the 60 needed to advance the $1.15 trillion National Defense Authorization Act (NDAA) and breaking a six-decade streak of annual passage since 1961.\n\nThe bill stalled over Democratic opposition to the Trump administration's war with Iran and demands for statutory limits on military action. With Democrats set to take control of Congress on January 3, lawmakers are expected to revisit the defense package in the new session.\n\nIn a separate vote, the Senate voted 73–25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act (FISA), extending warrantless foreign surveillance authorities."
+        },
+        "sources": [
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/senate-approve-defense-bill-ndaa-iran-war-a05558a7b161da1850f05771858df0cc",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html",
+            "lang": "en"
+          },
+          {
+            "name": "The Hill",
+            "url": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "tel-aviv-protests-netanyahu-eisenkot-clashes",
+        "originalLang": "en",
+        "title": {
+          "zh": "特拉维夫爆发大规模反新政府暴力抗议：43名警察受伤、45人被捕，埃森科特强硬回应",
+          "en": "Tel Aviv protests turn violent: 43 police injured, 45 arrested as PM Eisenkot vows defiance"
+        },
+        "summary": {
+          "zh": "数千名以色列前总理内塔尼亚胡支持者在特拉维夫示威反对12月10日上任的新总理埃森科特政府，封锁阿亚隆高速公路并与警方冲突，致43名警员受伤（13人住院）、45人被捕。埃森科特称“绝不向暴力屈服”。",
+          "en": "Thousands of Netanyahu supporters protested in Tel Aviv against new PM Gadi Eisenkot's government, blocking the Ayalon Highway and clashing with police; 43 officers were injured and 45 people arrested as Eisenkot declared 'we will not surrender to violence.'"
+        },
+        "body": {
+          "zh": "12月19日至20日，以色列特拉维夫爆发自新总理加迪·埃森科特（Gadi Eisenkot）12月10日就职以来规模最大的抗议活动。数千名前总理内塔尼亚胡的支持者走上街头，抗议埃森科特在阿拉伯政党议会支持下组建新政府。\n\n示威随后演变为激烈冲突：抗议者封锁特拉维夫主干道阿亚隆高速公路、纵火并向警方投掷石块与烟花。以色列警方通报，共有43名警员在冲突中受伤（其中13人入院治疗），45名抗议者被逮捕。\n\n已转任反对党领袖的内塔尼亚胡呼吁支持者继续示威；以色列国家安全部长戈兰则指责内塔尼亚胡煽动暴力。埃森科特在内阁会议上表态称，新政府“绝不会向暴力屈服”。",
+          "en": "Thousands of supporters of former Prime Minister Benjamin Netanyahu rallied in Tel Aviv on December 19–20 in the largest demonstration since Gadi Eisenkot took office as prime minister on December 10 with parliamentary backing from Arab parties.\n\nThe protests turned violent as demonstrators blocked the Ayalon Highway, lit fires, and hurled stones and fireworks at security forces. Police reported 43 officers injured—including 13 hospitalized—and 45 people arrested.\n\nNetanyahu, now opposition leader, urged supporters to keep protesting, while Security Minister Yair Golan accused him of inciting the unrest. Addressing his cabinet, Eisenkot declared that the government 'will not surrender to violence.'"
+        },
+        "sources": [
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9",
+            "lang": "en"
+          },
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.com/news/articles/cqp9d9l7lxr5o",
+            "lang": "en"
+          },
+          {
+            "name": "UPI",
+            "url": "https://www.upi.com/Top_News/World-News/2026/12/19/protests-police-arrested-gadi-eisenkot-netanyahu/5071797733320/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "uk-burnham-vetoes-uae-un-chief-race-deadlock",
+        "originalLang": "en",
+        "title": {
+          "zh": "英首相伯纳姆坚持否决阿联酋候选人，联合国秘书长遴选11轮陷入僵局",
+          "en": "UK PM Burnham refuses to drop veto on UAE's UN chief pick, deadlocking race before Dec 31"
+        },
+        "summary": {
+          "zh": "英国首相安迪·伯纳姆重申英方将继续否决阿联酋候选人拉娜·努赛贝出任下任联合国秘书长，理由涉阿联酋被指武装苏丹快速支援部队；11轮意向投票无果，古特雷斯12月31日卸任在即，联合国或被迫由代理秘书长过渡。",
+          "en": "UK PM Andy Burnham insisted Britain will keep vetoing UAE candidate Lana Nusseibeh for UN Secretary-General over alleged UAE arms to Sudan's RSF, leaving the race deadlocked after 11 straw polls days before Antonio Guterres departs Dec 31."
+        },
+        "body": {
+          "zh": "距离现任联合国秘书长古特雷斯12月31日任期届满仅剩十余天，继任者遴选仍深陷安理会常任理事国否决僵局。英国首相安迪·伯纳姆（Andy Burnham）明确表示，英国不会撤回对阿联酋候选人拉娜·努赛贝（Lana Nusseibeh）的否决票。\n\n英方反对的核心理由涉及外界指控阿联酋向苏丹准军事组织“快速支援部队”（RSF）提供武器。与此同时，在已完成11轮的安理会意向性投票中，另一位热门人选雷贝卡·格林斯潘（Rebeca Grynspan）虽跨过9票门槛，却遭到美国与俄罗斯双双否决。\n\n随着时间所剩无几，外交界普遍预计联合国在新年伊始大概率将由看守代理负责人暂时主持工作。",
+          "en": "With outgoing UN Secretary-General Antonio Guterres set to step down on December 31, the race to succeed him remains locked in a Security Council stalemate. British Prime Minister Andy Burnham insisted the UK will not lift its veto against UAE candidate Lana Nusseibeh.\n\nLondon's opposition centers on allegations that the UAE has armed Sudan's Rapid Support Forces (RSF). Meanwhile, an eleventh Security Council straw poll ended in deadlock as rival frontrunner Rebeca Grynspan cleared the nine-vote threshold only to be vetoed by both the United States and Russia.\n\nWith no consensus candidate emerging days before the deadline, diplomats expect the United Nations to rely on a caretaker chief when the new year begins."
+        },
+        "sources": [
+          {
+            "name": "The Independent",
+            "url": "https://www.independent.co.uk/news/uk/home-news/andy-burnham-un-security-council-sudan-prime-minister-miami-b3102364.html",
+            "lang": "en"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/14/uk-burnham-lana-nusseibeh-uae-united-nations-secretary-general",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "hong-kong-ipo-boom-loses-steam-600-waiting",
+        "originalLang": "en",
+        "title": {
+          "zh": "彭博：香港IPO热潮骤然降温，四季度募资跌至约30亿美元、逾600家企业排队候审",
+          "en": "Bloomberg: Hong Kong's IPO boom loses steam as Q4 proceeds slump to ~$3B with 600 deals waiting"
+        },
+        "summary": {
+          "zh": "彭博12月20日报道，香港2026年IPO募资达528亿美元创2010年以来新高，但四季度骤降至仅逾30亿美元（三季度为224亿），年内十大IPO有九只破发，超600家企业排队候审，投行寄望明年上半年AI项目放行。",
+          "en": "Hong Kong IPOs raised $52.8 billion in 2026—the most since 2010—but Bloomberg reports Q4 proceeds slumped to just over $3 billion from $22.4 billion in Q3, with nine of the 10 largest listings trading below offer price and over 600 firms awaiting approval."
+        },
+        "body": {
+          "zh": "据彭博社12月20日报道，香港今年一度势头强劲的新股募资潮正明显失速。数据显示，2026年香港IPO累计募资达528亿美元，创2010年以来的最高纪录；若计入增发与大宗交易，全年股权融资总额逼近1000亿美元，仅略低于2021年1125亿美元的峰值。\n\n然而四季度以来市场急转直下：单季IPO募资额从三季度的224亿美元断崖式回落至30亿美元出头，且今年前十大新股中已有九只跌破发行价。AI概念交易退潮、内地经济数据偏弱以及监管审核趋严被视为降温主因。\n\n目前仍有超过600家企业排队等待赴港上市审批。投行人士预期，2027年上半年监管放行节奏有望回暖，月之暗面（Moonshot AI）、昆仑芯等AI相关企业或成为下一波主力。",
+          "en": "Hong Kong's biggest equity fundraising revival in years is losing momentum, Bloomberg reported on December 20. Initial public offerings raised $52.8 billion in 2026—the highest haul since 2010—and total equity fundraising including placements and block trades approached $100 billion, just shy of 2021's $112.5 billion peak.\n\nYet the boom has given way to a sharp fourth-quarter slowdown: IPO proceeds slumped to just over $3 billion from $22.4 billion in the prior quarter, and nine of the year's 10 largest listings now trade below their offer price amid cooling AI sentiment and tighter regulatory scrutiny.\n\nMore than 600 companies remain queued for listing approval. Bankers expect a fresh wave of regulatory clearances in the first half of 2027, led by AI-linked names such as Moonshot AI and Kunlunxin."
+        },
+        "sources": [
+          {
+            "name": "The Edge Singapore (Bloomberg)",
+            "url": "https://www.theedgesingapore.com/news/news/hong-kongs-ipo-boom-loses-steam-600-deals-waiting",
+            "lang": "en"
+          },
+          {
+            "name": "Moneycontrol (Bloomberg)",
+            "url": "https://www.moneycontrol.com/news/business/markets/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting-2-14107849.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "senate-confirms-103-trump-nominees-cfpb-sec-cftc",
+        "originalLang": "en",
+        "title": {
+          "zh": "美参议院共和党压哨50比47打包确认103名特朗普提名人，含CFPB局长及SEC、CFTC委员",
+          "en": "U.S. Senate confirms 103 Trump nominees 50–47, including CFPB chief and SEC/CFTC picks"
+        },
+        "summary": {
+          "zh": "在1月移交国会控制权前夕，美参议院12月20日凌晨以50比47打包确认103名特朗普提名人，包括任命Capital One高管布莱恩·约翰逊出任CFPB局长，并补齐SEC与CFTC多名委员，金融监管班底加速落位。",
+          "en": "In one of the Republican majority's final acts before Democrats take Congress in January, the Senate voted 50–47 overnight on Dec 20 to confirm 103 Trump nominees, including Capital One executive Brian Johnson to lead the CFPB alongside new SEC and CFTC commissioners."
+        },
+        "body": {
+          "zh": "当地时间12月20日午夜过后，美国参议院共和党多数派以50比47的投票结果，打包确认了103名特朗普政府行政与监管机构提名人。这是共和党在明年1月交出国会控制权前的最后一批重要立法动作之一。\n\n此次获批的金融监管高层包括：曾任消费者金融保护局（CFPB）副局长、现为Capital One高管的布莱恩·约翰逊（Brian Johnson）出任CFPB局长；共和党人史蒂文·莱文（Steven Levine）与民主党人克里斯汀·约翰逊（Kristin Johnson）进入美国证监会（SEC）；内森·阿诺尼克（Nathan Anonick）与马修·罗兰（Matthew Rowland）进入商品期货交易委员会（CFTC）。\n\nCFPB在过去数月业务停摆期间已有数百名员工离职，目前规模缩减约40%至约1000人；约翰逊上任后将决定该机构是否继续推进裁员与缩编计划。",
+          "en": "Just after midnight on December 20, the outgoing Republican Senate majority voted 50–47 to confirm a bloc of 103 Trump administration nominees in one of its final acts before Democrats assume control of Congress in January.\n\nKey financial-regulatory confirmations include Capital One executive and former deputy director Brian Johnson as head of the Consumer Financial Protection Bureau (CFPB), Steven Levine (R) and Kristin Johnson (D) to the SEC, and Nathan Anonick (R) and Matthew Rowland (D) to the CFTC.\n\nJohnson takes over a CFPB that has already lost roughly 40% of its pre-Trump workforce—now down to around 1,000 employees after months of inactivity—and will decide whether to pursue further planned cuts."
+        },
+        "sources": [
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/trump-senate-executive-branch-nominees-republicans-majority-3c43dd84ffb4c0ce7cc5305f3f347cad",
+            "lang": "en"
+          },
+          {
+            "name": "Yahoo Finance (Reuters)",
+            "url": "https://finance.yahoo.com/economy/policy/articles/senate-confirms-trumps-cfpb-choice-063138265.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "wall-street-pce-test-santa-rally-micron-export-headwinds",
+        "originalLang": "en",
+        "title": {
+          "zh": "华尔街紧盯下周PCE通胀大考冲刺“圣诞行情”，美光因出口管制与在华需求承压大跌6.2%",
+          "en": "Wall Street eyes PCE inflation test for Santa rally as Micron's 6.2% drop cools chip rally"
+        },
+        "summary": {
+          "zh": "美股上周劲升（标普涨3.33%、纳指涨5.51%）后，市场聚焦下周三将公布的美国PCE通胀数据（核心同比预期3.3%）以检验年末“圣诞行情”；此前美光虽业绩超预期，但因警示出口管制与在华需求偏弱重挫6.2%，拖累芯片板块涨势。",
+          "en": "After the S&P 500 jumped 3.33% and Nasdaq 5.51% last week, Wall Street looks to Wednesday's PCE inflation print (core seen at 3.3% YoY) to test hopes for a Santa rally, even as Micron's 6.2% drop on export-control and China-demand warnings blunted the chip rebound."
+        },
+        "body": {
+          "zh": "在上周标普500指数累计上涨3.33%、纳斯达克指数大涨5.51%之后，华尔街迎来因圣诞假期缩短的交易周，周三即将公布的美国个人消费支出（PCE）物价指数成为检验“圣诞行情”能否延续的关键催化剂。\n\n市场普遍预期核心PCE同比增速将维持在3.3%的高位，目前利率期货仍计入美联储在2027年可能继续加息约两次的预期。\n\n与此同时，芯片板块反弹势头在周末前遭遇阻力：存储芯片大厂美光科技（Micron）虽交出超预期财季业绩，但警示美国出口管制、中国消费需求疲软以及数据中心监管趋严正压制存储芯片需求，导致其股价单日下挫6.2%。",
+          "en": "Following a strong week in which the S&P 500 gained 3.33% and the Nasdaq surged 5.51%, Wall Street enters a holiday-shortened week focused on Wednesday's U.S. Personal Consumption Expenditures (PCE) inflation release as a decisive test for a year-end Santa Claus rally.\n\nEconomists expect core PCE to print at 3.3% year-over-year, keeping markets priced for roughly two more Federal Reserve rate hikes in 2027.\n\nMeanwhile, the semiconductor rebound lost some momentum after Micron Technology slid 6.2% despite beating quarterly estimates, warning that U.S. export controls, soft Chinese consumer demand, and tighter data-center regulations are pressuring memory chip demand."
+        },
+        "sources": [
+          {
+            "name": "Yahoo Finance (Reuters)",
+            "url": "https://finance.yahoo.com/economy/policy/articles/inflation-data-headlines-holiday-shortened-100314929.html",
+            "lang": "en"
+          },
+          {
+            "name": "Business Standard (Reuters)",
+            "url": "https://www.business-standard.com/world-news/us-stocks-close-higher-for-third-day-but-micron-weighs-on-chip-rally-126122000092_1.html",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "harbin-sick-pig-slaughter-probe-60-detained",
+        "originalLang": "zh",
+        "title": {
+          "zh": "哈尔滨宰销濒死病猪事件提级调查：60人被采取刑事强制措施、15人批捕、5人被留置",
+          "en": "Heilongjiang escalates Harbin sick-pig probe: 60 detained, 15 arrested, 5 held for graft"
+        },
+        "summary": {
+          "zh": "黑龙江省委、省政府12月20日通报对哈尔滨宰销濒死病猪事件提级调查进展：公安机关对60名涉案人员采取刑事强制措施，检方批捕15人，省纪委监委对5人采取留置措施；此前四部门已联合约谈哈尔滨市政府主要负责人。",
+          "en": "Heilongjiang escalated the probe into illegal slaughter and sale of dying sick pigs in Harbin on Dec 20: 60 suspects face criminal coercive measures, 15 are arrested, and 5 are under anti-graft detention after four ministries summoned city leaders."
+        },
+        "body": {
+          "zh": "12月20日，黑龙江省委、省政府就哈尔滨市濒死病猪非法屠宰销售事件发布最新通报，宣布对该案实施提级调查。截至目前，公安机关已对60名涉案人员采取刑事强制措施，检察机关批准逮捕15人；黑龙江省纪委监委同步立案审查调查，并对5名相关人员采取留置措施。\n\n此前一天（12月19日），国务院食安办、公安部、农业农村部、市场监管总局四部门联合约谈哈尔滨市政府主要负责人，要求深挖彻查全链条责任、严肃追责问责。\n\n该事件源于媒体12月11日曝光哈尔滨福润食品、华康食品两家定点屠宰企业长期收购并屠宰濒死病猪流入市场的黑色产业链。黑龙江省政府表态将以“零容忍”态度一查到底。",
+          "en": "On December 20, Heilongjiang provincial authorities announced they had escalated the investigation into the illegal slaughter and sale of dying sick pigs in Harbin. Police have placed 60 suspects under criminal coercive measures, prosecutors have formally arrested 15, and provincial anti-corruption investigators have detained 5 officials.\n\nA day earlier, four central agencies—the State Council Food Safety Office, Ministry of Public Security, Ministry of Agriculture and Rural Affairs, and SAMR—jointly summoned Harbin's top municipal officials and ordered a thorough accountability sweep.\n\nThe scandal broke on December 11 after investigative reporting exposed two designated Harbin slaughterhouses (Furun Food and Huakang Food) operating a long-running chain buying and processing dying diseased pigs."
+        },
+        "sources": [
+          {
+            "name": "央视网",
+            "url": "https://news.cctv.com/2026/12/20/ARTIptUYgzDlWKAISQs7iBS9261219.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "han-wenxiu-2027-fiscal-policy-local-debt-2028",
+        "originalLang": "zh",
+        "title": {
+          "zh": "韩文秀：2027年财政从量质发力、地方隐性债务2028年底前清零；社科院料明年GDP增4.5%—4.6%",
+          "en": "Han Wenxiu vows stronger 2027 fiscal push, 2028 debt clearance; CASS sees 4.5%–4.6% growth"
+        },
+        "summary": {
+          "zh": "第18届中国经济年会12月20日在京举行，韩文秀表示2027年将实施更加积极有效的财政政策，重申地方隐性债务2028年底前清零、融资平台2027年6月底前退出；社科院副院长李雪松预计2027年基准情形下GDP增速约4.5%—4.6%。",
+          "en": "At the 18th China Economic Annual Conference on Dec 20, senior economic official Han Wenxiu pledged a more proactive 2027 fiscal policy while reaffirming local hidden-debt clearance by end-2028; CASS Vice President Li Xuesong projected 2027 baseline GDP growth at 4.5%–4.6%."
+        },
+        "body": {
+          "zh": "12月20日，第18届中国经济年会（2026—2027）在北京召开。中央财办分管日常工作的副主任韩文秀在会上解读明年宏观政策时指出，2027年将实施更加积极有效的财政政策，从“量”和“质”两方面更好发力，合理安排赤字率与债务规模并增加财政支出。\n\n针对地方债化解时间表，韩文秀重申必须扎实有序化解地方政府债务风险，确保地方政府隐性债务在2028年底前清零、融资平台在2027年6月底前有序退出，同时严防虚假化债与变相新增举债。\n\n同场参会的中国社会科学院副院长李雪松预计，2027年基准情形下我国GDP增速约为4.5%至4.6%，在政策与外需改善的乐观情形下有望达到4.7%至4.8%。",
+          "en": "Speaking at the 18th China Economic Annual Conference in Beijing on December 20, Han Wenxiu, executive deputy director of the Central Financial and Economic Affairs Commission's office, said China will deploy a more proactive and effective fiscal policy in 2027, expanding spending while setting deficit and debt levels prudently.\n\nOn local debt resolution, Han reaffirmed hard deadlines: local government hidden debt must be cleared by the end of 2028 and local financing vehicles (LGFVs) must exit by the end of June 2027, with strict curbs against sham restructuring or disguised new borrowing.\n\nAt the same conference, Chinese Academy of Social Sciences (CASS) Vice President Li Xuesong forecast 2027 baseline GDP growth of 4.5%–4.6%, rising to 4.7%–4.8% under an optimistic scenario."
+        },
+        "sources": [
+          {
+            "name": "第一财经",
+            "url": "https://www.yicai.com/news/103498226.html",
+            "lang": "zh"
+          },
+          {
+            "name": "联合早报",
+            "url": "https://www.zaobao.com.sg/news/china/story20261220-10181185",
+            "lang": "zh"
+          },
+          {
+            "name": "新浪财经",
+            "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeumtr8167156.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "nda-national-data-infrastructure-action-plan-draft",
+        "originalLang": "zh",
+        "title": {
+          "zh": "国家数据局就《国家数据基础设施建设行动计划》征求意见，明确2030年初步建成体系",
+          "en": "China's National Data Administration seeks comment on 2030 data infrastructure plan"
+        },
+        "summary": {
+          "zh": "国家数据局12月20日发布《国家数据基础设施建设行动计划（公开征求意见稿）》（截止12月26日），提出2028年完成试点试验、2030年初步建成国家数据基础设施体系，要求合理把控投资规模、鼓励社会资本参与。",
+          "en": "China's National Data Administration released a draft action plan for national data infrastructure on Dec 20 (open for comment until Dec 26), targeting pilots by 2028 and an initial nationwide system by 2030 while urging disciplined investment and private capital participation."
+        },
+        "body": {
+          "zh": "12月20日，国家数据局发布《国家数据基础设施建设行动计划（公开征求意见稿）》，向社会公开征求意见至12月26日。\n\n征求意见稿明确了分阶段路线图：到2028年完成数据基础设施试点试验，到2030年初步建成覆盖全国的国家数据基础设施体系，着力推动数据、算力与算法深度融合。\n\n在投融资机制方面，文件特别强调要“合理把控数据基础设施建设投资规模”，避免重复建设和盲目扩张，同时明确鼓励社会资本积极参与建设与运营。",
+          "en": "On December 20, China's National Data Administration published its draft Action Plan for National Data Infrastructure Construction for public comment through December 26.\n\nThe draft lays out a two-stage roadmap: completing pilot trials by 2028 and establishing an initial nationwide data infrastructure system by 2030, aimed at deeply integrating data, computing power, and algorithms.\n\nNotably, the proposal calls for keeping infrastructure investment scales disciplined to avoid redundant buildouts while explicitly encouraging private and social capital to participate in construction and operations."
+        },
+        "sources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2566987",
+            "lang": "zh"
+          },
+          {
+            "name": "东方财富网",
+            "url": "https://finance.eastmoney.com/news/1345,202612203959830591.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "openai-weak-bsd-lean-proofs-mit-verified",
+        "angle": {
+          "zh": "AI做数学进入“形式化核验”拐点：当19775个Lean模块通过机器检查，人类数学家的角色正从“找逻辑漏洞”转向“审题面等价性与理解证明”。",
+          "en": "AI math hits a formal-verification inflection point: once 19,775 Lean modules pass machine checks, human mathematicians shift from bug-hunting to auditing statement equivalence."
+        }
+      },
+      {
+        "storyId": "github-fork-pr-ci-attack-gemini-cli-supabase",
+        "angle": {
+          "zh": "一个GitHub账号用20个Fork PR连端9个明星开源项目：给独立开发者与开源维护者的CI/Vercel/Netlify预览环境密钥防漏清单。",
+          "en": "One GitHub account hit 9+ flagship OSS repos via fork PRs: a practical CI and Vercel/Netlify preview-build secret-hygiene checklist for maintainers and indie devs."
+        }
+      },
+      {
+        "storyId": "hong-kong-ipo-boom-loses-steam-600-waiting",
+        "angle": {
+          "zh": "全年528亿美元创16年新高，四季度却跌至30亿、十大新股九只破发：拆解香港IPO“冰火两重天”与2027年国产AI排队上市的定价博弈。",
+          "en": "$52.8B full-year haul vs. a $3B Q4 cliff and 9-of-10 megadeals underwater: unpacking Hong Kong's IPO whiplash as Chinese AI startups queue for 2027."
+        }
+      }
+    ]
   }
 }

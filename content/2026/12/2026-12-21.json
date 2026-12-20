@@ -1,0 +1,374 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-21",
+  "lead": {
+    "zh": "星舰第16次试飞因泄漏推迟；黄仁勋与马斯克批Anthropic封锁研究；胡塞无人机袭吉达燃气设施；OpenAI芯片贷收紧、Anthropic今入纳指100；维信诺合肥8.6代线点亮。",
+    "en": "Starship Flight 16 scrubs over a pad leak; Huang and Musk blast Anthropic; Houthis hit a Jeddah gas site; OpenAI's chip loans tighten as Anthropic joins the Nasdaq-100; Visionox lights up Hefei line."
+  },
+  "am": {
+    "tech": [
+      {
+        "id": "spacex-starship-flight-16-scrubbed",
+        "originalLang": "en",
+        "title": {
+          "zh": "SpaceX因发射台推进剂泄漏推迟星舰第16次试飞，改期周一再战双回收",
+          "en": "SpaceX scrubs Starship Flight 16 over pad propellant leak, targets Monday retry"
+        },
+        "summary": {
+          "zh": "SpaceX在起飞前约21分钟叫停星舰第16次试飞，原因是得州星舰基地地面推进剂加注系统出现明显泄漏。公司计划快速修复并瞄准美东时间周一再次发射，力争首次同步捕获超重型助推器与星舰上面级。",
+          "en": "SpaceX halted Starship Flight 16 about 21 minutes before liftoff due to a ground-side propellant loading leak at Starbase, Texas, and is targeting a Monday retry to attempt catching both the booster and upper stage."
+        },
+        "body": {
+          "zh": "据[Spaceflight Now](https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/)与[Space.com](https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video)报道，SpaceX原定于美东时间12月20日执行星舰第16次试飞（Flight 16），但在倒计时约21分钟时因发射台地面推进剂加注系统发生“明显泄漏”而中止发射。\n\n- **推迟原因**：SpaceX在X平台确认地面加注系统泄漏并预计快速修复；马斯克也发帖表示，当天天气存疑、部分船只距离航线过近叠加发射台故障，审慎起见推迟至次日。\n- **发射窗口**：SpaceX将下一次发射窗口定在美东时间12月21日下午4时（美中时间下午3时），若周一仍无法成行，周二还有一次备用窗口，否则将顺延至2027年1月4日之后。\n- **任务看点**：本次试飞距第15次试飞仅约一个月，核心目标是尝试对超重型助推器（Super Heavy）与星舰上面级同步实施发射塔捕获回收，并推进新一代星链卫星部署验证。",
+          "en": "SpaceX scrubbed its Starship Flight 16 test launch on Sunday, Dec. 20, roughly 21 minutes before liftoff after teams detected what the company described on X as a \"significant leak in our ground side propellant loading system\" at Starbase, Texas, according to [Spaceflight Now](https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/) and [Space.com](https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video).\n\n- **Why it scrubbed**: Founder Elon Musk wrote on X that questionable weather, vessels too close to the flight path, and launchpad glitches made it prudent to postpone.\n- **Next window**: SpaceX expects quick repairs and is targeting Monday, Dec. 21, with a 75-minute window opening at 3:00 p.m. CT (4:00 p.m. EST). A Tuesday backup remains before SpaceX would have to stand down until Jan. 4, 2027.\n- **Mission goal**: Coming just over a month after Flight 15, Flight 16 aims to recover both the Super Heavy booster and the Starship upper stage."
+        },
+        "sources": [
+          {
+            "name": "Spaceflight Now",
+            "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+            "lang": "en"
+          },
+          {
+            "name": "Space.com",
+            "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "huang-musk-backlash-anthropic-pretraining-block",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：黄仁勋、马斯克与Hugging Face掌门齐批Anthropic封锁Claude预训练研究",
+          "en": "Update: Nvidia's Huang, Elon Musk, and Hugging Face CEO blast Anthropic's research block"
+        },
+        "summary": {
+          "zh": "Anthropic宣布在下一代Claude中屏蔽大模型预训练研究后，周末引发硅谷强烈反弹。英伟达官号发声并援引黄仁勋支持开源研究表态，马斯克留言力挺，Hugging Face CEO指责此举加剧权力集中。",
+          "en": "Anthropic's plan to block future Claude models from LLM pretraining research drew fierce weekend criticism from Nvidia, Elon Musk, and Hugging Face CEO Clément Delangue over openness and market power."
+        },
+        "body": {
+          "zh": "继Anthropic联合创始人山姆·麦坎德利什（Sam McCandlish）上周五晚宣布将在未来部分Claude模型中限制外部用于大模型预训练研究后，行业反弹在周末迅速升级。据[Axios](https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai)与[CNBC](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)报道，多家科技巨头与开源领袖公开抨击此举形同“过河拆桥”。\n\n- **英伟达与黄仁勋发声**：英伟达官方X账号周六晚发帖称“试图限制研究令我们感到困惑”，八小时内浏览量突破130万，并配发黄仁勋此前接受播客采访的视频片段，强调如果一切都变成闭源专有，各行业和研究者都难以在其上创新，开源对AI普及至关重要。\n- **马斯克与开源界炮轰**：马斯克在英伟达帖文下回复“说得好（Good point）”并在其他场合批评Anthropic。Hugging Face首席执行官克莱芒·德朗格（Clément Delangue）直言这是“非常糟糕的决定”，只会加速极端权力向少数主体集中，伤及正当研究与企业，而恶意行为者仍可绕过限制。\n- **新进展**：此前市场主要关注开发者社区不满，此次芯片霸主英伟达与头部竞争对手的公开施压，已将争议推向反垄断与AI生态开放性的更高层面。",
+          "en": "Industry backlash against Anthropic's Friday announcement—blocking external use of some future Claude models for large language model pretraining research—escalated sharply over the weekend, according to [Axios](https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai) and [CNBC](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html).\n\n- **Nvidia weighs in**: Nvidia posted on X Saturday night that \"Trying to restrict research confuses us,\" drawing over 1.3 million views in eight hours alongside a clip of CEO Jensen Huang arguing that open source is \"fundamentally necessary\" for researchers and industries to innovate.\n- **Musk and open-source leaders react**: Elon Musk replied \"Good point\" to Nvidia's post and criticized the restriction elsewhere. Hugging Face CEO Clément Delangue called the move \"a very bad decision\" that accelerates the concentration of power into fewer hands while hurting legitimate research.\n- **What's new**: While initial anger came largely from independent developers, the weekend pushback from Nvidia and major industry figures has reframed Anthropic's safety rationale as an antitrust and ladder-pulling controversy."
+        },
+        "sources": [
+          {
+            "name": "Axios",
+            "url": "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "nvidia-nemotron-cascade-3-coding-model",
+        "originalLang": "en",
+        "title": {
+          "zh": "英伟达发布30B开源权重编程模型Nemotron Cascade-3，激活参数仅3B",
+          "en": "Nvidia releases open-weight 30B MoE coding model Nemotron Cascade-3 with 3B active params"
+        },
+        "summary": {
+          "zh": "英伟达发布面向智能体编程的混合专家模型Nemotron-Labs Cascade-3，在近百万个编程环境中经级联强化学习训练。其自测Terminal-Bench 2.1达85.3、SWE Verified达75.7，权重按OpenMDW 1.1开源。",
+          "en": "Nvidia released Nemotron-Labs Cascade-3, an open-weight 30B MoE coding model (3B active) post-trained across nearly 1M agentic environments, reporting 85.3 on Terminal-Bench 2.1 and 75.7 on SWE Verified."
+        },
+        "body": {
+          "zh": "据[NVIDIA Research](https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/)与[Bitdoze](https://www.bitdoze.com/news/2026-12-20/)披露，英伟达推出的Nemotron-Labs Cascade-3基于Nemotron-3-Nano-30B-A3B基座，通过级联强化学习（Cascade RL）与多领域在线策略蒸馏，在近100万个智能体编程环境与任务上完成专项后训练。\n\n- **架构与成绩**：模型总参数约315.8亿、推理激活仅30亿，bf16精度显存占用约63GB（不含KV缓存），可在单张H100、H200或GB200上通过vLLM部署。英伟达自测显示其在Terminal-Bench 2.1得分85.3、SWE Verified达75.7。\n- **许可与对比**：模型权重已在Hugging Face上线，采用OpenMDW 1.1许可协议而非Apache 2.0或MIT。第三方评测指出，英伟达自家对比表中Qwen4在四项智能体编程基准上仍领先于Cascade-3。",
+          "en": "Nvidia has released Nemotron-Labs Cascade-3, an open-weight Mixture-of-Experts coding model built on the Nemotron-3-Nano-30B-A3B base and post-trained with Cascade RL and multi-domain on-policy distillation across nearly 1 million agentic coding environments, per [NVIDIA Research](https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/) and [Bitdoze](https://www.bitdoze.com/news/2026-12-20/).\n\n- **Specs and benchmarks**: With 31.58B total parameters and 3B active parameters (about 63 GB at bf16 before KV cache), Cascade-3 runs via vLLM on a single H100, H200, or GB200. Nvidia reports scores of 85.3 on Terminal-Bench 2.1 and 75.7 on SWE Verified in its own harnesses.\n- **License and caveats**: Weights are hosted on Hugging Face under the OpenMDW 1.1 license rather than Apache 2.0 or MIT, and Nvidia's own benchmark tables show Qwen4 still ahead on several agentic coding tests."
+        },
+        "sources": [
+          {
+            "name": "NVIDIA Research",
+            "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/",
+            "lang": "en"
+          },
+          {
+            "name": "Bitdoze",
+            "url": "https://www.bitdoze.com/news/2026-12-20/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "houthi-drone-strikes-jeddah-gas-facility",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：也门胡塞武装无人机袭击沙特吉达燃气设施，红海与霍尔木兹能源线同步承压",
+          "en": "Update: Houthi drone strikes Saudi gas facility in Jeddah amid Red Sea and Hormuz escalation"
+        },
+        "summary": {
+          "zh": "沙特主导联军证实，胡塞武装周日出动无人机袭击沙特红海重镇吉达的Khazeen燃气公司液化石油气设施，报复联军此前空袭也门拉斯伊萨港。地区海运与能源基础设施遇袭外溢至沙特核心港口。",
+          "en": "The Saudi-led coalition said a Houthi drone struck Khazeen Gas Co.'s LPG facility in Jeddah on Sunday following coalition strikes on Ras Isa port, widening energy infrastructure attacks beyond Hormuz."
+        },
+        "body": {
+          "zh": "据[半岛电视台](https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility)、[路透社](https://www.reuters.com/3fec1b0a85a0/world/middle-east/saudi-led-coalition-says-houthi-drone-struck-gas-company-jeddah-2026-12-20/)与[Daily Sabah](https://www.dailysabah.com/world/mid-east/houthi-drone-hits-jeddah-gas-firm-while-tanker-blasts-rock-hormuz)报道，沙特主导的多国联军发言人图尔基·马利基（Turki al-Malki）周日证实，伊朗支持的也门胡塞武装使用无人机袭击了沙特红海沿岸城市吉达的Khazeen燃气公司设施。\n\n- **袭击目标与背景**：Khazeen燃气公司是沙特国家燃气与工业化公司（GASCO）全资子公司，运营全国多座液化石油气储存与充装设施。就在袭击数小时前，胡塞武装军事发言人叶海亚·萨雷亚警告称，为报复联军周六打击向也门拉斯伊萨港（Ras Isa）运送物资的三艘船只，胡塞将瞄准吉达等沙特红海港口并呼吁航运公司撤船。\n- **局势联动**：这是继上周五沙特吉赞配电站遇袭起火后，沙特能源与民生基础设施再遭打击。与此同时，霍尔木兹海峡持续面临油轮遇袭与美军封锁压力，中东两条核心能源航道正同步升温。",
+          "en": "A drone launched by Yemen's Iran-aligned Houthi rebels struck a liquefied petroleum gas facility operated by Khazeen Gas Co. in Saudi Arabia's Red Sea city of Jeddah on Sunday, the Saudi-led coalition confirmed, according to [Al Jazeera](https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility), [Reuters](https://www.reuters.com/3fec1b0a85a0/world/middle-east/saudi-led-coalition-says-houthi-drone-struck-gas-company-jeddah-2026-12-20/), and [Daily Sabah](https://www.dailysabah.com/world/mid-east/houthi-drone-hits-jeddah-gas-firm-while-tanker-blasts-rock-hormuz).\n\n- **Retaliatory cycle**: Khazeen is a wholly owned subsidiary of Saudi Arabia's National Gas and Industrialization Co. The strike came hours after Houthi spokesperson Yahya Saree warned shipping firms to leave Saudi Red Sea ports in retaliation for Saturday coalition strikes on three vessels near Yemen's Ras Isa fuel port.\n- **Wider energy strain**: Coalition spokesperson Turki al-Malki vowed a \"firm response\" after Friday's separate Houthi strike on a Jazan power station. The Jeddah hit extends maritime and energy disruption from the Strait of Hormuz into Saudi Arabia's western export corridor."
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/3fec1b0a85a0/world/middle-east/saudi-led-coalition-says-houthi-drone-struck-gas-company-jeddah-2026-12-20/",
+            "lang": "en"
+          },
+          {
+            "name": "Daily Sabah",
+            "url": "https://www.dailysabah.com/world/mid-east/houthi-drone-hits-jeddah-gas-firm-while-tanker-blasts-rock-hormuz",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      },
+      {
+        "id": "hezbollah-beirut-rally-fatal-shooting",
+        "originalLang": "en",
+        "title": {
+          "zh": "黎巴嫩真主党在贝鲁特举行数周来最大规模反政府集会，散场后枪击致1死多伤",
+          "en": "Hezbollah holds largest Beirut anti-government rally in weeks; gunman kills one afterward"
+        },
+        "summary": {
+          "zh": "数千名真主党支持者周日在贝鲁特举行数周来最大规模反政府示威，凸显真主党与黎巴嫩政府的权力博弈加剧。数小时后一名枪手向返家示威者开火致1死多伤，嫌犯已落网但动机不明。",
+          "en": "Thousands of Hezbollah supporters staged their largest Beirut anti-government protest in weeks Sunday amid a deepening power struggle; hours later, a gunman fired on departing protesters, killing one."
+        },
+        "body": {
+          "zh": "据[美联社](https://apnews.com/article/hezbollah-lebanon-beirut-israel-1a1f0f8a5976e4c25bc5ad5976f13bb8)报道，数千名黎巴嫩真主党支持者12月20日从全国各地涌入贝鲁特市中心，举行数周以来规模最大的反政府抗议集会。当前真主党与黎巴嫩政府围绕国家权力与安全主导权的博弈正不断升级。\n\n- **暴力插曲**：集会结束数小时后，部分示威者正在返家途中遭一名枪手开火袭击，造成1人死亡、数人受伤。\n- **紧张局势**：黎巴嫩安全部门已逮捕该名枪手，但其身份与作案动机尚未公布。尽管目前尚不清楚枪击是否与集会直接相关，但在政治与教派高度分裂的黎巴嫩，此案已引发局势进一步失控的担忧。",
+          "en": "Thousands of supporters of the Lebanese militant group Hezbollah streamed into central Beirut on Sunday for their largest anti-government demonstration in weeks as a power struggle with the Lebanese government intensifies, the [Associated Press](https://apnews.com/article/hezbollah-lebanon-beirut-israel-1a1f0f8a5976e4c25bc5ad5976f13bb8) reported.\n\n- **Deadly aftermath**: Hours after the rally, a gunman opened fire on protesters heading home, killing one person and wounding several others.\n- **Rising tensions**: Authorities arrested the shooter, whose identity and motive remain unknown. While it was unclear whether the shooting was directly tied to the protest, the bloodshed heightened fears of boiling domestic tensions in deeply divided Lebanon."
+        },
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/hezbollah-lebanon-beirut-israel-1a1f0f8a5976e4c25bc5ad5976f13bb8",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "russia-zaporizhzhia-strikes-canada-ukraine-aid",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：俄军炮击扎波罗热致至少4死逾4万户断电，加拿大承诺向乌提供31.5亿美元预算援助",
+          "en": "Update: Russian strikes kill 4 in Zaporizhzhia as Canada pledges $3.15B for Ukraine's 2027 budget"
+        },
+        "summary": {
+          "zh": "俄军周日炮击乌克兰扎波罗热致至少4死65伤、逾4万户断电，同日乌军动用约200架无人机与导弹袭击克里米亚刻赤大桥；另据泽连斯基宣布，加拿大将提供31.5亿美元支持乌克兰2027年财政预算。",
+          "en": "Russian shelling killed at least four and wounded 65 in Zaporizhzhia, cutting power to 40,000+ households as Kyiv hit Crimea's Kerch Bridge; separately, Canada pledged $3.15B for Ukraine's 2027 budget."
+        },
+        "body": {
+          "zh": "尽管近期美俄乌围绕节日停火释放试探信号，前线互袭仍在加剧。据[美联社](https://apnews.com/article/russia-ukraine-war-zaporizhzhia-kerch-bridge-1c1816ac9e0dcea2b2d802c692d835bd)报道，俄军12月20日对乌克兰南部城市扎波罗热发动猛烈打击，造成至少4人死亡、65人受伤，一座变电站受损并导致超过4万户家庭断电；同期乌军对克里米亚刻赤大桥发起约200架无人机与导弹协同打击。\n\n- **新财政援乌**：同日，乌克兰总统泽连斯基宣布，加拿大将向乌克兰提供约31.5亿美元（约合29.5亿欧元）的财政预算支持，用于保障2027年国家预算运转，使加拿大战时对乌预算援助总额突破60亿美元（[Kyiv Independent](https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/)）。",
+          "en": "Despite tentative holiday ceasefire diplomacy, cross-border strikes intensified on Dec. 20. According to the [Associated Press](https://apnews.com/article/russia-ukraine-war-zaporizhzhia-kerch-bridge-1c1816ac9e0dcea2b2d802c692d835bd), Russian shelling on the southern Ukrainian city of Zaporizhzhia killed at least four people, wounded 65, and damaged a power substation, leaving more than 40,000 households without electricity, as Ukraine launched roughly 200 drones and missiles at Crimea's Kerch Bridge.\n\n- **New Canadian aid**: Separately, President Volodymyr Zelenskyy announced that Canada will provide $3.15 billion (€2.95 billion) to support Ukraine's 2027 state budget, bringing Ottawa's total wartime budget assistance above $6 billion ([Kyiv Independent](https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/))."
+        },
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/russia-ukraine-war-zaporizhzhia-kerch-bridge-1c1816ac9e0dcea2b2d802c692d835bd",
+            "lang": "en"
+          },
+          {
+            "name": "Kyiv Independent",
+            "url": "https://kyivindependent.com/canada-to-provide-3-15-billion-to-help-support-ukraines-2027-budget-zelensky-says/",
+            "lang": "en"
+          }
+        ],
+        "thread": "ukraine-talks"
+      }
+    ],
+    "business": [
+      {
+        "id": "openai-lenders-shorten-chip-backed-loans",
+        "originalLang": "en",
+        "title": {
+          "zh": "金融时报：债权人担忧OpenAI偿债能力，要求将AI芯片抵押贷款期限从5年压至3年",
+          "en": "FT: Lenders tighten OpenAI credit, pushing AI chip-backed loan terms down from 5 to 3 years"
+        },
+        "summary": {
+          "zh": "英国《金融时报》披露，因担忧OpenAI今年预计亏损达450亿美元且缺乏主流信用评级，部分债权人要求将其芯片抵押贷款期限由5年压缩至3年，与已IPO并坐拥公开市场融资渠道的Anthropic形成鲜明反差。",
+          "en": "The Financial Times reports lenders are pushing OpenAI's chip-backed loan maturities down from five years to three amid projected $45B 2026 losses and no major credit rating, widening its funding gap with public rival Anthropic."
+        },
+        "body": {
+          "zh": "据[亚洲经济（援引英国《金融时报》12月20日报道）](https://view.asiae.co.kr/en/article/world-general/2026122100480442488)与[The Specialty News](https://thespecialtynews.com/article/openai-lenders-cut-chip-loans-to-three-years)披露，在OpenAI推迟IPO且巨额算力开支持续攀升背景下，信贷市场对其偿债能力的担忧正在升温。\n\n- **贷款条件收紧**：近期融资谈判中，部分机构要求将通常为5年的AI芯片抵押贷款期限缩短至最低3年；私募信贷管理人更要求在芯片租赁协议到期前全额偿还本金。\n- **烧钱压力与评级短板**：OpenAI计划在2030年前向芯片、算力与基建投入6000亿美元。截至今年9月底其现金及等价物约1300亿美元，但2026年全年亏损预计高达450亿美元。由于缺乏主流评级机构信用评级，OpenAI难以发行低成本公司债，只能依赖更高成本的私募与资产抵押融资。\n- **与Anthropic分化加剧**：一位投资人直言OpenAI“必须证明营收加速增长，否则就得出售算力资源”。相比之下，竞争对手Anthropic已成功上市并募资逾千亿美元，目前正与黑石、阿波罗和高盛洽谈170亿美元英伟达芯片融资。",
+          "en": "Growing doubts over OpenAI's debt-servicing capacity are prompting lenders to tighten financing terms on AI hardware loans, the Financial Times reported on Dec. 20, as summarized by [The Asia Business Daily](https://view.asiae.co.kr/en/article/world-general/2026122100480442488) and [The Specialty News](https://thespecialtynews.com/article/openai-lenders-cut-chip-loans-to-three-years).\n\n- **Shorter maturities**: In recent talks, some lenders have pushed to cut typical five-year chip-backed loans down to as little as three years, while private credit managers have demanded full principal repayment by the time underlying chip leases expire.\n- **Cash burn vs. capital access**: OpenAI plans $600 billion in chips and compute infrastructure spending through 2030. It held roughly $130 billion in cash at the end of September but faces projected 2026 losses of about $45 billion. Without a rating from a major credit agency, it cannot easily tap cheaper corporate bond markets.\n- **Widening gap with Anthropic**: With OpenAI's IPO postponed, one investor warned it must \"either prove that its revenue growth is accelerating or sell off computing resources.\" Newly public rival Anthropic, by contrast, has raised over $100 billion and is negotiating a $17 billion Nvidia chip financing package."
+        },
+        "sources": [
+          {
+            "name": "The Asia Business Daily (citing FT)",
+            "url": "https://view.asiae.co.kr/en/article/world-general/2026122100480442488",
+            "lang": "en"
+          },
+          {
+            "name": "The Specialty News",
+            "url": "https://thespecialtynews.com/article/openai-lenders-cut-chip-loans-to-three-years",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "anthropic-joins-nasdaq-100-dec-21",
+        "originalLang": "en",
+        "title": {
+          "zh": "Anthropic今起正式纳入纳斯达克100指数，摩根大通估测带来127亿美元被动资金流入",
+          "en": "Anthropic joins Nasdaq-100 Index before Monday open, drawing estimated $12.7B passive inflows"
+        },
+        "summary": {
+          "zh": "纳斯达克100指数年度调整于美东时间12月21日开盘前生效，市值刚突破2万亿美元的Anthropic（ANT）借快速纳入机制入列。摩根大通测算，跟踪该指数的被动基金将带来约127亿美元买盘。",
+          "en": "Anthropic (Nasdaq: ANT) enters the Nasdaq-100 before Monday's Dec. 21 open under fast-entry rules following its $2T milestone, with JPMorgan estimating $12.7 billion in passive index-fund inflows."
+        },
+        "body": {
+          "zh": "据[纳斯达克官方公告](https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december)、[CNBC](https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html)与[StockAnalysis](https://stockanalysis.com/news/anthropic-nasdaq-100-confirmed-december-21/)消息，纳斯达克100指数年度成分股调整于美东时间12月21日（周一）开盘前正式生效，Anthropic（代码：ANT）通过面向新上市巨头的“快速纳入（Fast Entry）”规则跻身成分股。\n\n- **资金与权重影响**：摩根大通估算，随着QQQ等跟踪纳斯达克100的ETF与指数基金完成调仓，Anthropic将获得约127亿美元的被动买盘。就在上周五收盘，Anthropic市值首次站上2万亿美元大关，跻身全球第七大上市公司。",
+          "en": "Anthropic (Nasdaq: ANT) officially enters the Nasdaq-100 Index prior to the U.S. market open on Monday, Dec. 21, coinciding with the benchmark's annual reconstitution under fast-entry provisions for newly listed mega-caps, according to [Nasdaq](https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december), [CNBC](https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html), and [StockAnalysis](https://stockanalysis.com/news/anthropic-nasdaq-100-confirmed-december-21/).\n\n- **Index flows**: JPMorgan estimates the addition will generate roughly $12.7 billion in passive inflows from ETFs and funds tracking the Nasdaq-100. The milestone follows Anthropic's first close above a $2 trillion market capitalization on Friday."
+        },
+        "sources": [
+          {
+            "name": "Nasdaq",
+            "url": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
+            "lang": "en"
+          },
+          {
+            "name": "StockAnalysis",
+            "url": "https://stockanalysis.com/news/anthropic-nasdaq-100-confirmed-december-21/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "asia-markets-monday-rally-brent-90",
+        "originalLang": "en",
+        "title": {
+          "zh": "周一亚太股市高开延续反弹：澳股涨0.8%，布油站稳90.4美元、10年期美债收益率逼近5%",
+          "en": "Asia-Pacific stocks open Monday higher as Brent holds above $90.40 and 10-year Treasury nears 5%"
+        },
+        "summary": {
+          "zh": "12月21日周一早盘亚太市场承接美股三连阳势头，澳大利亚ASX 200高开0.8%报8862点，能源与金融领涨。受中东局势扰动，布伦特原油期货续涨0.4%至90.41美元，10年期美债收益率维持4.99%高位。",
+          "en": "Asia-Pacific equities opened higher Monday, Dec. 21, with Australia's ASX 200 up 0.8% to 8,862 on energy and financial gains, while Brent rose 0.4% to $90.41/bbl and 10-year U.S. Treasury yields hovered at 4.99%."
+        },
+        "body": {
+          "zh": "据[澳大利亚广播公司（ABC News）](https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310)周一早盘实时行情，受美股上周五连涨三日（标普500涨1.5%、纳指涨1.9%）带动，亚太市场新一周开局走强。\n\n- **股债汇商快照**：澳大利亚S&P/ASX 200指数早盘高开0.8%至8862点，全线板块飘红，能源、公用事业及金融股领涨；现货黄金平盘报3657美元/盎司；比特币微跌0.5%报46153美元。\n- **原油与利率风险**：受胡塞袭击沙特吉达燃气设施及霍尔木兹海峡持续紧张影响，布伦特原油期货续涨0.4%至90.41美元/桶，WTI报81.25美元/桶；10年期美债收益率维持4.99%关口，市场正静待本周三公布的美国核心PCE通胀数据。",
+          "en": "Asia-Pacific markets started the holiday-shortened week on the front foot Monday, Dec. 21, following Wall Street's third straight advance on Friday (S&P 500 +1.5%, Nasdaq +1.9%), according to [ABC News](https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310).\n\n- **Market snapshot**: Australia's ASX 200 opened 0.8% higher at 8,862 with broad gains led by energy, utilities, and financials. Spot gold was flat at $3,657/oz and Bitcoin slipped 0.5% to $46,153.\n- **Energy and yields**: Brent crude futures edged up 0.4% to $90.41/bbl amid renewed Middle East energy strikes (WTI at $81.25), while the 10-year U.S. Treasury yield held at 4.99% ahead of Wednesday's U.S. PCE inflation release."
+        },
+        "sources": [
+          {
+            "name": "ABC News",
+            "url": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "visionox-hefei-gen86-amoled-vip-lit",
+        "originalLang": "zh",
+        "title": {
+          "zh": "全球首条无FMM第8.6代AMOLED产线在合肥点亮，维信诺总投资550亿元剑指中尺寸屏",
+          "en": "Visionox lights up world's first FMM-free Gen 8.6 AMOLED line in Hefei with ¥55B investment"
+        },
+        "summary": {
+          "zh": "维信诺12月20日在合肥点亮全球首条搭载无FMM（ViP）技术的第8.6代AMOLED生产线，总投资550亿元、设计月产能3.2万片玻璃基板，并同步向品牌交付中尺寸产品，以光刻工艺绕开传统金属掩模版路线。",
+          "en": "Visionox lit up the world's first FMM-free (ViP) Gen 8.6 AMOLED line in Hefei on Dec. 20, a ¥55B facility rated at 32,000 glass substrates per month, while delivering its first mid-size ViP displays."
+        },
+        "body": {
+          "zh": "据[中国新闻网](https://www.chinanews.com.cn/cj/2026/12-20/10752127.shtml)与[新浪财经](https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeuwis3484110.shtml)报道，12月20日，维信诺在安徽合肥新站高新区举行ViP中尺寸产品交付暨第8.6代AMOLED生产线点亮仪式。该项目总投资550亿元人民币，设计月产能3.2万片玻璃基板，是合肥新型显示产业单体投资最大的项目，计划2027年量产出货。\n\n- **技术路径突破**：产线采用维信诺自主研发的ViP技术，通过半导体光刻工艺实现RGB像素图形化，摆脱了传统OLED蒸镀中对精细金属掩模版（FMM）的依赖，可有效规避大尺寸基板下的掩模形变、像素对位偏移与混色瓶颈。\n- **商用进展**：中国科学院院士曹镛评价该路线“绕开了别人定义了几十年的工艺路线”。继今年一季度穿戴产品量产、9月叠层OLED商用后，维信诺同日向笔记本品牌“机械革命”交付ViP中尺寸产品，加速向平板、笔电与车载显示渗透。",
+          "en": "Visionox lit up the world's first Gen 8.6 AMOLED production line using FMM-free ViP technology in Hefei, Anhui province, on Dec. 20, according to [China News Service](https://www.chinanews.com.cn/cj/2026/12-20/10752127.shtml) and [Sina Finance](https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeuwis3484110.shtml). Backed by a ¥55 billion ($7.6B) investment and a designed capacity of 32,000 glass substrates per month, it is Hefei's largest single display project and targets mass production in 2027.\n\n- **Process shift**: Rather than relying on fine metal masks (FMM) used in conventional OLED evaporation, Visionox's ViP process patterns RGB pixels via photolithography—avoiding mask sagging, alignment drift, and color mixing on large substrates.\n- **Commercial rollout**: Alongside the lighting ceremony, Visionox delivered mid-size ViP panels to laptop brand MECHREVO, extending the technology from wearables into notebooks, tablets, and automotive displays."
+        },
+        "sources": [
+          {
+            "name": "中国新闻网",
+            "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752127.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "新浪财经",
+            "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeuwis3484110.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "mofcom-2027-domestic-demand-trade-in",
+        "originalLang": "zh",
+        "title": {
+          "zh": "商务部部署2027年重点任务：优化消费品以旧换新政策，适当扩大进口促贸易平衡",
+          "en": "China's Commerce Ministry sets 2027 priorities: optimize trade-in subsidies and expand imports"
+        },
+        "summary": {
+          "zh": "商务部党组扩大会议12月20日在京召开，明确2027年将扩大内需与就业优先摆在突出位置，推动消费扩容提质、优化以旧换新政策，培育银发经济与体验消费，同时适当扩大进口、稳步扩大服务业开放。",
+          "en": "At a Dec. 20 leadership meeting, China's Ministry of Commerce prioritized domestic demand and jobs for 2027—pledging to optimize consumer trade-in policies, grow the silver economy, and moderately expand imports."
+        },
+        "body": {
+          "zh": "据[商务部新闻办公室](https://www.mofcom.gov.cn/xwfb/bldhd/art/2026/art_8ea8f809833a400b9573ee7fc021f329.html)与[财联社](https://www.cls.cn/detail/2567091)12月20日晚发布的消息，商务部党组书记、部长王文涛主持召开部党组扩大会议，总结“十五五”开局之年工作并部署2027年商务领域重点任务。\n\n- **促消费与扩内需**：会议强调把实施扩大内需战略和就业优先战略摆在突出位置，推动消费扩容提质，优化消费品以旧换新政策，实施零售业创新提升工程，加快培育银发经济、体验消费、文旅康养、家政服务等消费新增长点。\n- **稳外贸与自主开放**：会议提出扩大高水平自主开放，深入实施贸易投资一体化战略，健全海外综合服务体系，适当扩大进口促进贸易平衡发展，大力发展服务贸易、绿色贸易和数字贸易，稳步扩大服务业开放。",
+          "en": "China's Ministry of Commerce held an expanded Party leadership meeting chaired by Minister Wang Wentao on Dec. 20 to map out 2027 policy priorities following the opening year of the 15th Five-Year Plan, per the [Ministry of Commerce](https://www.mofcom.gov.cn/xwfb/bldhd/art/2026/art_8ea8f809833a400b9573ee7fc021f329.html) and [CLS](https://www.cls.cn/detail/2567091).\n\n- **Consumption push**: The ministry vowed to place expanding domestic demand and prioritizing employment front and center—optimizing consumer goods trade-in subsidies, upgrading retail, and cultivating growth areas including the silver economy, experiential consumption, cultural tourism, and domestic services.\n- **Trade and opening**: Officials also pledged to moderately expand imports to promote balanced trade, grow services, green, and digital trade, and steadily widen market access in the services sector."
+        },
+        "sources": [
+          {
+            "name": "商务部新闻办公室",
+            "url": "https://www.mofcom.gov.cn/xwfb/bldhd/art/2026/art_8ea8f809833a400b9573ee7fc021f329.html",
+            "lang": "zh"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2567091",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "beijing-humanoid-tianyi-3-3b-ecosystem",
+        "originalLang": "zh",
+        "title": {
+          "zh": "北京人形机器人创新中心发布量产轮式新品“天轶3.0”，同步启动五年30亿元生态扶持",
+          "en": "Beijing Humanoid Robot Center unveils mass-production 'Tianyi 3.0' and ¥3B 5-year ecosystem plan"
+        },
+        "summary": {
+          "zh": "北京人形机器人创新中心发布面向工业制造与物流仓储的量产级轮式人形机器人“天轶3.0”，单臂负载11公斤、具备千小时级无故障能力；同场启动五年投入30亿元的“共生计划”赋能产业链与高校。",
+          "en": "Beijing Humanoid Robot Innovation Center launched its industrial wheeled humanoid 'Tianyi 3.0' (11 kg single-arm payload) alongside a ¥3 billion five-year ecosystem program supporting industry and universities."
+        },
+        "body": {
+          "zh": "据[澎湃新闻](https://www.thepaper.cn/newsDetail_forward_34743108)与[新浪财经](https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvq5561515.shtml)报道，北京人形机器人创新中心在亦庄全球生态大会上正式发布量产级轮式人形机器人新品“天轶3.0”，并推出大规模产业生态扶持计划。\n\n- **面向干活落地**：“天轶3.0”主打“为干活而生”，瞄准工业制造、物流仓储、电力运检等实际作业场景，具备23个自由度、2米作业覆盖半径、单臂11公斤负载以及千小时级无故障运行能力。\n- **30亿生态扶持**：中心同步启动“共生计划”，计划未来五年投入30亿元生态资源，覆盖产业、学术、开发者与标准四大圈层，首年投入2亿元面向高校提供千台机器人本体以加速应用开发。",
+          "en": "The Beijing Humanoid Robot Innovation Center unveiled its mass-production wheeled humanoid robot \"Tianyi 3.0\" at its global ecosystem conference in Beijing's Yizhuang alongside a major industry support plan, according to [The Paper](https://www.thepaper.cn/newsDetail_forward_34743108) and [Sina Finance](https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvq5561515.shtml).\n\n- **Built for real work**: Targeted at industrial manufacturing, warehousing, and power-grid inspection, Tianyi 3.0 features 23 degrees of freedom, a 2-meter working reach, an 11-kilogram single-arm payload, and thousand-hour-class reliability.\n- **¥3B ecosystem fund**: The center also launched a five-year, ¥3 billion \"Symbiosis Plan\" spanning industry, academia, developers, and standards—starting with ¥200 million in year one to supply 1,000 robot bodies to universities."
+        },
+        "sources": [
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34743108",
+            "lang": "zh"
+          },
+          {
+            "name": "新浪财经",
+            "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvq5561515.shtml",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "openai-lenders-shorten-chip-backed-loans",
+        "angle": {
+          "zh": "对比OpenAI芯片抵押贷被压至3年与Anthropic今入纳指100迎127亿被动买盘，拆解AI军备竞赛如何从“模型对决”转向“融资成本对决”。",
+          "en": "Contrast OpenAI's tighter 3-year chip loans with Anthropic's $12.7B Nasdaq-100 inflows to unpack how the AI race is shifting from model quality to cost of capital."
+        }
+      },
+      {
+        "storyId": "huang-musk-backlash-anthropic-pretraining-block",
+        "angle": {
+          "zh": "黄仁勋与马斯克罕见齐批Anthropic封锁预训练研究：安全护栏与“过河拆桥”的界线在哪里？",
+          "en": "Huang and Musk's rare pile-on against Anthropic's Claude research block: where does AI safety end and ladder-pulling begin?"
+        }
+      },
+      {
+        "storyId": "visionox-hefei-gen86-amoled-vip-lit",
+        "angle": {
+          "zh": "550亿合肥产线点亮：维信诺如何用光刻ViP工艺绕开日韩主导几十年的FMM蒸镀路线，抢占笔电与车载中尺寸OLED？",
+          "en": "Inside Visionox's ¥55B Hefei line: how photolithographic ViP bypasses decades of FMM OLED dominance to target laptop and auto screens."
+        }
+      }
+    ]
+  }
+}

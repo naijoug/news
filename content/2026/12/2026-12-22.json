@@ -1,0 +1,419 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-22",
+  "lead": {
+    "zh": "美众议院全票通过AI芯片出口管制法案送交总统；星舰16飞成功回收V3助推器；OpenAI推出GPT-Ada早鸟计划；DeepSeek传将首推个人按量计费，香港证监会紧急应对13家券商遭袭。",
+    "en": "U.S. House passes AI chip curbs 331–0; Starship Flight 16 catches its V3 booster; OpenAI unveils GPT-Ada via Voyager; DeepSeek eyes pay-as-you-go consumer pricing as HK SFC acts on 13-broker hack."
+  },
+  "am": {
+    "tech": [
+      {
+        "id": "house-passes-ai-chip-export-bill-331-0",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "zh": "更新：美众议院331比0全票通过AI芯片出口管制一揽子法案，送交特朗普签署",
+          "en": "Update: U.S. House passes AI chip export control package 331–0, sending bill to Trump"
+        },
+        "summary": {
+          "zh": "继参议院前一日一致通过后，美国众议院12月21日以331比0全票通过《出口管制现代化法案》，捆绑芯片追踪与设备限制条款并送交白宫；同日英伟达CEO黄仁勋致信员工致歉。",
+          "en": "Following Sunday's unanimous Senate vote, the U.S. House voted 331–0 on Dec. 21 to pass the Export Controls Modernization Act, sending veto-proof AI chip restrictions and tracking mandates to Trump's desk."
+        },
+        "body": {
+          "zh": "美国国会两院在48小时内迅速完成涉华AI芯片立法程序。众议院周一以331票赞成、0票反对的压倒性结果通过《出口管制现代化法案》（Export Controls Modernization Act），将此前分立的《AI监督法案》（AI Overwatch Act）、《MATCH法案》与《芯片安全法案》（Chip Security Act）打包提交总统签署。\n\n- **核心条款**：限制向中国等对手出口先进AI芯片，强制要求对高端芯片植入位置验证与防走私追踪机制，并推动盟友同步收紧半导体制造设备出口管制，同时压缩行政部门单方面放宽对华芯片出口的空间。\n- **立法背景**：英伟达CEO黄仁勋近期在国会就芯片走私作证并卷入个人丑闻风波，大幅加速了两党共识。同日黄仁勋向全体员工发出假期内部信，就个人失职深表歉意并承诺重塑信任。\n- **后续走向**：特朗普尚未表态是否签署该法案，但参众两院全票通过的票型已具备推翻总统否决的法定多数（veto-proof）。",
+          "en": "Both chambers of Congress wrapped up sweeping AI semiconductor legislation within 48 hours. On Monday, the House passed the Export Controls Modernization Act by a 331–0 vote, bundling the AI Overwatch Act, the MATCH Act, and the Chip Security Act into a single package headed to President Trump's desk.\n\n- **Key provisions**: The legislation restricts exports of advanced AI chips to China and other adversaries, mandates chip-tracking technology to curb smuggling, presses U.S. allies to align controls on chipmaking equipment, and narrows executive discretion over China chip sales.\n- **Political catalyst**: Momentum surged after Nvidia CEO Jensen Huang testified on chip diversion and faced fallout from a personal scandal linked to suspected Chinese intelligence ties. In a holiday email to staff Monday, Huang expressed deep regret over his personal failings and pledged to earn back trust.\n- **What's next**: Trump has not indicated whether he will sign the bill, though unanimous passage in both chambers gives Congress a veto-proof margin."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+            "lang": "en"
+          },
+          {
+            "name": "NPR",
+            "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+            "lang": "en"
+          },
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.com/news/articles/ckq66r34m9z0o",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "spacex-starship-flight-16-booster-catch",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：SpaceX星舰第16次试飞顺利升空，首次用“筷子”塔臂回收V3助推器",
+          "en": "Update: SpaceX launches Starship Flight 16, catches first V3 Super Heavy booster"
+        },
+        "summary": {
+          "zh": "在周末因推进剂泄漏推迟一天后，星舰第16次试飞于美中时间21日15时13分升空，成功回收首枚V3版超重助推器并部署24颗星链V3卫星，飞船将于22日尝试塔臂回收。",
+          "en": "A day after a pad leak scrub, Starship Flight 16 lifted off Dec. 21 at 3:13 p.m. CT, achieving the first V3 Super Heavy tower catch and deploying 24 Starlink V3 satellites ahead of a Dec. 22 ship catch attempt."
+        },
+        "body": {
+          "zh": "在修复发射台推进剂泄漏问题后，SpaceX于美国中部时间12月21日下午3时13分从得州星港（Starbase）2号发射台成功发射星舰第16次试飞任务（Flight 16）。\n\n- **助推器回收**：起飞约6分半钟后，首枚V3版本超重型助推器（Booster 23）精准返回发射台，由发射塔机械臂稳稳捕获，创下V3助推器首次回收纪录。\n- **在轨部署**：上级飞船（Ship 43）顺利进入约275公里高度轨道，并成功释放24颗星链V3卫星。\n- **双回收决战**：按计划，Ship 43将在轨滑行约22.5小时后，于美东时间12月22日下午2时45分左右重返大气层并尝试发射塔臂捕获。若成功，这将成为人类历史上首次实现轨道级运载火箭两级全回收。",
+          "en": "After resolving Sunday's launchpad propellant leak, SpaceX launched Starship Flight 16 from Starbase Pad 2 in Texas at 3:13 p.m. CT on December 21.\n\n- **Booster milestone**: Roughly 6.5 minutes after liftoff, Booster 23—the first V3-variant Super Heavy booster—returned to the pad and was caught by the launch tower's chopstick arms, marking the first recovery of a V3 booster.\n- **Payload deployed**: Upper stage Ship 43 reached a 275 km orbit and deployed 24 Starlink V3 satellites.\n- **Double-catch test**: After coasting in orbit for about 22.5 hours, Ship 43 is scheduled to attempt its own tower catch around 2:45 p.m. EST on December 22, which would mark the first full recovery of an orbital launch system."
+        },
+        "sources": [
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/spacex-starship-elon-musk-rocket-74ddebe477905fd61b3e78effe7e0a41",
+            "lang": "en"
+          },
+          {
+            "name": "Space.com",
+            "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "openai-voyager-program-gpt-ada",
+        "originalLang": "en",
+        "title": {
+          "zh": "OpenAI推出“Voyager”早鸟合作计划，携未发布前沿模型GPT-Ada瞄准芯片与底层优化",
+          "en": "OpenAI launches Voyager early-access program featuring unreleased frontier model GPT-Ada"
+        },
+        "summary": {
+          "zh": "OpenAI 12月21日启动Voyager计划，向AMD、Shopify、Epic Games等首批合作伙伴开放未公开发布的模型GPT-Ada，其在RISC-V芯片设计与内核优化中表现突出，网络安全评级达“关键”级。",
+          "en": "OpenAI unveiled Voyager on Dec. 21, granting partners including AMD, Shopify, Epic Games, and Datadog early access to unreleased model GPT-Ada, which posted major gains in chip design and kernel optimization."
+        },
+        "body": {
+          "zh": "OpenAI于12月21日正式宣布推出企业与科研早鸟计划“Voyager”，向精选机构提前开放尚未公开发布的前沿模型，首发模型为以计算机先驱阿达·洛夫莱斯命名的 **GPT-Ada**。\n\n- **技术突破**：OpenAI披露，GPT-Ada在芯片设计中实现较基准RISC-V核心5.0倍的吞吐量提升，并在GPU内核优化上带来逾30%的吞吐收益，同时覆盖游戏开发与机器人任务。\n- **首批伙伴与接入**：AMD、Shopify、Epic Games与Datadog位列首批合作名单；模型通过Codex及OpenAI API提供，按具体应用场景定制计费。\n- **安全评级**：在OpenAI《准备度框架》下，GPT-Ada的网络安全能力被划为“关键（Critical）”级别，生物与化学能力为“高（High）”级别，这也是其暂仅限受控伙伴接入的重要原因。",
+          "en": "On December 21, OpenAI announced Voyager, an early-access program giving vetted enterprises and research organizations controlled access to unreleased frontier models, debuting with **GPT-Ada**—named after computing pioneer Ada Lovelace.\n\n- **Benchmark breakthroughs**: OpenAI reported that GPT-Ada achieved 5.0× throughput over reference RISC-V cores in chip design and delivered over 30% throughput gains in kernel optimization, alongside advances in game development and robotics.\n- **Partners and access**: Initial partners include AMD, Shopify, Epic Games, and Datadog. GPT-Ada is accessible via Codex and the OpenAI API with use-case-based pricing.\n- **Safety classification**: Under OpenAI's Preparedness Framework, GPT-Ada is rated \"Critical\" for cybersecurity capabilities and \"High\" for biological and chemical capabilities, underscoring why rollout is restricted to supervised partners."
+        },
+        "sources": [
+          {
+            "name": "OpenAI",
+            "url": "https://openai.com/index/voyager/",
+            "lang": "en"
+          },
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "hormuz-tanker-strikes-irgc-iran-blackout-shutdown",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "zh": "更新：霍尔木兹周边再有多艘商船遇袭，伊朗革命卫队誓言破封锁、国内第三次全国停工节电",
+          "en": "Update: More tankers hit near Hormuz as IRGC vows to break blockade and Iran orders shutdown"
+        },
+        "summary": {
+          "zh": "霍尔木兹海峡周边至少四艘商船遇袭，含一艘在阿曼苏哈尔以北8海里中弹油轮；伊朗革命卫队宣称将发起多维度反封锁行动，伊朗政府同时下令22日全国公署停班以应对日均1.3亿立方米燃气缺口。",
+          "en": "At least four commercial vessels have been struck near the Strait of Hormuz, including a tanker north of Sohar, Oman, as the IRGC vows a multifaceted operation to break the U.S. blockade and Iran shuts government offices Dec. 22 to save fuel."
+        },
+        "body": {
+          "zh": "霍尔木兹海峡海上对抗在12月21日进一步升级，能源运输与伊朗本土民生同步承压。\n\n- **商船遇袭与反封锁威胁**：英国海上贸易行动办公室（UKMTO）与航运监测显示，海峡周边近期至少有四艘商船遭抛射物袭击，包括周一在阿曼苏哈尔（Sohar）以北8海里处中弹的一艘油轮，船员安全但船体受损待评估。伊朗伊斯兰革命卫队发言人莫赫比宣称，已规划“多维度行动”以打破美军对伊朗港口的海上封锁；美军中央司令部则称封锁已迫使174艘船只改道。\n- **国内能源告急**：受战火损毁天然气基础设施及冬季严寒叠加影响，伊朗面临日均约1.3亿立方米天然气缺口。伊朗政府下令12月22日全国政府机关停班——这是今冬第三次全国性节电停工，多地学校同步推迟上课。\n- **市场联动**：海上袭船与封锁对峙持续推高风险溢价，布伦特原油周一再度站上90美元上方。",
+          "en": "Maritime hostilities around the Strait of Hormuz intensified on December 21, straining both Gulf shipping lanes and Iran's domestic energy grid.\n\n- **Vessel strikes and blockade standoff**: At least four commercial ships have been struck near the strait in recent days, including a tanker hit by a projectile 8 nautical miles north of Sohar, Oman, on Monday; crews were reported safe while damage is assessed. IRGC spokesman Brig. Gen. Mohebbi vowed a \"multifaceted operation\" to break the U.S. naval blockade, which CENTCOM says has redirected 174 vessels.\n- **Domestic energy crunch**: Facing war-damaged gas infrastructure and a 130-million-cubic-meter daily fuel shortfall, Iran ordered government offices closed nationwide on Tuesday, December 22—its third winter shutdown to conserve energy.\n- **Market impact**: Escalating shipping risks kept oil prices elevated, with Brent crude holding above $90 a barrel."
+        },
+        "sources": [
+          {
+            "name": "ABC News",
+            "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+            "lang": "en"
+          },
+          {
+            "name": "The National",
+            "url": "https://www.thenationalnews.com/news/gulf/2026/12/21/iran-shuts-government-offices-again-as-war-hit-energy-supplies-come-under-strain/",
+            "lang": "en"
+          },
+          {
+            "name": "Lianhe Zaobao",
+            "url": "https://www.zaobao.com.sg/en/news/world/attacks-ships-middle-east-drive-oil-prices-iran-orders-another-shutdown-save-energy",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "israel-pm-eisenkot-trump-mar-a-lago-iran-gaza",
+        "originalLang": "en",
+        "title": {
+          "zh": "以色列新总理埃森科特赴海湖庄园首晤特朗普，聚焦伊朗核设施与加沙18个月解除哈马斯武装",
+          "en": "Israeli PM Eisenkot meets Trump at Mar-a-Lago on Iran's nuclear program and Gaza plan"
+        },
+        "summary": {
+          "zh": "接替内塔尼亚胡出任总理的埃森科特12月21日在海湖庄园与特朗普闭门会谈约75至90分钟，重点协调处置伊朗440公斤浓缩铀并表态不靠单纯空袭更迭政权，同时承诺在18个月内解除哈马斯武装。",
+          "en": "In his first face-to-face meeting with Donald Trump since taking office, Israeli PM Gadi Eisenkot spent roughly 75–90 minutes at Mar-a-Lago coordinating on Iran's 440 kg uranium stockpile and committing to Trump's 20-point Gaza plan."
+        },
+        "body": {
+          "zh": "以色列新任总理加迪·埃森科特（Gadi Eisenkot）于美东时间12月21日下午5时抵达佛罗里达州海湖庄园，与美国总统特朗普举行就任以来首次面对面闭门会晤，时长约75至90分钟，会后随即乘机返以。\n\n- **伊朗核问题**：以色列总理办公室会前透露，双方将重点围绕瓦解伊朗核计划及潜在行动选项展开协调，优先处置伊朗约440公斤高浓缩铀库存；同时埃森科特团队明确指出，单靠空中打击无法实现伊朗政权更迭。\n- **加沙路线图**：在加沙问题上，埃森科特承诺推进特朗普提出的“20点和平计划”，提出在18个月内解除哈马斯武装，否则不排除动用武力，并同意重启巴勒斯坦警察培训等此前停滞的安排。",
+          "en": "Israeli Prime Minister Gadi Eisenkot met President Donald Trump at Mar-a-Lago at 5 p.m. local time on December 21 for roughly 75 to 90 minutes—his first in-person talks with Trump since replacing Benjamin Netanyahu—before flying straight back to Israel.\n\n- **Iran strategy**: Ahead of the talks, the prime minister's office said discussions centered on dismantling Iran's nuclear program, prioritizing its 440 kg of enriched uranium, while cautioning that the Iranian regime cannot be toppled from the air alone.\n- **Gaza framework**: Eisenkot committed to Trump's 20-point Gaza plan, pledging to disarm Hamas within 18 months—or resort to military force—and agreeing to restart stalled steps such as training Palestinian police forces."
+        },
+        "sources": [
+          {
+            "name": "CNN",
+            "url": "https://edition.cnn.com/2026/12/21/middleeast/eisenkot-trump-meeting-intl",
+            "lang": "en"
+          },
+          {
+            "name": "The Times of Israel",
+            "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-trump-meeting-will-focus-on-irans-nuclear-program-options-for-action-but-regime-cant-be-toppled-from-the-air-pms-office/",
+            "lang": "en"
+          },
+          {
+            "name": "The Jerusalem Post",
+            "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918905",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "europe-defense-firms-security-russia-hybrid-threats",
+        "originalLang": "en",
+        "title": {
+          "zh": "路透：防范俄罗斯混合威胁与暗杀阴谋，欧洲军工企业全面升级高管保镖与一次性手机安保",
+          "en": "Reuters: European defense firms ramp up bodyguards and burner phones over Russian hybrid threats"
+        },
+        "summary": {
+          "zh": "路透12月21日独家报道称，面对俄罗斯日益频繁的破坏、纵火与针对性暗杀威胁，欧洲多家军工企业正为高管配备贴身保镖、改用一次性手机并收紧工厂安防；同日波兰宣布挫败俄方指使的格但斯克纵火阴谋。",
+          "en": "European defense contractors are assigning bodyguards, issuing burner phones, and tightening plant security amid escalating Russian sabotage and assassination plots, Reuters reported Dec. 21, as Poland foiled a Russian-ordered arson plot in Gdansk."
+        },
+        "body": {
+          "zh": "随着俄乌战事外溢至欧洲后方供应链，欧洲防务工业正进入罕见的高戒备安保状态。路透社12月21日援引多名业内与情报人士披露，欧洲主要军工企业正大幅升级高管人身与通信防护，以应对俄罗斯策划的混合战争与暗杀风险。\n\n- **企业安保升级**：多家对乌供武的欧洲防务公司已为高管增配贴身保镖、启用一次性加密或非智能“一次性手机”（burner phones），并对兵工厂及研发设施实施更严格的背景审查与周界管控。\n- **最新破坏企图**：同日，波兰安全部门通报在北部港口城市格但斯克（Gdansk）挫败一起受俄罗斯指使的纵火阴谋。此前美情报机构亦刚评估塞尔维亚炸药厂爆炸疑与俄军情总局有关，令欧洲各国对军工基础设施的警惕持续攀升。",
+          "en": "As the war in Ukraine spills into Europe's industrial rear, major European defense contractors are adopting wartime-style personal and operational security measures, Reuters reported on December 21.\n\n- **Heightened precautions**: Companies supplying arms and ammunition to Ukraine have expanded executive protection with bodyguards, switched sensitive communications to burner phones, and tightened physical and personnel vetting around factories.\n- **Active sabotage plots**: The precautions come as Poland announced on Monday that authorities foiled a Russian-ordered arson plot in the port city of Gdansk, reinforcing European security warnings following U.S. intelligence assessments linking Russian military intelligence to recent munitions-plant sabotage."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/5f374b32b07b/business/aerospace-defense/bodyguards-burner-phones-european-defense-firms-step-up-security-over-russia-2026-12-21/",
+            "lang": "en"
+          },
+          {
+            "name": "Devdiscourse / Reuters",
+            "url": "https://www.devdiscourse.com/article/international/4024054-reuters-world-news-summary",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "anthropic-slides-nasdaq-100-debut-declaude",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：Anthropic纳入纳斯达克100首日盘中暴跌逾11%，收跌4.2%遭遇获利盘与“DeClaude”抵制夹击",
+          "en": "Update: Anthropic plunges up to 11.9% on Nasdaq-100 debut before closing down 4.2%"
+        },
+        "summary": {
+          "zh": "12月21日正式取代CoreWeave纳入纳斯达克100指数首日，Anthropic（NASDAQ: ANT）盘中一度重挫11.87%，终盘收跌4.2%报148.50美元，受此前六连涨33%后的获利了结及开发者抵制浪潮拖累。",
+          "en": "On its Dec. 21 debut in the Nasdaq-100 replacing CoreWeave, Anthropic (NASDAQ: ANT) fell as much as 11.87% intraday before paring losses to close down 4.2% at $148.50 amid profit-taking and 'DeClaude' developer backlash."
+        },
+        "body": {
+          "zh": "Anthropic（NASDAQ: ANT）在12月21日正式替代CoreWeave进入纳斯达克100指数，但指数纳入首日反而上演剧烈“利好出尽”行情。\n\n- **盘面表现**：在被动指数基金提前于上周完成建仓后，套利与获利资金周一集中兑现，打压Anthropic盘中一度大跌11.87%，创下今年11月上市以来最大单日盘中跌幅；尾盘买盘回流，最终收跌4.2%报148.50美元。\n- **双重压力**：一方面，该股在纳入前六个交易日已累计飙升33%、上市以来涨幅高达87%，估值高位兑现意愿强烈；另一方面，该公司宣布封锁Claude用于外部大模型预训练研究后，开源与开发者社区“DeClaude”抵制呼声持续发酵，加剧了市场情绪波动。",
+          "en": "Anthropic's formal entry into the Nasdaq-100 on December 21—replacing CoreWeave—turned into a sharp 'sell-the-news' session.\n\n- **Trading action**: After index-tracking funds front-loaded purchases ahead of Monday's open, heavy profit-taking sent Anthropic (NASDAQ: ANT) plunging as much as 11.87% intraday—its sharpest intraday drop since its November IPO—before buyers stepped in to pare losses to 4.2% at a $148.50 close.\n- **Twin headwinds**: The stock entered Monday up 33% over the prior six sessions and 87% post-IPO, leaving it vulnerable to consolidation. Sentiment was further dented by spreading \"DeClaude\" boycott calls among developers angered by Anthropic's decision to block Claude from being used for AI pretraining research."
+        },
+        "sources": [
+          {
+            "name": "New York Post",
+            "url": "https://nypost.com/2026/12/21/business/anthropic-shares-plunge-11-after-stock-joins-nasdaq-100-index/",
+            "lang": "en"
+          },
+          {
+            "name": "Quartz",
+            "url": "https://qz.com/anthropic-stock-slips-first-day-nasdaq-100-index-122126",
+            "lang": "en"
+          },
+          {
+            "name": "Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/anthropic-shares-sink-on-first-day-in-nasdaq-100-5098606",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "wall-street-four-day-rally-10y-yield-5pct",
+        "originalLang": "en",
+        "title": {
+          "zh": "美股四连阳创10月来最长连涨，10年期美债收益率突破5.01%、布油站稳90.6美元",
+          "en": "Wall Street posts fourth straight gain as 10-year Treasury yield tops 5.01% and Brent hits $90.61"
+        },
+        "summary": {
+          "zh": "美东时间12月21日，标普500涨0.66%报7349.16点，纳指涨0.52%报25017.28点，道指涨225点报49799.83点，实现10月以来最长四连阳；但10年期美债收益率升破5.01%，叠加中东油价高位，加息预期升温。",
+          "en": "U.S. equities logged their longest winning streak since October on Dec. 21—S&P 500 up 0.66% to 7,349.16, Nasdaq up 0.52% to 25,017.28, Dow up 225 points—even as the 10-year yield climbed to 5.01% and Brent settled at $90.61."
+        },
+        "body": {
+          "zh": "尽管长端利率突破关键心理关口且中东局势紧张，华尔街周一仍在科技股与年底交投氛围带动下延续反弹。\n\n- **三大指数**：标普500指数收涨0.66%，报7,349.16点，录得10月以来最长四日连涨；纳斯达克综合指数涨0.52%，收报25,017.28点；道琼斯工业平均指数上涨225点，收报49,799.83点，逼近5万点整数关口。\n- **债市与原油预警**：10年期美债收益率周一升至5.01%，反映市场对通胀黏性及美联储未来重启加息的担忧升温；布伦特原油受霍尔木兹海峡袭船事件推升，收涨0.7%至每桶90.61美元。",
+          "en": "Wall Street extended its pre-holiday climb on Monday despite higher borrowing costs and elevated geopolitical risk.\n\n- **Equity benchmarks**: The S&P 500 rose 0.66% to 7,349.16 for its fourth consecutive daily gain—its longest streak since October. The Nasdaq Composite added 0.52% to 25,017.28, while the Dow Jones Industrial Average gained 225 points to close at 49,799.83.\n- **Yields and crude**: The 10-year U.S. Treasury yield pushed up to 5.01%, stoking bets that persistent inflation could force the Federal Reserve to tighten further. Meanwhile, Brent crude climbed 0.7% to $90.61 a barrel on Middle East supply risks."
+        },
+        "sources": [
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "samsung-20-trillion-won-hbm4e-expansion",
+        "originalLang": "en",
+        "title": {
+          "zh": "韩媒：三星电子拟投至少20万亿韩元建HBM4E产线，剑指2027年3月率先量产",
+          "en": "Samsung reportedly plans $14.9B HBM4E DRAM expansion for March 2027 mass production"
+        },
+        "summary": {
+          "zh": "据《韩国经济新闻》披露，三星电子拟投入至少20万亿韩元（约149亿美元）在平泽P4、P5厂区新建HBM4E DRAM产线并改造部分P3产能，新增月产能最高达16万片，目标2027年3月启动量产。",
+          "en": "Samsung Electronics reportedly plans to invest at least ₩20 trillion (~$14.9B) to build HBM4E DRAM lines at its Pyeongtaek P4 and P5 fabs and convert part of P3, adding up to 160,000 wafers/month with a March 2027 mass-production target."
+        },
+        "body": {
+          "zh": "为抢占下一代AI高带宽内存赛道主导权，三星电子正酝酿大规模扩产。据《韩国经济新闻》（Hankyung）12月21日报道，三星计划投资至少20万亿韩元（约合149亿美元）布局HBM4E DRAM生产线。\n\n- **产能规划**：投资将集中于平泽P4与P5工厂新建产线，并同步改造部分P3既有产线，预计新增最高每月16万片1c制程DRAM晶圆产能，相当于在其2026年HBM总产能基础上再扩充约30%。\n- **量产节点**：报道称三星力争最早于2027年3月启动HBM4E量产，有望成为全球首家量产该代际产品的存储厂商。截至目前，三星电子尚未就此投资计划发表官方确认。",
+          "en": "Samsung Electronics is preparing a major capital push to lead the next generation of AI memory, according to a December 21 report by South Korea's Hankyung.\n\n- **Capacity scale**: The company plans to invest at least 20 trillion won (roughly $14.9 billion) to construct HBM4E DRAM production lines at its Pyeongtaek P4 and P5 fabs while converting part of P3, adding up to 160,000 wafers per month of 1c-process DRAM capacity—roughly 30% above its 2026 HBM output.\n- **Timeline**: Samsung aims to begin HBM4E mass production by March 2027, potentially becoming the first memory maker to do so. Samsung has not yet officially confirmed the investment plan."
+        },
+        "sources": [
+          {
+            "name": "SamMobile",
+            "url": "https://www.sammobile.com/news/samsung-plans-massive-hbm4e-memory-production-expansion-2027/",
+            "lang": "en"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2567878",
+            "lang": "zh"
+          },
+          {
+            "name": "东方财富网",
+            "url": "https://finance.eastmoney.com/a/202612213960293526.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "deepseek-pay-as-you-go-consumer-pricing",
+        "originalLang": "zh",
+        "title": {
+          "zh": "晚点：DeepSeek拟首次向普通用户收费，放弃包月改推“免费额度+按量计费”",
+          "en": "LatePost: DeepSeek to charge consumer users for first time via pay-as-you-go model"
+        },
+        "summary": {
+          "zh": "据晚点LatePost 12月21日报道，DeepSeek即将在网页与App端首次推出个人付费功能，默认保留免费额度，用完后用户可自选按量付费，费率参考API定价；官方暂未回应。",
+          "en": "DeepSeek plans to introduce consumer billing on its web and mobile apps for the first time using a pay-as-you-go model—rather than monthly subscriptions—aligned with API token rates once free quotas run out, LatePost reported Dec. 21."
+        },
+        "body": {
+          "zh": "据《晚点LatePost》12月21日报道，一直面向个人用户完全免费的DeepSeek，即将在网页端与App端首次上线付费功能，但并未效仿海外主流AI产品的包月订阅制，而是采取“免费额度+按量计费”模式。\n\n- **计费机制**：普通用户默认仍享有免费对话额度，用完后可自主选择是否开启按量付费，计费标准预计与DeepSeek现有API价格体系对齐。\n- **参考费率**：按官方API现行标准，Flash模型高峰时段每百万tokens输入2元、输出8元，Pro模型输入9元、输出27元，空闲时段半价。以单次简单对话测算，发送一句“Hi”成本约0.00018元。\n- **行业意义**：若落地，DeepSeek将成为国内头部通用大模型中率先以“云服务式按量计费”切入C端商业化的样本。截至发稿，DeepSeek尚未公布正式上线时间表，亦未对报道作出官方回应。",
+          "en": "DeepSeek is preparing to introduce paid consumer access on its web and mobile apps for the first time, opting for usage-based billing rather than monthly subscriptions, LatePost reported on December 21.\n\n- **Pricing structure**: Users will retain a default free quota and can opt into pay-as-you-go billing once it is exhausted, with rates expected to mirror DeepSeek's API pricing.\n- **Reference rates**: Under current API pricing, the Flash model charges 2 yuan per million input tokens and 8 yuan per million output tokens during peak hours, while the Pro model charges 9 yuan and 27 yuan, with 50% off-peak discounts—translating to roughly 0.00018 yuan for a simple greeting.\n- **Status**: DeepSeek has not yet released an official launch date or commented on the report."
+        },
+        "sources": [
+          {
+            "name": "东方财富网",
+            "url": "https://finance.eastmoney.com/news/1345,202612213960399310.html",
+            "lang": "zh"
+          },
+          {
+            "name": "IT之家",
+            "url": "https://www.ithome.com/1/045/360.htm",
+            "lang": "zh"
+          },
+          {
+            "name": "新浪财经",
+            "url": "https://finance.sina.cn/2026-12-22/detail-inkexwne8402068.d.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "hk-sfc-circulars-13-brokers-hack-unauthorized-trades",
+        "originalLang": "zh",
+        "title": {
+          "zh": "香港13家券商疑遭黑客利用IIS漏洞入侵涉资3582万港元，香港证监会连发三通函限期修补",
+          "en": "HK SFC issues urgent circulars after suspected hack hits 13 brokers for HK$35.8M"
+        },
+        "summary": {
+          "zh": "香港13家券商交易系统疑遭黑客借Microsoft IIS漏洞入侵，客户账户被盗买环球战略集团（8007.HK）约3582万港元；香港证监会12月21日连发三份通函，要求24日前完成系统修补并强化12小时上报机制。",
+          "en": "Thirteen Hong Kong brokers suffered roughly HK$35.82M in unauthorized client trades in Global Strategic Group (8007.HK) via a suspected Microsoft IIS flaw, prompting the SFC to issue three urgent Dec. 21 circulars mandating patches by Dec. 24."
+        },
+        "body": {
+          "zh": "香港金融业近日曝出罕见的跨券商网络安全入侵事件，监管部门12月21日紧急出手封堵漏洞。\n\n- **事件经过**：12月17日，鸿昇证券等多家香港持牌券商的互联网交易系统疑遭黑客利用Microsoft IIS服务器漏洞入侵，多个客户账户出现未经授权交易，集中买入港股环球战略集团（08007.HK），共波及13家券商、涉案总金额约3,582万港元。环球战略集团股份已于12月21日停牌。\n- **资金拦截**：其中2家券商已取消约765万港元异常交易，其余11家券商成功冻结合计约2,815万港元可疑款项（占未取消交易额约99.9%），并向联合财富情报组提交可疑交易报告。\n- **监管要求**：香港证监会12月21日连发三份通函，责令所有持牌法团须于12月24日前立即安装IIS安全修补程序，建立异常交易监控并在发现可疑交易后12小时内上报，同时同步收紧虚拟资产交易平台的网络安全防护。",
+          "en": "Hong Kong's securities regulator moved swiftly on December 21 after a coordinated cyber intrusion hit trading systems across more than a dozen local brokerages.\n\n- **Incident details**: On December 17, hackers allegedly exploited a Microsoft IIS vulnerability to compromise online trading systems at Hung Sing Securities and 12 other brokers, executing roughly HK$35.82 million in unauthorized client purchases concentrated in Global Strategic Group (8007.HK), whose shares were suspended on December 21.\n- **Funds frozen**: Two brokerages canceled about HK$7.65 million in trades, while the remaining 11 froze HK$28.15 million—roughly 99.9% of the uncanceled total—and filed suspicious transaction reports with Hong Kong's Joint Financial Intelligence Unit.\n- **Regulatory mandate**: The SFC issued three circulars on December 21 requiring all licensed firms to apply IIS security patches by December 24, report suspicious trades within 12 hours, and bolster cybersecurity across virtual-asset operations."
+        },
+        "sources": [
+          {
+            "name": "香港证监会 (SFC)",
+            "url": "https://apps.sfc.hk/edistributionWeb/gateway/TC/news-and-announcements/news/doc?refNo=26PR217",
+            "lang": "zh"
+          },
+          {
+            "name": "财新网",
+            "url": "https://finance.caixin.com/2026-12-21/102517553.html",
+            "lang": "zh"
+          },
+          {
+            "name": "香港文汇报",
+            "url": "https://www.wenweipo.com/a/202612/22/AP6b29918de4b028ec0198f8ce.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "csrc-crackdown-ai-illegal-stock-picking",
+        "originalLang": "zh",
+        "title": {
+          "zh": "中国证监会科技监管司：依法严打利用AI非法荐股、造谣及违法交易，推进金融高质量数据集建设",
+          "en": "CSRC vows crackdown on AI-driven illegal stock picking, misinformation, and unlawful trading"
+        },
+        "summary": {
+          "zh": "证监会科技监管司副司长刘铁斌12月21日表态，将依法严打利用AI非法荐股、编造传播虚假信息及违法交易等乱象，同时推动行业高质量数据集与共享知识库建设，引导AI合规赋能中小投资者。",
+          "en": "CSRC Technology Supervision official Liu Tiebin said Dec. 21 that regulators will crack down on AI-enabled illegal stock recommendations, false rumors, and unlawful trading while fostering shared financial datasets and compliant AI tools."
+        },
+        "body": {
+          "zh": "中国证监会科技监管司副司长刘铁斌12月21日在国民财富发展研究合作平台“创新生态”大会上发表讲话，就资本市场人工智能应用的合规边界与基础设施建设释放明确信号。\n\n- **严打乱象**：监管层明确提出，将依法严厉打击利用人工智能开展非法荐股、编造传播市场虚假信息及实施违法交易等行为，切实保护投资者合法权益并防范算法偏见带来的系统性风险。\n- **生态引导**：在“堵偏门”的同时，证监会提出构建行业人工智能应用健康生态，鼓励借助生成式AI工具为中小投资者提供合规辅助支持，并推进证券期货行业高质量数据集建设，探索行业共享知识库与模型工具的汇聚开放。",
+          "en": "Speaking at an industry forum on December 21, Liu Tiebin, deputy director of the China Securities Regulatory Commission's Technology Supervision Department, laid out clear regulatory guardrails for artificial intelligence in China's capital markets.\n\n- **Enforcement focus**: The CSRC pledged to crack down strictly on using AI for illegal stock recommendations, fabricating or spreading false market information, and conducting unlawful trades, while addressing algorithmic bias and protecting retail investors.\n- **Infrastructure buildout**: Alongside tighter enforcement, regulators called for building high-quality industry datasets, exploring shared financial knowledge bases, and promoting compliant generative AI tools to assist small and medium-sized investors."
+        },
+        "sources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2568173",
+            "lang": "zh"
+          },
+          {
+            "name": "上海证券报·中国证券网",
+            "url": "https://www.cnstock.com/commonDetail/845678",
+            "lang": "zh"
+          },
+          {
+            "name": "每日经济新闻",
+            "url": "https://www.nbd.com.cn/articles/2026-12-21/4683776.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "deepseek-pay-as-you-go-consumer-pricing",
+        "angle": {
+          "zh": "对比DeepSeek“免费额度+按量计费”与海外20至200美元包月订阅，拆解中美AI C端商业化分岔口。",
+          "en": "Compare DeepSeek's pay-as-you-go consumer pricing with Silicon Valley's $20–$200 monthly subscriptions to unpack diverging AI monetization models."
+        }
+      },
+      {
+        "storyId": "openai-voyager-program-gpt-ada",
+        "angle": {
+          "zh": "OpenAI用Voyager定向开放GPT-Ada，Anthropic却因封锁预训练研究遭“DeClaude”抵制：前沿模型准入门槛正在重构。",
+          "en": "Contrast OpenAI's partner-only Voyager rollout of GPT-Ada with Anthropic's 'DeClaude' backlash over pretraining curbs: who gets frontier access now?"
+        }
+      },
+      {
+        "storyId": "house-passes-ai-chip-export-bill-331-0",
+        "angle": {
+          "zh": "331比0全票立法+强制芯片追踪+黄仁勋致歉信：美国对华AI算力出口管制正从行政裁量升级为不可逆法律硬约束。",
+          "en": "A 331–0 veto-proof vote, mandatory chip tracking, and Jensen Huang's apology: how U.S. AI chip controls shifted from executive discretion to binding law."
+        }
+      }
+    ]
+  }
+}

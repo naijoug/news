@@ -370,5 +370,408 @@
         }
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "us-senate-passes-ai-chip-export-bill-s6088",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "zh": "美参议院全票通过AI芯片出口管制一揽子法案，众议院今日表决",
+          "en": "U.S. Senate unanimously passes AI chip export-control package ahead of House vote"
+        },
+        "summary": {
+          "zh": "美国参议院12月20日以一致同意方式通过《出口管制现代化法案》（S. 6088），打包芯片追踪、国会审查与盟友协同条款以收紧对华AI芯片流向，众议院定于12月21日表决。",
+          "en": "The U.S. Senate passed the Export Controls Modernization Act (S. 6088) by unanimous consent on Dec. 20, bundling chip-tracking and oversight bills to curb AI chip flows to China ahead of a Dec. 21 House vote."
+        },
+        "body": {
+          "zh": "美国参议院于12月20日以一致同意方式通过两党一揽子法案《出口管制现代化法案》（S. 6088），整合了《AI监督法案》（AI OVERWATCH Act）、《芯片安全法案》（Chip Security Act）与《MATCH法案》。\n\n- **核心要求**：法案要求对出口的先进AI芯片引入追踪与防走私机制，加强国会对商务部出口许可的审查权，并推动盟友同步收紧半导体出口限制。\n- **立法背景与进程**：近期围绕英伟达高端芯片经第三地转运的调查持续发酵，推动国会加速立法。众议院排期于美东时间12月21日下午在中止议事规则下进行快速表决，目前尚未完成最终唱名投票。\n- **中方回应**：中国外交部发言人郭嘉昆在12月21日例行记者会上敦促美方停止将经贸科技问题政治化、工具化。",
+          "en": "The U.S. Senate passed the bipartisan Export Controls Modernization Act (S. 6088) by unanimous consent on December 20, combining the AI OVERWATCH Act, the Chip Security Act, and the MATCH Act.\n\n- **Key provisions**: The package mandates location-tracking and anti-smuggling safeguards for exported advanced AI chips, expands congressional oversight of Commerce Department licensing, and presses U.S. allies to align semiconductor curbs.\n- **Legislative path**: Momentum accelerated amid ongoing probes into diverted Nvidia accelerators. The House is scheduled to vote on S. 6088 on Monday, December 21 under suspension of the rules, with no final roll-call tally recorded yet.\n- **Beijing's response**: At a December 21 briefing, China's Foreign Ministry urged Washington to stop politicizing and weaponizing trade and technology issues."
+        },
+        "sources": [
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/nvidia-lutnick-huang-export-controls-ai-chips-154d0d0aa1d72b540fdd49ca5e1e7cac",
+            "lang": "en"
+          },
+          {
+            "name": "The Hill",
+            "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/",
+            "lang": "en"
+          },
+          {
+            "name": "POLITICO",
+            "url": "https://www.politico.com/newsletters/inside-congress/2026/12/21/house-gop-turns-to-chip-curbs-on-way-out-01222608",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "singapore-inspector-probe-megaspeed-nvidia-chips",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "zh": "新加坡委任公司调查官彻查Megaspeed及三家关联企业，剑指英伟达芯片转运案",
+          "en": "Singapore appoints inspector to probe Megaspeed and three related firms over Nvidia chips"
+        },
+        "summary": {
+          "zh": "新加坡政府依据《公司法》委任资深调查官Nicky Tan调查Megaspeed及三家关联公司，总检察署已确认有法律依据对虚假申报采取进一步行动，涉事方被指牵涉约24万颗英伟达芯片流向争议。",
+          "en": "Singapore appointed inspector Nicky Tan under the Companies Act to investigate Megaspeed and three linked firms, as the Attorney-General's Chambers found legal basis for further action over false declarations tied to Nvidia chips."
+        },
+        "body": {
+          "zh": "新加坡财政部与国家安全统筹部长兼内政部长尚穆根（K Shanmugam）证实，当局已援引《公司法》以国家公共利益为由，委任资深重组与调查专家Nicky Tan调查英伟达客户Megaspeed及其三家新加坡关联公司（Monster Investment、Aurica与Luxuriate Your Life）。\n\n- **异常财务与起诉进展**：新加坡财政部指出，Megaspeed营收与资产规模短期内急剧攀升引发监管高度关注；总检察署（AGC）经评估已认定具备采取进一步法律行动的依据，涉及虚假申报问题，相关指控可能在数日内提出。\n- **跨境芯片审查焦点**：美方官员正重点审查Megaspeed及其前首席执行官Alice Huang是否涉及将约24万颗受管制英伟达芯片非法转运。",
+          "en": "Singapore's Ministry of Finance and Senior Minister K Shanmugam confirmed the appointment of veteran inspector Nicky Tan under the Companies Act, citing national public interest, to investigate Nvidia customer Megaspeed alongside three Singapore-based related entities: Monster Investment, Aurica, and Luxuriate Your Life.\n\n- **Financial red flags and legal action**: The Finance Ministry cited sharp jumps in Megaspeed's revenue and assets as grounds for scrutiny. Singapore's Attorney-General's Chambers said it has found legal basis for further action against Megaspeed over false declarations, with potential charges possible within days.\n- **Cross-border scrutiny**: The probe runs alongside U.S. investigations into Megaspeed and former CEO Alice Huang over the suspected diversion of roughly 240,000 restricted Nvidia chips."
+        },
+        "sources": [
+          {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/singapore/megaspeed-revenue-increase-inspector-nicky-tan-6728741",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+            "lang": "en"
+          },
+          {
+            "name": "The Straits Times",
+            "url": "https://www.straitstimes.com/singapore/inspector-to-be-appointed-to-investigate-megaspeed-related-companies-spore-says",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "desert-ant-labs-21m-seed-on-device-ai",
+        "originalLang": "en",
+        "title": {
+          "zh": "荷兰端侧AI初创Desert Ant Labs完成2100万欧元种子轮融资，主打手机与笔电本地运行",
+          "en": "Dutch on-device AI startup Desert Ant Labs raises €21M seed round to run models locally"
+        },
+        "summary": {
+          "zh": "总部位于阿姆斯特丹的Desert Ant Labs于12月21日宣布完成2100万欧元（约2300万美元）种子轮融资，由Plural与Relentless联合领投，推出Ant Kernels引擎以降低云端算力依赖。",
+          "en": "Amsterdam-based Desert Ant Labs raised €21 million ($23 million) in seed funding co-led by Plural and Relentless on Dec. 21 to run compact AI models directly on phones and laptops via its Ant Kernels runtime."
+        },
+        "body": {
+          "zh": "在超大模型云端算力成本与融资门槛持续攀升之际，荷兰端侧AI初创公司Desert Ant Labs于12月21日宣布获得2100万欧元（约合2300万美元）种子轮融资，由Plural与Relentless联合领投。\n\n- **团队与产品**：公司由前Detail与Mapbox早期移动端SDK核心成员Paul Veugen（CEO）、Laurier Rochon（CTO）和Fredrik Wallin（工程负责人）创立，本月刚发布面向开发者的本地推理引擎Ant Kernels与配套SDK。\n- **行业意义**：团队瞄准“把AI从数据中心搬回手机和笔记本电脑”，试图以更低延迟与推理成本重构消费级和企业级端侧AI经济学。",
+          "en": "As cloud AI infrastructure costs and debt terms tighten, Amsterdam-based Desert Ant Labs announced a €21 million ($23 million) seed round on December 21 co-led by Plural and Relentless.\n\n- **Team and technology**: Founded by Paul Veugen (CEO), Laurier Rochon (CTO), and Fredrik Wallin (Engineering)—veterans of Detail and Mapbox's early mobile SDKs—the startup launched its Ant Kernels runtime and developer SDK this month.\n- **Why it matters**: By optimizing compact models to run locally on smartphones and laptops, Desert Ant Labs aims to bypass cloud data center bottlenecks and cut inference costs and latency."
+        },
+        "sources": [
+          {
+            "name": "Fortune",
+            "url": "https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/",
+            "lang": "en"
+          },
+          {
+            "name": "Tech.eu",
+            "url": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "rubio-us-not-closer-resolving-iran-war-hormuz",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "zh": "更新：鲁比奥称美伊战事未更接近解决，霍尔木兹海峡航运仅恢复约八成",
+          "en": "Update: Rubio says U.S. is no closer to resolving Iran war as Hormuz shipping stays under fire"
+        },
+        "summary": {
+          "zh": "美国国务卿鲁比奥12月21日在G20峰会期间接受福克斯新闻采访时明确表示，美方并未更接近结束对伊战事；他称霍尔木兹海峡通航已恢复约80%，但伊朗仍在向过往船只开火。",
+          "en": "U.S. Secretary of State Marco Rubio said on Dec. 21 at the G20 summit that Washington is no closer to resolving the Iran war, noting Hormuz shipping is roughly 80% restored even as Iranian projectile attacks continue."
+        },
+        "body": {
+          "zh": "美国国务卿马可·鲁比奥（Marco Rubio）12月21日在G20峰会间隙接受福克斯新闻采访时，面对“美国是否更接近解决伊朗战事”的提问直接回答“没有”。\n\n- **海峡通航现状**：鲁比奥称，霍尔木兹海峡商业航运目前已恢复约80%，仅伊朗石油出口仍被封锁，但他也承认伊朗方面持续向航道船只发射投射物。\n- **最新局势**：此前英国海上贸易行动办公室（UKMTO）通报有两艘船只在霍尔木兹海峡遭袭，加之沙特能源设施周末遇袭，市场对中东供应中断的担忧仍未消散。",
+          "en": "Speaking to Fox News on December 21 on the sidelines of the G20 summit, U.S. Secretary of State Marco Rubio answered \"no\" when asked whether the United States was any closer to ending the conflict with Iran.\n\n- **Shipping status**: Rubio stated that commercial transit through the Strait of Hormuz is roughly 80% restored, with only Iranian crude blocked, while acknowledging that Tehran continues to fire projectiles at vessels.\n- **Escalation backdrop**: The remarks follow UKMTO reports of two vessels struck in the strait and weekend drone attacks on Saudi energy infrastructure, keeping global oil and maritime risk premiums elevated."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/3fec1b0a85a0/world/middle-east/bulk-carrier-struck-by-projectile-strait-of-hormuz-ukmto-says-2026-12-20/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "ukraine-kerch-bridge-strike-rail-partially-restored",
+        "originalLang": "en",
+        "thread": "ukraine-talks",
+        "title": {
+          "zh": "更新：乌军动用逾200架无人机与导弹再袭克里米亚大桥，铁路交通今晨部分恢复",
+          "en": "Update: Ukraine hits Kerch Bridge with 200+ drones and missiles; rail traffic partially restored"
+        },
+        "summary": {
+          "zh": "乌军12月20日出动逾200架无人机和导弹袭击克里米亚大桥铁路段并命中逾20次，致拱架、桥墩及铁轨受损；12月21日晨克赤—塔曼市郊铁路部分恢复，俄交通部称全面复通需结构检修。",
+          "en": "Ukraine launched over 200 drones and missiles at the Kerch Bridge on Dec. 20, striking the rail span more than 20 times; suburban trains partially resumed Monday morning as Russia cited needed structural inspections."
+        },
+        "body": {
+          "zh": "据半岛电视台与BBC报道，乌克兰军队于12月20日向连接俄罗斯本土与克里米亚半岛的克里米亚大桥（刻赤大桥）发动大规模联合打击，共出动超过200架无人机与导弹，其中铁路段被命中超过20次，导致桥梁拱架、支撑桥墩与铁轨受损。\n\n- **通行恢复争议**：乌方一度宣称通往克里米亚的所有交通均已中断。12月21日上午，当地官员称克赤—塔曼（Kerch–Taman）市郊列车已部分恢复运行，但俄罗斯交通部表示全面恢复铁路通行仍需完成结构安全评估与抢修。\n- **战局背景**：在俄乌节日停火倡议推进的同时，双方仍密集打击能源与后勤交通枢纽。",
+          "en": "Ukrainian forces launched a large-scale barrage of more than 200 drones and missiles at the Kerch Bridge linking mainland Russia to Crimea on December 20, striking the railway section over 20 times and damaging an arch, support pillar, and tracks, according to Al Jazeera and the BBC.\n\n- **Partial reopening**: Kyiv initially claimed all transport links to Crimea had been severed. On Monday morning, December 21, officials said suburban rail service on the Kerch–Taman route had partially resumed, though Russia's Transport Ministry cautioned that full restoration requires structural checks.\n- **Wider context**: The strike underscores intensifying attacks on logistics and energy infrastructure even as discussions over holiday ceasefires continue."
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again",
+            "lang": "en"
+          },
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.com/news/articles/cxnvvyqjeldzo",
+            "lang": "en"
+          },
+          {
+            "name": "Euronews",
+            "url": "https://www.euronews.com/2026/12/21/traffic-suspended-on-crimea-bridge-after-fresh-ukrainian-drone-and-missile-strike",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "israel-eisenkot-egypt-sissi-gaza-hamas-call",
+        "originalLang": "en",
+        "title": {
+          "zh": "以色列新政府领导人埃森科特与埃及总统塞西通话，聚焦加沙非军事化与解除哈马斯武装",
+          "en": "Israel's Eisenkot speaks with Egypt's Sissi on Gaza demilitarization and disarming Hamas"
+        },
+        "summary": {
+          "zh": "以色列新联合政府领导人加迪·埃森科特12月21日与埃及总统塞西通电话，强调双方在解除哈马斯武装与稳定加沙局势上的共同利益；埃方同时警告防止地区军事冲突再度升级。",
+          "en": "Israel's coalition leader Gadi Eisenkot spoke by phone with Egyptian President Abdel Fattah el-Sissi on Dec. 21, emphasizing a shared interest in disarming Hamas as Cairo warned against renewed regional escalation."
+        },
+        "body": {
+          "zh": "据《以色列时报》与《阿拉伯新闻》报道，以色列新联合政府领导人加迪·埃森科特（Gadi Eisenkot）于12月21日同埃及总统阿卜杜勒-法塔赫·塞西（Abdel Fattah el-Sissi）通电话，重点讨论加沙地带非军事化、解除哈马斯武装及深化以埃双边关系。\n\n- **各方表态**：埃森科特强调解除哈马斯武装是以埃两国的共同安全利益；埃及总统府声明称，塞西在通话中呼吁防止中东局势进一步军事升级，并推动加沙战后稳定安排。\n- **政治背景**：埃森科特领导的少数派联合政府日前在国内遭遇大规模抗议，正急于通过地区外交展现安全与治理能力。",
+          "en": "Israel's new coalition leader Gadi Eisenkot held a phone call with Egyptian President Abdel Fattah el-Sissi on December 21 to discuss Gaza's demilitarization, disarming Hamas, and strengthening bilateral ties, according to The Times of Israel and Arab News.\n\n- **Key messages**: Eisenkot underscored a joint Israeli-Egyptian interest in disarming Hamas, while the Egyptian presidency said el-Sissi warned against renewed military escalation across the region.\n- **Political context**: The outreach comes as Eisenkot's minority coalition faces domestic protests in Tel Aviv and seeks regional backing for postwar Gaza security arrangements."
+        },
+        "sources": [
+          {
+            "name": "The Times of Israel",
+            "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-speaks-with-egypts-sissi-stresses-joint-interest-in-disarming-hamas/",
+            "lang": "en"
+          },
+          {
+            "name": "Arab News",
+            "url": "https://www.arabnews.com/middle-east/egyptian-presidency-el-sisi-and-eisenkot-discussed-gaza-and-the-region-by-phone-3017255",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "nikkei-225-surges-956-points-61438-boj-relief",
+        "originalLang": "en",
+        "title": {
+          "zh": "日经225大涨956点收报61438点创逾两周新高，AI科技股领涨助日股三连阳",
+          "en": "Nikkei 225 jumps 1.58% to 61,438.76 as BOJ rate-hike jitters ease and AI stocks rebound"
+        },
+        "summary": {
+          "zh": "东京股市12月21日连续第三个交易日收涨，日经225指数大涨956.41点（+1.58%）报61,438.76点；市场消化日本央行加息至1.5%的影响，科技与AI板块领涨，美股期货亦同步走高。",
+          "en": "Tokyo equities rose for a third straight session on Dec. 21, with the Nikkei 225 jumping 956.41 points (+1.58%) to 61,438.76 as investors digested the BOJ's hike to 1.5% and piled back into AI and tech shares."
+        },
+        "body": {
+          "zh": "12月21日周一，日本股市延续年末反弹势头，日经225指数收涨956.41点，涨幅达1.58%，报61,438.76点，创下两周多以来收盘新高并录得三连阳。\n\n- **反弹动因**：尽管日本央行上周将基准利率上调至31年高点1.5%，但随着日元汇市波动趋稳、市场对AI资本开支回报的担忧有所缓和，科技与半导体权重股吸引节前逢低买盘。\n- **全球联动**：欧美盘前风险偏好同样回暖，标普500指数期货上涨约0.4%，纳斯达克100期货涨约0.6%，投资者静待圣诞周交投。",
+          "en": "Japanese equities rallied for a third straight session on Monday, December 21, with the Nikkei 225 climbing 956.41 points (+1.58%) to finish at 61,438.76—its highest close in over two weeks.\n\n- **What drove the rally**: Investors looked past last week's Bank of Japan rate increase to a 31-year high of 1.5% as yen swings stabilized and dip-buyers returned to AI and technology heavyweights ahead of the holiday week.\n- **Global spillover**: Risk sentiment also firmed across Western futures, with S&P 500 futures up roughly 0.4% and Nasdaq futures up 0.6%."
+        },
+        "sources": [
+          {
+            "name": "Nikkei Indexes",
+            "url": "https://indexes.nikkei.co.jp/en/nkave/archives/summary?idx=nk225",
+            "lang": "en"
+          },
+          {
+            "name": "The Mainichi",
+            "url": "https://mainichi.jp/english/articles/20261221/p2g/00m/0bu/035000c",
+            "lang": "en"
+          },
+          {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/business/japans-nikkei-extends-gains-yen-remains-firm-after-boj-rate-hike-6724721",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "us-workers-income-share-below-50-percent-1929",
+        "originalLang": "en",
+        "title": {
+          "zh": "美国劳动报酬占国内总收入比重跌破50%至49.6%，创1929年大萧条以来新低",
+          "en": "U.S. workers' share of gross domestic income falls below 50% for first time since 1929"
+        },
+        "summary": {
+          "zh": "美国经济分析局（BEA）2026年三季度数据显示，美国雇员总报酬占国内总收入（GDI）比重降至49.6%（16.47万亿/33.23万亿美元），为1929年有记录以来首次跌破50%关口。",
+          "en": "Q3 2026 BEA data shows U.S. employee compensation dropped to 49.6% of gross domestic income ($16.47T of $33.23T), the first sub-50% quarterly reading since records began in 1929."
+        },
+        "body": {
+          "zh": "美国商务部经济分析局（BEA）公布的2026年第三季度国民收入数据显示，美国全体雇员报酬总额为16.474万亿美元，占33.228万亿美元国内总收入（GDI）的比重滑落至49.6%，打破了自1929年大萧条有季度/年度统计以来从未跌破50%的历史纪录。\n\n- **长期结构变化**：1970年美国劳动报酬占比曾高达约58%，如今不仅跌破半数，按《环球邮报》测算甚至低于加拿大同期水平。\n- **资本与AI红利分配**：经济学家指出，企业利润率维持历史高位、叠加资本密集型AI基础设施扩张，正使美国经济增长的更大份额流向资本与股东而非普通劳动者。",
+          "en": "Third-quarter 2026 data from the U.S. Bureau of Economic Analysis (BEA) shows total employee compensation fell to $16.474 trillion out of $33.228 trillion in gross domestic income (GDI)—a 49.6% share and the first quarterly reading below 50% since records began in 1929.\n\n- **Long-term shift**: Labor's share stood near 58% in 1970 and has now slipped below Canada's comparable ratio, according to analysis by The Globe and Mail.\n- **Capital vs. labor**: Economists point to elevated corporate profit margins and capital-intensive AI investment as key forces directing a rising slice of U.S. output toward capital owners rather than workers."
+        },
+        "sources": [
+          {
+            "name": "U.S. Bureau of Economic Analysis",
+            "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+            "lang": "en"
+          },
+          {
+            "name": "The Globe and Mail",
+            "url": "https://www.theglobeandmail.com/business/article-us-profits-american-workers-economy-canada/",
+            "lang": "en"
+          },
+          {
+            "name": "New York Post",
+            "url": "https://nypost.com/2026/12/20/us-news/combined-income-of-us-workers-falls-below-50-of-gdp-for-first-time-since-great-depression/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "china-a-shares-dec21-close-cybersecurity-rally",
+        "originalLang": "zh",
+        "title": {
+          "zh": "A股12月21日收盘：创业板指涨1.15%、超4700股飘红，网络安全板块领涨",
+          "en": "A-shares Dec. 21 close: ChiNext gains 1.15% with over 4,700 stocks up as cybersecurity leads"
+        },
+        "summary": {
+          "zh": "12月21日A股三大指数集体收涨，沪指涨0.12%报3624.26点，深成指涨1.03%，创业板指涨1.15%报2365.32点；全市场成交约1.37万亿元，超4700只个股上涨，网络安全板块爆发。",
+          "en": "Mainland Chinese equities closed broadly higher on Dec. 21 as the Shanghai Composite rose 0.12% to 3,624.26 and ChiNext jumped 1.15% to 2,365.32, with over 4,700 stocks advancing and cybersecurity leading."
+        },
+        "body": {
+          "zh": "在12月LPR报价维持不变的背景下，12月21日A股呈现普涨格局，成长股表现显著强于大盘蓝筹。\n\n- **指数表现**：上证指数收报3624.26点，微涨0.12%；深证成指报10833.03点，涨1.03%；创业板指报2365.32点，涨1.15%。\n- **盘面与成交**：全市场成交额约1.37万亿元，逾4700只个股收红；网络安全板块全线爆发领涨两市，科技成长主线明显回暖。",
+          "en": "Mainland Chinese stocks staged a broad rally on Monday, December 21 after the central bank left benchmark lending rates unchanged, with growth shares outperforming blue chips.\n\n- **Index closes**: The Shanghai Composite ticked up 0.12% to 3,624.26, the Shenzhen Component gained 1.03% to 10,833.03, and the ChiNext Index advanced 1.15% to 2,365.32.\n- **Market breadth**: Combined turnover totaled roughly 1.37 trillion yuan, with more than 4,700 stocks finishing in positive territory led by a surge in cybersecurity names."
+        },
+        "sources": [
+          {
+            "name": "第一财经",
+            "url": "https://www.yicai.com/brief/103499470.html",
+            "lang": "zh"
+          },
+          {
+            "name": "中新网",
+            "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752358.shtml",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "china-urumqi-three-mers-cases-who-update",
+        "originalLang": "en",
+        "title": {
+          "zh": "新疆乌鲁木齐确诊3例中东呼吸综合征（MERS）含1例死亡，为中国2015年以来首次报告",
+          "en": "China reports three MERS cases in Urumqi including one death, first in over a decade"
+        },
+        "summary": {
+          "zh": "世卫组织12月21日通报，中国12月18日报告新疆乌鲁木齐3例实验室确诊MERS病例，其中1人死亡；3名患者均超50岁且有基础病、无境外旅居史或骆驼接触史，367名接触者暂未检出续发病例。",
+          "en": "The WHO reported on Dec. 21 that China confirmed three MERS-CoV cases in Urumqi, Xinjiang, including one fatality; all three had no travel or camel exposure, and 367 traced contacts showed no secondary cases."
+        },
+        "body": {
+          "zh": "世界卫生组织（WHO）于12月21日发布疫情通报称，中国卫生部门已于12月18日向世卫报告新疆乌鲁木齐市发现3例实验室确诊的中东呼吸综合征冠状病毒（MERS-CoV）感染病例，这是中国自2015年以来首次报告MERS病例。\n\n- **患者情况**：3名患者均在50岁以上且患有基础疾病，其中一名79岁女性不幸病亡，另两人正在接受治疗。3人均非医务人员，无出境或离开乌鲁木齐旅居史，亦无骆驼接触史。\n- **溯源与防控**：目前3例病例之间未发现流行病学关联，感染源头仍在紧张排查中。当地已追踪367名接触者，迄今未发现续发感染病例。",
+          "en": "The World Health Organization reported on December 21 that Chinese health authorities notified it on December 18 of three laboratory-confirmed Middle East respiratory syndrome coronavirus (MERS-CoV) cases in Urumqi, Xinjiang—China's first MERS cases since 2015.\n\n- **Patient details**: All three patients were over 50 with underlying health conditions, including a 79-year-old woman who died; the other two remain under medical care. None were healthcare workers, none had traveled abroad or outside Urumqi, and none reported contact with camels.\n- **Tracing and source**: Authorities found no epidemiological link among the three cases and are investigating the source of infection. All 367 identified contacts have been traced with no secondary infections detected so far."
+        },
+        "sources": [
+          {
+            "name": "World Health Organization",
+            "url": "https://www.who.int/china/news/detail/21-12-2026-who-update-on-three-cases-of-middle-east-respiratory-syndrome-(mers)-reported-in-urumqi",
+            "lang": "en"
+          },
+          {
+            "name": "WHO Disease Outbreak News",
+            "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+            "lang": "en"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "pboc-holds-lpr-steady-19th-straight-month",
+        "originalLang": "zh",
+        "title": {
+          "zh": "12月LPR报价连续第19个月按兵不动：1年期维持3.00%，5年期以上维持3.50%",
+          "en": "China keeps benchmark LPR rates unchanged for 19th straight month at 3.00% and 3.50%"
+        },
+        "summary": {
+          "zh": "全国银行间同业拆借中心12月21日受权公布新一期贷款市场报价利率（LPR）：1年期为3.00%，5年期以上为3.50%，连续第19个月保持不变，完全符合市场一致预期。",
+          "en": "China left its 1-year Loan Prime Rate at 3.00% and its 5-year-plus LPR at 3.50% on Dec. 21, holding both benchmarks steady for a 19th consecutive month in line with unanimous market expectations."
+        },
+        "body": {
+          "zh": "12月21日，中国人民银行授权全国银行间同业拆借中心公布2026年12月贷款市场报价利率（LPR）：1年期LPR为3.00%，5年期以上LPR为3.50%，均与上月持平。\n\n- **市场预期**：这是LPR连续第19个月维持不变，路透调查的26家机构分析师此前全部预计本月按兵不动。\n- **政策组合**：结合中央财办与商务部近期对2027年的部署，决策层当前倾向保持基准利率稳定，更多依托财政发力、消费品以旧换新等结构性工具稳内需。",
+          "en": "On December 21, the National Interbank Funding Center announced under PBOC authorization that China's 1-year Loan Prime Rate (LPR) remains at 3.00% and the over-5-year LPR stays at 3.50%.\n\n- **In line with consensus**: The hold marks a 19th consecutive month without a change, matching forecasts from all 26 economists surveyed by Reuters.\n- **Policy mix**: Alongside recent 2027 policy signals from fiscal and commerce officials, Beijing is pairing steady benchmark rates with targeted fiscal spending and consumer trade-in incentives."
+        },
+        "sources": [
+          {
+            "name": "新华网",
+            "url": "https://www.xinhuanet.com/20261221/1370c75f6a10486d9ff9c3f0a878f2b3/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "中国货币网",
+            "url": "https://www.chinamoney.com.cn/chinese/rdgz/20261221/3469364.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-mfa-dec21-japan-defense-budget-us-chips",
+        "originalLang": "zh",
+        "title": {
+          "zh": "外交部回应日本超13万亿日元防卫预算与美芯片管制法案，介绍WAICO首任秘书长任命",
+          "en": "China MFA warns over Japan's record ¥13T defense budget, slams U.S. chip bill, notes WAICO chief"
+        },
+        "summary": {
+          "zh": "外交部发言人郭嘉昆12月21日就日本2027年度防卫预算拟超13万亿日元呼吁国际社会警惕日本“再军事化”，反对美芯片出口法案及涉古巴单边制裁，并介绍陈杰出任WAICO首任秘书长。",
+          "en": "At a Dec. 21 briefing, China MFA spokesperson Guo Jiakun warned against Japan's record ¥13T+ FY2027 defense budget, opposed U.S. chip curbs and Cuba-linked sanctions, and noted Chen Jie's appointment as WAICO's first Secretary-General."
+        },
+        "body": {
+          "zh": "12月21日，中国外交部发言人郭嘉昆主持例行记者会，集中回应了地区安全、中美科技经贸与全球AI治理等多项热点。\n\n- **日本防卫预算**：针对日本2027年度防卫预算预计突破13万亿日元（约805亿美元）创历史新高，郭嘉昆强调国际社会更应高度警惕，共同遏制日本“再军事化”。\n- **对美交涉**：就美国国会推进AI芯片出口管制法案及美方制裁涉古巴贸易的中国企业，中方敦促美方停止将经贸问题政治化，立即取消非法单边制裁。\n- **全球AI治理**：郭嘉昆介绍了在沪运行的世界人工智能合作组织（WAICO）理事会全体会议成果，并宣布陈杰获任首任秘书长。",
+          "en": "Chinese Foreign Ministry spokesperson Guo Jiakun addressed regional defense, U.S. trade curbs, and global AI governance at his regular press briefing on December 21.\n\n- **Japan's defense spending**: Responding to reports that Japan's FY2027 defense budget will exceed a record 13 trillion yen ($80.5 billion), Guo urged the international community to remain vigilant and jointly curb Japan's \"remilitarization.\"\n- **U.S. tech and sanctions**: Guo called on Washington to stop politicizing trade over the Senate's AI chip export bill and demanded the lifting of unilateral U.S. sanctions on Chinese companies trading with Cuba.\n- **WAICO leadership**: He also highlighted the council plenary of the Shanghai-based World AI Cooperation Organization (WAICO) and the appointment of Chen Jie as its first Secretary-General."
+        },
+        "sources": [
+          {
+            "name": "中华人民共和国外交部",
+            "url": "https://www.mfa.gov.cn/fyrbt_673021/202612/t20261221_12083587.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "The Defense Post",
+            "url": "https://thedefensepost.com/2026/12/19/japan-plans-record-80-billion-defense-budget-for-fiscal-2027-report/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "us-workers-income-share-below-50-percent-1929",
+        "angle": {
+          "zh": "AI资本开支狂飙的另一面：美国劳动收入占比1929年来首破50%，打工人的蛋糕为什么越来越小？适合中英文双语数据解读。",
+          "en": "The flip side of the AI capex boom: U.S. labor's share of GDI falls below 50% for the first time since 1929—great data-driven thread for X and Xiaohongshu."
+        }
+      },
+      {
+        "storyId": "singapore-inspector-probe-megaspeed-nvidia-chips",
+        "angle": {
+          "zh": "从美参院全票通过S.6088到新加坡委任调查官彻查Megaspeed：全球AI算力灰市监管如何合拢？可拆解供应链合规冲击。",
+          "en": "From Senate S. 6088 to Singapore's Megaspeed inspector probe: how global AI chip compliance is closing gray-market loopholes."
+        }
+      },
+      {
+        "storyId": "desert-ant-labs-21m-seed-on-device-ai",
+        "angle": {
+          "zh": "当OpenAI芯片贷款被压短至3年，欧洲端侧AI初创却融了2100万欧元：端侧小模型能否改写“烧钱建机房”的AI商业模式？",
+          "en": "While OpenAI faces tighter 3-year chip loans, Desert Ant Labs raises €21M for phone/laptop AI—can on-device models rewrite AI economics?"
+        }
+      }
+    ]
   }
 }

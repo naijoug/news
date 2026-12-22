@@ -415,5 +415,385 @@
         }
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "intel-china-crescent-island-ai-chips",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "zh": "路透独家：英伟达对华出货受阻，字节、阿里与腾讯拟购超200万颗英特尔AI芯片",
+          "en": "Reuters: Chinese tech giants commit to over 2M Intel AI chips worth up to $22B as Nvidia falters"
+        },
+        "summary": {
+          "zh": "据路透独家报道，字节跳动、阿里巴巴和腾讯等中企已承诺采购逾200万颗英特尔Crescent Island AI芯片，总估值160亿至220亿美元；英伟达近期因美方出口管制审查收紧暂停多款对华芯片出货。",
+          "en": "ByteDance, Alibaba, and Tencent have reportedly pledged to buy over 2 million of Intel's Crescent Island AI chips worth $16B–$22B, stepping in as heightened U.S. export-control scrutiny disrupts Nvidia's China shipments."
+        },
+        "body": {
+          "zh": "在英伟达深陷美国国会出口管制审查与出货中断之际，英特尔意外成为中国科技巨头争夺替代算力的最大受益者之一。据路透社12月22日援引知情人士报道，字节跳动、阿里巴巴和腾讯等中国客户已承诺采购超过200万颗英特尔新款Crescent Island人工智能芯片，交易潜在总价值高达160亿至220亿美元。\n\n- **英伟达留下的真空**：随着美国国会加紧审查英伟达的出口合规记录，英伟达近期暂停了包括RTX Pro 5500在内的多款合规对华AI芯片出货，并于上月叫停了今年1月获美政府批准的另一款更先进芯片的销售。\n- **市场规模博弈**：英伟达CEO黄仁勋此前估算中国AI芯片市场年规模约500亿美元。对字节、阿里、腾讯而言，锁定英特尔大单既是为推理与云端算力寻找短期替代方案，也反映出中美芯片断供倒计时下的抢货焦虑。\n- **后续风险**：美国国会刚通过更严苛的《2026年出口管制现代化法案》，英特尔这批面向中国客户的芯片承诺能否顺利过关并按期交付，仍面临华盛顿进一步收紧技术阈值的政策不确定性。",
+          "en": "Intel has emerged as an unexpected beneficiary of Nvidia's mounting export-control troubles in China. According to a Dec. 22 Reuters exclusive citing people familiar with the matter, Chinese buyers including ByteDance, Alibaba, and Tencent have committed to purchase more than 2 million of Intel's new Crescent Island AI chips, in deals potentially worth $16 billion to $22 billion.\n\n- **Nvidia's disruption**: Amid intensified U.S. congressional scrutiny over export compliance, Nvidia has suspended shipments of several export-compliant AI chips to China—including the RTX Pro 5500—and last month paused sales of a more advanced chip that had received U.S. government approval in January.\n- **Scramble for compute**: Nvidia CEO Jensen Huang has estimated China's AI chip market at roughly $50 billion a year. Locking in Intel commitments gives China's cloud and AI leaders a stopgap supply line as domestic alternatives scale up.\n- **Regulatory overhang**: With Congress having just passed the sweeping Export Control Modernization Act of 2026, it remains uncertain whether Washington will tighten technical thresholds further before Intel can fulfill the orders."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
+            "lang": "en"
+          },
+          {
+            "name": "TrendForce",
+            "url": "https://www.trendforce.com/news/2026/12/22/news-intel-reportedly-secures-up-to-us22b-in-china-ai-chip-commitments-amid-nvidia-shipment-disruptions/",
+            "lang": "en"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/tech/tech-war/article/3378992/bytedance-alibaba-tencent-pledge-buy-2-million-intel-ai-chips-nvidia-falters",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "us-commerce-china-cloud-ai-rule",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "zh": "更新：美商务部拟出台新规封堵中企远程调用美数据中心AI算力，覆盖200颗Blackwell等效集群",
+          "en": "Update: U.S. Commerce readies rule barring Chinese firms from American AI cloud clusters"
+        },
+        "summary": {
+          "zh": "继国会通过芯片出口管制法案后，美国商务部正敲定新规，禁止中国企业远程访问位于美国本土数据中心的AI算力；该规定强化了BIS 11月推出的海外云端限制，门槛低至约200颗Blackwell等效集群。",
+          "en": "Following Congress's chip-curb bill, the U.S. Commerce Department is finalizing a rule barring Chinese firms from remotely accessing AI compute in U.S. data centers, extending November's BIS threshold of ~200 Nvidia Blackwell-equivalent chips."
+        },
+        "body": {
+          "zh": "美国对华AI算力封锁正从“实体芯片出口”全面延伸至“云端远程租用”。据彭博社与《商业时报》12月22日报道，美国商务部长霍华德·卢特尼克（Howard Lutnick）及政府网站披露，商务部正在敲定一项新规，禁止中国企业远程访问部署在美国本土数据中心的人工智能计算资源。\n\n- **堵住云端漏洞**：卢特尼克上周在国会听证会上表示，商务部已联合其他机构“升级”了工业与安全局（BIS）今年11月出台的海外数据中心限制规则——此前该规则主要禁止海外数据中心向中国AI开发者提供英伟达高端芯片访问权限。\n- **极低触发门槛**：该限制适用于算力规模相当于约200颗英伟达Blackwell芯片（或更少数量更先进芯片）的任何计算集群，这意味着中企通过美国云服务商租用中小型训练与推理集群的路径将被大幅切断。\n- **合规施压**：卢特尼克同时警告，若英伟达及云厂商未能充分尽职审查客户背景，将面临“潜在重大处罚”。",
+          "en": "Washington is moving to close the cloud-access loophole alongside physical semiconductor export bans. According to Bloomberg and The Business Times on Dec. 22, U.S. Commerce Secretary Howard Lutnick and a federal government posting indicate the department is finalizing a rule prohibiting Chinese companies from remotely accessing AI compute housed in American data centers.\n\n- **Expanding November's BIS rule**: In congressional testimony last week, Lutnick said Commerce and partner agencies had \"enhanced\" a November Bureau of Industry and Security (BIS) measure that restricted overseas data-center operators from giving Chinese AI developers access to high-end Nvidia chips.\n- **Low cluster threshold**: The rule applies to any computing cluster equivalent to roughly 200 Nvidia Blackwell chips or fewer, sharply curtailing Chinese access to rented training and inference capacity.\n- **Enforcement warning**: Lutnick warned that Nvidia and infrastructure providers risk potentially significant penalties if they fail to properly vet end customers."
+        },
+        "sources": [
+          {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-22/commerce-readies-rule-to-bar-chinese-firms-from-us-cloud-access",
+            "lang": "en"
+          },
+          {
+            "name": "The Business Times",
+            "url": "https://www.businesstimes.com.sg/international/us-readies-rule-bar-chinese-companies-american-cloud-access",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "openai-gpt-6-2-cyber-daybreak",
+        "originalLang": "en",
+        "title": {
+          "zh": "OpenAI推出安全专用模型GPT-6.2 Cyber：无需源码即可挖掘并修补二进制与固件漏洞",
+          "en": "OpenAI launches GPT-6.2 Cyber to find and patch binary and firmware exploits without source code"
+        },
+        "summary": {
+          "zh": "OpenAI向受审防御方（Daybreak Red合作伙伴）推出GPT-6.2 Cyber，可直接扫描编译后的二进制文件、第三方库与专有固件并生成补丁，在ExploitBench Plus测试中以82.7%成功率大幅领先竞品。",
+          "en": "OpenAI rolled out GPT-6.2 Cyber to vetted Daybreak Red defenders, enabling autonomous discovery and patching of compiled binaries and firmware without source code and scoring 82.7% on ExploitBench Plus."
+        },
+        "body": {
+          "zh": "继早间宣布面向底层芯片与系统优化的Voyager计划后，OpenAI在网络安全领域再推专用前沿模型GPT-6.2 Cyber。据Help Net Security与SiliconANGLE报道，该模型目前已向精选的Daybreak Red安全防御合作伙伴开放，旨在实现无源码条件下的漏洞挖掘、补丁开发与绕过验证。\n\n- **无源码二进制审计**：不同于传统依赖源代码的AI审计工具，GPT-6.2 Cyber可直接分析已编译的二进制程序、第三方依赖库和专有设备固件，直接打补丁甚至在物理设备上验证修复效果，降低安全研究中的误拒率。\n- **基准测试领先**：在测试模型能否利用已知漏洞在Chrome浏览器渲染进程中执行任意代码的ExploitBench Plus基准中，GPT-6.2 Cyber取得82.7%的成功率，明显高于Gemini Titanium的63.5%与Mythos 5.2的36.5%。\n- **定向准入模式**：由于该能力同时具备极高攻防双刃剑风险，OpenAI并未公开开放接口，而是采取白名单防御方准入机制，反映出前沿AI在网络安全领域正加速向“受控专业工具”分化。",
+          "en": "Hot on the heels of its Voyager chip-optimization program, OpenAI has introduced GPT-6.2 Cyber, a specialized cybersecurity model available to select Daybreak Red defensive partners. According to Help Net Security and SiliconANGLE, the model discovers vulnerabilities, develops patches, and tests whether attackers can bypass them—even without access to source code.\n\n- **Binary and firmware analysis**: GPT-6.2 Cyber scans compiled binaries, third-party libraries, and proprietary firmware before release, generating direct binary patches and even verifying fixes on physical devices with fewer false refusals.\n- **Benchmark lead**: On ExploitBench Plus, which evaluates whether a model can exploit a known vulnerability for arbitrary code execution inside Chrome's renderer, GPT-6.2 Cyber achieved an 82.7% success rate, beating Gemini Titanium (63.5%) and Mythos 5.2 (36.5%).\n- **Gated access**: Given the dual-use offense/defense sensitivity of autonomous exploit generation, OpenAI is restricting deployment to vetted defenders rather than general API users."
+        },
+        "sources": [
+          {
+            "name": "Help Net Security",
+            "url": "https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/",
+            "lang": "en"
+          },
+          {
+            "name": "SiliconANGLE",
+            "url": "https://siliconangle.com/2026/12/21/openai-launches-gpt-6-2-cyber-to-find-exploits-and-patch-the-bugs-behind-them/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "ukraine-zelensky-warns-russian-strikes-christmas-ceasefire",
+        "originalLang": "en",
+        "thread": "ukraine-talks",
+        "title": {
+          "zh": "泽连斯基警告俄方在圣诞停火前筹备新一轮导弹袭击，扎波罗热遭炮击致4死65伤",
+          "en": "Zelensky warns Russia is preparing missile strikes before Christmas truce as Zaporizhzhia hit"
+        },
+        "summary": {
+          "zh": "在美国斡旋的圣诞停火生效前夕，乌克兰总统泽连斯基援引情报警告俄罗斯正筹备新一轮大规模空袭，并呼吁盟友加紧提供防空拦截弹；过去24小时扎波罗热遭俄炮击致至少4死65伤，乌军此前再袭克里米亚大桥。",
+          "en": "Ahead of a U.S.-mediated Christmas ceasefire, President Zelensky cited intelligence warning of imminent Russian missile strikes and urged faster air-defense deliveries; Russian shelling killed 4 and wounded 65 in Zaporizhzhia after Ukraine struck the Kerch Bridge."
+        },
+        "body": {
+          "zh": "尽管由美国斡旋的圣诞停火窗口临近，俄乌战场在最后关头却呈现“边谈边打、烈度升级”的危险态势。据英国《独立报》12月22日报道，乌克兰总统泽连斯基在晚间讲话中援引情报称，莫斯科正筹备在圣诞停火生效前发动新一轮“冷酷的导弹空袭”，敦促民众高度重视防空警报。\n\n- **前线伤亡与互袭**：乌克兰国家紧急事务局通报，过去24小时内俄罗斯对扎波罗热地区的炮击已造成至少4人死亡、65人受伤。此前，乌军在三天内第二次袭击连接俄罗斯本土与克里米亚的刻赤大桥，动用超过200架无人机和火箭弹。\n- **防空补给告急**：泽连斯基已与北约秘书长马克·吕特（Mark Rutte）通话讨论空袭威胁，并再次呼吁西方盟友“更大量、更稳定地”交付防空拦截导弹。\n- **停火前景脆弱**：俄方同时释放强硬信号，表明在乌克兰放弃核心立场前不愿真正推进和平谈判，令圣诞停火能否真正落地充满变数。",
+          "en": "Fighting is intensifying in the final days before a U.S.-mediated Christmas ceasefire is due to take effect. According to The Independent on Dec. 22, Ukrainian President Volodymyr Zelensky cited intelligence in his evening address warning that Moscow is preparing fresh missile strikes and urged civilians to heed air-raid alerts.\n\n- **Escalating strikes**: Ukraine's State Emergency Service reported that Russian shelling in the Zaporizhzhia region killed at least four people and wounded 65 over 24 hours. Earlier, Ukrainian forces launched more than 200 drones and rockets at Russia's Kerch Bridge to Crimea, hitting the span for the second time in three days.\n- **Air-defense plea**: After discussing the threat with NATO Secretary General Mark Rutte, Zelensky renewed his call on allies for \"much more substantial and much more regular deliveries\" of interceptor missiles.\n- **Fragile truce outlook**: Moscow has simultaneously signaled reluctance to enter substantive peace talks unless Kyiv abandons key demands, underscoring the fragility of the holiday ceasefire."
+        },
+        "sources": [
+          {
+            "name": "The Independent",
+            "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-christmas-ceasefire-b3106809.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "iran-indirect-us-mediation-eisenkot-trump-talks",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "zh": "更新：伊朗称美伊地区间接斡旋仍在推进，以色列新总理会晤特朗普前拒绝停止加沙军事行动",
+          "en": "Update: Iran says indirect U.S. mediation continues as Israel's Eisenkot rules out Gaza halt"
+        },
+        "summary": {
+          "zh": "美伊冲突迈入第十个月之际，伊朗外交部称地区斡旋方仍在美伊之间传递信息、伊方书面方案仍留在谈判桌上；同日以色列新总理埃森科特赴海湖庄园首晤特朗普，行前明确拒绝停止在加沙的军事打击。",
+          "en": "As the U.S.-Iran conflict nears its tenth month, Tehran says regional mediators are still relaying messages with Iran's written proposal on the table, while Israeli PM Eisenkot ruled out halting Gaza strikes ahead of Tuesday's talks with Trump."
+        },
+        "body": {
+          "zh": "中东局势在战火与外交两条轨道上同时绷紧。据Tehran Telegraph综合塔斯社、美联社与Iran International报道，伊朗外交部发言人埃斯梅尔·巴加埃（Esmaeil Baghaei）表示，尽管美以军事施压与海上封锁持续，地区斡旋方仍在德黑兰与华盛顿之间积极传递信息，伊朗此前提交的书面解决方案依然留在谈判桌上。\n\n- **德黑兰表态**：巴加埃称伊方方案兼顾国家安全、国家利益与地区稳定，同时指责华盛顿试图通过经济封锁实现军事手段未能达成的目标，强硬宣称不会屈服于经济施压。\n- **美以高层联动**：就在美伊间接接触延续的同时，以色列新任总理加迪·埃森科特（Gadi Eisenkot）周二赴美与特朗普举行首次面对面会晤。据《耶路撒冷邮报》12月22日报道，埃森科特在会前重申以色列保留军事行动自由，明确排除在会晤前停止对加沙地带打击的可能性。\n- **博弈焦点**：随着霍尔木兹海峡封锁效应与能源通胀外溢，美、伊、以三方在停火条件与战后安排上的温差，仍是决定冲突走向的关键变量。",
+          "en": "Middle East diplomacy and military pressure are running on parallel tracks as the U.S.-Iran conflict enters its tenth month. According to Tehran Telegraph citing TASS, AP, and Iran International, Iranian Foreign Ministry spokesman Esmaeil Baghaei said regional mediators remain actively engaged in relaying messages between Tehran and Washington, with Iran's written proposal still on the table.\n\n- **Tehran's stance**: Baghaei described Iran's plan as reasonable and focused on national security and regional stability, while accusing Washington of using economic blockades to achieve what military force could not.\n- **Eisenkot's red line**: The indirect channel comes as new Israeli Prime Minister Gadi Eisenkot holds his first face-to-face meeting with President Trump on Tuesday. Ahead of the talks, The Jerusalem Post reported that Eisenkot reaffirmed Israel's freedom of military action and ruled out halting strikes in Gaza.\n- **High stakes**: With Hormuz disruptions keeping energy markets on edge, the gap between U.S.-Israeli military goals and Tehran's terms for lifting the blockade remains the core hurdle to de-escalation."
+        },
+        "sources": [
+          {
+            "name": "Tehran Telegraph",
+            "url": "https://tehrantelegraph.com/iran-says-indirect-us-mediation-continues-as-eisenkot-meets-trump/",
+            "lang": "en"
+          },
+          {
+            "name": "The Jerusalem Post",
+            "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918950",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "serbia-former-pm-vucevic-arrested-corruption-sweep",
+        "originalLang": "en",
+        "title": {
+          "zh": "塞尔维亚警方展开反腐扫荡，逮捕前总理武切维奇及另外8名涉案人员",
+          "en": "Serbian police arrest former Prime Minister Miloš Vučević and eight others in corruption sweep"
+        },
+        "summary": {
+          "zh": "在执政党于今年10月议会选举败给由抗议运动兴起的“学生名单”后，塞尔维亚警方在反腐行动中逮捕前总理武切维奇及另外8名嫌疑人，在政权过渡期内引发剧烈政治震荡。",
+          "en": "Following the ruling party's October parliamentary defeat to the protest-born Student List, Serbian police arrested former Prime Minister Miloš Vučević and eight others in an anti-corruption sweep, sparking sharp political backlash."
+        },
+        "body": {
+          "zh": "巴尔干最大经济体塞尔维亚正在经历政权更迭后的剧烈清算。据半岛电视台与有组织犯罪和腐败报告项目（OCCRP）报道，塞尔维亚警方在一次大规模反腐扫荡行动中逮捕了前总理米洛什·武切维奇（Miloš Vučević）及另外8名涉案人员。\n\n- **政局背景**：2024年诺维萨德火车站坍塌悲剧引发的全国性抗议运动，在2026年10月议会选举中催生了赢得议会多数的“学生名单”（Student List），终结了塞尔维亚前进党（SNS）长达十余年的执政主导地位。\n- **政治震荡**：这是新政治格局形成以来级别最高的反腐抓捕行动。反对派与前执政阵营指责当局借司法手段进行政治清算，而支持者则认为这是追究基础设施腐败与重塑法治的必要一步，塞尔维亚过渡期的社会撕裂与欧盟入盟谈判前景均面临考验。",
+          "en": "Serbia is facing intense political turbulence during its post-election transition. According to Al Jazeera and OCCRP, Serbian police arrested former Prime Minister Miloš Vučević and eight others in a sweeping anti-corruption probe.\n\n- **Political backdrop**: The arrests follow the October parliamentary victory of the Student List, a political movement born out of mass protests over the deadly 2024 Novi Sad railway station collapse that ousted the long-ruling Serbian Progressive Party (SNS).\n- **Backlash and stakes**: As the highest-profile detention since the change of power, the sweep has drawn accusations of political score-settling from former ruling-party allies while supporters hail it as overdue accountability for public-works corruption."
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/21/serbian-police-arrest-former-pm-and-eight-others-over-corruption",
+            "lang": "en"
+          },
+          {
+            "name": "OCCRP",
+            "url": "https://www.occrp.org/en/news/former-serbian-pm-vucevic-arrested-in-anti-corruption-sweep",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "asian-tech-stocks-slump-us-chip-export-bill",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "zh": "美AI芯片管制法案冲击亚洲科技股：韩国Kospi跌2.2%、台股跌2.1%，SK海力士重挫逾5%",
+          "en": "Asian tech stocks slump on U.S. chip curb bill; Kospi falls 2.2%, SK Hynix drops over 5%"
+        },
+        "summary": {
+          "zh": "受美国众议院通过AI芯片出口管制一揽子法案并拟向日荷等盟友施压影响，12月22日亚洲股市普遍走弱，MSCI亚太（除日本）跌1.3%，韩国Kospi跌2.2%、SK海力士跌超5%，台股跌2.1%，沪深300跌0.7%。",
+          "en": "Asian markets slid Tuesday after the U.S. House passed sweeping AI chip export curbs that also pressure allies like Japan and the Netherlands; MSCI Asia-Pacific ex-Japan fell 1.3%, Kospi dropped 2.2% with SK Hynix down over 5%, and Taiwan fell 2.1%."
+        },
+        "body": {
+          "zh": "尽管隔夜美股录得四连阳，但美国众议院331比0全票通过AI芯片出口管制法案的消息在12月22日迅速冲击亚洲半导体供应链。据路透社与《日经亚洲》报道，在圣诞节前清淡交投中，亚洲科技股领跌主要股指。\n\n- **主要指数表现**：MSCI亚太（不含日本）指数下跌1.3%，自一周高点回落；韩国综合股价指数（Kospi）重挫2.2%，存储芯片巨头SK海力士跌幅超过5%；台湾股市下跌2.1%；中国A股沪深300指数下跌0.7%；日本日经225指数小幅收跌0.4%。\n- **盟友连带风险**：令亚洲投资人尤为紧张的是，法案条款不仅直接封堵对华先进AI芯片出口，还要求荷兰、日本等盟友同步收紧半导体制造设备管制，否则可能面临美方单边限制，直接触动日韩台芯片设备与存储大厂的盈利预期。\n- **市场情绪逆转**：叠加美国商务部即将出台封堵中企使用美云端算力的新规以及中国商务部发出反制警告，全球“AI交易”的政策折价正在重新定价。",
+          "en": "Shrugging off Wall Street's fourth straight gain on Monday, Asian equities retreated on Tuesday as the U.S. House's 331–0 passage of sweeping AI chip export controls rattled the region's semiconductor supply chain in thin pre-holiday trading.\n\n- **Regional selloff**: According to Reuters and Nikkei Asia, MSCI's broadest index of Asia-Pacific shares outside Japan fell 1.3% from a one-week high. South Korea's Kospi slumped 2.2% as memory heavyweight SK Hynix slid more than 5%, Taiwan shares dropped 2.1%, China's blue-chip CSI 300 dipped 0.7%, and Japan's Nikkei eased 0.4%.\n- **Allied squeeze**: Investors reacted sharply to provisions forcing allies such as Japan and the Netherlands to tighten chipmaking-equipment curbs or face unilateral U.S. restrictions—a direct hit to East Asian semiconductor hardware and memory exporters.\n- **Repricing the AI trade**: Combined with looming U.S. cloud-access curbs and Beijing's warning of countermeasures, policy risk is once again weighing on global AI valuations."
+        },
+        "sources": [
+          {
+            "name": "Reuters (via The Star)",
+            "url": "https://www.thestar.com.my/business/business-news/2026/12/22/asian-shares-weaken-as-us-chip-curb-sours-ai-mood",
+            "lang": "en"
+          },
+          {
+            "name": "Nikkei Asia",
+            "url": "https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "israel-nebius-nis-2-6b-ai-compute-deal",
+        "originalLang": "en",
+        "title": {
+          "zh": "以色列与Nebius签署25.9亿谢克尔六年AI算力协议，2027年11月起在海外部署国家级备份",
+          "en": "Israel signs NIS 2.59B six-year AI compute deal with Nebius for overseas Nvidia capacity"
+        },
+        "summary": {
+          "zh": "以色列财政部与国家AI局同纳斯达克上市云厂商Nebius（NBIS）签署25.9亿谢克尔（约合7.8亿至8.8亿美元）六年协议，采购基于英伟达先进加速卡的海外AI算力，降低对本土基础设施的依赖。",
+          "en": "Israel's Finance Ministry and National AI Directorate signed a six-year, NIS 2.59B agreement with Nebius Group (NBIS) for overseas Nvidia-powered AI compute starting November 2027 to reduce reliance on domestic infrastructure."
+        },
+        "body": {
+          "zh": "在地区冲突持续的背景下，主权AI算力正出现“海外异地备份”的新趋势。据以色列财经媒体Globes与Ctech 12月22日报道，以色列财政部与国家人工智能局已与纳斯达克上市的AI云服务商Nebius Group（NBIS）签署一份为期六年、总价值25.9亿新谢克尔的算力采购协议。\n\n- **服务对象与时间表**：根据协议，以色列政府将采购基于英伟达先进AI加速器的计算能力，面向高校科研人员、公共机构和本土商业公司开放，预计自2027年11月起正式投入使用。\n- **战略海外部署**：该批算力基础设施将部署在以色列境外，以降低国家关键科研与产业算力对本土物理设施及战时能源风险的依赖；若海外站点未能按期交付，将先由以色列境内的过渡站点提供兜底。\n- **主权AI大单**：协议未披露具体海外部署国与加速卡型号，但对正高速扩张的Nebius而言，这是其拿下的又一标志性国家级主权AI长期合同。",
+          "en": "Sovereign AI procurement is increasingly factoring in geopolitical resilience. According to Globes and Ctech on Dec. 22, Israel's Ministry of Finance and National Artificial Intelligence Directorate signed a six-year, NIS 2.59 billion agreement with Nasdaq-listed AI cloud provider Nebius Group (NBIS).\n\n- **Scope and timeline**: The state will purchase access to computing power built on advanced Nvidia accelerators for academic researchers, public bodies, and commercial enterprises, with service slated to begin in November 2027.\n- **Overseas backup strategy**: The compute cluster will operate outside Israel to reduce dependence on domestic infrastructure amid prolonged regional conflict; an interim site inside Israel will serve as a fallback if the overseas facility faces delays.\n- **Sovereign AI momentum**: While neither the host country nor exact chip models were disclosed, the multi-year state contract cements Nebius's growing footprint in sovereign AI cloud deals."
+        },
+        "sources": [
+          {
+            "name": "Globes",
+            "url": "https://en.globes.co.il/en/article-israel-to-buy-nis-26b-of-ai-computing-power-from-nebius-1001568461",
+            "lang": "en"
+          },
+          {
+            "name": "Ctech",
+            "url": "https://www.calcalistech.com/ctechnews/article/h60nlehil",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "us-house-passes-death-bets-act-prediction-markets",
+        "originalLang": "en",
+        "title": {
+          "zh": "美众议院通过《DEATH BETS法案》送交特朗普签署，禁止受监管预测市场押注战争与死亡",
+          "en": "U.S. House passes DEATH BETS Act by voice vote, sending ban on war and death bets to Trump"
+        },
+        "summary": {
+          "zh": "美国众议院12月21日以口头表决通过两党法案《DEATH BETS法案》（S.4035），成为第119届国会首部通过两院的预测市场立法，禁止CFTC注册交易所上线与战争、暗杀、恐怖主义及美军行动挂钩的合约。",
+          "en": "The U.S. House passed the bipartisan DEATH BETS Act (S.4035) by voice vote on Dec. 21, sending the 119th Congress's first prediction-market bill to Trump to bar CFTC-registered exchanges from listing war, assassination, or terrorism contracts."
+        },
+        "body": {
+          "zh": "美国国会首次为迅速膨胀的预测市场行业划下联邦法律红线。据RG.org与Unchained报道，美国众议院于12月21日以口头表决通过两党共同推动的《DEATH BETS法案》（参议院第4035号法案），此前参议院已于11月一致通过该案，目前法案已正式送交总统特朗普签署。\n\n- **核心禁令**：该法案修订《商品交易法》（Commodity Exchange Act），明令禁止在商品期货交易委员会（CFTC）注册的交易所上线或清算任何与恐怖主义、暗杀、战争、美军军事行动或可合理预期以人员死亡结算的事件合约。\n- **两党合力与留白**：法案由民主党参议员亚当·希夫（Adam Schiff）、共和党参议员约翰·柯蒂斯（John Curtis）及多名跨党派众议员共同牵头。值得注意的是，备受争议的体育类预测合约并未纳入本次禁令范围。\n- **后续监管风向**：一名民主党议员直言“这只是开始”，暗示2027年新一届国会可能继续围绕预测市场的内幕交易、体育合约边界与州级监管权限展开更广泛立法。",
+          "en": "Congress has passed its first federal guardrail for the fast-growing prediction-market sector. On Dec. 21, the U.S. House approved the bipartisan DEATH BETS Act (S. 4035) by voice vote, sending the measure—already cleared unanimously by the Senate in November—to President Trump's desk.\n\n- **What is banned**: The legislation amends the Commodity Exchange Act to explicitly prohibit CFTC-registered exchanges from listing or clearing event contracts tied to terrorism, assassination, war, U.S. military operations, or outcomes reasonably expected to resolve on human death.\n- **Bipartisan push, sports spared**: Co-led by Sens. Adam Schiff (D-Calif.) and John Curtis (R-Utah) alongside Reps. Mike Levin, Zach Nunn, and Blake Moore, the bill notably leaves sports-related prediction contracts untouched for now.\n- **More scrutiny ahead**: Lawmakers signaled broader oversight in the new year, with one Democratic sponsor warning that \"this is only the beginning\" for prediction-market regulation."
+        },
+        "sources": [
+          {
+            "name": "RG.org",
+            "url": "https://rg.org/news/prediction-markets/us-house-passes-death-bets-act-s4035-voice-vote-trump-desk",
+            "lang": "en"
+          },
+          {
+            "name": "Unchained",
+            "url": "https://unchainedcrypto.com/death-bets-act-awaits-trumps-signature-after-house-votes-to-bar-war-and-death-contracts/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "china-mofcom-warns-countermeasures-us-export-control-act",
+        "originalLang": "zh",
+        "thread": "nvidia-chips",
+        "title": {
+          "zh": "更新：中国商务部批美《2026年出口管制现代化法案》泛化国家安全，警告必将坚决反制",
+          "en": "Update: China's Commerce Ministry slams U.S. Export Control Modernization Act, vows retaliation"
+        },
+        "summary": {
+          "zh": "中国商务部发言人12月22日就美国国会通过《2026年出口管制现代化法案》答记者问，批评美方随意给商业芯片与通用算力贴“国家安全”标签、借长臂管辖胁迫盟友，警告如美方一意孤行，中方必将坚决反制。",
+          "en": "China's Ministry of Commerce condemned the U.S. Export Control Modernization Act on Dec. 22 for weaponizing national security over commercial chips and coercing allies via long-arm jurisdiction, vowing firm countermeasures if Washington persists."
+        },
+        "body": {
+          "zh": "针对美东时间12月21日美国国会审议通过涵盖《MATCH法案》《人工智能监管法案》《芯片安全法案》等内容的《2026年出口管制现代化法案》，中国商务部新闻发言人于12月22日正式回应，措辞强硬。\n\n- **直指“泛化国安”与“长臂管辖”**：发言人指出，美方将商业芯片、通用算力和人工智能正常研发随意贴上“国家安全”标签，实质是通过“长臂管辖”和制裁胁迫强迫其他国家与其单边管制措施对齐，强行将美国国内法凌驾于国际经贸规则之上，严重损害他国主权并冲击全球产业链供应链稳定。\n- **明确发出反制警告**：中方敦促美方立即停止错误做法，并明确表态“如美方一意孤行，中方必将坚决采取措施予以反制”，坚决维护自身主权、安全和发展利益。\n- **博弈升级**：随着美方同时酝酿封堵中企远程调用美云端AI算力的新规，中美围绕算力硬件、云服务与关键矿产及供应链反制的博弈正进入新的高强度阶段。",
+          "en": "China's Ministry of Commerce issued a sharp rebuke on Dec. 22 after the U.S. Congress passed the Export Control Modernization Act of 2026—a sweeping package bundling the MATCH Act, AI Overwatch Act, and Chip Security Act.\n\n- **Condemning 'long-arm jurisdiction'**: A MOFCOM spokesperson accused Washington of slapping \"national security\" labels onto commercial chips, general-purpose compute, and normal AI R&D, arguing the bill uses sanctions coercion to force allies into unilateral alignment and elevates U.S. domestic law above international trade rules.\n- **Warning of countermeasures**: Beijing urged Washington to immediately halt its \"wrongful practices\" and warned that if the U.S. insists on going its own way, \"China will resolutely take measures to counter it\" to defend its sovereignty, security, and development interests.\n- **Escalating tech standoff**: Coming alongside reports of an imminent U.S. Commerce rule barring Chinese access to American AI clouds, the response signals a sharper round of U.S.-China tech and supply-chain friction heading into 2027."
+        },
+        "sources": [
+          {
+            "name": "中国商务部",
+            "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html",
+            "lang": "zh"
+          },
+          {
+            "name": "联合早报",
+            "url": "https://www.zaobao.com.sg/news/china/story20261222-10190070",
+            "lang": "zh"
+          },
+          {
+            "name": "华尔街见闻",
+            "url": "https://wallstreetcn.com/articles/3788651",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-ndrc-private-firms-national-major-projects-ai-ic",
+        "originalLang": "zh",
+        "title": {
+          "zh": "发改委等八部门发布13项举措：支持民企主动发起人工智能、集成电路等国家重大项目",
+          "en": "China's NDRC and 8 ministries unveil 13 measures backing private firms in national AI & IC projects"
+        },
+        "summary": {
+          "zh": "国家发改委等八部门12月22日联合印发实施方案，推出13项措施支持民营企业主动谋划发起人工智能、集成电路、具身智能、商业航天、脑机接口等领域重大项目，并严禁违法违规设置参与障碍。",
+          "en": "China's NDRC and seven other ministries unveiled 13 measures on Dec. 22 supporting private firms to initiate national major projects in AI, integrated circuits, embodied AI, commercial space, and BCIs while barring unlawful entry barriers."
+        },
+        "body": {
+          "zh": "在外部科技封锁加码与“十五五”（2026—2030年）开局背景下，中国官方进一步向民营企业敞开国家重大科技与基建项目大门。12月22日，国家发改委等八部门联合发布《关于完善民营企业参与国家重大项目建设长效机制的实施方案》，推出13项具体举措。\n\n- **民企可“主动发起”国家项目**：方案明确支持民企结合自身优势，主动谋划发起人工智能、集成电路、具身智能、生物制造、商业航天、低空装备、新型储能、高端医疗器械、脑机接口等前沿领域的重大项目，符合条件的可按程序列入国家重大项目清单。\n- **牵头前沿攻关与“揭榜挂帅”**：支持有能力的民企牵头承担量子科技、可控核聚变、生命科学与生物技术等领域的国家重大技术攻关任务，参与重大科研设施建设，并完善“揭榜挂帅”“赛马”机制，允许民企参与榜单需求论证。\n- **破除隐性壁垒**：方案同时鼓励民企参与“十五五”规划明确的水网、新型电网、算力网、新一代通信网与重要矿产开发等重大工程，并明令严禁违法违规设置障碍限制民企公平参与。",
+          "en": "Beijing is opening a wider door for private enterprises to lead strategic technology and infrastructure initiatives at the start of the 15th Five-Year Plan (2026–2030). On Dec. 22, China's National Development and Reform Commission (NDRC) and seven other ministries released a 13-measure implementation plan establishing a long-term mechanism for private-sector participation in national major projects.\n\n- **Initiating national projects**: The plan explicitly backs private firms in proposing and initiating major projects across AI, integrated circuits, embodied AI, biomanufacturing, commercial space, low-altitude equipment, energy storage, high-end medical devices, and brain-computer interfaces, with qualifying initiatives eligible for national-project status.\n- **Leading core R&D**: Capable private firms are encouraged to spearhead national breakthroughs in quantum tech, controllable nuclear fusion, and life sciences, take part in major research infrastructure, and help define \"open-competition\" R&D project briefs.\n- **Removing hidden barriers**: The directive also invites private capital into 15th Five-Year Plan computing networks, power grids, next-gen telecoms, and critical minerals while strictly banning unlawful barriers to fair participation."
+        },
+        "sources": [
+          {
+            "name": "国家发展和改革委员会",
+            "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261221_1410752.html",
+            "lang": "zh"
+          },
+          {
+            "name": "联合早报",
+            "url": "https://www.zaobao.com.sg/news/china/story20261222-10191859",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "xpeng-yoyo-l4-robotaxi-public-launch-guangzhou",
+        "originalLang": "zh",
+        "title": {
+          "zh": "小鹏Robotaxi“小鹏悠游”在广州向公众开放，用户可通过微信小程序预约L4自动驾驶",
+          "en": "XPeng opens 'XPENG YOYO' L4 Robotaxi service to the public in Guangzhou via WeChat"
+        },
+        "summary": {
+          "zh": "12月22日，小鹏汽车旗下Robotaxi服务“小鹏悠游”（XPENG YOYO）在完成逾1万次内部测试后正式在广州面向公众开放，用户可通过微信小程序约车；小鹏称将在广州跑通商业模式后向全球合作伙伴输出整套方案。",
+          "en": "XPeng officially opened its 'XPENG YOYO' L4 robotaxi service to the public in Guangzhou on Dec. 22 via a WeChat mini-program after completing over 10,000 internal test rides, aiming to validate its business model before exporting globally."
+        },
+        "body": {
+          "zh": "中国造车新势力正式跨入Robotaxi公众运营赛道。12月22日，小鹏汽车宣布旗下自动驾驶出行服务“小鹏悠游”（XPENG YOYO）在总部所在地广州正式向社会公众开放，当地用户现可通过“小鹏YOYO自动驾驶”微信小程序直接预约体验。\n\n- **一年完成从发布到落地**：小鹏董事长兼CEO何小鹏回顾称，从2025年11月公布Robotaxi计划至今仅一年多时间，团队先后在2026年5月实现首台全栈自研量产车下线、8月获得主驾无安全员远程测试资质、10月获批广州市L4级示范运营资质（现阶段主驾配备安全员），并在完成超过1万次内部试乘后正式向公众开放。\n- **商业化与出海野心**：小鹏高管同日透露即将公布更多Robotaxi商业化进展并称要“赚大钱”。公司计划先在广州打磨产品体验与商业闭环，随后将整套L4自动驾驶软硬件解决方案向全球出行合作伙伴输出。",
+          "en": "Chinese EV maker XPeng has formally entered public autonomous ride-hailing. On Dec. 22, the company opened its \"XPENG YOYO\" (小鹏悠游) L4 robotaxi service to the public in its headquarters city of Guangzhou, allowing riders to hail vehicles through a WeChat mini-program.\n\n- **Rapid one-year rollout**: Chairman and CEO He Xiaopeng noted that in just over a year since unveiling its robotaxi plan in November 2025, XPeng rolled out its first in-house mass-produced robotaxi in May 2026, gained remote driverless testing approval in August, secured Guangzhou's L4 demonstration-operation permit (with safety drivers onboard) in October, and completed more than 10,000 internal test rides prior to Tuesday's launch.\n- **Commercialization and global export**: XPeng executives hinted at further commercialization milestones to come, stating the company aims to refine its product and validate unit economics in Guangzhou before exporting the turnkey robotaxi solution to global partners."
+        },
+        "sources": [
+          {
+            "name": "CnEVPost",
+            "url": "https://cnevpost.com/2026/12/22/xpeng-opens-robotaxi-service-to-public/",
+            "lang": "en"
+          },
+          {
+            "name": "CarNewsChina",
+            "url": "https://carnewschina.com/2026/12/22/xpeng-officially-launched-yoyo-l4-robotaxi-service-in-china/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "intel-china-crescent-island-ai-chips",
+        "angle": {
+          "zh": "英伟达受困合规与新法，英特尔却吃下字节阿里腾讯200万颗AI芯片大单：拆解中美芯片封锁下的“缝隙套利”与算力替代。",
+          "en": "Nvidia stalls under U.S. scrutiny while Intel lands 2M+ AI chip commitments from ByteDance, Alibaba, and Tencent: unpacking the shifting China compute scramble."
+        }
+      },
+      {
+        "storyId": "us-house-passes-death-bets-act-prediction-markets",
+        "angle": {
+          "zh": "美众议院通过《DEATH BETS法案》禁赌战争与死亡却放过体育合约：预测市场从野蛮生长走向联邦立法分水岭。",
+          "en": "Congress bans war and death contracts in the DEATH BETS Act while sparing sports bets: where federal lawmakers are drawing the line on prediction markets."
+        }
+      },
+      {
+        "storyId": "xpeng-yoyo-l4-robotaxi-public-launch-guangzhou",
+        "angle": {
+          "zh": "从发布到广州公众开放仅用一年：对比小鹏YOYO与特斯拉Cybercab、萝卜快跑，车企自研L4 Robotaxi的商业化拐点到了吗？",
+          "en": "One year from reveal to public Guangzhou rides: how XPeng's YOYO L4 robotaxi stacks up against Tesla Cybercab and Baidu Apollo Go."
+        }
+      }
+    ]
   }
 }

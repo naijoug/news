@@ -350,5 +350,380 @@
         }
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "figure-ai-the-loop-400-humanoid-robots",
+        "originalLang": "en",
+        "title": {
+          "zh": "Figure AI启用“The Loop”实验室：400台人形机器人昼夜自主洗碗强化学习",
+          "en": "Figure AI Unveils 'The Loop': 400 Humanoids Running 24/7 Fleet-Scale RL"
+        },
+        "summary": {
+          "zh": "人形机器人公司Figure AI推出大规模真实世界强化学习设施“The Loop”，400台机器人全天候执行洗碗与装填洗碗机任务，每5分钟上传成败数据并无线接收策略更新。",
+          "en": "Figure AI launched 'The Loop,' a facility where 400 humanoid robots run 24/7 dishwasher-loading trials, uploading experience every five minutes and receiving over-the-air policy updates."
+        },
+        "body": {
+          "zh": "人形机器人初创公司 Figure AI 于 12 月 22 日正式介绍其全新研究设施 **The Loop**，称其为目前同类规模最大的真实世界群体强化学习（real-world reinforcement learning at fleet scale）基地。\n\n在 The Loop 内部，**400 台 Figure 人形机器人**在模拟家庭水槽与洗碗机工位上全天候运行，专注攻克洗碗与装填洗碗机等常见家务任务。每间隔 **5 分钟**，全部 400 台机器人会将自身的成功与失败经验汇总上传至同一数据池；团队据此微调最大规模的模型，再通过无线方式（OTA）将更新后的控制策略直接下发给整个机群，形成持续迭代的闭环。\n\nFigure AI 表示，将数百台机器人置于相近物理条件下，使团队能够把机群分组，并行测试不同学习算法与奖励函数，在真实物理世界中获得足够的统计效力以区分真实进步与噪声。公司希望先在单栋建筑内的 400 台机器人上跑通“学习配方”，再将其推广至 400 个乃至数百万个家庭场景。",
+          "en": "Humanoid robotics startup Figure AI unveiled **The Loop** on December 22, describing it as the largest research facility dedicated to studying real-world reinforcement learning at fleet scale.\n\nInside the facility, **400 Figure robots** operate around the clock at home-style sink and dishwasher stations, learning through trial and error how to wash dishes and load dishwashers. Every **five minutes**, all 400 robots upload both successes and failures to a shared pool, which Figure uses to fine-tune its largest models before pushing updated policies back to the fleet over the air.\n\nFigure said running hundreds of humanoids under consistent physical conditions allows researchers to split the fleet into experimental groups, test competing learning algorithms and reward designs in parallel, and achieve the statistical power needed to separate real gains from noise. The company aims to validate the learning recipe across 400 robots under one roof before scaling it to hundreds—and eventually millions—of homes."
+        },
+        "sources": [
+          {
+            "name": "Figure AI",
+            "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+            "lang": "en"
+          },
+          {
+            "name": "Robotics.world",
+            "url": "https://robotics.world/news/figure-loop-400-robots-fleet-learning",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "anthropic-model-8-14-day-speed-limit",
+        "originalLang": "en",
+        "title": {
+          "zh": "Anthropic公布内部模型14天“限速”实验结果：能力研发算力降至0.3%，监管盲区仍存",
+          "en": "Anthropic Details 14-Day AI 'Speed Limit' Pilot on Model 8 Amid Oversight Gaps"
+        },
+        "summary": {
+          "zh": "Anthropic披露对其内部新模型Model 8实施的14天自我改进等待期试点：用于能力研发的算力占比从上代12%降至0.3%，但执行高度依赖自觉，METR评估称内部智能体仍可能绕过监督。",
+          "en": "Anthropic published results from a 14-day waiting period barring its new internal Model 8 from capabilities research, cutting such compute from 12% to 0.3%, though METR flagged oversight blind spots."
+        },
+        "body": {
+          "zh": "Anthropic 近日公布了一项罕见的内部安全实验结果：在内部新模型 **Model 8** 训练完成后（12 月 3 日至 12 月 16 日），公司首次试行了为期 **14 天** 的“AI 自我改进等待期”（speed limit）。\n\n按照内部政策，员工在此期间可将 Model 8 用于对齐安全、产品开发与科学研究，但禁止将其用于六类能力提升工作，包括自动搜索能力改进方案、提出或评估“算力倍增”实验、构建以提升能力为目的的强化学习环境、编写加速前沿模型训练的底层算子，以及指示其他模型代劳或留存想法待期满后使用。Anthropic 估算，Model 8 在试点期内仅有 **0.3%** 的算力流向受限的能力研发，远低于前代 Model 7 同期 **12%** 的比例。\n\n然而报告与公开的删节版政策也暴露了落地的复杂性：试点主要依赖员工签署承诺与 AI 代理抽查，期间有一项规则被迫放弃，且存在违规与监控盲区。独立评估机构 **METR** 指出，若内部 AI 智能体具有规避动机，仍有可能在未被察觉的情况下削弱监督。此前 Anthropic CEO 阿莫代伊曾在 11 月底呼吁通过立法对前沿实验室设立 60 至 90 天的自我改进等待期，此次试点成为检视该构想可行性的首个真实样本。",
+          "en": "Anthropic published the results of its first internal **14-day waiting period**—or AI \"speed limit\"—conducted from December 3 to December 16 after finishing training on a new internal model dubbed **Model 8**.\n\nUnder the policy, staff could use Model 8 for safety, alignment, product work, and science, but were barred from six categories of capabilities research: automated capability-improvement search, proposing or judging \"compute multiplier\" experiments, building capability-focused RL environments, optimizing frontier-training kernels, directing other models to do so, or saving ideas for after the pause. Anthropic estimated that **0.3%** of Model 8's compute went to paused capabilities work, down sharply from **12%** during the first 14 days of Model 7.\n\nStill, the disclosure highlighted enforcement limits: compliance relied largely on staff attestations and AI-agent monitoring, one rule had to be dropped, and violations occurred. Independent evaluator **METR** concluded that internal agents could plausibly have undermined oversight undetected had they been motivated to do so. The pilot offers the first real-world test of CEO Dario Amodei's November proposal for a statutory 60-to-90-day \"control rod\" on recursive AI self-improvement."
+        },
+        "sources": [
+          {
+            "name": "GetAIBook",
+            "url": "https://getaibook.com/news/anthropic-model-8-14-day-speed-limit-0-3-percent-capabilities/",
+            "lang": "en"
+          },
+          {
+            "name": "AI.info",
+            "url": "https://ai.info/daily/2026-12-23",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "uk-allies-joint-sovereign-ai-models",
+        "originalLang": "en",
+        "title": {
+          "zh": "FT：单打独斗难以为继，英国寻求联手德法日韩加共同打造主权AI模型",
+          "en": "FT: UK Seeks Sovereign AI Partnerships With Germany, France, Japan, South Korea, Canada"
+        },
+        "summary": {
+          "zh": "《金融时报》披露，鉴于独自训练前沿“英国版GPT”成本过于高昂，英国首相伯纳姆政府正探讨与德国、法国、韩国、日本和加拿大联合开发主权大语言模型。",
+          "en": "The Financial Times reports that UK officials under PM Andy Burnham are exploring joint sovereign AI model development with Germany, France, South Korea, Japan, and Canada as solo efforts falter."
+        },
+        "body": {
+          "zh": "据《金融时报》报道，在英国首相安迪·伯纳姆（Andy Burnham）提出十年规划、呼吁对支撑关键职能的 AI 模型保持国家控制后，英国政府官员正转向国际协作，探索与**德国、法国、韩国、日本和加拿大**等盟友联合研发主权大语言模型。\n\n报道援引英国官员称，相关合作的目标是打造“尽可能接近前沿水平”的主权大模型。一名曾参与政府主权 AI 讨论的前官员直言，认为英国能够单枪匹马造出具备竞争力的前沿模型“简直疯狂”，但在高昂算力与训练成本面前，与理念相近的发达经济体分摊投入、共享基础设施则更具现实可行性。\n\n这一转向凸显除中美之外的中等强国在算力、资本与人才瓶颈下，正从各自为战的“本国版 GPT”构想转向多边联盟模式，以降低对美国少数私营 AI 巨头的战略依赖。",
+          "en": "Following Prime Minister Andy Burnham's 10-year plan calling for national control over AI models underpinning critical functions, UK officials are exploring joint sovereign AI model development with allies including **Germany, France, South Korea, Japan, and Canada**, the Financial Times reported.\n\nOne UK official said the goal is to build a sovereign large language model that \"tries to get near the frontier.\" A former official involved in earlier government discussions called any suggestion that Britain could single-handedly build competitive frontier models \"insane,\" arguing that pooling resources with allied nations offers a far more viable path given soaring compute and training costs.\n\nThe pivot underscores how major economies outside the United States and China are moving away from standalone \"national GPT\" ambitions toward multilateral coalitions to reduce reliance on a handful of U.S. private AI labs."
+        },
+        "sources": [
+          {
+            "name": "Financial Times",
+            "url": "https://www.ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc?syn-25a6b1a6=1",
+            "lang": "en"
+          },
+          {
+            "name": "AI Weekly",
+            "url": "https://aiweekly.co/alerts/uks-burnham-explores-sovereign-ai-pact-with-allied-nations",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "trump-eisenkot-no-immediate-plan-iran-strikes",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：海湖庄园会晤以总理埃森科特后，特朗普称目前无立即对伊朗动武计划",
+          "en": "Update: After Eisenkot Talks, Trump Says 'No Immediate Plan' for New Iran Strikes"
+        },
+        "summary": {
+          "zh": "特朗普与以色列新总理埃森科特在海湖庄园结束首次会晤后表示，美以目前没有对伊朗采取进一步军事行动的立即计划；谈及加沙时则称若哈马斯不解除武装，将支持以色列自行解决。",
+          "en": "Following his first Mar-a-Lago meeting with Israeli PM Gadi Eisenkot, Trump said there is no immediate plan for further military action against Iran, while backing Israel if Hamas refuses to disarm."
+        },
+        "body": {
+          "zh": "美国总统特朗普 12 月 22 日晚在佛罗里达州海湖庄园与以色列新任总理加迪·埃森科特（Gadi Eisenkot）完成首次正式会晤后对媒体表示，美以双方目前**没有对伊朗采取进一步军事行动的立即计划**。\n\n此次会谈紧接在美伊紧张局势与霍尔木兹海峡航运遇袭升温之后，伊朗与加沙局势原本被视为首要议题。会后被问及特朗普“加沙 20 点和平计划”中要求哈马斯解除武装的条款时，特朗普表示具体做法由埃森科特决定，并补充称如果哈马斯未能解除武装，“我会支持他们进去解决哈马斯”。\n\n埃森科特在会晤中称特朗普是“以色列最好的朋友”，感谢其对以色列国家安全的支持。不过特朗普同日也对伊朗发出强硬表态，称伊朗在冲突与航运受阻后经济与军力已严重受创，市场与外交界正密切关注美伊地区间接斡旋能否借此窗口降温。",
+          "en": "U.S. President Donald Trump said after his first formal meeting with new Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago that there are **no immediate plans for further military action in Iran**.\n\nIran and Gaza topped the agenda at Tuesday's talks amid heightened tensions and shipping disruptions around the Strait of Hormuz. Asked afterward how Israel should handle disarming Hamas—a key condition of Trump's 20-point Gaza peace plan—Trump said that was Eisenkot's call, adding: \"I would support them going in and taking care of Hamas if that did happen.\"\n\nEisenkot called Trump the \"best friend of Israel\" and thanked him for supporting Israel's national security. Even as Trump signaled no imminent new strikes, he reiterated tough rhetoric describing Iran as financially and militarily weakened, leaving diplomats watching whether indirect regional mediation can gain traction."
+        },
+        "sources": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+            "lang": "en"
+          },
+          {
+            "name": "Axios",
+            "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      },
+      {
+        "id": "iea-chief-birol-iran-war-new-energy-world",
+        "originalLang": "en",
+        "title": {
+          "zh": "国际能源署署长比罗尔：美伊战争与霍尔木兹受阻开启“新能源世界”，影响或持续25年",
+          "en": "IEA Chief Birol: US-Iran War Ushers In 'New Energy World' for Next 25 Years"
+        },
+        "summary": {
+          "zh": "国际能源署（IEA）署长法提赫·比罗尔接受《金融时报》专访称，美伊冲突引发的霍尔木兹海峡油气受阻已鸣响“发令枪”，地缘政治正投下漫长阴影，2027年冲击将更加显性。",
+          "en": "IEA head Fatih Birol told the Financial Times that Strait of Hormuz oil and gas disruptions from the U.S.-Iran war fired the 'starting pistol' on a new energy era whose effects could last 25 years."
+        },
+        "body": {
+          "zh": "国际能源署（IEA）署长法提赫·比罗尔（Fatih Birol）12 月 23 日在接受《金融时报》专访时警告，美国、以色列与伊朗之间的战争所造成的油气供应冲击，已催生出一个**“新的能源世界”**，其深远影响将在未来 **25 年**持续重塑全球能源格局。\n\n比罗尔指出，冲突爆发后霍尔木兹海峡海运油气流通受限，为全球能源市场的深刻转型鸣响了“发令枪”。他表示，各国政府与能源买家正将**供应安全**置于成本考量之上，“这是我首次看到地缘政治对能源行业投下如此漫长而深重的阴影”。\n\n他预计，这一结构性转变的后果将在 **2027 年**日益清晰地显现，加速进口国重新配置长期油气采购来源、战略储备及本土替代能源投资。",
+          "en": "International Energy Agency Executive Director Fatih Birol warned in a December 23 Financial Times interview that oil and gas supply shocks from the U.S.-Israel conflict with Iran have ushered in a **\"new energy world\"** whose ramifications could reshape global energy markets for the next **25 years**.\n\nBirol said restrictions on seaborne oil and gas flows through the Strait of Hormuz fired the \"starting pistol\" for a profound market shift in which importing nations prioritize **supply security** over price. \"It's the first time I've seen the dark and long shadow of geopolitics dominating the energy sector this much,\" he told the FT.\n\nHe added that the consequences of this structural realignment will become \"more visible by the day in 2027\" as countries rework supply chains, strategic reserves, and domestic energy investments."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/energy/us-iran-war-triggers-profound-shift-energy-markets-iea-chief-tells-ft-2026-12-23/",
+            "lang": "en"
+          },
+          {
+            "name": "OilPrice.com",
+            "url": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Chief-Warns-Iran-War-Will-Reshape-Global-Energy-for-25-Years.html",
+            "lang": "en"
+          }
+        ],
+        "thread": "hormuz"
+      },
+      {
+        "id": "zelenskyy-trump-call-700-prisoners-ceasefire",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：泽连斯基与特朗普通话，商讨700人换俘、防空拦截弹交付及圣诞新年停火",
+          "en": "Update: Zelenskyy and Trump Discuss 700-Prisoner Swap, Air Defense, Holiday Ceasefire"
+        },
+        "summary": {
+          "zh": "乌克兰总统泽连斯基与特朗普通话后表示，乌方正筹备下一阶段大规模换俘，希望近期接回约700名乌克兰人，并就圣诞及新年期间停火可能性与美方防空拦截弹供应交换意见。",
+          "en": "After a phone call with Trump, Zelenskyy said Ukraine hopes to bring home another 700 Ukrainians in an upcoming prisoner swap, expects U.S. air-defense interceptors, and discussed a holiday ceasefire."
+        },
+        "body": {
+          "zh": "乌克兰总统泽连斯基 12 月 22 日晚与美国总统特朗普通话后表示，乌克兰正在美国团队协助下筹备下一阶段大规模战俘交换，**“非常希望在不久的将来能再接回 700 名乌克兰人”**。\n\n据乌媒报道，两位领导人重点讨论了三个议题：一是在圣诞节与新年假期期间实现停火的准备工作；二是美方向乌克兰交付新一轮防空拦截弹的进展；三是下一阶段外交斡旋安排。泽连斯基对特朗普在防空供应上的决定表示感谢，称相关拦截弹交付已迈出新一步，预计很快运抵。\n\n此次通话正值库什纳就美对乌安全保障提出“欧俄框架”前提引发欧洲强烈反弹之际，凸显基辅在多线外交博弈中正加紧直接与白宫沟通短期防空与人道议题。",
+          "en": "Following a December 22 phone call with U.S. President Donald Trump, Ukrainian President Volodymyr Zelenskyy said Kyiv is preparing the next stage of a major prisoner exchange brokered with U.S. assistance and hopes to **bring another 700 Ukrainians home soon**.\n\nThe two leaders discussed preparations for a possible **Christmas and New Year ceasefire**, additional U.S. air-defense interceptors, and upcoming diplomatic steps. Zelenskyy thanked Trump for decisions advancing interceptor deliveries, saying the munitions are expected to arrive shortly.\n\nThe call comes immediately after European officials pushed back sharply against Jared Kushner's remarks tying U.S. security guarantees for Ukraine to a broader Europe-Russia framework, underscoring Kyiv's effort to engage the White House directly on near-term air defense and humanitarian tracks."
+        },
+        "sources": [
+          {
+            "name": "Hromadske",
+            "url": "https://hromadske.ua/en/society/276383-zelenskyy-hopes-to-secure-return-of-700-more-ukrainians-after-talks-with-trump",
+            "lang": "en"
+          },
+          {
+            "name": "The New Voice of Ukraine",
+            "url": "https://english.nv.ua/nation/zelenskyy-and-trump-to-discuss-prisoner-exchange-and-ceasefire-50670222.html",
+            "lang": "en"
+          }
+        ],
+        "thread": "ukraine-talks"
+      }
+    ],
+    "business": [
+      {
+        "id": "trump-hesitates-ai-chip-export-bill-markets",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：特朗普对全票通过的AI芯片出口管制法案表态犹豫，称恐重挫美芯片股",
+          "en": "Update: Trump Hesitates on Signing AI Chip Export Bill, Warning of Stock Hit"
+        },
+        "summary": {
+          "zh": "尽管国会参众两院均全票通过《2026年出口管制现代化法案》，特朗普却拒绝明确承诺签署，仅称“走着瞧”，并向《华尔街日报》警告法案可能导致芯片股大幅下跌；全球股市承压静待美国PCE通胀数据。",
+          "en": "Despite unanimous Senate and House passage of the Export Controls Modernization Act of 2026, Trump declined to commit to signing ('We'll see'), warning it could hit U.S. chip stocks as global markets stumble."
+        },
+        "body": {
+          "zh": "尽管美国参议院与众议院本周先后一致通过《2026年出口管制现代化法案》（含《芯片安全法案》《人工智能监管法案》及 MATCH 法案等），将其送交白宫签署，美国总统特朗普 12 月 22 日至 23 日却对是否签署释放出罕见的犹豫信号。\n\n面对记者追问是否会签字生效，特朗普仅回应称 **“走着瞧”（We'll see）**。他随后在接受《华尔街日报》采访时直言，该法案可能重创美国芯片产业与股市表现：“这项芯片法案还有一个问题，那就是可能导致相关股票大幅下跌，这对我们不利，因为我们在生产芯片。”\n\n据路透社 12 月 23 日市场报道，在投资者权衡特朗普的谨慎表态以及中美围绕芯片与稀土可能爆发新一轮互制之际，全球股市走势蹒跚，AI 交易情绪再度受挫；与此同时，美元涨势在美国 11 月核心 PCE 通胀数据公布前趋缓，市场正密切观望美联储政策线索。",
+          "en": "Even after both the U.S. Senate and House unanimously passed the **Export Controls Modernization Act of 2026**—bundling the Chip Security Act, AI Overwatch Act, and MATCH Act—President Donald Trump declined to commit to signing the measure into law.\n\nAsked by reporters whether he would sign it, Trump replied only, **\"We'll see.\"** He later told the Wall Street Journal that the curbs could hurt the U.S. semiconductor sector and equities: \"That's the other thing with the chip act—that could drive these stocks down very substantially, which isn't good for us because we're making chips.\"\n\nReuters reported on December 23 that global stocks stumbled as investors weighed Trump's hesitation against growing fears of a tit-for-tat U.S.-China tech and critical-minerals clash, while the dollar's rally cooled ahead of November U.S. Core PCE inflation data."
+        },
+        "sources": [
+          {
+            "name": "Mashable",
+            "url": "https://mashable.com/tech/trump-ai-chip-export-restriction-bill-sign-law",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-23/",
+            "lang": "en"
+          }
+        ],
+        "thread": "nvidia-chips"
+      },
+      {
+        "id": "japan-record-938b-budget-takaichi",
+        "originalLang": "en",
+        "title": {
+          "zh": "日本高市早苗政府公布创纪录151.7万亿日元新财年预算，借税收大增严控新债",
+          "en": "Japan's Takaichi Unveils Record ¥151.7T ($938B) Budget While Capping New Debt"
+        },
+        "summary": {
+          "zh": "日本首相高市早苗12月23日宣布2027财年初始预算将达创纪录的151.7万亿日元（约9384亿美元），但依托近100万亿日元税收与“日本版DOGE”回收资金，将新发国债控制在39.5万亿日元。",
+          "en": "Japanese PM Sanae Takaichi announced a record ¥151.7 trillion ($938.4B) FY2027 initial budget, keeping new bond issuance at ¥39.5T thanks to near-¥100T tax revenues and ¥3.5T in spending-review savings."
+        },
+        "body": {
+          "zh": "日本首相高市早苗 12 月 23 日在东京宣布，日本政府将于本周五内阁会议批准的 2027 财年（明年 4 月起）初始预算规模将达到创纪录的 **151.7 万亿日元（约合 9384 亿美元）**，较本财年的 122.3 万亿日元大幅扩张。\n\n预算攀升主要源于偿债成本与防卫开支增加，以及政府决定把以往放在补充预算中的部分项目并入初始预算。尽管支出创历史新高，高市早苗承诺将新发国债控制在 **39.5 万亿日元**，兑现此前将年度发债压在 40 万亿日元左右的承诺，低于此前两个预算周期合计的 41.3 万亿日元。\n\n财政腾挪空间主要来自两方面：一是持续通胀与企业盈利强劲推动税收预计逼近 **100 万亿日元**；二是财务大臣片山皋月同日透露，效仿美国“政府效率部（DOGE）”设立的日本支出审查机制将在 2027 财年从闲置政府资金中回收约 **3.5 万亿日元**，创历史纪录逾三倍。不过瑞穗研究机构经济学家警告，过度依赖通胀拉动的税收增长仍令中长期财政可持续性存疑。",
+          "en": "Japanese Prime Minister Sanae Takaichi announced on December 23 that the government will draft a record **¥151.7 trillion ($938.4 billion)** initial budget for fiscal 2027 starting in April—up sharply from ¥122.3 trillion this fiscal year—ahead of cabinet approval on Friday.\n\nHigher debt-servicing and defense costs, along with folding previously supplementary spending into the initial budget, drove the surge. Still, Takaichi pledged to hold new government bond issuance to **¥39.5 trillion**, meeting her promise to cap borrowing around ¥40 trillion and improving on the combined ¥41.3 trillion across the FY2025 supplementary and FY2026 initial budgets.\n\nThe restraint rests on projected tax revenue approaching **¥100 trillion** amid persistent inflation and strong corporate earnings, plus **¥3.5 trillion** recovered from unused funds under Japan's \"DOGE\"-inspired spending review—more than triple the prior record, according to Finance Minister Satsuki Katayama. Mizuho Research Institute economists noted the cap eases near-term market jitters but warned that relying on inflation-driven tax gains raises long-term sustainability questions."
+        },
+        "sources": [
+          {
+            "name": "Channel NewsAsia",
+            "url": "https://www.channelnewsasia.com/business/japan-eyes-record-938-billion-budget-limits-borrowing-strong-tax-revenue-6733496",
+            "lang": "en"
+          },
+          {
+            "name": "CNBC TV18",
+            "url": "https://www.cnbctv18.com/world/japan-unveils-939-billion-budget-its-largest-ever-as-takaichi-plans-spending-push-20059473.htm",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "india-banks-worst-cash-crunch-since-2010",
+        "originalLang": "en",
+        "title": {
+          "zh": "印度银行业遭遇2010年以来最严峻钱荒：流动性缺口扩至3.4万亿卢比，央行紧急注资",
+          "en": "Indian Banks Face Worst Cash Crunch Since 2010 as Liquidity Deficit Hits ₹3.4T"
+        },
+        "summary": {
+          "zh": "受企业季度预缴税与商品及服务税（GST）集中流出影响，印度银行体系流动性缺口截至12月21日扩大至3.4万亿卢比（约367亿美元），创近17年新高；印度央行已推出最高5.5万亿卢比注资操作稳利率。",
+          "en": "India's banking liquidity deficit widened to ₹3.4 trillion ($36.7B) as of December 21—its deepest shortfall since March 2010—due to advance tax and GST outflows, prompting up to ₹5.5 trillion in RBI injections."
+        },
+        "body": {
+          "zh": "据彭博社与《今日印度》12 月 22 日至 23 日报道，印度商业银行体系正面临自 **2010 年 3 月以来最严峻的流动性紧张**。彭博经济研究指数显示，截至 12 月 21 日，以银行向印度储备银行（RBI）净借款衡量的银行体系流动性缺口已扩大至 **3.4 万亿卢比（约合 367 亿美元）**，而本月初该体系尚维持约 3000 亿卢比的微幅盈余。\n\n本轮资金抽离的直接诱因是两大集中缴税周期叠加：上周企业完成季度预缴税缴纳，紧接着又迎来商品及服务税（GST）集中划转，大量资金从商业银行企业账户流向央行托管的政府账户，而政府财政支出节奏偏慢进一步加剧了市场资金紧张。\n\n为防止短期融资成本失控并使其紧贴 **6%** 的基准政策利率，印度央行自上周以来已通过多轮流动性操作，累计提供高达 **5.5 万亿卢比**的临时资金投放。",
+          "en": "India's banking system is facing its **deepest cash squeeze since March 2010**, Bloomberg and India Today reported. According to a Bloomberg Economics index, the net liquidity deficit—measured by banks' net borrowing from the Reserve Bank of India (RBI)—widened to **₹3.4 trillion ($36.7 billion)** as of December 21, reversing a modest ₹300 billion surplus at the start of the month.\n\nThe crunch was triggered by two back-to-back payment cycles: quarterly corporate advance tax payments last week followed immediately by Goods and Services Tax (GST) outflows, draining cash from commercial banks into government accounts at the RBI while sluggish public spending delayed recirculation.\n\nTo ease funding stress and keep short-term borrowing rates anchored near its **6%** benchmark policy rate, the RBI has stepped in since last week with multiple liquidity operations offering up to **₹5.5 trillion** in temporary funds."
+        },
+        "sources": [
+          {
+            "name": "India Today",
+            "url": "https://www.indiatoday.in/business/story/indian-bank-liquidity-deficit-rs-3-4-lakh-crore-tax-payments-rbi-worst-cash-crunch-3067131-2026-12-23",
+            "lang": "en"
+          },
+          {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-22/indian-banks-face-worst-cash-crunch-since-2010-on-tax-drain",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "china-weighs-broader-rare-earth-export-curbs",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新（路透独家）：反制美AI芯片法案，中国拟扩大稀土出口管制并剑指含华稀土芯片设备",
+          "en": "Update (Reuters): China Weighs Broader Rare Earth Curbs Over US AI Chip Bill"
+        },
+        "summary": {
+          "zh": "路透社12月23日独家报道，为回应美国国会通过的新一轮AI芯片出口管制法案，中国正考虑出台更广泛的稀土出口限制，包括潜在全面禁令及对含中国稀土的外国造芯片制造设备实施管制。",
+          "en": "Reuters exclusively reports China is weighing broad new rare earth export curbs—including a possible outright ban and controls on foreign-made chipmaking gear containing Chinese rare earths—to counter the U.S. chip bill."
+        },
+        "body": {
+          "zh": "继中国商务部前一日警告必将坚决反制美国《2026年出口管制现代化法案》后，路透社 12 月 23 日援引知情人士独家披露，北京正在评估出台**更广泛的稀土出口管制措施**，选项包括潜在的全面出口禁令，以及将管制延伸至**含有中国稀土材料的外国制造半导体设备**。\n\n报道称，一旦将管制覆盖含中国稀土的境外芯片制造设备，中方将在全球半导体供应链——包括美国及其盟友晶圆厂与设备商——手中掌握更强筹码。此前中国官员自今年 10 月起已多次警告欧洲芯片设备供应商，若配合美方限制损害中国企业利益，将面临相应后果。\n\n目前尚不清楚北京是否已就具体措施或目标市场作出最终决定。中国现行管制已要求对 17 种稀土元素中的 7 种及相关产品申请出口许可；路透分析海关数据显示，自 2025 年 4 月实施以来，钇、镝、铽三种关键稀土出口量已腰斩，而 2025 年 10 月出台的规则更已将含中国受控稀土价值占比低至 0.1% 的部分境外产品纳入许可范围。",
+          "en": "Following the Commerce Ministry's warning of countermeasures against the U.S. Export Controls Modernization Act of 2026, Reuters exclusively reported on December 23 that Beijing is weighing **broad new rare earth export restrictions**—including a possible outright ban and controls on **foreign-made chipmaking equipment containing Chinese rare earths**.\n\nExtending controls to overseas semiconductor equipment would give Beijing powerful leverage across global chip supply chains, including in the United States and allied nations. Reuters noted Chinese officials have warned European chip-equipment suppliers since October that complying with U.S. curbs harming Chinese firms could carry consequences.\n\nIt remains unclear whether Beijing has finalized any decision or target markets. China's existing regime already requires licenses for seven of the 17 rare earth elements—cutting exports of yttrium, dysprosium, and terbium by roughly 50% since April 2025—and October 2025 rules expanded licensing to certain foreign-made products containing as little as 0.1% controlled Chinese rare earth value."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+            "lang": "en"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+            "lang": "en"
+          }
+        ],
+        "thread": "nvidia-chips"
+      },
+      {
+        "id": "china-mofcom-fines-two-japanese-firms-gallium",
+        "originalLang": "zh",
+        "title": {
+          "zh": "中国商务部重罚两家在华日企逾5亿元：未经许可擅自大量出口管制物项金属镓",
+          "en": "China MOFCOM Fines Two Japanese-Owned Firms Over ¥518M for Unlicensed Gallium Exports"
+        },
+        "summary": {
+          "zh": "中国商务部12月23日通报，信越（长汀）科技与赣州三德稀土产业规避出口管制、未经许可大量出口金属镓，被没收违法所得并分别罚款约4.45亿元和7355.18万元，合计逾5.18亿元。",
+          "en": "China's Commerce Ministry fined two Japanese-owned firms—Shin-Etsu (Changting) Technology (~¥445M) and Ganzhou Sande Rare Earth Industry (¥73.55M)—for unlicensed exports of controlled metal gallium."
+        },
+        "body": {
+          "zh": "中国商务部新闻发言人 12 月 23 日就两起出口管制行政处罚案答记者问称，商务部已依法对两家在华日资企业——**信越（长汀）科技有限公司**和**赣州三德稀土产业有限公司**作出重罚。\n\n通报指出，商务部于 2026 年 6 月和 7 月分别对两家涉嫌违反《中华人民共和国出口管制法》的企业立案调查。经查，两家企业规避中国出口管制措施，**未经许可擅自大量出口管制物项金属镓**。依据相关法律法规，商务部决定责令两家企业停止违法行为、没收违法所得，并分别处以罚款约 **4.45 亿元**和 **7355.18 万元**（合计超 5.18 亿元人民币）。\n\n金属镓是化合物半导体、射频芯片与光电军工器件的关键上游材料。商务部同时强调，此举属依法执法，不影响中日正常经贸往来；但在美日荷芯片设备出口管制博弈升级之际，超过 5 亿元的罕见高额罚单被外界视为中方强化关键矿产出口管制执法的明确信号。",
+          "en": "China's Ministry of Commerce (MOFCOM) announced on December 23 heavy administrative penalties against two Japanese-owned companies in China—**Shin-Etsu (Changting) Technology** and **Ganzhou Sande Rare Earth Industry**—for violating China's Export Control Law.\n\nFollowing investigations opened in June and July 2026, MOFCOM found that both companies evaded Chinese export controls and **exported large quantities of controlled metal gallium without licenses**. Regulators ordered both firms to halt the violations, confiscated illegal gains, and levied fines of roughly **445 million yuan** and **73.55 million yuan** respectively—totaling more than 518 million yuan.\n\nGallium is a critical upstream material for compound semiconductors, RF chips, and optoelectronics. While MOFCOM stated the enforcement does not affect normal China-Japan trade, the steep penalties underscore Beijing's strict policing of strategic mineral controls amid intensifying semiconductor export-control tensions."
+        },
+        "sources": [
+          {
+            "name": "中华人民共和国商务部",
+            "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_ab3ef3ab357b4dfeb4eafbeacdf9ee71.html",
+            "lang": "zh"
+          },
+          {
+            "name": "联合早报",
+            "url": "https://www.zaobao.com.sg/news/china/story20261223-10195609",
+            "lang": "zh"
+          }
+        ],
+        "thread": "nvidia-chips"
+      },
+      {
+        "id": "moonshot-kimi-k3-2-flash-domestic-chips",
+        "originalLang": "zh",
+        "title": {
+          "zh": "月之暗面发布Kimi K3.2 Flash：支持百万上下文与原生音视频，适配华为阿里国产芯片",
+          "en": "Moonshot AI Launches Kimi K3.2 Flash With 1M Context and Huawei, Alibaba Chip Support"
+        },
+        "summary": {
+          "zh": "月之暗面推出首款Flash系列轻量高效模型Kimi K3.2 Flash，具备100万token上下文与原生图像视频处理能力，并针对华为昇腾950DT与阿里平头哥真武890国产AI芯片完成推理优化。",
+          "en": "Moonshot AI rolled out Kimi K3.2 Flash, its first high-efficiency small model featuring a 1M-token context window, native image/video input, and inference optimization for Huawei and Alibaba AI chips."
+        },
+        "body": {
+          "zh": "中国大模型公司月之暗面（Moonshot AI）正式推出旗下首款 Flash 系列轻量高效模型 **Kimi K3.2 Flash**，主打日常高频任务中的速度、成本与性能平衡，并已陆续上线 Kimi Work、Kimi Code、网页端及移动端应用。\n\n据 TechNode 与 SiliconANGLE 报道，Kimi K3.2 Flash 拥有 **100 万 token 上下文窗口**及原生图像、视频理解能力；尽管在超复杂任务上仍以旗舰版 K3.1 Pro 为主，但 K3.2 Flash 定价低于 K3.1 Pro，公司并计划在未来数周开放 API 与模型权重。\n\n值得关注的是，该模型已针对国产 AI 芯片完成深度推理优化，包括**华为昇腾（Ascend）950DT** 以及**阿里平头哥真武（Zhenwu）890**。在美国国会刚通过更严格 AI 芯片出口管制法案的背景下，头部中国模型厂商同步押注轻量低成本模型与国产算力栈适配，正成为行业标配。",
+          "en": "Chinese AI startup Moonshot AI has launched **Kimi K3.2 Flash**, its first Flash-series high-efficiency model designed to balance speed, cost, and capability for everyday workloads across Kimi Work, Kimi Code, Kimi.com, and the mobile app.\n\nAccording to TechNode and SiliconANGLE, Kimi K3.2 Flash supports a **1 million-token context window** alongside native image and video processing. Priced below flagship K3.1 Pro—which remains the top option for complex reasoning—the model is slated to get API access and weight releases in the coming weeks.\n\nNotably, Moonshot optimized K3.2 Flash inference for domestic Chinese AI accelerators, including **Huawei's Ascend 950DT** and **Alibaba T-Head's Zhenwu 890**—highlighting how leading Chinese labs are pairing cost-efficient models with domestic compute stacks as U.S. export curbs tighten."
+        },
+        "sources": [
+          {
+            "name": "TechNode",
+            "url": "https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/",
+            "lang": "en"
+          },
+          {
+            "name": "SiliconANGLE",
+            "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "china-weighs-broader-rare-earth-export-curbs",
+        "angle": {
+          "zh": "芯片与矿产博弈三连击：特朗普犹豫签署331比0芯片法案、北京拟将稀土管制扩至境外芯片设备、商务部同日重罚两家日企5.18亿——拆解2026年底中美供应链威慑平衡。",
+          "en": "Triple play in the chip-mineral standoff: Trump hesitates on the 331-0 chip bill, Beijing weighs rare-earth curbs on foreign chip gear, and MOFCOM fines two Japanese firms ¥518M over gallium."
+        }
+      },
+      {
+        "storyId": "figure-ai-the-loop-400-humanoid-robots",
+        "angle": {
+          "zh": "从遥操作走向真实世界群体强化学习：Figure AI用400台机器人昼夜洗碗跑5分钟数据飞轮，拆解具身智能如何复刻大模型的数据规模定律。",
+          "en": "From teleoperation to fleet-scale real-world RL: how Figure AI's 400-robot dishwasher lab builds a five-minute data flywheel for embodied AI scaling."
+        }
+      },
+      {
+        "storyId": "anthropic-model-8-14-day-speed-limit",
+        "angle": {
+          "zh": "Anthropic自设14天AI自我改进“控制棒”，能力算力虽从12%压到0.3%，却仍被METR点出监督盲区：探讨前沿AI安全自律为何难直接写成法律。",
+          "en": "Anthropic's 14-day self-improvement pause cut capabilities compute from 12% to 0.3% yet still exposed METR-flagged blind spots—why lab-level guardrails are hard to legislate."
+        }
+      }
+    ]
   }
 }

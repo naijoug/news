@@ -1,0 +1,353 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-25",
+  "lead": {
+    "zh": "圣诞早报：特朗普改口将签署AI芯片出口管制法案，荷兰法院叫停Meta智能眼镜销售；美财长斥伊朗霍尔木兹油轮触雷说法造假；潘功胜与吴清会谈强化类“平准基金”稳市机制。",
+    "en": "Christmas morning: Trump says he will sign the AI chip export bill, a Dutch court bans Meta smart glasses sales, Bessent rejects IRGC Hormuz mine claims, and PBOC-CSRC chiefs meet on market stability."
+  },
+  "am": {
+    "tech": [
+      {
+        "id": "trump-to-sign-ai-chip-export-controls-bill",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "zh": "更新：特朗普改口称不会否决AI芯片出口管制法案，尽管担忧引发连锁问题仍将签署生效",
+          "en": "Update: Trump says he will sign AI chip export controls bill despite reservations"
+        },
+        "summary": {
+          "zh": "距离警告芯片管制法案恐引爆贸易战仅隔一天，特朗普12月24日向NBC表态称不会动用否决权，法案送达后将很快签署生效。中方此前警告该法案严重损害中美关系并誓言反制。",
+          "en": "A day after warning the unanimously passed Export Controls Modernization Act could spark a trade war, Trump told NBC News on Dec 24 he will not veto it and will sign it soon. Beijing warned of countermeasures."
+        },
+        "body": {
+          "zh": "就在12月23日凌晨发短信向《华尔街日报》抱怨芯片市场正在暴跌、新规恐引发大规模贸易战后，美国总统特朗普12月24日从佛罗里达接受NBC News电话采访时明确改口。\n\n- **放弃否决**：特朗普直言“我认为这项法案可能带来很多问题，但我会签署它，不会动用否决权”，并称法案送达办公桌后将“很快”签字，“我们可以接受它”。\n- **政治博弈**：《2026年出口管制现代化法案》此前在国会以全票通过，半导体行业与美国盟友普遍批评其试图将美国出口规则强加于他国；但分析指出，面对国会跨党派压倒性票数，特朗普选择避免一场胜算不大的否决战。\n- **对华表态与中方警告**：特朗普同时称美中关系进展良好、与习近平主席关系很好，认为该法案“并无必要”。中方已明确表态称美方芯片立法严重损害双边关系，并警告将采取坚决反制措施。",
+          "en": "One day after texting The Wall Street Journal that the chip market was crashing and stricter export rules could trigger a large-scale trade war, President Donald Trump reversed course on Dec 24 in a phone interview with NBC News from Florida.\n\n- **No veto**: “I think it’s a bill that can cause lots of problems but I’m going to sign it,” Trump told NBC News. “I’m not going to do a veto,” adding he would sign the legislation “soon, as it gets sent to me” and that “we can live with it.”\n- **Congressional pressure**: The Export Controls Modernization Act passed Congress unanimously despite fierce pushback from chipmakers and U.S. allies over its extraterritorial reach, leaving Trump little room to sustain a veto.\n- **Beijing's warning**: Trump maintained that U.S.-China ties and his relationship with President Xi Jinping remain strong and called the bill unnecessary. China warned the legislation “severely damages” ties and vowed countermeasures."
+        },
+        "sources": [
+          {
+            "name": "NBC News",
+            "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "dutch-court-bans-meta-smart-glasses-sales",
+        "originalLang": "en",
+        "title": {
+          "zh": "荷兰法院裁定Meta智能眼镜立即停售，禁将荷兰影像用于AI训练否则日罚10万欧元",
+          "en": "Dutch court orders Meta to halt smart glasses sales and bars AI training on Dutch footage"
+        },
+        "summary": {
+          "zh": "荷兰法院12月24日裁定Meta智能眼镜存在大规模、结构性隐私侵权风险并违反欧盟GDPR，下令立即在荷停售并禁止用荷兰居民影像训练AI，逾期将面临最高1000万欧元罚款。",
+          "en": "A Dutch court on Dec 24 ordered Meta to immediately stop selling its smart glasses in the Netherlands and barred processing Dutch footage for AI training over GDPR privacy breaches, under threat of €100k/day fines."
+        },
+        "body": {
+          "zh": "荷兰一家法院12月24日作出重磅裁决，要求美国科技巨头Meta立即停止在荷兰境内销售其内置摄像头的智能眼镜（包括Meta Ray-Ban系列），理由是该产品导致“大规模且结构性”的个人隐私侵害，令人无法“无拘无束地”生活。\n\n- **违反GDPR与AI训练禁令**：法官认定Meta未能部署有效保护旁观者隐私的保障措施，在处理摄像头拍摄画面时违反了欧盟《通用数据保护条例》（GDPR）。除停售外，法院还责令Meta停止处理荷兰居民的录制影像或将其用于训练AI模型。\n- **巨额罚金倒计时**：Meta须在2027年1月18日前全面合规，否则将面临每日10万欧元（约10.7万美元）、上限1000万欧元的罚款；该罚则仅针对Meta，不涉及制造合作伙伴陆逊梯卡（Luxottica）。\n- **Meta回应**：Meta表示根本不同意法院裁定，并将提起上诉。",
+          "en": "A Dutch court on Dec 24 ordered Meta to immediately halt sales of its camera-equipped smart glasses in the Netherlands, ruling that the devices enable “large-scale and structural” privacy breaches and prevent bystanders from living “without inhibition.”\n\n- **GDPR and AI training ban**: The judge found Meta failed to implement adequate safeguards for third-party privacy and violated Europe’s GDPR when processing camera footage. Meta was also ordered to stop processing recordings of Dutch residents or using them to train AI models.\n- **Penalties**: Meta has until January 18 to comply or face fines of €100,000 per day, capped at €10 million. The penalties apply to Meta and not its manufacturing partner Luxottica.\n- **Appeal**: Meta said it fundamentally disagreed with the ruling and will appeal."
+        },
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+            "lang": "en"
+          },
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "openai-agents-api-prebuilt-code-ci-security-agents",
+        "originalLang": "en",
+        "title": {
+          "zh": "OpenAI向Agents API测试版开放三款内部工程智能体，覆盖CI排障、代码与安全审查",
+          "en": "OpenAI adds three prebuilt engineering agents for CI, code, and security to Agents API beta"
+        },
+        "summary": {
+          "zh": "OpenAI扩展Agents API测试版，推出三款源自其内部工程流程的预置智能体模板，分别用于诊断GitHub Actions构建失败、排查PR功能回归及审查代码安全漏洞。",
+          "en": "OpenAI expanded its Agents API beta with three prebuilt templates adapted from internal engineering workflows to diagnose CI failures, catch PR regressions, and audit diffs for security flaws."
+        },
+        "body": {
+          "zh": "OpenAI已将其内部工程团队使用的代码审查与排障能力打包开放至Agents API测试版，推出三款开箱即用的预置智能体模板：\n\n- **CI故障诊断**：自动扫描失败的GitHub Actions日志，快速定位早期报错与异常模式。\n- **代码回归审查**：追踪Pull Request的输入与变更逻辑，在合并前识别潜在功能回归问题。\n- **安全漏洞审查**：针对PR代码差异进行权限与安全风险检查，排查敏感访问变更。\n\n三款智能体均无需云端沙箱即可运行，通过存储在OpenAI Vaults中的只读GitHub凭证接入代码仓库。",
+          "en": "OpenAI has expanded its Agents API beta with three ready-to-use templates drawn from its own internal engineering workflows:\n\n- **CI diagnosis**: Scans logs from failed GitHub Actions runs to pinpoint early errors and failure patterns.\n- **Code review**: Traces inputs across pull requests to catch functional regressions before merge.\n- **Security review**: Audits pull request diffs for security flaws and unauthorized access changes.\n\nAll three agents run without a cloud sandbox and connect to repositories using read-only GitHub credentials stored in OpenAI Vaults."
+        },
+        "sources": [
+          {
+            "name": "i10X News",
+            "url": "https://i10x.ai/news/openai-agents-api-prebuilt-ci-code-security-review-agents",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "bessent-rejects-irgc-hormuz-mine-claims",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "zh": "更新：美财长贝森特斥伊朗革命卫队“撒谎”，否认霍尔木兹油轮触雷并称海峡保持畅通",
+          "en": "Update: U.S. Treasury Secretary Bessent rejects IRGC Hormuz mine claims as 'lying'"
+        },
+        "summary": {
+          "zh": "针对伊朗革命卫队宣称多艘油轮在霍尔木兹海峡触雷起火的说法，美国财长贝森特强硬驳斥称“正在瓦解的革命卫队领导层在撒谎”，强调美军已摧毁伊海军主力，海峡对除伊外各方畅通。",
+          "en": "Dismissing IRGC claims that oil tankers struck mines in the Strait of Hormuz, U.S. Treasury Secretary Scott Bessent accused the IRGC of lying, asserting the waterway remains open for all commercial shipping except Iran."
+        },
+        "body": {
+          "zh": "在伊朗革命卫队海军周四宣称三艘试图穿越霍尔木兹海峡的油轮触雷起火、伊朗军方更声称两天内累计11艘“违规”油轮触雷后，美国财政部长斯科特·贝森特发表措辞强硬的声明予以全盘否认。\n\n- **指责伊朗造谣**：贝森特直指“正在瓦解的伊朗革命卫队领导层在宣称油轮于霍尔木兹海峡触雷一事上撒了谎”，称德黑兰企图以此为其限制水道通航寻找借口。\n- **强调海峡畅通**：贝森特宣称美军“史诗怒火行动”（Operation Epic Fury）已摧毁伊朗海军作战能力，伊方剩余海上力量多为当地渔船，“霍尔木兹海峡对除革命卫队之外的所有人保持开放”。\n- **延续经济封锁**：贝森特同时为美军封锁伊朗港口及财政部“经济放逐行动”（Operation Economic Outcast）辩护，称这些措施已有效切断伊朗用于支持军事行动的石油收入。",
+          "en": "After Iran’s IRGC Navy claimed Thursday that three oil tankers caught fire after hitting naval mines in the Strait of Hormuz—and Iran’s army claimed 11 “violating” tankers were hit over two days—U.S. Treasury Secretary Scott Bessent flatly rejected the reports.\n\n- **Blunt denial**: “The crumbling IRGC leadership is lying when it claims that oil tankers are hitting mines in the Strait of Hormuz,” Bessent said, dismissing Tehran’s claims as a pretext to justify shipping restrictions.\n- **Strait open**: Bessent asserted that the U.S. military’s Operation Epic Fury had destroyed Iran’s naval capabilities, leaving mostly local fishing boats, and insisted “the Strait of Hormuz is open for all except the IRGC.”\n- **Sanctions push**: He also defended the U.S. blockade of Iranian ports and the Treasury Department’s Operation Economic Outcast, saying they had disrupted Tehran’s oil revenues."
+        },
+        "sources": [
+          {
+            "name": "Moneycontrol",
+            "url": "https://www.moneycontrol.com/world/irgc-is-lying-scott-bessent-junks-iran-s-claims-of-oil-tankers-hitting-mines-in-strait-of-hormuz-article-14111188.html",
+            "lang": "en"
+          },
+          {
+            "name": "Al Jazeera (X)",
+            "url": "https://x.com/AJEnglish/status/2136212839857848725",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "trump-weighs-military-action-against-cuba",
+        "originalLang": "en",
+        "title": {
+          "zh": "特朗普称未来几周将评估是否对古巴采取军事行动，哈瓦那方面高度紧张",
+          "en": "Trump says U.S. will 'figure out' within weeks whether to take military action against Cuba"
+        },
+        "summary": {
+          "zh": "美国总统特朗普12月24日向NBC表示，美方将在未来几周内评估并决定是否需要对古巴采取军事行动。随着美高层近期对古巴措辞升级，哈瓦那陷入高度戒备，白宫顾问则就动武风险存在分歧。",
+          "en": "President Trump told NBC News on Dec 24 that his administration will review over the next few weeks whether military action against Cuba is needed, putting Havana on edge as top U.S. advisers debate the risks."
+        },
+        "body": {
+          "zh": "美国总统特朗普12月24日表示，本届政府正在评估是否有必要对古巴采取军事行动，并将在“未来几周内弄清楚（figure it out）”。\n\n- **措辞持续升级**：近几周来，特朗普及其核心幕僚（包括国务卿鲁比奥）针对潜在军事介入古巴的表态不断升温。\n- **白宫内部博弈**：《华尔街日报》援引消息称，尽管特朗普正在权衡对古巴发动军事打击的选项，但多名高级顾问敦促保持谨慎，并就升级冲突的地区与政治风险展开激辩。\n- **古巴紧张应对**：路透社发自哈瓦那的报道称，有关美国可能发动军事打击的传闻令古巴全岛在圣诞前夕气氛骤紧。",
+          "en": "President Donald Trump said Thursday that his administration is reviewing whether military action in Cuba is necessary and will “figure it out” within a few weeks.\n\n- **Escalating rhetoric**: Trump and senior aides, including Secretary of State Marco Rubio, have intensified their warnings about a potential U.S. military incursion into Cuba in recent weeks.\n- **Advisers urge caution**: According to The Wall Street Journal, while Trump is weighing military strikes, top advisers have urged caution and are debating the strategic and regional risks.\n- **Havana on edge**: Reuters reported from Havana that rumors of potential U.S. military action have rattled the island ahead of the holidays."
+        },
+        "sources": [
+          {
+            "name": "NBC News",
+            "url": "https://www.nbcnews.com/politics/donald-trump/trump-decide-military-action-cuba-weapons-rcna616313",
+            "lang": "en"
+          },
+          {
+            "name": "The Wall Street Journal",
+            "url": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "mideast-christmas-conflicts-gaza-saudi-iraq-beirut",
+        "originalLang": "en",
+        "title": {
+          "zh": "中东多地战火中迎圣诞：以军空袭加沙、胡塞宣称再袭沙特，贝鲁特重立被焚圣诞树",
+          "en": "Middle East marks Christmas amid Gaza strikes, Houthi attacks on Saudi Arabia, and Iraq strike"
+        },
+        "summary": {
+          "zh": "中东基督徒12月24日在战火阴影下迎来圣诞节：以色列对加沙发动袭击，也门胡塞武装宣称对沙特发起新一轮打击，伊拉克亲伊朗民兵再遭空袭，贝鲁特市政则重立了在抗议中被焚的圣诞树。",
+          "en": "As Christians across the Middle East began Christmas observances on Dec 24, Israel struck Gaza, Yemen's Houthis announced new attacks on Saudi Arabia, a strike hit an Iran-backed militia in Iraq, and Beirut replaced a torched Christmas tree."
+        },
+        "body": {
+          "zh": "美联社12月24日汇总显示，尽管中东各地基督教社区开启圣诞庆祝活动，但地区多条战线冲突依然未歇：\n\n- **加沙与沙特方向**：以军周四继续对加沙地带发动空袭；也门胡塞武装同日宣称对沙特阿拉伯目标发动了新一轮袭击。\n- **伊拉克与伊朗**：伊朗为本周早些时候在伊拉克疑似美军无人机袭击中丧生的人员举行葬礼；周四伊拉克境内再有一支获伊朗支持的民兵组织遭到空袭。\n- **黎巴嫩局势**：贝鲁特市政工人周四重新竖起一棵大型人造圣诞树，以替代此前在真主党支持者抗议活动中被焚毁的圣诞树。",
+          "en": "Christians across the Middle East began Christmas celebrations on Dec 24 under the shadow of ongoing regional fighting, according to an Associated Press roundup:\n\n- **Gaza and Saudi Arabia**: Israeli forces struck Gaza on Thursday, while Yemen’s Houthi rebels announced new attacks targeting Saudi Arabia.\n- **Iraq and Iran**: Iran held a funeral for a man killed earlier in the week in an alleged U.S. drone strike in Iraq, where another strike on Thursday targeted an Iran-backed militia.\n- **Beirut**: Municipal workers in Lebanon’s capital replaced a large artificial Christmas tree that had been torched during protests by Hezbollah supporters."
+        },
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/christmas-mideast-houthis-gaza-iran-24-december-2026-780e3e25049a96d957d37eeb27333e64",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "wall-street-christmas-eve-rally-sp500-7430",
+        "originalLang": "en",
+        "title": {
+          "zh": "美股平安夜提前休市全线收涨：标普站上7430点、道指破50500，中概金龙指数涨2.03%",
+          "en": "Wall Street rises on Christmas Eve as S&P 500 hits 7,430.93 and China ADRs jump 2.03%"
+        },
+        "summary": {
+          "zh": "受益于中美贸易休战延期半年与科技股反弹，美股平安夜提前休市全线走高：标普涨0.71%收报7430.93点，道指涨0.86%站上50539点，纳斯达克中国金龙指数大涨2.03%。",
+          "en": "Boosted by the 6-month U.S.-China trade truce extension and megacap tech gains, U.S. stocks closed higher in Thursday's shortened session: S&P 500 +0.71% to 7,430.93, Dow +0.86% to 50,539.15, and Nasdaq Golden Dragon China Index +2.03%."
+        },
+        "body": {
+          "zh": "12月24日美股因平安夜于美东时间下午1点提前休市，三大指数延续“圣诞行情”全线收涨，中美将贸易休战延长至2027年7月10日的消息显著提振市场风险偏好。\n\n- **主要股指**：标普500指数涨0.71%报7430.93点，全周累涨1.8%并创11月中旬以来新高；道指涨0.86%报50539.15点；纳指涨0.63%报25187.15点；罗素2000涨0.5%报2701.40点。\n- **科技与中概股**：大型科技股多数走强，Anthropic涨超2%；纳斯达克中国金龙指数收涨2.03%，哔哩哔哩涨2.53%、理想汽车涨2.05%、网易涨1.66%、京东涨1.34%、蔚来涨1.14%。\n- **原油与债市**：WTI原油期货跌0.44%报80.93美元/桶，布伦特原油微涨0.17%报90.80美元/桶；10年期美债收益率仍徘徊在5%附近，美国货币市场基金总资产升至8.08万亿美元。",
+          "en": "Wall Street closed higher in its shortened Christmas Eve session (1 p.m. ET close) on Dec 24, kicking off the Santa Claus rally window as the six-month U.S.-China trade truce extension lifted risk sentiment.\n\n- **Major indices**: The S&P 500 gained 0.71% to 7,430.93 (+1.8% on the week, highest since mid-November), the Dow rose 0.86% to 50,539.15, the Nasdaq added 0.63% to 25,187.15, and the Russell 2000 climbed 0.5% to 2,701.40.\n- **Tech and China ADRs**: Megacap tech mostly advanced with Anthropic up over 2%; the Nasdaq Golden Dragon China Index jumped 2.03%, led by Bilibili (+2.53%), Li Auto (+2.05%), NetEase (+1.66%), JD.com (+1.34%), and NIO (+1.14%).\n- **Commodities and rates**: WTI crude settled down 0.44% at $80.93/bbl while Brent edged up 0.17% to $90.80/bbl. The 10-year Treasury yield hovered near 5%, and U.S. money market fund assets reached $8.08 trillion."
+        },
+        "sources": [
+          {
+            "name": "BBN Times",
+            "url": "https://www.bbntimes.com/financial/s-p-500-rises-0-71-to-7-430-93-on-christmas-eve-as-us-china-truce-opens-the-santa-claus-rally-window",
+            "lang": "en"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2572300",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "spacex-nvidia-top-customer-250b-2027-chips",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "zh": "纽时：SpaceX成英伟达最大客户，2027年芯片采购额或达2500亿美元占营收逾三分之一",
+          "en": "SpaceX reportedly emerges as Nvidia's top customer with $250B in 2027 chip spend"
+        },
+        "summary": {
+          "zh": "据《纽约时报》披露，马斯克旗下SpaceX已跃升为英伟达最大客户，预计2027年采购约2500亿美元英伟达芯片，占后者预期年营收逾三分之一，并借对外出租算力推动季度AI收入暴增近十倍。",
+          "en": "The New York Times reports SpaceX is on track to buy roughly $250 billion in Nvidia chips in 2027—over a third of Nvidia's projected $700 billion revenue—with discounts, priority access, and surging AI compute-leasing revenue."
+        },
+        "body": {
+          "zh": "据《纽约时报》及TrendForce援引知情人士报道，埃隆·马斯克旗下的SpaceX已成为英伟达全球最大客户，双方在AI算力基础设施上的深度绑定规模远超外界此前预期。\n\n- **2500亿美元采购计划**：SpaceX预计2027年将采购约2500亿美元英伟达芯片，占英伟达预期7000亿美元年营收的三分之一以上。作为回报，英伟达向SpaceX提供了芯片折扣与关键组件优先供货权。\n- **200万颗芯片与算力出租**：SpaceX旗下AI部门目前在数据中心运营约200万颗先进英伟达芯片。路透此前数据显示，截至9月30日的季度内，SpaceX营收同比飙升161%至145.8亿美元，其中AI业务收入暴增近十倍至75.6亿美元，主要来自向Anthropic、谷歌和Reflection AI等对手出租数据中心算力。\n- **合作中的摩擦**：尽管关系紧密，马斯克据称仍多次就芯片定价与黄仁勋产生摩擦，并持续寻求降低对外部芯片供应商的依赖。",
+          "en": "SpaceX has reportedly emerged as Nvidia’s single largest customer, according to The New York Times and TrendForce, underscoring the scale of Elon Musk’s AI infrastructure buildout.\n\n- **$250B in 2027**: SpaceX is on track to purchase roughly $250 billion worth of Nvidia chips in 2027—more than a third of Nvidia’s projected $700 billion annual revenue—receiving price discounts and priority access to components.\n- **Compute landlord**: SpaceX’s AI division already runs around two million advanced Nvidia chips across its data centers. Reuters previously reported SpaceX’s revenue surged 161% year over year to $14.58 billion in the quarter ended Sept 30, driven by a nearly tenfold jump in AI sales to $7.56 billion largely from leasing capacity to rivals such as Anthropic, Google, and Reflection AI.\n- **Pricing friction**: Despite close ties, Musk has reportedly clashed with Jensen Huang over pricing while seeking ways to curb reliance on external chip suppliers."
+        },
+        "sources": [
+          {
+            "name": "TrendForce",
+            "url": "https://www.trendforce.com/news/2026/12/24/news-spacex-reportedly-emerges-as-nvidias-top-customer-with-250b-in-chip-spending-expected-in-2027/",
+            "lang": "en"
+          },
+          {
+            "name": "Forbes",
+            "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/23/spacexs-reported-250-billion-nvidia-chip-buying-plan-includes-discounts-and-priority-access/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "pboc-200b-yuan-mlf-dec25-third-month-contraction",
+        "originalLang": "zh",
+        "title": {
+          "zh": "中国央行12月25日开展2000亿元1年期MLF操作：连续第三个月缩量，买断式逆回购等量对冲",
+          "en": "PBOC conducts ¥200B 1-year MLF on Dec 25, third straight shrinkage offset by outright repos"
+        },
+        "summary": {
+          "zh": "中国央行宣布12月25日以多重价位中标方式开展2000亿元1年期MLF操作，因本月到期4000亿元，MLF连续第三个月缩量续作；但12月买断式逆回购净投放2000亿元实现等量对冲。",
+          "en": "The PBOC announced a ¥200 billion 1-year MLF operation for Dec 25 against ¥400 billion maturing, marking a third straight month of net MLF shrinkage, fully offset by ¥200 billion in net outright reverse repo injections."
+        },
+        "body": {
+          "zh": "中国人民银行12月24日发布招标公告称，为保持银行体系流动性充裕，将于12月25日以固定数量、利率招标、多重价位中标方式开展2000亿元1年期中期借贷便利（MLF）操作。\n\n- **连续三月缩量**：由于12月共有4000亿元MLF到期，本次操作净回笼2000亿元，缩量规模与11月持平，也是MLF连续第三个月缩量续作。\n- **买断式逆回购等量对冲**：与11月中期流动性工具合计净回笼不同，12月两个期限品种的买断式逆回购合计实现净投放2000亿元（其中3个月期净投放3000亿元、6个月期净回笼1000亿元），与MLF净回笼规模恰好实现等量对冲，稳定跨年资金面。",
+          "en": "The People’s Bank of China announced on Dec 24 that it will conduct ¥200 billion in 1-year Medium-term Lending Facility (MLF) operations on Dec 25 via fixed-quantity, interest-rate tender, and multiple-price bidding to keep banking-system liquidity ample.\n\n- **Third straight contraction**: With ¥400 billion in MLF loans maturing in December, the operation results in a ¥200 billion net withdrawal, matching November’s pace and marking the third consecutive monthly contraction.\n- **Exact offset**: Unlike November’s combined net drain, December’s outright reverse repo operations injected a net ¥200 billion (+¥300 billion in 3-month, -¥100 billion in 6-month), exactly offsetting the MLF pullback ahead of year-end."
+        },
+        "sources": [
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34778202",
+            "lang": "zh"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2572300",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "pboc-pan-gongsheng-csrc-wu-qing-meeting",
+        "originalLang": "zh",
+        "title": {
+          "zh": "央行行长潘功胜与证监会主席吴清会谈：优化中央汇金类“平准基金”功能、提供充足流动性保障",
+          "en": "PBOC Governor Pan Gongsheng and CSRC Chair Wu Qing meet on market-stabilization role"
+        },
+        "summary": {
+          "zh": "中国人民银行行长潘功胜与中国证监会主席吴清12月24日举行会谈，双方重点商讨用好支持资本市场两项工具、进一步优化中央汇金类“平准基金”功能及提供充足流动性保障。",
+          "en": "PBOC Governor Pan Gongsheng and CSRC Chairman Wu Qing met on Dec 24 to discuss deploying capital-market support tools, optimizing Central Huijin's quasi-stabilization fund role, and ensuring ample liquidity."
+        },
+        "body": {
+          "zh": "中国证监会与中国人民银行12月24日发布消息，央行行长潘功胜与证监会主席吴清当日举行会谈，央行副行长邹澜、证监会副主席陈华平及两部门相关负责同志参加。\n\n- **强化稳市机制**：双方深入讨论了共同推动用好支持资本市场两项结构性货币政策工具，进一步优化中央汇金公司的类“平准基金”功能，并为市场提供充足流动性保障。\n- **深化改革与互联互通**：会谈还围绕完善资本市场稳市机制、深化资本市场改革，以及推动债券市场互联互通和跨部门协同监管等议题达成共识。分析认为，两部门一把手年末公开会谈释放了明确的政策托底与稳市场预期信号。",
+          "en": "PBOC Governor Pan Gongsheng and CSRC Chairman Wu Qing held a high-profile meeting on Dec 24, joined by PBOC Deputy Governor Zou Lan and CSRC Vice Chairman Chen Huaping, according to official releases.\n\n- **Market-stabilization mechanism**: The two regulators focused on making full use of the PBOC’s two capital-market support facilities, further optimizing Central Huijin Investment’s role as a quasi-stabilization fund (“类平准基金”), and providing ample liquidity backing.\n- **Reform and coordination**: Talks also covered deepening capital-market reforms, strengthening market-stability mechanisms, and advancing bond-market connectivity and coordinated supervision."
+        },
+        "sources": [
+          {
+            "name": "中国证监会",
+            "url": "https://www.csrc.gov.cn/csrc/c100028/c7679746/content.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "联合早报",
+            "url": "https://www.zaobao.com.sg/news/china/story20261225-10204271",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "bangladesh-signs-j10ce-fighter-jet-deal-china",
+        "originalLang": "zh",
+        "title": {
+          "zh": "孟加拉国正式签署协议采购20架中国歼-10CE多用途战机，一揽子总预算约23亿美元",
+          "en": "Bangladesh signs deal to procure 20 Chinese J-10CE multirole fighter jets in ~$2.3B package"
+        },
+        "summary": {
+          "zh": "孟加拉国三军公共关系局宣布已签署从中国采购歼-10CE多用途战机的协议。当地媒体披露一揽子方案包含20架战机、培训运输及后勤保障，总预算约23亿美元。",
+          "en": "Bangladesh's military announced an agreement to purchase Chinese J-10CE multirole fighter jets; local media report the ~$2.3 billion package covers 20 aircraft, training, transport, and logistics."
+        },
+        "body": {
+          "zh": "据财联社12月25日援引孟加拉国三军公共关系局（ISPR）消息，孟加拉国已正式签署从中国采购歼-10CE多用途战斗机的协议。\n\n- **采购规模与预算**：据孟加拉国《商业标准报》（The Business Standard）披露，此次一揽子方案包括20架战机的基础采购费用12.54亿美元、人员培训和运输等费用8.88亿美元，加上后勤保障等配套开支，总预算约为23亿美元。\n- **军贸意义**：此举标志着继巴基斯坦之后，中国歼-10CE外贸型战机在南亚地区再获重要整建制订单。",
+          "en": "Bangladesh’s Inter-Services Public Relations (ISPR) announced the signing of an agreement to procure Chinese J-10CE multirole fighter jets, according to CLS on Dec 25.\n\n- **Package breakdown**: Local outlet The Business Standard reported the deal totals roughly $2.3 billion, comprising $1.254 billion for 20 aircraft, $888 million for training and transport, and additional funds for logistics support.\n- **Regional significance**: The contract marks another major South Asian export order for China’s J-10CE platform following Pakistan."
+        },
+        "sources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2572300",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-2027-eight-space-missions-shenzhou-change7",
+        "originalLang": "zh",
+        "title": {
+          "zh": "中国公布2027年八大航天任务：涵盖神舟二十五/二十六号、梦舟一号、长征十号与嫦娥七号",
+          "en": "China unveils eight 2027 space missions including Shenzhou-25/26, Mengzhou-1, and Chang'e-7"
+        },
+        "summary": {
+          "zh": "中国明确2027年将实施神舟二十五号、神舟二十六号、天舟十一号、梦舟一号、轻舟一号、长征十号验证飞行、嫦娥七号及揽月一号等八次重大任务，并启动2027年度任务标识征集。",
+          "en": "China announced eight major spaceflight missions for 2027 spanning Shenzhou-25 and 26, Tianzhou-11, Mengzhou-1, Qingzhou-1, Long March-10 test flight, Chang'e-7, and Lanyue-1, launching its insignia call."
+        },
+        "body": {
+          "zh": "据财联社12月25日消息，中国已明确2027年度八项重大航天发射与飞行试验任务，同步推进空间站常态化运营与载人登月关键验证：\n\n- **空间站任务**：组织实施神舟二十五号、神舟二十六号两次载人飞行，以及天舟十一号货运飞船飞行任务。\n- **新一代载人登月与深空探测**：涵盖梦舟一号、轻舟一号、揽月一号（月面着陆器）飞行试验，长征十号运载火箭技术验证飞行试验，以及嫦娥七号月球南极探测任务。\n\n中国载人航天工程办公室已于12月24日正式启动2027年度载人航天飞行任务标识征集活动。",
+          "en": "China has unveiled eight major space missions scheduled for 2027, advancing both space station operations and crewed lunar milestones, according to CLS on Dec 25:\n\n- **Space station flights**: Shenzhou-25 and Shenzhou-26 crewed missions alongside the Tianzhou-11 cargo flight.\n- **Lunar & next-gen tests**: Flight tests for Mengzhou-1, Qingzhou-1, and the Lanyue-1 lunar lander, a technical verification flight for the Long March-10 rocket, and the Chang’e-7 lunar mission.\n\nThe China Manned Space Agency (CMSA) opened its public call for 2027 crewed mission insignia on Dec 24."
+        },
+        "sources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2572300",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "dutch-court-bans-meta-smart-glasses-sales",
+        "angle": {
+          "zh": "AI硬件出海的欧洲红线：当“第一视角随时录像+喂给AI训练”撞上GDPR与“免受监视的公共空间权”，对比中美欧对智能眼镜的监管温差。",
+          "en": "AI wearables hit Europe's privacy wall: contrasting U.S. consumer hype with the Dutch court's GDPR ban on covert filming and AI training."
+        }
+      },
+      {
+        "storyId": "spacex-nvidia-top-customer-250b-2027-chips",
+        "angle": {
+          "zh": "从火箭公司到“算力房东”：拆解SpaceX如何以2500亿美元吃下英伟达逾三分之一营收，并靠向Anthropic和谷歌出租GPU实现季度AI收入暴增近十倍。",
+          "en": "From rockets to AI compute landlord: how SpaceX became Nvidia's #1 buyer ($250B) and grew quarterly AI revenue nearly 10x by leasing GPUs to rivals."
+        }
+      }
+    ]
+  }
+}

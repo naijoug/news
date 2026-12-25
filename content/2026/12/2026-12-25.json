@@ -349,5 +349,323 @@
         }
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "singapore-charges-megaspeed-nvidia-chips",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "zh": "新加坡将于下周一正式起诉Megaspeed，涉英伟达AI芯片转运案两项犯罪所得罪名",
+          "en": "Singapore to charge cloud firm Megaspeed over Nvidia AI chip-diversion proceeds"
+        },
+        "summary": {
+          "zh": "新加坡法院文件显示，检方将于12月28日以两项涉处理犯罪所得罪名起诉本地云算力公司Megaspeed，案件源于其涉嫌在采购搭载英伟达高端AI芯片的服务器时作虚假申报并转运至中国。",
+          "en": "Court filings show Singapore prosecutors will charge cloud firm Megaspeed on Dec 28 with two counts of handling criminal proceeds tied to suspected false declarations and diversion of Nvidia AI chips to China."
+        },
+        "body": {
+          "zh": "新加坡法院管理系统12月24日披露的文件显示，新加坡检方将于下周一（12月28日）在国家法院正式起诉新加坡云算力企业 **Megaspeed**。该公司面临《贪污、贩毒和其他严重犯罪（没收利益）法》项下的两项指控：一项涉及转移、转换自身犯罪行为所得或将其移出新加坡，另一项涉及转移、转换他人犯罪行为所得。\n\n据法新社报道，新加坡警方与关税局自2025年2月起即对Megaspeed展开调查，重点核查其在采购高性能服务器过程中是否存在违反新加坡国内法的虚假申报及其他关联违法行为。随着美国国会持续举行听证会并收紧先进半导体出口管制，英伟达、Megaspeed及多家关联企业均面临跨司法辖区审查。\n\n新加坡内政部长尚穆根此前已表示当局高度重视出口管制合规与虚假申报问题，案件更多细节预计将在周一开庭时公布。",
+          "en": "Filings seen in Singapore's court management system show prosecutors will formally charge Singapore-based cloud computing firm **Megaspeed** at the State Courts on Monday, Dec 28. The company faces two counts under Singapore's law covering corruption and other serious crimes: one for allegedly converting, transferring, or removing benefits of its own criminal conduct from Singapore, and a second for converting or transferring benefits of another party's criminal conduct.\n\nAccording to AFP, Singapore police and customs authorities have been investigating Megaspeed since February 2025 over suspected false declarations in server purchases and related domestic offences tied to the alleged diversion of advanced Nvidia AI chips to China. Nvidia, Megaspeed, and a network of related firms have faced mounting scrutiny, including US congressional hearings, over efforts to circumvent Washington's semiconductor export controls. Further details of the charges are expected when the case is heard on Monday."
+        },
+        "sources": [
+          {
+            "name": "AFP / Yahoo Finance UK",
+            "url": "https://uk.finance.yahoo.com/news/singapore-says-megaspeed-charged-nvidia-080607086.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "softbank-pauses-sb-energy-ipo-ohio-ai",
+        "originalLang": "en",
+        "title": {
+          "zh": "软银暂停SB Energy上市计划，孙正义5000亿美元俄亥俄AI数据中心融资承压",
+          "en": "SoftBank pauses SB Energy IPO, testing $500B Ohio AI data center buildout"
+        },
+        "summary": {
+          "zh": "据彭博与EconoTimes报道，软银已暂停旗下数据中心开发商SB Energy的IPO计划，令俄亥俄州5000亿美元AI数据中心园区融资前景添变数；英伟达提供的最高1050亿美元信用担保附带融资与基建完工条件。",
+          "en": "SoftBank has paused IPO plans for data center developer SB Energy, complicating funding for its $500B Ohio AI campus; Nvidia's $105B credit guarantees depend on securing financing and completing buildout."
+        },
+        "body": {
+          "zh": "据彭博社12月25日报道，**软银集团（SoftBank）** 已暂停旗下数据中心开发商 **SB Energy** 的首次公开募股（IPO）筹备工作，该上市计划原本拟募集数十亿美元，用于支撑孙正义主导的俄亥俄州 **5000亿美元** 级AI数据中心园区建设。消息公布后，软银股价盘中一度下跌2.7%。\n\n报道指出，**英伟达（Nvidia）** 此前已为该项目承诺提供最高 **1050亿美元** 的信用担保，但前提是SB Energy必须落实项目融资并按期完成基础设施建设。上市暂停使这一美国超大规模AI算力园区（选址俄亥俄州原朴茨茅斯铀浓缩厂地块）的资金拼图面临更大考验，也折射出全球AI基建资本开支高企背景下的融资约束。",
+          "en": "**SoftBank Group** has paused plans to take its backed data center developer **SB Energy** public, Bloomberg reported on Dec 25, complicating financing for Masayoshi Son's **$500 billion** Ohio AI data center buildout. The planned IPO had been intended to raise billions of dollars for the project, and SoftBank shares fell as much as 2.7% following the report.\n\n**Nvidia** has pledged up to **$105 billion** in credit guarantees for the effort, but those guarantees are contingent on SB Energy securing project financing and completing infrastructure construction. Pausing the listing adds pressure to funding one of the largest proposed US AI compute campuses and highlights growing capital-market scrutiny over mega-scale AI infrastructure financing."
+        },
+        "sources": [
+          {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
+            "lang": "en"
+          },
+          {
+            "name": "EconoTimes",
+            "url": "https://econotimes.com/SoftBank-Pauses-SB-Energy-Listing-as-Ohio-Project-Seeks-Funding-1789723",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "india-rdi-fund-sarvam-ai-23-deeptech",
+        "originalLang": "en",
+        "title": {
+          "zh": "印度RDI基金第二批批复121.4亿卢比扶持23个硬科技项目，Sarvam AI获最高额度",
+          "en": "India approves ₹1,214 crore under RDI Fund for 23 deep-tech startups, led by Sarvam AI"
+        },
+        "summary": {
+          "zh": "印度技术发展委员会（TDB）在总额1万亿卢比的RDI基金框架下批准第二批23个硬科技项目、合计拨付1214亿卢比（1,214 crore），本土基础模型独角兽Sarvam AI母公司获250 crore卢比居首。",
+          "en": "India's Technology Development Board approved ₹1,214 crore across 23 deep-tech projects in the RDI Fund's second cohort, with Sarvam AI parent Axonwise receiving ₹250 crore and CynLr parent ₹189.21 crore."
+        },
+        "body": {
+          "zh": "印度技术发展委员会（TDB）宣布，在规模达 **1万亿卢比** 的国家研发与创新基金（RDI Fund）框架下，正式批准第二批 **23个** 硬科技项目，累计批复资金 **1,214亿卢比（₹1,214 crore）**，撬动项目总投资达 **6,332 crore卢比**，覆盖人工智能、机器人、能源电池与生物医疗等领域。\n\n具体分配中，印度本土生成式AI独角兽 **Sarvam AI** 的母公司 Axonwise 获批 **₹250 crore**，成为本批最高额度项目之一；班加罗尔机器人初创公司 **CynLr** 的母公司 Vyuti Systems 获批 **₹189.21 crore**；电池与能源科技企业 Lohum 与 Chara Technologies 亦位列主要受资助名单。至此，TDB已累计批准45个项目，承诺投放资金约 **₹3,400 crore**。",
+          "en": "India's Technology Development Board (TDB) has approved a second cohort of **23 deep-tech projects** under the government's **₹1 lakh crore** Research, Development and Innovation (RDI) Fund, committing **₹1,214 crore** toward projects with a combined value of **₹6,332 crore** across AI, robotics, energy, biotechnology, and healthcare.\n\nAxonwise, parent entity of Indian foundational AI unicorn **Sarvam AI**, received **₹250 crore**, one of the largest allocations in the cohort, while Vyuti Systems, parent of Bengaluru robotics startup **CynLr**, was approved for **₹189.21 crore**. Energy and battery firms including Lohum and Chara Technologies were also major beneficiaries. With this tranche, TDB has approved 45 projects and committed roughly **₹3,400 crore** of its ₹5,000 crore allocation."
+        },
+        "sources": [
+          {
+            "name": "CNBC TV18",
+            "url": "https://www.cnbctv18.com/technology/sarvam-ai-gets-rs250-crore-as-tdb-approves-rs1214-crore-for-23-projects-under-rdi-fund-20060485.htm",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "ukraine-russia-christmas-truce-largely-holds",
+        "originalLang": "en",
+        "thread": "ukraine-talks",
+        "title": {
+          "zh": "更新：泽连斯基与普京均称48小时圣诞停火总体维持，乌方与欧洲盟友呼吁延长",
+          "en": "Update: Zelensky and Putin say Christmas ceasefire largely holds as Kyiv pushes extension"
+        },
+        "summary": {
+          "zh": "美国斡旋的俄乌48小时圣诞停火进入关键时段，泽连斯基与普京均确认双方未发动大规模空袭或导弹打击，但前线仍有零星无人机与炮击伤亡；乌克兰及英法德等欧洲盟友呼吁将停火延长至整个节日期间。",
+          "en": "Zelensky and Putin both say the US-brokered 48-hour Christmas ceasefire is largely holding with no major aerial or missile strikes despite localized clashes, as Ukraine and European allies urge an extension."
+        },
+        "body": {
+          "zh": "由美国斡旋促成的俄乌 **48小时圣诞停火** 自格林尼治时间周三21:00生效以来总体得到遵守。据BBC报道，乌克兰总统 **泽连斯基** 表示，停火期间未发生大规模空袭，前线整体趋于平静，但仍因零星无人机袭击、炮击和交火造成人员伤亡。\n\n俄罗斯总统 **普京** 在受访时也证实，双方均未对俄乌纵深目标实施炮兵、导弹或空袭打击，“存在一些轻微违约情况，但没有重大后果，我们将观察下一步走向”。泽连斯基在社交媒体感谢美方促成协议，而乌克兰与英国、法国、德国、意大利、波兰及欧盟方面正呼吁将停火延展至整个圣诞与新年假期。按此前协议，双方还计划在元旦及1月7日东正教圣诞节期间实施另外两轮短期停火。",
+          "en": "The US-brokered **48-hour Christmas ceasefire** between Ukraine and Russia—which took effect at 21:00 GMT Wednesday—is largely holding despite localized violations, both leaders said. According to BBC News, Ukrainian President **Volodymyr Zelensky** reported no major aerial attacks and a mostly calm front line, though smaller drone strikes, shelling, and gunfire still caused casualties.\n\nRussian President **Vladimir Putin** similarly said there were no artillery, missile, or airstrikes deep inside either country's territory, calling reported breaches \"minor violations\" of no significant consequence. Zelensky thanked Washington for brokering the arrangement, while Kyiv joined the UK, France, Germany, Italy, Poland, and the EU in urging that the truce be extended across the festive period alongside two additional short ceasefires planned for New Year's and Orthodox Christmas on Jan 7."
+        },
+        "sources": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "iran-claims-14-tankers-hit-mines-hormuz",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "zh": "更新：伊朗军方称霍尔木兹海峡72小时内已有14艘油轮触雷起火，美方持续否认",
+          "en": "Update: Iran claims 14 tankers hit naval mines near Hormuz in 72 hours as US disputes toll"
+        },
+        "summary": {
+          "zh": "伊朗陆军12月25日宣称又有两艘油轮在霍尔木兹海峡东侧触雷起火，称过去72小时内累计14艘船只触雷；伊朗外长阿拉格齐将海峡重开与美国停战挂钩，而美方持续斥责伊方说法失实。",
+          "en": "Iran's Army claimed Friday two more oil tankers caught fire after hitting mines east of the Strait of Hormuz, putting its 72-hour tally at 14 vessels, as FM Araghchi linked reopening to ending the war."
+        },
+        "body": {
+          "zh": "据Shafaq News援引伊朗迈赫尔通讯社（Mehr）12月25日报道，**伊朗陆军** 公共关系部门宣称，又有 **两艘油轮** 在霍尔木兹海峡以东水域因关闭信号、违反海上限制措施而触及水雷起火，加之夜间另有三艘油轮起火，伊方宣称过去 **72小时** 内受水雷波及的油轮总数已达 **14艘**。\n\n伊朗军方警告称，任何未经许可擅自驶入划定限制区的船只均面临触雷风险。与此同时，半岛电视台报道称，伊朗外长 **阿拉格齐** 表示霍尔木兹海峡全面恢复通航取决于美方停止军事行动。此前美国财长贝森特已公开斥责伊朗革命卫队就油轮触雷“撒谎”并强调海峡保持畅通，美伊双方围绕海峡安全现状的舆论与军事对峙进一步升级。",
+          "en": "**Iran's Army** announced Friday that **two more oil tankers** caught fire after striking naval mines east of the Strait of Hormuz, bringing its claimed total of affected vessels to **14 over the past 72 hours**, Shafaq News reported citing Iran's Mehr News Agency. The Army alleged the vessels concealed their positions and violated maritime restrictions, adding that three other tankers caught fire overnight.\n\nIran's military warned that unauthorized passage through restricted zones would continue to expose ships to naval mines. Separately, Al Jazeera reported that Iranian Foreign Minister **Abbas Araghchi** said reopening the Strait of Hormuz depends on the United States ending the war—deepening a sharp dispute with Washington after US officials rejected Tehran's mine-strike claims as false."
+        },
+        "sources": [
+          {
+            "name": "Shafaq News",
+            "url": "https://shafaq.com/en/World/Iran-14-tankers-hit-naval-mines-near-Hormuz-in-72-hours",
+            "lang": "en"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "south-korea-tanker-collision-oil-spill-jindo",
+        "originalLang": "en",
+        "title": {
+          "zh": "韩国珍岛海域两艘油轮凌晨相撞引发重油泄漏，强风巨浪阻碍清污",
+          "en": "Two tankers collide off South Korea's Jindo coast, triggering bunker fuel spill in rough seas"
+        },
+        "summary": {
+          "zh": "韩国西南部珍岛附近海域12月25日凌晨发生两艘油轮相撞事故，共35名船员无人员伤亡，但一艘成品油轮装有648千升重油的燃料舱破损泄漏；强风巨浪导致海警暂难测定泄漏量，李在明下令全力防控污染。",
+          "en": "A chemical tanker and a petroleum product tanker collided off South Korea's Jindo county early Friday, rupturing a 648-kiloliter bunker fuel tank with no crew injuries as rough seas hamper containment."
+        },
+        "body": {
+          "zh": "据韩联社与路透社12月25日报道，当地时间凌晨约4时20分，一艘4,060吨级化学品船与一艘7,333吨级成品油轮在韩国西南部全罗南道珍岛郡东巨次岛以南约3.7公里海域发生碰撞。两船分别载有17名和18名船员，所幸无人受伤，涉事船只目前均已抛锚。\n\n但成品油轮船尾左舷一处装有约 **648千升（648 kiloliters）** 重质船用燃料油的燃料舱在碰撞中破损，导致重油入海。韩国海洋警察厅已调派巡逻舰和清污船展开围堵，但现场强风和巨浪严重阻碍作业，当局尚无法确认具体泄漏规模。韩国总统 **李在明** 已指示相关部门调动一切可用力量，防止海洋污染扩散。",
+          "en": "A 4,060-ton chemical tanker and a 7,333-ton petroleum product tanker collided around 4:20 a.m. local time Friday roughly 3.7 kilometers south of Donggeocha Island in South Korea's southwestern Jindo county, Yonhap and Reuters reported. All 17 crew members on the chemical tanker and 18 on the product tanker escaped injury, and both vessels have dropped anchor.\n\nHowever, the collision ruptured a port-side stern fuel tank on the product tanker holding an estimated **648 kiloliters** of heavy bunker fuel. South Korea's Coast Guard deployed patrol and oil-spill response vessels, but strong winds and high waves have hampered containment and prevented authorities from determining how much oil has leaked. President **Lee Jae Myung** ordered ministries to mobilize all available assets to curb marine pollution."
+        },
+        "sources": [
+          {
+            "name": "Yonhap News Agency",
+            "url": "https://en.yna.co.kr/view/AEN20261225001200315",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/environment/south-korea-battles-oil-spill-rough-seas-after-tankers-collide-2026-12-25/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "asia-markets-dec25-chip-curbs-china-japan-fall",
+        "originalLang": "zh",
+        "title": {
+          "zh": "圣诞日中日股市齐跌：美芯片管制阴云压制科技股，创业板跌2.18%、日经收跌0.6%",
+          "en": "China and Japan stocks retreat on Christmas Day as US AI chip curbs weigh on tech"
+        },
+        "summary": {
+          "zh": "12月25日欧美及港股休市期间，A股与日股双双承压：上证指数跌0.73%报3557.74点，创业板指跌2.18%，逾4400股下跌，半导体设备与AI股领跌而稀土、银行与保险逆势走强；日经225收跌0.6%报60245点。",
+          "en": "With Western and Hong Kong markets closed for Christmas, mainland China and Tokyo stocks fell on US chip-curb fears: Shanghai Composite dropped 0.73% to 3,557.74, ChiNext lost 2.18%, and Nikkei slipped 0.6% to 60,245."
+        },
+        "body": {
+          "zh": "在欧美及香港市场因圣诞节休市之际，12月25日正常交易的A股与日本股市受美国拟签署更严厉对华AI芯片及设备出口管制法案拖累双双收跌。\n\n据21财经与香港电台（RTHK）数据，**A股** 三大指数集体走低：上证指数收跌 **0.73%** 报 **3557.74点**，深证成指跌 **1.60%** 报 **10310.05点**，创业板指跌 **2.18%** 报 **2189.33点**，科创50跌 **2.25%** 报 **1234.62点**；沪深两市成交额1.23万亿元，4449只个股下跌。沪深300指数全周累计跌2.2%，创两个月来最差单周表现。盘面上，半导体材料与设备板块大跌5%，数字媒体、影视院线跌幅居前；受中方反制预期与避险资金推动，稀土、保险及国有大行板块逆势上涨。\n\n**东京股市** 方面，日经225指数收跌370点或 **0.6%**，报 **60,245点**；东证指数（Topix）跌0.4%报3,910.96点。爱德万测试（Advantest）、东京电子与软银集团三只AI权重股合计拖累日经指数265点。",
+          "en": "With US, European, and Hong Kong markets shut for Christmas, mainland China and Japanese equities retreated Friday as prospects of tighter US restrictions on AI chips and chipmaking equipment soured risk appetite.\n\nIn **mainland China**, the Shanghai Composite fell **0.73%** to **3,557.74**, the Shenzhen Component dropped **1.60%** to **10,310.05**, the ChiNext slid **2.18%** to **2,189.33**, and the STAR 50 declined **2.25%** to **1,234.62** on combined turnover of RMB 1.23 trillion, with 4,449 stocks down. The blue-chip CSI 300 shed 2.2% for its worst week in two months. Semiconductor material and equipment stocks slumped 5%, while rare earth shares, insurers, and major state banks bucked the sell-off.\n\nIn **Tokyo**, the Nikkei 225 ended down 370 points, or **0.6%**, at **60,245**, and the Topix fell 0.4% to 3,910.96. AI heavyweights Advantest, Tokyo Electron, and SoftBank Group together shaved 265 points off the Nikkei."
+        },
+        "sources": [
+          {
+            "name": "21世纪经济报道",
+            "url": "https://m.21jingji.com/article/20261225/herald/414bc7b27390795f9c2e1e99e1aa4699.html",
+            "lang": "zh"
+          },
+          {
+            "name": "RTHK",
+            "url": "https://news.rthk.hk/rthk/en/component/k2/1882835-20261225.htm",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "boj-ueda-flags-ai-key-factor-rate-hikes",
+        "originalLang": "en",
+        "title": {
+          "zh": "日本央行行长植田和男：AI投资、芯片涨价与生产率演进将成未来加息节奏关键变量",
+          "en": "Bank of Japan chief Ueda flags AI as key factor in timing and pace of rate hikes"
+        },
+        "summary": {
+          "zh": "日本央行行长植田和男在东京对日本经团联高管发表讲话称，全球AI需求拉动日本出口与资本开支，同时推高半导体等耐用品成本；央行在决定后续加息时机与速度时，将重点监测AI投资与长期生产率变化。",
+          "en": "BoJ Governor Kazuo Ueda told Japanese business leaders that AI-driven exports, semiconductor cost inflation, and potential productivity gains will be key factors guiding the timing and pace of further rate hikes."
+        },
+        "body": {
+          "zh": "据《日经亚洲》援引共同社报道，日本央行行长 **植田和男（Kazuo Ueda）** 近日在东京向日本经济团体联合会（Keidanren）高管发表讲话时指出，在上周日本央行实施加息、市场预期后续仍有加息空间的背景下，**人工智能（AI）** 相关演进将成为央行评估加息时机与节奏的关键考量因素之一。\n\n植田和男表示，全球对AI相关产品的旺盛需求已明显提振日本出口与企业设备投资；但与此同时，半导体及其他核心元器件价格上涨也带来了新的通胀压力，尤其是在耐用消费品领域。他进一步指出，从中长期看，AI应用若能有效提升生产率，将扩大整体经济供给能力并抬高潜在增长率，同时也可能因使用方式不同而深刻影响劳动力市场，日本央行将结合经济活动、物价与金融状况动态调整利率路径。",
+          "en": "Bank of Japan Governor **Kazuo Ueda** told executives of the Japan Business Federation (Keidanren) in Tokyo that developments surrounding **artificial intelligence** will be among the key factors the central bank monitors when deciding the timing and pace of future interest rate hikes, Nikkei Asia reported citing Kyodo.\n\nFollowing the BoJ's rate increase last week, Ueda noted that strong global demand for AI-related products has lifted Japanese exports and business investment, while rising prices for semiconductors and other components have added inflationary pressure—particularly in durable consumer goods. Over the medium to long term, he added, AI adoption could boost productivity and expand overall economic supply capacity while significantly affecting the labor market, making AI investment trends a crucial variable alongside inflation and financial conditions."
+        },
+        "sources": [
+          {
+            "name": "Nikkei Asia",
+            "url": "https://asia.nikkei.com/economy/bank-of-japan/japan-s-central-bank-chief-flags-ai-as-key-factor-in-rate-hike-decisions",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "china-mfa-warns-us-chip-bill-countermeasures",
+        "originalLang": "zh",
+        "thread": "nvidia-chips",
+        "title": {
+          "zh": "更新：外交部以“五个严重”回应特朗普拟签AI芯片管制法案，警告落地必将坚决反制",
+          "en": "Update: China MFA warns US with 'five serious' rebuke over AI chip bill, vows countermeasures"
+        },
+        "summary": {
+          "zh": "针对特朗普表态将签署美国芯片出口管制法案、及该法案会否冲击中美贸易休战延期，中国外交部发言人郭嘉昆12月25日连用“五个严重”予以批驳，敦促美方不得推动法案落地实施，否则中方必将坚决反制。",
+          "en": "Responding to Trump's pledge to sign the US AI chip export controls bill, China's Foreign Ministry spokesperson Guo Jiakun issued a 'five serious' warning on Dec 25 and vowed resolute countermeasures if enacted."
+        },
+        "body": {
+          "zh": "12月25日下午，中国外交部发言人 **郭嘉昆** 主持例行记者会。就路透社记者提问“特朗普称将签署美芯片出口管制法案，会否影响中美本周达成的贸易休战延期”，郭嘉昆连用 **“五个严重”** 作出强硬回应。\n\n郭嘉昆表示，有关法案 **严重背离** 两国元首重要共识和双方经贸磋商安排，**严重损害** 两国关系；一旦落地实施，将 **严重破坏** 国际经贸秩序，**严重冲击** 全球半导体产供链稳定，**严重影响** 国际人工智能合作向上向善发展。他强调，这种逆流而动的行径损人害己、不得人心。\n\n中方再次敦促美方停止将经贸和科技问题政治化、武器化，**不得推动法案落地实施，否则中方必将坚决反制**。此前，中国商务部刚于12月24日宣布中美同意将《中美吉隆坡经贸磋商联合安排》延长至2027年7月10日，芯片管制争议成为双边经贸关系新的核心摩擦点。",
+          "en": "At Friday's regular press briefing, Chinese Foreign Ministry spokesperson **Guo Jiakun** delivered a forceful rebuke after Reuters asked whether President Trump's decision to sign the US AI chip export controls bill would affect the newly extended US-China trade truce.\n\nGuo used **\"five serious\"** warnings to condemn the legislation, stating that it **seriously departs** from presidential consensus and bilateral trade arrangements, **seriously damages** bilateral ties, and—if implemented—would **seriously disrupt** international trade order, **seriously destabilize** global semiconductor supply chains, and **seriously undermine** global AI cooperation. Calling the move self-defeating, Guo again urged Washington to stop politicizing and weaponizing trade and tech issues and **not to push the bill into effect, warning that China will otherwise take resolute countermeasures**."
+        },
+        "sources": [
+          {
+            "name": "中华人民共和国外交部",
+            "url": "https://www.fmprc.gov.cn/web/fyrbt_673021/jzhsl_673025/202612/t20261225_12086538.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34785766",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "pboc-prepaid-card-regulation-2027",
+        "originalLang": "zh",
+        "title": {
+          "zh": "央行发布预付卡业务新规：2027年6月起施行，严禁套现并要求按日报送交易信息",
+          "en": "PBOC issues new prepaid card rules effective June 2027, tightening limits and AML reporting"
+        },
+        "summary": {
+          "zh": "中国人民银行12月25日公布《储值账户运营Ⅱ类（预付卡发行与受理）业务管理办法》，自2027年6月1日起施行：记名卡限额5000元、不记名卡1000元，单笔支付不超1万元，机构须按日报送交易信息并主动甄别套现与洗钱。",
+          "en": "China's central bank issued new Type II stored-value (prepaid card) rules taking effect June 1, 2027, capping registered cards at RMB 5,000, anonymous cards at RMB 1,000, and mandating daily clearinghouse reporting."
+        },
+        "body": {
+          "zh": "12月25日，中国人民银行正式公布 **《储值账户运营Ⅱ类（预付卡发行与受理）业务管理办法》**，自 **2027年6月1日** 起施行，原《支付机构预付卡业务管理办法》同时废止，旨在规范非银行支付机构预付卡业务并防范支付风险。\n\n根据新规：\n- **限额与功能**：单张记名预付卡资金限额不超过 **5000元**（可挂失、可赎回且不得设置有效期），单张不记名预付卡限额不超过 **1000元**；预付卡不得具备透支功能，单笔支付交易金额不得超过 **1万元**。\n- **资金流向禁令**：严禁将预付卡用于或变相用于提取现金，不得用于购买、交换其他商业预付卡或向其充值，卡内资金不得向银行账户或非本机构支付账户转移。\n- **反洗钱与报送**：相关机构须 **按日** 向央行确定的清算机构报送预付卡交易信息，建立全流程风险监测机制，主动甄别套现、洗钱、恐怖融资及欺诈等可疑交易，涉案须及时向公安机关报案。",
+          "en": "The People's Bank of China on Dec 25 issued the **Administrative Measures for Stored-Value Account Operation Type II (Prepaid Card Issuance and Acceptance)**, effective **June 1, 2027**, replacing the previous prepaid-card rules for non-bank payment institutions.\n\nKey provisions include:\n- **Caps and limits**: Registered prepaid cards are capped at **RMB 5,000** (loss-reportable, redeemable, and with no expiration date), anonymous cards at **RMB 1,000**, overdrafts are banned, and single payment transactions may not exceed **RMB 10,000**.\n- **Cash-out restrictions**: Prepaid cards may not be used directly or indirectly to withdraw cash, purchase or top up other commercial prepaid cards, or transfer balances to bank accounts or third-party payment accounts.\n- **Daily reporting & AML**: Institutions must submit transaction data **daily** to PBOC-designated clearinghouses and run end-to-end risk monitoring to detect cash-out schemes, money laundering, and fraud, reporting suspected crimes to police."
+        },
+        "sources": [
+          {
+            "name": "证券时报网",
+            "url": "https://stcn.com/article/detail/4396502.html",
+            "lang": "zh"
+          },
+          {
+            "name": "财华社",
+            "url": "https://www.finet.hk/newscenter/news_content/6b2e36d9230829bc613a7516",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-developers-risesun-caixin-lock-in-delisting",
+        "originalLang": "zh",
+        "title": {
+          "zh": "荣盛发展与*ST发展提前锁定面值退市，昔日千亿房企跌破1元回天乏力",
+          "en": "Chinese developers Risesun and *ST Caixin lock in face-value delisting on Shenzhen bourse"
+        },
+        "summary": {
+          "zh": "继金科股份收到深交所终止上市事先告知书后，荣盛发展（收报0.45元、连跌13日低于1元）与*ST发展（收报0.35元、连跌11日低于1元）均因后续连续涨停亦无法重返1元面值，提前锁定A股面值退市。",
+          "en": "Following Jinke Property's delisting notice, Shenzhen-listed developers Risesun Real Estate (RMB 0.45) and *ST Caixin Development (RMB 0.35) locked in face-value delisting after sliding below RMB 1."
+        },
+        "body": {
+          "zh": "A股房地产板块年底出清提速。据澎湃新闻与每日经济新闻12月25日报道，上市房企 **荣盛发展（002146.SZ）** 12月24日跌停收报 **0.45元**，自12月8日以来已连续13个交易日收盘价低于1元面值。按交易规则测算，即便此后7个交易日连续涨停，其股价最高也仅能回到0.88元，无法重返1元上方，由此提前锁定面值退市；公司实控人耿建明虽于近期完成逾1000万元增持计划，仍未能扭转颓势。\n\n另一家上市房企 ***ST发展（财信发展，000838.SZ）** 同日跌停收报 **0.35元**，已连续11个交易日低于1元，即便后续9个交易日连续涨停也仅能涨至0.83元，同样提前锁定面值退市。此前，**金科股份** 已因连续20个交易日收盘价低于1元，于12月22日收到深交所《终止上市事先告知书》并于23日起停牌。",
+          "en": "Year-end shakeout among listed Chinese property developers is accelerating. According to The Paper and National Business Daily, **Risesun Real Estate (002146.SZ)**—once a RMB 100 billion-scale developer—closed limit-down at **RMB 0.45** on Dec 24, marking 13 consecutive trading days below the RMB 1 par-value threshold. Even seven straight daily limit-up gains would only lift the stock to RMB 0.88, locking in mandatory face-value delisting despite controlling shareholder Geng Jianming completing a RMB 10 million share purchase.\n\nFellow developer ***ST Caixin Development (000838.SZ)** also hit limit-down at **RMB 0.35**, its 11th straight close below RMB 1, making a return above RMB 1 mathematically impossible within the 20-day window. The twin delistings follow **Jinke Property**, which received a Shenzhen Stock Exchange delisting notice on Dec 22 and was suspended from trading on Dec 23."
+        },
+        "sources": [
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34781986",
+            "lang": "zh"
+          },
+          {
+            "name": "每日经济新闻",
+            "url": "https://www.mrjjxw.com/articles/2026-12-25/4686969.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "china-mfa-warns-us-chip-bill-countermeasures",
+        "angle": {
+          "zh": "把中美“贸易休战延至2027年7月”与“特朗普拟签芯片法案+新加坡起诉Megaspeed”放在一起拆解：贸易缓和与算力封锁并行的双重轨道，以及稀土反制的筹码逻辑。",
+          "en": "Contrast the US-China trade truce extension to July 2027 with Trump's AI chip bill and Singapore's Megaspeed charges—unpacking the dual track of tariff detente and tighter compute containment."
+        }
+      },
+      {
+        "storyId": "boj-ueda-flags-ai-key-factor-rate-hikes",
+        "angle": {
+          "zh": "央行货币政策开始把AI写进利率模型：对比日本央行警惕的“芯片通胀+资本开支拉动”与中长期“生产率提升”，写成一篇面向科技与宏观读者的跨界观察。",
+          "en": "Central banks are now pricing AI into rate paths: unpack Ueda's tension between near-term semiconductor cost inflation and long-term AI productivity gains for tech-macro readers."
+        }
+      }
+    ]
   }
 }

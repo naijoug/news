@@ -310,5 +310,343 @@
         }
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "ant-group-ling-3-3-flash-open-source",
+        "originalLang": "en",
+        "title": {
+          "zh": "蚂蚁集团开源Ling-3.3-flash多模态模型：5600亿总参、MIT协议，吞吐量最高提速2.75倍",
+          "en": "Ant Group Open-Sources 560B Multimodal Ling-3.3-flash Under MIT With 2.75x Throughput"
+        },
+        "summary": {
+          "zh": "蚂蚁集团inclusionAI于12月26日以MIT协议开源原生多模态混合专家模型Ling-3.3-flash，保持5600亿总参、250亿激活参数与百万上下文规模，在智能体任务上显著提升且推理吞吐量最高提速2.75倍。",
+          "en": "Ant Group's inclusionAI open-sourced Ling-3.3-flash under the MIT license on Dec. 26, keeping 560B total and 25B active parameters with a 1M-token context while boosting agentic performance and up to 2.75x inference throughput."
+        },
+        "body": {
+          "zh": "据蚂蚁集团12月26日发布的官方新闻稿及Hugging Face模型卡，旗下inclusionAI正式开源新一代原生多模态混合专家（MoE）模型**Ling-3.3-flash**，权重已同步上线Hugging Face与魔搭社区（ModelScope），采用宽松的MIT开源协议。\n\n- **架构与参数**：模型延续前代5600亿总参数（FP8权重约5640亿）、单Token激活250亿参数的规模，支持文本、图像与视频原生输入及100万Token上下文窗口；采用混合线性MoE架构，包含72层Transformer（注意力层由63层KDA与9层CSA按7:1组合）、512个路由专家与1个共享专家，每Token激活8个专家。\n- **性能与效率**：蚂蚁集团称，在同等参数量级下，Ling-3.3-flash的推理吞吐量最高可达前代的2.75倍，同时在复杂智能体任务与多模态理解上取得大幅进步，凸显中国大模型开源阵营正从单纯比拼参数规模转向推理效率与代理能力优化。",
+          "en": "According to an official Dec. 26 Ant Group press release and the model's Hugging Face card, Ant's inclusionAI unit has open-sourced **Ling-3.3-flash**, its latest native multimodal Mixture-of-Experts (MoE) model, under the permissive MIT license on both Hugging Face and ModelScope.\n\n- **Architecture and scale**: The model retains 560 billion total parameters (roughly 564B in FP8 weights) with 25 billion active per token, accepts native text, image, and video inputs, and supports a 1-million-token context window. It uses a 72-layer hybrid-linear MoE design combining 63 KDA and 9 CSA attention layers (a 7:1 ratio), with 512 routed experts plus 1 shared expert (8 active per token).\n- **Throughput and agents**: Ant Group says Ling-3.3-flash delivers up to 2.75x higher inference throughput at the same model scale alongside major gains on complex agentic tasks and multimodal comprehension, underscoring the shift in China's open-weight AI race from raw parameter counts to serving efficiency."
+        },
+        "sources": [
+          {
+            "name": "Ant Group",
+            "url": "https://www.antgroup.com/en/news-media/press-releases/1798263000000",
+            "lang": "en"
+          },
+          {
+            "name": "Pandaily",
+            "url": "https://pandaily.com/ant-group-inclusionai-ling-3-3-flash-multimodal-moe-open-source",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "nvidia-huang-open-models-nemotron-frontier",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "zh": "黄仁勋披露英伟达五大开源模型矩阵：将联手伙伴把Nemotron 4推向语言模型前沿",
+          "en": "Jensen Huang Details Five Nvidia Open-Model Lines, Pushing Nemotron 4 to Language Frontier"
+        },
+        "summary": {
+          "zh": "英伟达CEO黄仁勋阐述Nemotron、Cosmos、GR00T、Alpamayo与BioNeMo五大开源模型线，称除语言模型外英伟达已在各领域处于前沿，并将联合Perplexity、Mistral与Cognition把Nemotron 4推向语言前沿。",
+          "en": "Nvidia CEO Jensen Huang outlined five open-model lines—Nemotron, Cosmos, GR00T, Alpamayo, and BioNeMo—saying Nvidia already leads outside language and will push Nemotron 4 near the language frontier with partners."
+        },
+        "body": {
+          "zh": "英伟达CEO黄仁勋在近期播客访谈中系统阐述了公司的开源模型战略，相关表态及英伟达近期对Nemotron 3.5系列的扩展在圣诞周末引发AI业界热议。\n\n- **五大开源产品线**：黄仁勋列举了英伟达覆盖不同垂直领域的五大模型家族——面向语言的**Nemotron**、物理AI的**Cosmos**、人形与关节机器人的**GR00T**、自动驾驶导航的**Alpamayo**，以及生物领域的**BioNeMo**，并直言“除了语言模型之外，我们本身就是前沿”。\n- **押注专业化智能**：黄仁勋透露，英伟达正与Perplexity、Mistral及Cognition等伙伴合作研发**Nemotron 4**，目标是在通用语言能力上逼近前沿闭源实验室，并通过后训练在企业与垂直专业领域实现“超级专业化”表现；与此同时，英伟达也在推进面向企业智能体与本地PC的Nemotron 3.5 Super VL和Bolt等开源权重落地。",
+          "en": "Nvidia CEO Jensen Huang laid out the chipmaker's open-model roadmap in a recent podcast interview, drawing wide attention over the holiday weekend alongside Nvidia's expansion of its Nemotron 3.5 model family for enterprise agents and local PCs.\n\n- **Five open-model pillars**: Huang named five model families spanning Nvidia's ecosystem—**Nemotron** for language, **Cosmos** for physical AI, **GR00T** for humanoid and articulated robotics, **Alpamayo** for autonomous navigation, and **BioNeMo** for biology—stating, \"With the exception of language, we are the frontier.\"\n- **Specialized intelligence via coalition**: Huang said **Nemotron 4**, developed with partners including Perplexity, Mistral, and Cognition, is intended to bring Nvidia very close to general-purpose frontier labs while using post-training to excel in specialized enterprise domains."
+        },
+        "sources": [
+          {
+            "name": "MLQ.ai",
+            "url": "https://mlq.ai/news/huang-says-nvidia-will-push-its-nemotron-models-to-the-language-frontier/",
+            "lang": "en"
+          },
+          {
+            "name": "ByMachine",
+            "url": "https://bymachine.news/nvidia-open-models-agents-pcs-europe",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "china-humanoid-robot-90-percent-global-shipments",
+        "originalLang": "en",
+        "title": {
+          "zh": "赛迪报告：中国2026年人形机器人出货量占全球逾九成，全年产量预计破10万台",
+          "en": "China Accounts for Over 90% of Global Humanoid Robot Shipments as 2026 Output Nears 100K"
+        },
+        "summary": {
+          "zh": "赛迪研究院《2027年中国具身智能产业展望》显示，2026年中国人形机器人出货量占全球逾90%，上半年整机机型超400款、产量逾4万台，全年预计突破10万台，引发欧洲制造业高度关注。",
+          "en": "A CCID report shows China captured over 90% of global humanoid robot shipments in 2026, with H1 output passing 40,000 units across 400+ models and full-year production projected to exceed 100,000 units."
+        },
+        "body": {
+          "zh": "据国际商报（IBN）12月26日援引中国电子信息产业发展研究院（赛迪研究院）发布的《2027年中国具身智能产业展望》，中国正凭借制造规模与本土供应链优势迅速拉大在人形机器人硬件领域的领先身位。\n\n- **产销数据**：2026年上半年，中国人形机器人整机型号已超400款，产量突破4万台；全年总产量预计跨过10万台大关，出货量在全球市场占比超过90%。\n- **供应链与争议**：报告指出，高性能伺服电机、精密减速器及多维力觉与视觉传感器的加速国产化显著压低了整机成本。不过业界也注意到，在出货量狂飙的同时，全球范围内人形机器人在真实工业与商业场景中的有效落地率仍受审视，相关规模优势也在欧洲制造业界引发对自动化转型节奏的激烈讨论。",
+          "en": "According to the *2027 Outlook on China's Embodied AI Industry* released by the China Center for Information Industry Development (CCID) and reported by International Business News on Dec. 26, China is cementing a commanding lead in humanoid robotics hardware through manufacturing scale.\n\n- **Production surge**: In the first half of 2026, China fielded more than 400 complete humanoid robot models and produced over 40,000 units, putting full-year output on track to break past 100,000 units and giving China more than a 90% share of global shipments.\n- **Supply chain and scrutiny**: Falling costs and localization of core components—including high-performance servo motors, precision reducers, and multi-axis force and vision sensors—underpin the volume boom, even as analysts and European manufacturers debate how quickly shipped units translate into real-world industrial deployment."
+        },
+        "sources": [
+          {
+            "name": "International Business News",
+            "url": "https://www.ibnews.com/2026/12/26/china-makes-up-over-90-of-global-humanoid-robot-shipments/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "ukraine-perm-drones-finland-airspace-post-truce",
+        "originalLang": "en",
+        "thread": "ukraine-talks",
+        "title": {
+          "zh": "更新：停火破裂后俄乌互袭扩大，乌无人机深入1900公里袭彼尔姆，芬兰查俄军机越界",
+          "en": "Update: Post-Truce Strikes Widen as Drones Reach Perm and Finland Probes Russian Airspace Breach"
+        },
+        "summary": {
+          "zh": "较早报更新：俄军停火后空袭基辅伤亡升至1死13伤；俄防空一夜击落11个地区87架乌无人机，袭扰远至距前线1900公里的彼尔姆；芬兰再报俄军机疑闯领空，此前击落物极可能为俄巡航导弹。",
+          "en": "Update: Kyiv's post-truce toll rose to 1 dead and 13 wounded; Russia downed 87 Ukrainian drones across 11 regions as alerts hit Perm 1,900 km away; Finland probed a new suspected Russian military jet breach."
+        },
+        "body": {
+          "zh": "在美方斡旋的48小时圣诞停火于周五格林尼治时间21时01分到期后，俄乌战事在12月26日进一步向纵深与北翼外溢，以下为早报之后的最新进展：\n\n- **基辅伤亡更新与乌军远程反击**：据美联社报道，俄军停火后对基辅发动弹道导弹与73架无人机袭击，已确认造成至少1人死亡、13人受伤。与此同时，俄罗斯国防部通报称，12月26日夜间防空部队在11个地区共拦截并击落87架乌军固定翼无人机；无人机逼近距前线逾1900公里的俄乌拉尔重镇彼尔姆（Perm），触发防空与导弹警报及机场临时关闭。\n- **芬兰连遭领空警报**：据《卫报》与路透社报道，芬兰国防部通报周五在芬兰湾南部波尔沃（Porvoo）附近监测到一架俄罗斯军机涉嫌侵犯芬兰领空，并立即启动调查。就在数小时前，芬兰总统斯图布刚刚证实，芬兰战机本周早些时候在本国领空击落的飞行物“极有可能”是一枚携带爆炸物的俄罗斯巡航导弹。",
+          "en": "Hostilities widened rapidly on Dec. 26 after the U.S.-backed 48-hour Christmas ceasefire expired at 21:01 GMT Friday, bringing three major new developments beyond the morning digest:\n\n- **Kyiv toll and deep drone strikes**: Associated Press reported that Russia's post-truce barrage on Kyiv—involving ballistic missiles and 73 drones—killed at least one person and wounded 13. Overnight into Dec. 26, Russia's Defense Ministry said air defenses intercepted 87 Ukrainian fixed-wing drones across 11 regions, while drone and missile alerts struck Perm more than 1,900 km from the front line, forcing temporary airspace and airport closures.\n- **Finland airspace breach**: Finland's Defense Ministry launched an investigation after detecting a Russian military aircraft suspected of violating Finnish airspace over the Gulf of Finland near Porvoo, just hours after President Alexander Stubb said an object Finnish jets shot down earlier in the week was \"highly likely\" a Russian cruise missile carrying explosives."
+        },
+        "sources": [
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/article/russia-ukraine-war-christmas-ceasefire-truce-missiles-08ca5e9d0296462084e720b09efafcf0",
+            "lang": "en"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/26/ukraine-war-briefing-finland-reports-new-suspected-airspace-russian-violation",
+            "lang": "en"
+          },
+          {
+            "name": "Vedomosti",
+            "url": "https://www.vedomosti.ru/politics/news/2026/12/26/1424178-pvo-sbila"
+          }
+        ]
+      },
+      {
+        "id": "sudan-ethiopia-border-crisis-declaration-of-war",
+        "originalLang": "en",
+        "title": {
+          "zh": "苏丹指责埃塞俄比亚借RSF发动“宣战式侵略”，埃塞否认跨境袭击并称战事令人警觉",
+          "en": "Sudan Calls Alleged Ethiopian Backing of RSF a 'Declaration of War'; Addis Ababa Denies Role"
+        },
+        "summary": {
+          "zh": "苏丹外长12月26日谴责准军事组织RSF自埃塞俄比亚境内跨境袭击加达里夫州构成“宣战”，称苏丹政府军已击退进攻；埃塞外交部回应边境冲突“令人警觉”，坚决否认袭击来自本国或与国家有关。",
+          "en": "Sudan's foreign minister called cross-border RSF attacks from Ethiopia into Gadarif state a \"declaration of war\" on Dec. 26; Ethiopia called the border fighting \"alarming\" and categorically denied state involvement."
+        },
+        "body": {
+          "zh": "苏丹内战在非洲之角出现危险的跨境外溢信号。据路透社与半岛电视台12月26日报道，苏丹与邻国埃塞俄比亚因东部边境激战爆发激烈外交交锋。\n\n- **苏丹强硬定性**：苏丹外交部长穆希丁·萨利姆周六向官方通讯社SUNA表示，准军事组织“快速支援部队”（RSF）借道埃塞俄比亚领土发动的进攻属于“残酷侵略”，等同于“宣战”；他同时宣称，苏丹武装部队（SAF）已“彻底击退”在东部加达里夫州（Gadarif）及加拉巴特（Al-Qallabat）边境口岸一带的袭击。\n- **埃塞坚决否认**：埃塞俄比亚外交部周六发表声明，称其西部边境爆发的SAF与RSF冲突“令人警觉”，但坚决否认近期袭击发自埃塞境内，并“断然拒绝将RSF的行动归咎于埃塞俄比亚国家”。本周早些时候，苏丹曾指称来自埃塞方向的无人机袭击加达里夫村庄，埃塞总理阿比·艾哈迈德随后公开警告RSF远离埃塞边境。",
+          "en": "Sudan's civil war threatened to spill into a wider Horn of Africa crisis on Dec. 26 as Khartoum and Addis Ababa traded sharp accusations over clashes along their shared frontier, Reuters and Al Jazeera reported.\n\n- **Sudan's accusation**: Foreign Minister Mohieddin Salem told state news agency SUNA on Saturday that attacks by the paramilitary Rapid Support Forces (RSF) allegedly launched from Ethiopian territory amounted to \"brutal aggression\" and a \"declaration of war,\" adding that the Sudanese Armed Forces (SAF) had \"completely repelled\" the assault around eastern Gadarif state and the Al-Qallabat border crossing.\n- **Ethiopia's denial**: Ethiopia's Foreign Ministry called the escalating fighting between the SAF and RSF along its western border \"alarming\" but denied attacks originated from its soil, saying it \"categorically rejects attempts to attribute the RSF's actions to the Ethiopian state.\" Earlier in the week, Prime Minister Abiy Ahmed had warned the RSF to stay away from Ethiopia's borders."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/africa/ethiopia-calls-sudan-border-conflict-alarming-denies-attacks-came-its-territory-2026-12-26/",
+            "lang": "en"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "spot-gold-plunges-16-percent-2026-wall-street-2027",
+        "originalLang": "zh",
+        "title": {
+          "zh": "国际金价年内暴跌16%或创2013年来最差表现，华尔街投行齐声唱多2027年",
+          "en": "Spot Gold Drops 16% in 2026 Toward Worst Year Since 2013 as Wall Street Turns Bullish for 2027"
+        },
+        "summary": {
+          "zh": "受美联储年内两次加息及美元指数涨约8%压制，现货黄金自1月底近5600美元高位回落35%至约3637美元，年内跌16%。但各国央行前三季度仍净购金675吨，大摩、小摩与瑞银一致看多明年反弹。",
+          "en": "Spot gold has fallen 16% YTD—down 35% from January's near-$5,600 peak to ~$3,637/oz—under two Fed rate hikes and an 8% dollar rally, yet central banks bought 675 tonnes in Q1–Q3 and Wall Street sees a 2027 rebound."
+        },
+        "body": {
+          "zh": "据财联社12月26日报道，2026年国际金价走出罕见的“反直觉”暴跌行情：尽管年内中东局势动荡、能源与通胀压力居高不下，现货黄金迄今仍累计下跌约16%，若跌势延续至年末，将创下2013年以来最大年度跌幅。\n\n- **承压原因与央行逆势买盘**：现货黄金已从1月底逼近5600美元/盎司的历史峰值回落约35%至3636.99美元附近，核心压力来自美联储今年两次加息抬升无息资产持有成本，叠加美元指数年内累涨约8%。不过世界黄金协会数据显示，各国央行并未停手，前三季度净购金达675吨（同比增6%），仅第三季度就净买入321吨（同比增42%）。\n- **华尔街齐声看多2027**：多家大型机构认为金价正逼近转折点。美银调查显示创纪录的33%全球基金经理认为黄金被低估；摩根士丹利将黄金列为2027年“首选资产”；摩根大通预计明年底升至4500美元；瑞银更预测2027年底有望重返5000美元。",
+          "en": "International gold prices have suffered a rare, counterintuitive sell-off in 2026, falling roughly 16% year-to-date and heading for their worst annual drop since 2013 despite geopolitical turmoil and sticky inflation, Cailian Press reported on Dec. 26.\n\n- **Rates vs. central bank demand**: From a late-January peak near $5,600/oz, spot gold has retreated about 35% to $3,636.99/oz as two Federal Reserve rate hikes and an ~8% climb in the U.S. dollar index lifted the opportunity cost of holding non-yielding bullion. Even so, World Gold Council data show central banks bought a net 675 tonnes in Q1–Q3 (+6% YoY), including 321 tonnes in Q3 alone (+42% YoY).\n- **Wall Street turns bullish for 2027**: Major banks expect a sharp recovery as hawkish rate pressure peaks and fiscal worries persist. A record 33% of global fund managers polled by BofA view gold as undervalued; Morgan Stanley named gold its top 2027 pick; JPMorgan forecasts $4,500/oz by end-2027; and UBS sees a surge back to $5,000/oz."
+        },
+        "sources": [
+          {
+            "name": "财联社 / 新浪财经",
+            "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfmuai5981758.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "trump-family-crypto-ventures-lose-8-5-billion-ft",
+        "originalLang": "en",
+        "title": {
+          "zh": "英国金融时报：特朗普家族加密货币版图今年市值蒸发约85亿美元",
+          "en": "FT: Trump Family Crypto Ventures Lose Roughly $8.5 Billion in Market Value in 2026"
+        },
+        "summary": {
+          "zh": "英国《金融时报》统计显示，受数字资产寒冬冲击，特朗普及其家族持股的加密项目今年合计缩水约85亿美元，其中World Liberty Financial代币暴跌95%，特朗普媒体跌67%，矿企American Bitcoin跌81%。",
+          "en": "A Financial Times tally shows crypto-linked ventures backed by President Trump and his family lost about $8.5B in market value in 2026, led by a 95% plunge in World Liberty Financial's WLFI token and steep drops in TMTG and American Bitcoin."
+        },
+        "body": {
+          "zh": "据英国《金融时报》最新测算及ForkLog整理的数据，随着2026年加密货币市场遭遇剧烈回调，美国总统特朗普及其家族深度押注的数字资产商业版图正承受沉重打击，相关项目年内合计市值蒸发约85亿美元。\n\n- **主要资产缩水明细**：跌幅最惨重的是**World Liberty Financial**，其代币WLFI暴跌95%至约0.007美元，市值从38亿美元骤降至1.9亿美元；Truth Social母公司**特朗普媒体科技集团（TMTG）**市值缩水25亿美元，股价年内重挫67%。\n- **矿企与迷因币同样承压**：由埃里克·特朗普联合创立的比特币矿企**American Bitcoin**市值蒸发13亿美元，股价大跌81%；与特朗普关联的迷因币**TRUMP**市值亦缩水6.94亿美元，跌幅达71%。",
+          "en": "Crypto-linked projects in which U.S. President Donald Trump and his family hold stakes have lost roughly $8.5 billion in combined market value over 2026 amid a deep digital-asset downturn, according to a Financial Times analysis cited by ForkLog.\n\n- **Steepest wipeouts**: **World Liberty Financial** suffered the sharpest hit, with its WLFI token plunging 95% to around $0.007 and its market cap collapsing from $3.8 billion to $190 million. **Trump Media & Technology Group**, parent of Truth Social, shed $2.5 billion as its shares tumbled 67%.\n- **Mining and meme coins hit**: **American Bitcoin**, a bitcoin miner co-founded by Eric Trump, lost $1.3 billion in market value with shares down 81%, while the **TRUMP** meme coin dropped 71%, wiping out $694 million."
+        },
+        "sources": [
+          {
+            "name": "Financial Times",
+            "url": "https://x.com/FT/status/2136062365317599434",
+            "lang": "en"
+          },
+          {
+            "name": "ForkLog",
+            "url": "https://forklog.com/en/ft-trumps-family-crypto-empire-loses-8-5-billion-in-value-over-a-year/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "nvidia-down-24-percent-2026-chip-bill-jan-1-deadline",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "zh": "英伟达年内跌近24%迎1月1日芯片法案大限，2026年美股AI硬件板块剧烈分化",
+          "en": "Nvidia Sits Down 24% YTD Ahead of Jan. 1 Chip Bill Deadline as AI Hardware Diverges"
+        },
+        "summary": {
+          "zh": "英伟达平安夜收报141.83美元，年内累计下跌23.95%、较10月高点回撤逾四成；下周一美股复市将直面特朗普1月1日前签署AI芯片出口法案的最后期限，与美光年内暴涨逾166%、AMD大涨形成鲜明反差。",
+          "en": "Nvidia closed Christmas Eve at $141.83—down 23.95% YTD and 40.7% off its October peak—facing a Jan. 1 presidential deadline on the AI chip export bill, contrasting sharply with Micron's 166%+ and AMD's ~125% 2026 surges."
+        },
+        "body": {
+          "zh": "随着美股将于12月28日（下周一）结束圣诞休市重启交易，2026年AI半导体板块内部的剧烈分化成为年末华尔街焦点。据FinanceFeeds与24/7 Wall St.汇总数据，昔日绝对龙头英伟达今年走势承压明显。\n\n- **英伟达年内回撤与政策节点**：英伟达（NVDA）在平安夜半日市收报141.83美元（涨0.72%），较2025年末收盘价186.50美元累计下跌23.95%，较今年10月6日创下的239.24美元历史收盘高点回撤40.7%，仅较12月15日年内低点119.22美元反弹19%。特朗普必须在**2027年1月1日**前决定对国会通过的AI芯片出口管制法案采取行动，该法案落地细则构成下周头号催化与风险源。\n- **AI硬件同行冰火两重天**：与英伟达回调形成鲜明对比的是，存储巨头美光科技（Micron）凭借AI高带宽内存（HBM）2027年产能售罄，年内股价飙升逾166%；AMD今年亦录得约125%的涨幅。不过标普全球统计的65位分析师对英伟达平均评级仍为“买入”，目标价中位数维持在230美元。",
+          "en": "As U.S. equities prepare to reopen on Monday, Dec. 28, stark divergence across AI chipmakers is taking center stage in year-end trading, according to market tallies from FinanceFeeds and 24/7 Wall St.\n\n- **Nvidia's slide and Jan. 1 catalyst**: Nvidia (NVDA) closed Thursday's shortened Christmas Eve session at $141.83 (+0.72%), leaving the stock down 23.95% from its 2025 close of $186.50 and 40.7% below its Oct. 6 record close of $239.24 (though up 19% from its Dec. 15 low of $119.22). Traders are bracing for the **Jan. 1** deadline for President Trump to act on Congress's AI chip export controls bill, which he has signaled he will sign.\n- **Sharp sector rotation**: Nvidia's 2026 pullback stands in stark contrast to peers such as Micron Technology—up more than 166% YTD after selling out its 2027 AI memory output—and AMD, up roughly 125%. Even so, 65 analysts tracked by S&P Global maintain a consensus Buy rating on Nvidia with a $230 median price target."
+        },
+        "sources": [
+          {
+            "name": "FinanceFeeds",
+            "url": "https://financefeeds.com/nvidia-nvda-stock-141-saturday-week-ahead-chip-bill-deadline-january-1-bull-146-bear-134/",
+            "lang": "en"
+          },
+          {
+            "name": "24/7 Wall St.",
+            "url": "https://247wallst.com/investing/2026/12/25/10000-in-amd-became-22460-in-2026-the-same-in-nvidia-is-7600/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "china-record-2-trillion-yuan-income-tax-offshore-wealth",
+        "originalLang": "en",
+        "title": {
+          "zh": "英国金融时报：严查海外收入与离岸信托，中国今年个税收入有望创2万亿元新高",
+          "en": "FT: China on Track for Record 2 Trillion Yuan ($300B) Income Tax Haul After Wealth Crackdown"
+        },
+        "summary": {
+          "zh": "英国《金融时报》12月26日报道，中国今年前11个月个税收入近1.8万亿元（同比增22%），10月单月因离岸信托补税期限激增90%，全年有望突破2万亿元（约3000亿美元）创历史新高。",
+          "en": "The Financial Times reported Dec. 26 that China collected nearly 1.8T yuan in personal income tax in the first 11 months (+22% YoY), with October surging 90% ahead of an offshore trust deadline, putting 2026 on course for a record 2T yuan ($300B)."
+        },
+        "body": {
+          "zh": "据英国《金融时报》12月26日与《南华早报》报道，随着税务部门今年大幅加码对高净值人群海外收入、境外资产及离岸信托的追缴力度，中国2026年个人所得税收入正迈向约**2万亿元人民币（约合3000亿美元）**的历史纪录。\n\n- **10月现爆发式补税**：数据显示，今年前11个月中国个税收入已接近1.8万亿元，同比增长22%；其中仅10月单月个税收入同比暴涨90%，主因大量纳税人在监管设定的最后期限前集中补缴离岸信托欠税。\n- **全球税务协同收紧**：《南华早报》此前披露，本轮针对离岸信托的专项核查已带动相关申报规模突破1600亿元人民币（约240亿美元）。分析人士指出，依托跨境涉税信息交换与数字化稽查手段，中国正将个税征收触角实质性延伸至居民全球所得，在地方财政承压背景下成为重要增收来源。",
+          "en": "China is on course to collect a historic **2 trillion yuan (roughly $300 billion)** in personal income tax in 2026 after launching an aggressive crackdown on unpaid taxes on overseas income and offshore trusts, the Financial Times reported on Dec. 26.\n\n- **October spike**: Authorities brought in nearly 1.8 trillion yuan in individual income tax during the first 11 months of the year, up 22% from a year earlier. Collections in October alone jumped 90% year-on-year as wealthy taxpayers rushed to meet a government deadline to settle overdue taxes on offshore trust funds.\n- **Global enforcement reach**: The South China Morning Post separately reported that offshore trust declarations have topped 160 billion yuan ($24 billion) during the campaign. Backed by cross-border data sharing and digital tracking, Beijing's push to enforce worldwide income taxation is emerging as a major revenue buffer amid broader fiscal pressures."
+        },
+        "sources": [
+          {
+            "name": "Financial Times",
+            "url": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda",
+            "lang": "en"
+          },
+          {
+            "name": "South China Morning Post",
+            "url": "https://www.scmp.com/economy/china-economy/article/3374094/taxing-rich-chinas-offshore-trust-crackdown-nets-us24-billion",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "china-nda-fast-track-ai-data-rules-2027",
+        "originalLang": "zh",
+        "title": {
+          "zh": "国家数据局定调2027年：加快出台数据规则，明确支持合法获取数据用于AI训练推理",
+          "en": "China's National Data Administration to Fast-Track Rules Backing Legally Obtained Data for AI"
+        },
+        "summary": {
+          "zh": "2027年全国数据工作会议在京召开，国家数据局提出明年深化全国一体化数据市场建设，加快出台赋能AI创新的数据规则，明确支持将合法获取的数据用于AI训练和推理，并推进企业数据资产入表。",
+          "en": "Following the 2027 National Data Work Conference in Beijing, China's National Data Administration pledged to deepen a unified data market, fast-track rules supporting legally obtained data for AI training and inference, and advance corporate data-asset accounting."
+        },
+        "body": {
+          "zh": "据国家数据局官网及《联合早报》12月26日报道，2027年全国数据工作会议于12月25日在北京召开，明确将“深化全国一体化数据市场建设”和“数据要素赋能人工智能创新发展”列为明年核心任务。\n\n- **直击AI语料合规痛点**：国家数据局负责人表示，将面向重点行业研究制定涵盖数据产权、收益分配与安全治理的细化指引，**加快出台完善数据规则赋能人工智能创新发展的政策，明确支持合法获取的数据用于AI训练和推理**，同时大力推进高质量行业数据集建设与数据标注先行先试。\n- **公共数据与算力底座**：会议还部署建立公共数据资源开发利用责任制，着力破解公共数据“供不出”难题；配合财政部稳慎推进企业数据资产入表；并组织制定《国家数据基础设施建设行动计划》，支持中小企业与科研机构安全高效用好全国一体化算力网。",
+          "en": "China's National Data Administration (NDA) set out its 2027 agenda following the National Data Work Conference in Beijing on Dec. 25, placing a unified national data market and AI-oriented data governance at the center of policy, Lianhe Zaobao and the NDA reported on Dec. 26.\n\n- **Backing AI training data**: NDA officials said they will draft sector-specific guidelines on data property rights, revenue sharing, and security governance, and **fast-track policies supporting the use of legally obtained data for AI training and inference**, alongside building high-quality industry datasets and expanding data-labeling pilots.\n- **Public data and compute infrastructure**: The conference also called for an accountability system to unlock under-supplied public data, coordination with the Ministry of Finance on corporate data-asset accounting, and a *National Data Infrastructure Action Plan* to help SMEs and research institutes tap China's integrated national computing network."
+        },
+        "sources": [
+          {
+            "name": "国家数据局",
+            "url": "https://www.nda.gov.cn/sjj/swdt/xwfb/1225/20261225215628469257796_pc.html",
+            "lang": "zh"
+          },
+          {
+            "name": "联合早报",
+            "url": "https://www.zaobao.com.sg/news/china/story20261226-10206874",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-zunyi-jian-natural-gas-pipeline-construction",
+        "originalLang": "zh",
+        "title": {
+          "zh": "国家“十五五”重点工程遵义—吉安天然气管道开工，设计年输气能力90亿立方米",
+          "en": "Construction Starts on 1,050-km Zunyi–Ji'an Natural Gas Pipeline With 9B m³ Annual Capacity"
+        },
+        "summary": {
+          "zh": "12月26日，国家“十五五”油气管道重点项目遵义—吉安天然气管道在湖南开工。管道全长约1050公里、横跨黔湘赣三省，设计年输气能力90亿立方米，首段怀化至衡阳段长413.6公里。",
+          "en": "Construction began in Hunan on Dec. 26 on the 1,050-km Zunyi–Ji'an natural gas trunk pipeline under China's 15th Five-Year Plan, spanning Guizhou, Hunan, and Jiangxi with a designed capacity of 9 billion cubic meters per year."
+        },
+        "body": {
+          "zh": "据央视新闻与证券时报12月26日报道，国家“十五五”油气管道重点项目——**遵义—吉安天然气管道**当日在湖南正式开工建设。该项目由国家管网集团推进，建成后将成为横跨贵州、湖南、江西三省的主干输气通道。\n\n- **工程规模**：管道起自贵州遵义联络压气站，止于江西吉安，途经黔湘赣三省8市29个县（市、区），全长约1050公里，设计年输气能力达**90亿立方米**。\n- **首段进展与意义**：本次率先开工的怀化至衡阳段线路全长413.6公里，途经湖南怀化、邵阳、衡阳三市9县（市），将新建站场5座。工程投运后将进一步完善我国中南及华东区域天然气管网互联互通，提升“全国一张网”的资源调配与应急保供能力。",
+          "en": "Construction officially kicked off in Hunan on Dec. 26 on the **Zunyi–Ji'an natural gas pipeline**, a flagship oil-and-gas trunk project under China's 15th Five-Year Plan developed by PipeChina, CCTV News and Securities Times reported.\n\n- **Scale and route**: Running approximately 1,050 km from the Zunyi compressor station in Guizhou to Ji'an in Jiangxi, the pipeline crosses 8 cities and 29 counties across Guizhou, Hunan, and Jiangxi with a designed annual transmission capacity of **9 billion cubic meters**.\n- **First phase and grid security**: The initial 413.6-km Huaihua–Hengyang section in Hunan will traverse 9 counties across Huaihua, Shaoyang, and Hengyang and add five new stations, strengthening interconnections and emergency supply dispatch across China's unified national gas network."
+        },
+        "sources": [
+          {
+            "name": "证券时报",
+            "url": "https://www.stcn.com/article/detail/4397063.html",
+            "lang": "zh"
+          },
+          {
+            "name": "维度网",
+            "url": "https://www.wedoany.com/shortnews/560672.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "china-record-2-trillion-yuan-income-tax-offshore-wealth",
+        "angle": {
+          "zh": "全球税务透明时代的跨境财富再定价：拆解中国个税迈向2万亿元背后的CRS信息交换、离岸信托补税潮，以及对高净值人群资产架构的深远影响。",
+          "en": "Cross-border wealth repriced: unpack how CRS data sharing and China's offshore trust crackdown drove a 90% October tax spike toward a 2T-yuan record—and what it means for global asset structuring."
+        }
+      },
+      {
+        "storyId": "spot-gold-plunges-16-percent-2026-wall-street-2027",
+        "angle": {
+          "zh": "“战火越烈、金价反跌16%”的反直觉复盘：拆解2026年美联储加息与美元走强如何压倒避险逻辑，以及为何各国央行逆势囤金675吨、华尔街齐看明年重返4500–5000美元。",
+          "en": "Why gold defied war and inflation to drop 16% in 2026: contrast Fed rate headwinds with 675 tonnes of central-bank buying and Wall Street's $4,500–$5,000 rebound calls for 2027."
+        }
+      },
+      {
+        "storyId": "ant-group-ling-3-3-flash-open-source",
+        "angle": {
+          "zh": "圣诞周末开源AI双线对照：蚂蚁以MIT协议放出5600亿参数高吞吐Ling-3.3-flash，黄仁勋则宣布用Nemotron 4联手伙伴冲击语言前沿——开源大模型正进入“推理效率+垂直专精”新阶段。",
+          "en": "Holiday open-weight split screen: Ant Group's MIT-licensed 560B Ling-3.3-flash vs. Jensen Huang's Nemotron 4 coalition—shifting open AI from parameter scale to throughput and specialization."
+        }
+      }
+    ]
   }
 }

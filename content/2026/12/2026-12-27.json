@@ -369,5 +369,329 @@
         }
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "sk-hynix-hbm4e-early-mass-production",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "zh": "SK海力士率先启动HBM4E量产：8层32GB、单针速率超16Gbps，领跑三星争夺AI内存主导权",
+          "en": "SK hynix begins early mass production of 8-High 32GB HBM4E AI memory, extending lead over Samsung"
+        },
+        "summary": {
+          "zh": "SK海力士12月27日宣布完成新一代AI内存HBM4E研发并提前启动量产，采用8层32Gb 1c DRAM堆叠与12nm基础裸片，单针速率突破16Gbps且能效提升逾20%。",
+          "en": "SK hynix announced on Dec 27 it has completed development and started early mass production of 8-High 32GB HBM4E using 1c DRAM and a 12nm base die, exceeding 16Gbps per pin with over 20% better power efficiency."
+        },
+        "body": {
+          "zh": "韩国存储巨头SK海力士（SK hynix）12月27日宣布，已完成面向人工智能基础设施的新一代超高性能高带宽内存**HBM4E**的研发，并提前启动量产。\n\n- **核心规格**：本次率先量产的为8层堆叠（8-High）32GB HBM4E产品，垂直堆叠8颗32Gb 1c代DRAM芯片，搭配12nm基础裸片（base die）及升级版MR-MUF封装工艺，单引脚传输速率超过16Gbps，能效较前代提升逾20%。\n- **客户与竞争格局**：SK海力士AI基础设施负责人Justin Kim表示，提前量产可向多家全球客户供应量产级验证样品，加速系统级适配并精准对接客户新品发布节奏。彭博社与韩联社指出，随着AI加速器对高带宽内存模块需求激增，此举进一步拉开SK海力士与三星电子在下一代AI内存竞赛中的身位。\n\n消息来源：[SK hynix Newsroom](https://news.skhynix.com/en/mass-production-hbm4e/)、[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry)、[Yonhap](https://en.yna.co.kr/view/AEN20261227000500320)。",
+          "en": "South Korean memory maker SK hynix announced on December 27 that it has completed development of **HBM4E**, its next-generation ultra-high-performance DRAM for AI infrastructure, and begun early mass production.\n\n- **Key specifications**: The initial rollout features an 8-High 32GB HBM4E cube stacking eight 32Gb 1c DRAM dies on a 12nm base die with Advanced MR-MUF packaging, delivering speeds above 16Gbps per pin and more than 20% better power efficiency.\n- **Customer race**: Justin Kim, President and Head of AI Infra at SK hynix, said early mass production lets the company deliver production-grade qualification units to multiple global customers and accelerate system-level optimization. Bloomberg and Yonhap noted the move strengthens SK hynix's lead over rival Samsung Electronics as AI accelerator demand shifts toward high-efficiency HBM cubes.\n\nSources: [SK hynix Newsroom](https://news.skhynix.com/en/mass-production-hbm4e/), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry), [Yonhap](https://en.yna.co.kr/view/AEN20261227000500320)."
+        },
+        "sources": [
+          {
+            "name": "SK hynix Newsroom",
+            "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+            "lang": "en"
+          },
+          {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-27/sk-hynix-starts-mass-output-of-hbm4e-early-amid-samsung-rivalry",
+            "lang": "en"
+          },
+          {
+            "name": "Yonhap News Agency",
+            "url": "https://en.yna.co.kr/view/AEN20261227000500320",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "paribu-13-6m-ai-assisted-hot-wallet-hack",
+        "originalLang": "en",
+        "title": {
+          "zh": "土耳其最大加密交易所Paribu通报1358万美元被盗案：黑客疑借AI工具12分钟发起39笔提现",
+          "en": "Turkish exchange Paribu blames $13.58M hot-wallet hack on suspected AI-assisted attack"
+        },
+        "summary": {
+          "zh": "Paribu发布12月22日黑客事件初步技术报告，称攻击者利用第三方安全工具SQL注入漏洞与员工GitHub会话Cookie入侵，在12分钟内盗走约1358万美元。",
+          "en": "Paribu's preliminary report on its Dec 22 breach says attackers chained a third-party security tool SQL injection flaw with an employee's GitHub cookie to drain $13.58M in 12 minutes."
+        },
+        "body": {
+          "zh": "土耳其最大加密货币交易所Paribu公布12月22日热钱包遭入侵事件的初步技术调查报告，确认损失约为**1358万美元**，全部来自热钱包。\n\n- **攻击路径**：报告披露，攻击者先利用一款第三方安全工具中的SQL注入漏洞切入，并结合一名Paribu员工的GitHub会话Cookie推进渗透；进入生产环境后，攻击者伪造提现记录，在约12分钟内完成39笔未经授权的提现操作。\n- **AI辅助痕迹与应急响应**：Paribu表示，从发现异常到全面阻断耗时约37分钟。首席执行官Yasin Oral指出，攻击链执行的速度与精准度显示幕后黑客可能动用了先进AI工具。同周内，中国与韩国金融及政务系统亦传出疑似AI辅助入侵事件，凸显AI赋能网络攻击正加速外溢。\n\n消息来源：[Crypto Briefing](https://cryptobriefing.com/paribu-hack-report-ai-assisted-attack/)、[ShiftDelete](https://shiftdelete.net/en/paribu-preliminary-report-attack-ai-sql-injection-github-cookie)。",
+          "en": "Turkey's largest cryptocurrency exchange, Paribu, released a preliminary technical report on its December 22 security breach, confirming losses of approximately **$13.58 million**, all drained from hot wallets.\n\n- **Attack chain**: Attackers gained entry via a SQL injection vulnerability in a third-party security tool and leveraged a GitHub session cookie belonging to a Paribu employee. Once inside the live environment, they created fraudulent withdrawal records and executed 39 unauthorized withdrawals in roughly 12 minutes.\n- **AI suspicions and containment**: Paribu said full containment took about 37 minutes from initial anomaly detection. CEO Yasin Oral pointed to the speed and precision of the intrusion as evidence that attackers may have deployed advanced AI tools, echoing a broader wave of suspected AI-assisted cyberattacks reported across Asia in the same week.\n\nSources: [Crypto Briefing](https://cryptobriefing.com/paribu-hack-report-ai-assisted-attack/), [ShiftDelete](https://shiftdelete.net/en/paribu-preliminary-report-attack-ai-sql-injection-github-cookie)."
+        },
+        "sources": [
+          {
+            "name": "Crypto Briefing",
+            "url": "https://cryptobriefing.com/paribu-hack-report-ai-assisted-attack/",
+            "lang": "en"
+          },
+          {
+            "name": "ShiftDelete",
+            "url": "https://shiftdelete.net/en/paribu-preliminary-report-attack-ai-sql-injection-github-cookie",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "ai-hackers-chinese-erp-payment-accounts-caixin",
+        "originalLang": "zh",
+        "title": {
+          "zh": "财新：黑客借AI工具攻击逾50家支付机构银企直联端口，企业ERP遭改码盗划数百万元",
+          "en": "Caixin: AI-assisted hackers target 50+ Chinese payment firms' ERP links, stealing millions"
+        },
+        "summary": {
+          "zh": "财新援引多名支付行业人士报道，50余家第三方支付机构银企直联结算账户遭AI辅助黑客入侵，受害企业多使用金蝶、用友等ERP系统，个别损失达数百万元。",
+          "en": "Caixin reports over 50 third-party payment institutions' direct bank-enterprise settlement ports were targeted by AI-assisted hackers exploiting Kingdee and Yonyou ERP flaws, draining millions of yuan."
+        },
+        "body": {
+          "zh": "据《财新》报道，多位支付行业人士透露，近期有**50多家第三方支付机构**的银企直联业务端口结算账户遭到黑客借助AI工具发起的入侵，个别受害企业账户被盗划数百万元。\n\n- **薄弱环节在企业侧**：报道称，受害企业大多部署了金蝶、用友等常见ERP及OA系统，并开通了银企直联功能。攻击者并未直接攻破银行登录体系，而是通过企业侧ERP或OA系统漏洞潜入，篡改系统代码后经由银企直连接口直接向银行下发划款指令。\n- **安全警示**：业内人士指出，AI工具大幅降低了批量挖掘企业内网漏洞与自动化改码的门槛，使原本依赖内网隔离与接口白名单的传统银企直联风控面临严峻挑战。\n\n消息来源：[财新网](https://finance.caixin.com/m/2026-12-26/102519369.html)、[中央社 CNA](https://www.cna.com.tw/news/acn/202612270144.aspx)。",
+          "en": "According to Caixin, multiple payment industry sources said settlement accounts linked to bank-enterprise direct connection ports at **more than 50 third-party payment institutions** have been targeted by hackers using AI tools, with individual corporate accounts losing millions of yuan.\n\n- **Enterprise-side entry**: Most affected companies ran widely used ERP and OA software such as Kingdee and Yonyou with direct bank-payment links enabled. Rather than cracking bank logins, attackers exploited vulnerabilities in enterprise-side systems, modified application code, and sent fraudulent payment orders through the direct-connection interface.\n- **Security implications**: Industry insiders warned that AI tools are lowering the barrier to automated vulnerability scanning and code tampering, exposing gaps in legacy corporate payment controls.\n\nSources: [Caixin](https://finance.caixin.com/m/2026-12-26/102519369.html), [CNA](https://www.cna.com.tw/news/acn/202612270144.aspx)."
+        },
+        "sources": [
+          {
+            "name": "财新网",
+            "url": "https://finance.caixin.com/m/2026-12-26/102519369.html",
+            "lang": "zh"
+          },
+          {
+            "name": "中央社 CNA",
+            "url": "https://www.cna.com.tw/news/acn/202612270144.aspx",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "israel-kills-hezbollah-chief-bilal-abu-issa-beirut",
+        "originalLang": "en",
+        "title": {
+          "zh": "以军空袭贝鲁特以南击毙真主党总参谋长阿布·伊萨，特拉维夫反政府冲突致逾120人伤",
+          "en": "Israel kills Hezbollah military chief near Beirut as Tel Aviv clashes injure 120+"
+        },
+        "summary": {
+          "zh": "以色列军方与真主党12月26至27日先后证实，真主党军事总参谋长阿布·伊萨在贝鲁特以南空袭中身亡；与此同时，特拉维夫爆发针对艾森科特政府的激烈抗议。",
+          "en": "Both the IDF and Hezbollah confirmed Hezbollah military chief of staff Bilal Abu Issa was killed in an Israeli strike south of Beirut, as clashes at anti-Eisenkot protests in Tel Aviv left over 120 injured."
+        },
+        "body": {
+          "zh": "以色列与黎巴嫩真主党紧张局势再度骤升。真主党12月27日证实，其军事总参谋长穆罕默德·阿里·沙拉夫（又称比拉勒·阿布·伊萨 / 哈吉·阿布·伊萨）在以军对贝鲁特以南黎巴嫩山省多赫特胡斯（Dohet al-Hoss）一栋公寓楼的定点空袭中身亡，这是数月来以军最逼近黎巴嫩首都的打击行动。\n\n- **新政府首次重大对黎打击**：这是以色列总理加迪·艾森科特（Gadi Eisenkot）上任以来对黎巴嫩发动的首次重大军事打击。艾森科特与国防部长利伯曼（Avigdor Liberman）发表联合声明盛赞此次行动，以军方称过去数月持续侦测到真主党试图重建军力。\n- **以色列国内抗议升温**：英国《金融时报》与《以色列时报》报道称，就在以军对黎出手之际，特拉维夫爆发针对艾森科特政府的大规模抗议并演变为冲突，造成超过120人受伤，艾森科特誓言对暴力示威者采取“强硬立场”。\n\n消息来源：[Al Jazeera](https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut)、[Financial Times](https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363)、[The Times of Israel](https://www.timesofisrael.com/liveblog_entry/eisenkot-liberman-hail-killing-of-hezbollah-military-chief-after-idf-confirms-his-death/)。",
+          "en": "Hezbollah confirmed on December 27 that its military chief of staff, Mohammad Ali Sharaf — known as Bilal Abu Issa or Hajj Abu Issa — was killed in a targeted Israeli airstrike on an apartment building in Dohet al-Hoss in Mount Lebanon, south of Beirut, marking Israel's closest strike to the Lebanese capital in months.\n\n- **First major Lebanon strike under Eisenkot**: Prime Minister Gadi Eisenkot and Defense Minister Avigdor Liberman hailed the operation in a joint statement. An Israeli military official said the IDF had tracked repeated Hezbollah efforts over recent months to rebuild its military capabilities.\n- **Domestic unrest in Tel Aviv**: The strike unfolded alongside flaring domestic protests against Eisenkot's government, with the Financial Times reporting more than 120 people injured in clashes in Tel Aviv and Eisenkot vowing a tough response against violent rioters.\n\nSources: [Al Jazeera](https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut), [Financial Times](https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363), [The Times of Israel](https://www.timesofisrael.com/liveblog_entry/eisenkot-liberman-hail-killing-of-hezbollah-military-chief-after-idf-confirms-his-death/)."
+        },
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut",
+            "lang": "en"
+          },
+          {
+            "name": "Financial Times",
+            "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
+            "lang": "en"
+          },
+          {
+            "name": "The Times of Israel",
+            "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-liberman-hail-killing-of-hezbollah-military-chief-after-idf-confirms-his-death/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "iraq-kataib-hezbollah-stand-down-us-embassy-threat",
+        "originalLang": "en",
+        "title": {
+          "zh": "伊拉克全国安全戒备升至最高级后，真主党旅暂停行动配合斡旋，此前曾威胁美驻巴格达使馆",
+          "en": "Iraq's Kataib Hezbollah orders fighters to stand down amid mediation after US embassy threat"
+        },
+        "summary": {
+          "zh": "因无人机袭美驻科威特基地引发伊拉克政府大规模抓捕，伊朗支持的真主党旅一度威胁美使馆及总理商业资产；在各方斡旋及伊拉克升至最高戒备后，该组织27日下令暂缓行动。",
+          "en": "After threatening the US embassy in Baghdad and PM Ali al-Zaidi's businesses following arrests over a drone strike on a US base in Kuwait, Iran-backed Kataib Hezbollah ordered fighters to stand down on Dec 27 as mediation began."
+        },
+        "body": {
+          "zh": "伊拉克什叶派武装组织“真主党旅”（Kataib Hezbollah）12月27日向武装人员下达命令，要求在秘书长发布新指令前暂停行动，但保持“全面战备与高度警惕”，以配合正在进行的政治斡旋。\n\n- **冲突升级始末**：真主党旅此前宣称对美军驻科威特基地遇袭事件负责，引发伊拉克总理阿里·扎伊迪（Ali al-Zaidi）政府强力清剿并大规模逮捕该组织头目。真主党旅随后公开威胁美国驻巴格达大使馆及扎伊迪名下商业资产，迫使伊拉克内政部将全国安全部队戒备提升至最高级别。\n- **收编武装与伊朗表态**：扎伊迪政府正试图解散该组织下属旅队、重新编配人员并收回其长期盘踞的巴格达以南据点。伊朗外长阿拉格齐已与伊拉克外长通话，呼吁保持克制并“通过对话”化解分歧。\n\n消息来源：[The National](https://www.thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat/)、[The Jerusalem Post](https://www.jpost.com/middle-east/article-919397)。",
+          "en": "Iran-backed Iraqi militia Kataib Hezbollah ordered its fighters on December 27 to hold off on military action pending new orders while maintaining full readiness, as mediation efforts got under way to defuse a sharp standoff with Baghdad.\n\n- **Trigger and alert**: The crisis escalated after Kataib Hezbollah claimed responsibility for a drone strike on a US base in Kuwait, prompting Iraqi authorities to launch a crackdown and arrest militia leaders. After the group threatened the US embassy in Baghdad and Prime Minister Ali al-Zaidi's businesses, Iraq placed security forces on their highest nationwide alert.\n- **Disarmament push and Tehran's call**: Al-Zaidi has been pushing to dissolve the militia's brigades, reassign its fighters, and reclaim its stronghold south of Baghdad. Iranian Foreign Minister Abbas Araghchi urged restraint and dialogue in a call with his Iraqi counterpart.\n\nSources: [The National](https://www.thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat/), [The Jerusalem Post](https://www.jpost.com/middle-east/article-919397)."
+        },
+        "sources": [
+          {
+            "name": "The National",
+            "url": "https://www.thenationalnews.com/news/mena/2026/12/27/kataib-hezbollah-orders-fighters-to-stand-down-as-mediation-efforts-under-way-after-us-embassy-threat/",
+            "lang": "en"
+          },
+          {
+            "name": "The Jerusalem Post",
+            "url": "https://www.jpost.com/middle-east/article-919397",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "new-ecb-president-hernandez-de-cos-debt-inflation-ft",
+        "originalLang": "en",
+        "title": {
+          "zh": "FT调查：欧洲央行新任行长德科斯明年2月上任即迎大考，逾六成经济学家预警主权债务危机",
+          "en": "FT poll: Incoming ECB chief Hernández de Cos faces 'baptism of fire' over debt and inflation"
+        },
+        "summary": {
+          "zh": "英国《金融时报》经济学家调查显示，逾60%受访者认为不可持续的公共借贷与潜在主权债务危机是欧洲央行新任行长帕布罗·埃尔南德斯·德科斯2027年2月上任后的最大威胁。",
+          "en": "Over 60% of economists polled by the FT say unsustainable public borrowing and a potential sovereign debt crisis pose the greatest threat to incoming ECB President Pablo Hernández de Cos when he takes office in February."
+        },
+        "body": {
+          "zh": "英国《金融时报》12月27日发布的经济学家调查显示，将于2027年2月接掌欧洲央行的候任行长帕布罗·埃尔南德斯·德科斯（Pablo Hernández de Cos）上任伊始就将面临“严峻洗礼”。\n\n- **债务担忧压过通胀**：超过**60%**的受访经济学家将欧元区多国不可持续的公共借贷以及潜在的新一轮主权债务危机列为欧洲央行新领导层的头号威胁；相比之下，将粘性通胀视为首要风险的比例为**49%**。\n- **政策两难**：分析人士指出，在欧元区通胀仍高于目标、成员国财政赤字居高不下的背景下，德科斯如何在维持物价稳定与防范债市动荡之间拿捏利率与购债工具，将成为2027年欧洲市场的核心焦点。\n\n消息来源：[Financial Times](https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46)。",
+          "en": "Incoming European Central Bank President Pablo Hernández de Cos faces a \"baptism of fire\" when he takes office in February 2027, according to a Financial Times poll of economists published on December 27.\n\n- **Debt tops inflation**: More than **60%** of surveyed economists identified unsustainable public borrowing and a potential new eurozone sovereign debt crisis as the biggest threats facing the new ECB leadership, ahead of the **49%** who pointed to persistent inflation.\n- **Policy tightrope**: With inflation still above target and several member states carrying heavy fiscal deficits, investors will watch closely how Hernández de Cos balances monetary restraint against sovereign bond market stability.\n\nSource: [Financial Times](https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46)."
+        },
+        "sources": [
+          {
+            "name": "Financial Times",
+            "url": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "italy-banking-consolidation-plan-backfires-ft",
+        "originalLang": "en",
+        "title": {
+          "zh": "FT：意大利打造“第三大本土银行巨头”计划适得其反，并购混战后BPM料落入法农囊中",
+          "en": "FT: Italy's third banking champion plan backfires as Intesa eyes MPS and Crédit Agricole eyes BPM"
+        },
+        "summary": {
+          "zh": "英国《金融时报》称，罗马原本力推本土银行整合以培育新巨头，却引爆近十起并购攻防战，最终预计以联合圣保罗收购西雅那银行、法国农业信贷拿下BPM收场。",
+          "en": "The FT reports Rome's push to forge a new domestic banking champion triggered nearly a dozen takeover battles and is now set to end with Intesa Sanpaolo buying MPS and Banco BPM falling to France's Crédit Agricole."
+        },
+        "body": {
+          "zh": "英国《金融时报》12月27日报道，意大利政府原本试图通过银行业整合打造新的“本土第三大银行巨头”，却意外引爆持续一年的并购混战，结果与罗马初衷背道而驰。\n\n- **并购潮偏离预期**：政府推动引发了近十起敌意与防御性收购博弈，导致银行高管、核心股东与政府之间屡屡冲突。\n- **最终格局浮现**：报道称，这场意大利银行业“大洗牌”正走向收尾，预计以行业龙头联合圣保罗银行（Intesa Sanpaolo）收购锡耶纳牧山银行（MPS）、而原被寄予厚望的意大利大众银行（Banco BPM）落入法国农业信贷银行（Crédit Agricole）之手告终。\n\n消息来源：[Financial Times](https://www.ft.com/content/62fbc01d-3731-4501-a279-90d833a1917b)。",
+          "en": "Italy's government set out to engineer a third domestic banking champion, but its intervention instead unleashed a year-long dealmaking frenzy that produced the opposite of what Rome wanted, the Financial Times reported on December 27.\n\n- **Takeover battles**: The push sparked nearly a dozen takeover clashes pitting bank executives, influential shareholders, and government officials against one another.\n- **Unexpected outcome**: The wave of consolidation is now set to culminate in market leader Intesa Sanpaolo acquiring Monte dei Paschi di Siena (MPS), while Banco BPM falls under the control of France's Crédit Agricole.\n\nSource: [Financial Times](https://www.ft.com/content/62fbc01d-3731-4501-a279-90d833a1917b)."
+        },
+        "sources": [
+          {
+            "name": "Financial Times",
+            "url": "https://www.ft.com/content/62fbc01d-3731-4501-a279-90d833a1917b",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "china-jan-nov-2026-industrial-profits-up-14-8-pct",
+        "originalLang": "zh",
+        "title": {
+          "zh": "国家统计局：1至11月规上工业企业利润大增14.8%至7.45万亿元，电子业翻倍、汽车业降28.5%",
+          "en": "NBS: China Jan–Nov industrial profits rise 14.8% to ¥7.45T as electronics double, autos fall 28.5%"
+        },
+        "summary": {
+          "zh": "国家统计局12月27日公布，1—11月全国规上工业企业实现利润74548.5亿元，同比增14.8%（11月单月增4.9%）；行业分化显著，电子设备制造利润翻倍，汽车制造业下降28.5%。",
+          "en": "China's Jan–Nov major industrial profits rose 14.8% YoY to 7.455 trillion yuan (Nov +4.9%), with stark divergence: electronics manufacturing profits doubled (+100%) while auto manufacturing tumbled 28.5%."
+        },
+        "body": {
+          "zh": "国家统计局12月27日发布数据显示，2026年1—11月份，全国规模以上工业企业实现利润总额**74548.5亿元**，同比增长**14.8%**；其中11月单月同比增长4.9%。同期营业收入131.27万亿元，增长6.6%，营业收入利润率同比提高0.41个百分点至5.68%。\n\n- **三大门类与所有制**：采矿业利润增长38.3%，制造业增长16.4%，电力、热力、燃气及水生产和供应业下降17.6%；国有控股企业利润增12.1%，股份制企业增19.6%，私营企业增8.8%，外商及港澳台投资企业微增0.6%。\n- **行业冰火两重天**：计算机、通信和其他电子设备制造业利润同比大增**1.0倍**，成为最强拉动引擎；有色金属冶炼（+62.4%）、煤炭开采（+61.0%）与化工（+47.2%）亦表现亮眼。反观下游与传统板块，**汽车制造业利润同比下降28.5%**，黑色金属冶炼降25.4%，非金属矿物制品业大降44.5%。\n\n消息来源：[国家统计局](https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966160.html)、[国家统计局解读](https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966159.html)、[21财经](https://m.21jingji.com/article/20261227/herald/a6ca9c0492f75ba1a44939ee3f263064.html)。",
+          "en": "China's National Bureau of Statistics reported on December 27 that profits at major industrial firms reached **7.45485 trillion yuan** in January–November 2026, up **14.8%** year-on-year, with November alone rising 4.9%. Industrial revenue grew 6.6% to 131.27 trillion yuan, lifting the profit margin by 0.41 percentage points to 5.68%.\n\n- **Broad sectors**: Mining profits surged 38.3% and manufacturing rose 16.4%, while utilities fell 17.6%. State-controlled firms gained 12.1%, private firms rose 8.8%, and foreign-invested firms edged up 0.6%.\n- **Sharp K-shaped split**: Computer, communications, and electronics manufacturing profits **doubled (+100%)**, joined by non-ferrous metals (+62.4%), coal mining (+61.0%), and chemicals (+47.2%). In contrast, **auto manufacturing profits fell 28.5%**, ferrous metals dropped 25.4%, and non-metallic mineral products sank 44.5%.\n\nSources: [National Bureau of Statistics](https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966160.html), [NBS Commentary](https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966159.html), [21st Century Business Herald](https://m.21jingji.com/article/20261227/herald/a6ca9c0492f75ba1a44939ee3f263064.html)."
+        },
+        "sources": [
+          {
+            "name": "国家统计局",
+            "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966160.html",
+            "lang": "zh"
+          },
+          {
+            "name": "国家统计局（解读）",
+            "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966159.html",
+            "lang": "zh"
+          },
+          {
+            "name": "21财经",
+            "url": "https://m.21jingji.com/article/20261227/herald/a6ca9c0492f75ba1a44939ee3f263064.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-mofcom-completes-us-trade-barrier-probes",
+        "originalLang": "zh",
+        "title": {
+          "zh": "商务部：对美两起贸易壁垒调查已如期完成并得出最终结论，将适时公布",
+          "en": "China completes two US trade barrier probes on schedule, holds back final findings for later release"
+        },
+        "summary": {
+          "zh": "商务部12月27日宣布，针对美国“破坏全球产供链”与“阻碍绿色产品贸易”的两起贸易壁垒调查已如期结束并依法得出结论，将适时公布。",
+          "en": "China's Ministry of Commerce announced on Dec 27 it has finished its two trade barrier investigations into US supply-chain and green-trade restrictions and will publish its conclusions at an appropriate time."
+        },
+        "body": {
+          "zh": "中国商务部新闻发言人12月27日答记者问表示，针对美国“破坏全球产供链”和“阻碍绿色产品贸易”发起的两起贸易壁垒调查已如期完成，商务部已依法得出最终调查结论，**将适时公布**。\n\n- **调查背景与范围**：今年3月美国贸易代表办公室针对多个经济体发起两起涉华301调查后，中方于3月27日依据《对外贸易法》对等立案，并于9月27日将调查期延长三个月至12月27日。调查涵盖美方限制中国商品准入、限制高新技术对华出口、限制关键领域双向投资以及阻碍绿色产品与新能源技术合作等措施。\n- **政策留白**：分析指出，在中美刚将《吉隆坡经贸磋商联合安排》延期至2027年7月、而美方又拟签署新一轮AI芯片出口管制法案的微妙节点，中方宣布“完成调查但择机公布”保留了后续博弈与反制空间。\n\n消息来源：[联合早报](https://www.zaobao.com.sg/news/china/story20261227-10210722)、[Reuters](https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/)、[澎湃新闻](https://www.thepaper.cn/newsDetail_forward_34797541)。",
+          "en": "China's Ministry of Commerce announced on December 27 that it has completed two trade barrier investigations targeting US measures accused of \"disrupting global industrial and supply chains\" and \"obstructing trade in green products,\" adding that final conclusions have been reached and **will be released at an appropriate time**.\n\n- **Scope and timeline**: Launched on March 27, 2026 in response to two US Section 301 probes and extended by three months to December 27, the inquiries examined US market-access restrictions, high-tech export curbs, two-way investment limits, and barriers to Chinese green products and clean-energy cooperation.\n- **Strategic timing**: Holding back the findings gives Beijing flexible leverage just days after extending the Kuala Lumpur trade truce with Washington through July 2027 while warning of countermeasures over a pending US AI chip export-control bill.\n\nSources: [Lianhe Zaobao](https://www.zaobao.com.sg/news/china/story20261227-10210722), [Reuters](https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/), [The Paper](https://www.thepaper.cn/newsDetail_forward_34797541)."
+        },
+        "sources": [
+          {
+            "name": "联合早报",
+            "url": "https://www.zaobao.com.sg/news/china/story20261227-10210722",
+            "lang": "zh"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
+            "lang": "en"
+          },
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34797541",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "moutai-2027-consignment-horse-racing-commission-8pct",
+        "originalLang": "zh",
+        "title": {
+          "zh": "茅台明确2027年代售制“赛马”规则：覆盖5款非标产品，渠道商超额佣金最高档提至8%",
+          "en": "Kweichow Moutai sets 2027 consignment 'horse-racing' rules with top commission raised to 8%"
+        },
+        "summary": {
+          "zh": "贵州茅台在贵阳全国渠道商会上公布2027年代售制“赛马”细则，涵盖陈年茅台15/30/50、精品茅台与羊年生肖酒5款非标产品，实行5%、6.5%、8%三档超额累进佣金。",
+          "en": "At its 2027 distributor conference in Guiyang, Kweichow Moutai detailed consignment 'horse-racing' rules for five non-standard liquors, setting progressive commissions of 5%, 6.5%, and up to 8%."
+        },
+        "body": {
+          "zh": "在贵阳召开的2027年贵州茅台酒全国渠道商会上，茅台正式明确非标产品代售模式的**“赛马”竞争机制**与超额累进佣金方案，推进渠道向“以消费者为中心”转型。\n\n- **产品与合作模式**：2027年厂商合作划分为“物权转移”与“物权不转移（代售）”两类。代售合作商从专卖店合作商中择优产生并实行“一年一评”，覆盖陈年茅台酒（15、30、50）、精品茅台酒以及羊年生肖酒（经典款）共5款非标产品。\n- **三档累进佣金**：代售奖励按超额累进方式计提，基底销售额佣金率为**5%**，“激励包”分为**6.5%**和**8%**两档，并配合科学测算的年度与区域投放额度，引导渠道商依靠真实动销而非囤货赚取利润。\n\n消息来源：[新浪财经/澎湃新闻](https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfpstm5386727.shtml)、[每日经济新闻](https://www.mrjjxw.com/articles/2026-12-26/4688165.html)。",
+          "en": "At its 2027 national distributor conference in Guiyang, Kweichow Moutai laid out formal **\"horse-racing\"** competition rules and progressive commissions for its non-standard liquor consignment channel.\n\n- **Channel structure**: For 2027, Moutai divides partnerships into title-transfer sales and non-title-transfer consignment, selecting consignment partners from specialty-store dealers under annual evaluations. The program covers five non-standard products: Aged Moutai (15, 30, 50), Jingpin Moutai, and the Year of the Goat zodiac edition.\n- **Tiered incentives**: Base consignment sales earn a **5%** commission, while over-quota incentive tiers climb to **6.5%** and **8%**, pairing quota allocation with real consumer sell-through rather than inventory hoarding.\n\nSources: [Sina Finance / The Paper](https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfpstm5386727.shtml), [National Business Daily](https://www.mrjjxw.com/articles/2026-12-26/4688165.html)."
+        },
+        "sources": [
+          {
+            "name": "新浪财经 / 澎湃新闻",
+            "url": "https://finance.sina.com.cn/jjxw/2026-12-27/doc-inkfpstm5386727.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "每日经济新闻",
+            "url": "https://www.mrjjxw.com/articles/2026-12-26/4688165.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "ai-hackers-chinese-erp-payment-accounts-caixin",
+        "angle": {
+          "zh": "把中国50余家支付机构银企直联被AI黑客突破，与土耳其Paribu 12分钟被盗1358万美元并置，拆解2027年企业级“AI自动化渗透旧接口”的安全拐点。",
+          "en": "Pair the Caixin report on AI hackers breaching 50+ Chinese ERP/payment links with Paribu's 12-minute $13.6M heist to unpack how AI is weaponizing legacy third-party interfaces."
+        }
+      },
+      {
+        "storyId": "china-jan-nov-2026-industrial-profits-up-14-8-pct",
+        "angle": {
+          "zh": "透过规上工业利润+14.8%的总量数据，深挖“电子制造翻倍 vs 汽车制造大跌28.5%”的极致K型分化，拆解AI算力周期与车市价格战的双重投影。",
+          "en": "Look past China's +14.8% headline industrial profit growth to explain the stark K-shaped split: electronics profits doubling (+100%) while autos plunge 28.5%."
+        }
+      },
+      {
+        "storyId": "sk-hynix-hbm4e-early-mass-production",
+        "angle": {
+          "zh": "从SK海力士提前量产8层32GB HBM4E切入，解析AI算力瓶颈为何正从GPU本身进一步转向HBM能效、封装工艺与客户提前锁定周期。",
+          "en": "Use SK hynix's early 8-High HBM4E rollout to explain why AI hardware leadership increasingly hinges on memory power efficiency, packaging, and early customer qualification."
+        }
+      }
+    ]
   }
 }

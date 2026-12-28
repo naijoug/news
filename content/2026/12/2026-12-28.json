@@ -1,0 +1,362 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-28",
+  "lead": {
+    "zh": "特朗普拒签AI芯片出口法案却放行生效并警告台海风险，亚太股市周一承压；OpenAI宣称AI证出完整BSD猜想；京沪高铁今起首开一站直达列车。",
+    "en": "Trump refuses to sign the AI chip export bill while letting it become law, weighing on Asia's open; OpenAI claims full BSD conjecture proof; nonstop Beijing-Shanghai HSR launches."
+  },
+  "am": {
+    "tech": [
+      {
+        "id": "trump-refuses-to-sign-ai-chip-export-bill",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "zh": "更新：特朗普改口拒签AI芯片出口管制法案但放行生效，斥其“侮辱中国”并预警台海风险",
+          "en": "Update: Trump refuses to sign AI chip export bill, lets it become law while warning of Taiwan risk"
+        },
+        "summary": {
+          "zh": "美国总统特朗普周日推翻此前表态，称不会签署国会全票通过的《出口管制现代化法案》，斥其“敌意且侮辱中国”，但同时表示不予否决、放任其自动生效；白宫私下担忧该法案恐触发台海冲突。",
+          "en": "President Trump reversed course Sunday, saying he won't sign Congress's unanimously passed Export Controls Modernization Act—calling it 'hostile and insulting' to China—yet will let it become law without his signature."
+        },
+        "body": {
+          "zh": "美国总统特朗普12月27日在Truth Social发文，推翻其数日前“将签署生效”的表态，宣布拒绝在国会全票通过的**《出口管制现代化法案》**（Export Controls Modernization Act）上签字，但未动用否决权，意味着该法案将在程序期满后自动成为法律。\n\n- **核心表态与白宫担忧**：特朗普称该法案“毫无必要”，且对中国具有“敌意和侮辱性”，认为其将迫使中国加速芯片自主化、反而损害美国工人利益。Axios获取的一份白宫内部讯息更指出，白宫担忧法案可能诱发中国对台湾采取军事行动，进而引发“第三次世界大战”。\n- **法案内容与中方回应**：该法案整合五项涉华芯片法案，旨在收紧对华半导体制造设备出口、要求盟友同步限售，并加强国会对商务部出口许可审批的监督。中方此前批评该法案“性质恶劣”，警告将导致国际供应链严重混乱，并表示将坚决采取反制措施。\n\n消息来源：[BBC News](https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo)、[Axios](https://www.axios.com/2026/12/27/trump-chip-exports-china-bill)、[NBC News](https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142)。",
+          "en": "President Donald Trump announced on Truth Social on December 27 that he will not sign the **Export Controls Modernization Act**—reversing his stance from earlier in the week—but will allow the legislation to become law without his signature.\n\n- **White House warnings**: Trump called the unanimously passed bill \"not necessary\" as well as \"hostile and insulting\" to China, arguing it will push Beijing to accelerate domestic chipmaking at American workers' expense. A message sent on Trump's behalf and obtained by Axios went further, warning the bill could prompt China to attack Taiwan and trigger \"World War III.\"\n- **Scope and Beijing's response**: Consolidating five bills, the act tightens restrictions on semiconductor manufacturing equipment sales to China, presses U.S. allies to match curbs, and expands congressional oversight of Commerce Department licensing. Beijing condemned the measure as \"egregious in nature\" and vowed resolute countermeasures.\n\nSources: [BBC News](https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo), [Axios](https://www.axios.com/2026/12/27/trump-chip-exports-china-bill), [NBC News](https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142)."
+        },
+        "sources": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+            "lang": "en"
+          },
+          {
+            "name": "Axios",
+            "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+            "lang": "en"
+          },
+          {
+            "name": "NBC News",
+            "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "openai-claims-full-birch-swinnerton-dyer-proof",
+        "originalLang": "en",
+        "title": {
+          "zh": "OpenAI发布8篇2478页预印本及Lean代码，宣称AI已证出完整BSD猜想",
+          "en": "OpenAI posts 2,478 pages of preprints and Lean code claiming AI proof of full BSD conjecture"
+        },
+        "summary": {
+          "zh": "继12月19日宣称证出百万美元千禧年大奖对应的秩部分后，OpenAI再于公开仓库释出8篇共2478页未经同行评审的手稿与Lean代码，宣称已证明数域上所有阿贝尔簇的完整BSD公式。",
+          "en": "Days after claiming the $1M rank portion of the Birch and Swinnerton-Dyer conjecture, OpenAI released eight unreviewed preprints totaling 2,478 pages plus Lean code claiming the full BSD formula for all abelian varieties."
+        },
+        "body": {
+          "zh": "OpenAI在公开数学仓库`openai/math`上释出一组包含**8篇手稿、总计2478页**的新论文及可机检Lean形式化代码，宣称其AI系统已证明数论核心难题——**贝赫和斯维纳通-戴尔（BSD）猜想**的完整版本。\n\n- **从秩到完整公式**：12月19日，OpenAI曾宣称证出有理数域椭圆曲线上的“秩”部分（即克雷数学研究所100万美元千禧年大奖对应命题）。本次新发布则进一步宣称，已对任意数域上的所有阿贝尔簇证出其L函数在1处的精确首项系数公式，将猜想推进至最一般形式。\n- **仍待数学界核验**：这批手稿目前均为未经同行评审的预印本，尽管附带Lean代码以供机器验证，但完整逻辑链、公理假设及形式化映射是否严谨无误，仍有待顶尖数论学者独立审查。\n\n消息来源：[CASRAI](https://casrai.org/news/openai-full-bsd-formula-proof-claim-2026)、[OfficeChai](https://officechai.com/ai/openai-now-claims-the-full-birch-and-swinnerton-dyer-conjecture-days-after-claiming-the-1-million-rank-version/)。",
+          "en": "OpenAI has published a new series of **eight manuscripts totaling 2,478 pages** alongside Lean formalization code in its public `openai/math` repository, claiming its AI has proved the full **Birch and Swinnerton-Dyer (BSD) conjecture**.\n\n- **Beyond the rank part**: Eight days after claiming the rank portion for elliptic curves over the rationals—the part tied to the Clay Mathematics Institute's $1 million Millennium Prize—OpenAI now claims an exact proof of the leading L-function coefficient formula for every abelian variety over every number field.\n- **Unreviewed preprints**: All eight papers remain unreviewed preprints. While computer-checkable Lean code accompanies the release, independent number theorists have yet to verify the definitions, axioms, and full proof chain.\n\nSources: [CASRAI](https://casrai.org/news/openai-full-bsd-formula-proof-claim-2026), [OfficeChai](https://officechai.com/ai/openai-now-claims-the-full-birch-and-swinnerton-dyer-conjecture-days-after-claiming-the-1-million-rank-version/)."
+        },
+        "sources": [
+          {
+            "name": "CASRAI",
+            "url": "https://casrai.org/news/openai-full-bsd-formula-proof-claim-2026",
+            "lang": "en"
+          },
+          {
+            "name": "OfficeChai",
+            "url": "https://officechai.com/ai/openai-now-claims-the-full-birch-and-swinnerton-dyer-conjecture-days-after-claiming-the-1-million-rank-version/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "iran-nuclear-chief-work-stronger-than-before",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "zh": "更新：伊朗原子能组织主席称核活动将“比以往更强”推进，核步伐未减",
+          "en": "Update: Iran nuclear chief says atomic work will continue 'stronger than before'"
+        },
+        "summary": {
+          "zh": "伊朗原子能组织主席伊斯拉米周日向官媒表示，德黑兰的核活动节奏与规模均未缩减，今后将“比以往更强劲”地推进核工作，释放与前一日外长缓和表态相异的强硬信号。",
+          "en": "Atomic Energy Organization of Iran head Mohammad Eslami told state media Sunday that Tehran's nuclear work will continue 'stronger than before' with no reduction in pace or scale."
+        },
+        "body": {
+          "zh": "路透社12月27日发自迪拜的报道称，伊朗原子能组织（AEOI）主席**穆罕默德·伊斯拉米**（Mohammad Eslami）周日向伊朗官方媒体表示，伊朗将继续推进核工作，且力度将“比以往更强”。\n\n- **核心表态**：伊斯拉米强调，德黑兰核活动的推进速度与规模均未出现任何缩减。\n- **局势背景**：就在前一日，伊朗外长阿拉格齐曾出面澄清称新任最高领袖并未废止禁止核武器的宗教法令。伊斯拉米最新强硬发声正值美伊围绕霍尔木兹海峡与地区冲突持续对峙之际，令外界对伊朗核计划走向再度升温警惕。\n\n消息来源：[Reuters](https://www.reuters.com/world/middle-east/iran-says-it-will-continue-nuclear-activities-stronger-than-before-2026-12-27/)、[The Jerusalem Post](https://www.jpost.com/middle-east/iran-news/article-919469)。",
+          "en": "Iran will continue its nuclear work \"stronger than before,\" **Mohammad Eslami**, head of the Atomic Energy Organization of Iran (AEOI), told Iranian state media on Sunday, December 27, Reuters reported.\n\n- **No slowdown**: Eslami said there has been no reduction in either the pace or scale of Tehran's nuclear activities.\n- **Tensions persist**: The defiant stance follows Foreign Minister Abbas Araghchi's clarification a day earlier that Iran's nuclear weapons fatwa remains unchanged, underscoring mixed signals from Tehran amid ongoing U.S.-Iran confrontation around the Strait of Hormuz.\n\nSources: [Reuters](https://www.reuters.com/world/middle-east/iran-says-it-will-continue-nuclear-activities-stronger-than-before-2026-12-27/), [The Jerusalem Post](https://www.jpost.com/middle-east/iran-news/article-919469)."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/middle-east/iran-says-it-will-continue-nuclear-activities-stronger-than-before-2026-12-27/",
+            "lang": "en"
+          },
+          {
+            "name": "The Jerusalem Post",
+            "url": "https://www.jpost.com/middle-east/iran-news/article-919469",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "russian-drone-strikes-kyiv-ukraine-four-dead",
+        "originalLang": "en",
+        "thread": "ukraine-talks",
+        "title": {
+          "zh": "更新：俄军无人机周日空袭基辅及乌多地致4人死亡，第聂伯河两岸居民楼受损",
+          "en": "Update: Russian drone strikes kill four across Ukraine, including one in Kyiv"
+        },
+        "summary": {
+          "zh": "圣诞停火破裂后战事持续升温。俄军无人机周日袭击基辅第聂伯河两岸居民区，造成1死6伤；中部克列缅丘格及南部尼古拉耶夫州等地亦遭袭，全国共4人遇难，含一名孕妇。",
+          "en": "Post-truce fighting intensified Sunday as Russian drone strikes hit residential buildings on both banks of the Dnipro in Kyiv, killing one and injuring six, while attacks in Kremenchuk and Mykolaiv killed three more."
+        },
+        "body": {
+          "zh": "路透社与亚洲新闻台报道，乌克兰地方官员12月27日通报，俄军周日对乌首都基辅及其他多个地区发动新一轮无人机袭击，共造成至少**4人死亡**。\n\n- **基辅遇袭情况**：基辅市长克利奇科在Telegram表示，俄军无人机击中第聂伯河两岸多个城区的公寓楼、私宅与一座服务站，致1人死亡、6人受伤（其中1人伤势危重），多栋建筑外立面与门窗严重受损。\n- **外地伤亡**：乌中部工业城市克列缅丘格遭无人机袭击致1人死亡；南部尼古拉耶夫州州长通报，当地空袭造成一名孕妇丧生。自48小时圣诞停火到期破裂以来，俄乌远程互袭频率明显抬升。\n\n消息来源：[Reuters](https://www.reuters.com/world/russian-drone-strikes-ukrainian-capital-kyiv-kill-one-injure-six-mayor-says-2026-12-27/)、[CNA](https://www.channelnewsasia.com/world/russia-drone-strike-ukraine-kyiv-kill-6738586)。",
+          "en": "Russian drone attacks on Sunday, December 27, killed at least **four people** across Ukraine as post-truce hostilities escalated, Reuters and CNA reported citing regional officials.\n\n- **Kyiv strikes**: Mayor Vitali Klitschko said drones hit apartment buildings, a private home, and a service station on both banks of the Dnipro River, killing one person and injuring six, including one in critical condition.\n- **Regional toll**: Three others died in strikes outside the capital, including one person in the central industrial city of Kremenchuk and a pregnant woman in the southern Mykolaiv region, extending the surge in aerial attacks since the 48-hour Christmas truce collapsed.\n\nSources: [Reuters](https://www.reuters.com/world/russian-drone-strikes-ukrainian-capital-kyiv-kill-one-injure-six-mayor-says-2026-12-27/), [CNA](https://www.channelnewsasia.com/world/russia-drone-strike-ukraine-kyiv-kill-6738586)."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/russian-drone-strikes-ukrainian-capital-kyiv-kill-one-injure-six-mayor-says-2026-12-27/",
+            "lang": "en"
+          },
+          {
+            "name": "CNA",
+            "url": "https://www.channelnewsasia.com/world/russia-drone-strike-ukraine-kyiv-kill-6738586",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "serbia-student-backed-saicic-wins-presidency",
+        "originalLang": "en",
+        "title": {
+          "zh": "塞尔维亚学运支持的化学教授赛契奇大胜当选总统，终结武契奇十余年执政格局",
+          "en": "Student-backed chemistry professor Radomir Saicic wins Serbia's presidential election"
+        },
+        "summary": {
+          "zh": "塞尔维亚国家选举委员会12月27日初步计票显示，获学生抗议运动支持的化学教授拉多米尔·赛契奇以83.7%得票率大胜当选总统，标志着武契奇十余年执政后的权力更迭收官。",
+          "en": "Preliminary results on Dec 27 show student-backed chemistry professor Radomir Saicic winning Serbia's presidency with 83.7% of the vote, capping a political shift after over a decade of Aleksandar Vucic's rule."
+        },
+        "body": {
+          "zh": "据路透社、彭博社与《卫报》12月27日报道，塞尔维亚总统选举初步计票结果显示，由学生抗议运动力推的政治素人、化学教授**拉多米尔·赛契奇**（Radomir Saicic）以**83.7%**的压倒性得票率胜出。\n\n- **权力格局更迭**：尽管总统在塞尔维亚主要为礼仪性职务，但这场胜利为席卷全国的学生抗议运动画上阶段性句号，正式完成对前总统武契奇（Aleksandar Vucic）十余年执政格局的权力更替。\n- **选举背景**：本次大选遭到主要反对党抵制，且投票前夕受本月初一起致死军工厂爆炸事故的阴影笼罩。\n\n消息来源：[Reuters](https://www.reuters.com/world/serbia-choose-president-vote-overshadowed-by-deadly-munitions-plant-explosion-2026-12-26/)、[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-27/serbian-academic-saicic-claims-win-in-presidential-election)、[The Guardian](https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest)。",
+          "en": "Chemistry professor and political novice **Radomir Saicic**, backed by Serbia's student-led protest movement, won the country's presidential election on December 27 with **83.7%** of the vote in preliminary results, according to Reuters, Bloomberg, and The Guardian.\n\n- **End of an era**: Although the Serbian presidency is largely ceremonial, Saicic's landslide caps a sweeping political transition driven by student protests after more than a decade of rule by Aleksandar Vucic.\n- **Election backdrop**: The vote was boycotted by the main opposition party and took place under the shadow of a deadly munitions plant explosion earlier in December.\n\nSources: [Reuters](https://www.reuters.com/world/serbia-choose-president-vote-overshadowed-by-deadly-munitions-plant-explosion-2026-12-26/), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-27/serbian-academic-saicic-claims-win-in-presidential-election), [The Guardian](https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest)."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/serbia-choose-president-vote-overshadowed-by-deadly-munitions-plant-explosion-2026-12-26/",
+            "lang": "en"
+          },
+          {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-27/serbian-academic-saicic-claims-win-in-presidential-election",
+            "lang": "en"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "asian-stocks-cautious-start-bitcoin-tops-50000",
+        "originalLang": "en",
+        "title": {
+          "zh": "芯片法案阴影下亚太股市周一审慎开局，MSCI亚太指数料连跌四月、比特币重上5万美元",
+          "en": "Asian stocks face cautious Monday open on US chip-bill fallout as Bitcoin climbs above $50,000"
+        },
+        "summary": {
+          "zh": "受特朗普放行对华AI芯片出口管制法案生效的连锁担忧影响，亚太股市周一开局谨慎，MSCI亚太指数迈向2022年初以来最长四连月跌势；比特币周日涨逾2.2%重返5万美元上方。",
+          "en": "Asian equities face a subdued start to the holiday-shortened week as investors weigh US chip-export curbs, putting MSCI Asia on track for a fourth monthly drop, while Bitcoin rose over 2.2% above $50,000."
+        },
+        "body": {
+          "zh": "彭博社12月28日早间市场综述显示，在元旦假期缩短的年内最后一周，亚太股市周一开盘气氛偏谨慎，投资者正消化美国收紧对华AI芯片及设备出口管制法案即将生效的冲击。\n\n- **股指冷热分化**：受AI热潮可持续性担忧及美债高利率压制，MSCI亚太基准指数正迈向连续第四个月下跌，创2022年初以来最长月线连跌；反观标普500指数则凭借自9月初以来首次两周连涨，有望实现月线收红。\n- **A股稳市呼声与大宗加密**：沪深300指数已回吐上月末政策利好后的全部涨幅，中国证券业协会周日呼吁加强“国家队”稳市资金与央行流动性工具在异常波动时的协同。另据市场报价，比特币周日盘中一度上涨2.2%突破**50,000美元**，布伦特原油上周收报每桶**90.80美元**。\n\n消息来源：[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap)、[The Edge Malaysia](https://theedgemalaysia.com/node/831083)。",
+          "en": "Asian stocks were poised for a cautious start on Monday, December 28, in the final holiday-shortened week of the year as investors digested the fallout from U.S. legislation tightening AI chip and equipment exports to China, Bloomberg reported.\n\n- **Diverging equity trends**: MSCI's Asian stock benchmark is heading for a fourth consecutive monthly decline—its longest losing streak since early 2022—amid worries over AI spending durability and higher U.S. rates, contrasting with the S&P 500's back-to-back weekly gains.\n- **China support, crypto, and oil**: With the CSI 300 giving back all gains since last month's policy support gesture, the Securities Association of China urged closer coordination between state-backed stabilization funds and PBOC liquidity facilities. Elsewhere, Bitcoin climbed as much as 2.2% above **$50,000** on Sunday, while Brent crude last settled at **$90.80** a barrel.\n\nSources: [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap), [The Edge Malaysia](https://theedgemalaysia.com/node/831083)."
+        },
+        "sources": [
+          {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+            "lang": "en"
+          },
+          {
+            "name": "The Edge Malaysia",
+            "url": "https://theedgemalaysia.com/node/831083",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "wall-street-crowns-ai-hyperscalers-2027-champs",
+        "originalLang": "en",
+        "title": {
+          "zh": "华尔街日报：告别“七巨头”，大行押注AI超大规模云商领跑2027年美股科技板块",
+          "en": "WSJ: Wall Street moves past 'Magnificent Seven', crowns AI hyperscalers as 2027 tech leaders"
+        },
+        "summary": {
+          "zh": "在芯片股2026年高开低走后，摩根士丹利、高盛与摩根大通等大行策略团队一致看好亚马逊、Alphabet、微软及SpaceX等“AI超大规模巨头”成为2027年风险收益比最优的科技领头羊。",
+          "en": "After chip stocks faded in 2026, strategists at Morgan Stanley, Goldman Sachs, and JPMorgan are betting on AI hyperscalers—including Amazon, Alphabet, Microsoft, and SpaceX—to lead tech in 2027."
+        },
+        "body": {
+          "zh": "《华尔街日报》12月27日报道称，在半导体芯片股经历2026年初暴涨后的显著回调之际，华尔街正在淡化“美股七巨头”（Magnificent Seven）的旧标签，将2027年科技股领跑者的桂冠授予**AI超大规模云与算力巨头**（AI hyperscalers）。\n\n- **新领军阵营**：这一阵营既包括亚马逊、Alphabet与微软等老牌科技巨头，也将SpaceX等新兴巨头纳入焦点。摩根士丹利、高盛及摩根大通的股票策略团队均对此类标的持乐观态度。\n- **攻守兼备逻辑**：大行分析师指出，这些巨头拥有稳健的资产负债表与强劲的核心业务，近期股价回调反而提供了“逢低买入”的估值窗口——无论2027年数据中心资本开支热潮是继续高歌猛进，还是放缓降温，它们都具备在风险收益比上胜出的底气。\n\n消息来源：[The Wall Street Journal](https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826)、[Bitget News](https://www.bitget.com/news/detail/12560606272648)。",
+          "en": "With semiconductor stocks retreating sharply after a blistering start to 2026, Wall Street strategists are retiring the \"Magnificent Seven\" framing and crowning **AI hyperscalers** as tech's expected 2027 leaders, The Wall Street Journal reported on December 27.\n\n- **New market leaders**: Equity teams at Morgan Stanley, Goldman Sachs, and JPMorgan favor a cohort spanning charter Mag Seven members such as Amazon, Alphabet, and Microsoft alongside newcomers to the spotlight like SpaceX.\n- **Asymmetric risk-reward**: Analysts argue recent share pullbacks have made valuations attractive, while strong balance sheets and humming core businesses position hyperscalers to outperform whether the data-center spending boom accelerates or cools in 2027.\n\nSources: [The Wall Street Journal](https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826), [Bitget News](https://www.bitget.com/news/detail/12560606272648)."
+        },
+        "sources": [
+          {
+            "name": "The Wall Street Journal",
+            "url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826",
+            "lang": "en"
+          },
+          {
+            "name": "Bitget News",
+            "url": "https://www.bitget.com/news/detail/12560606272648",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "permira-cdp-climate-data-deal-investor-disquiet",
+        "originalLang": "en",
+        "title": {
+          "zh": "英国金融时报：私募巨头Permira逾1亿美元控股碳披露平台CDP，引发机构投资者担忧",
+          "en": "FT: Permira's $100M+ takeover of climate data group CDP sparks investor unease"
+        },
+        "summary": {
+          "zh": "私募股权机构Permira本月斥资逾1亿美元完成对全球企业气候数据披露平台CDP的重组控股，将其拆分为营利性业务与独立基金会；多家机构投资者担忧营利导向将冲击数据共享与收费。",
+          "en": "Private equity firm Permira paid over $100M this month to take majority control of a newly split for-profit arm of climate disclosure platform CDP, unsettling institutional investors over fees and data flow."
+        },
+        "body": {
+          "zh": "《英国金融时报》12月27日披露，私募股权巨头**Permira**本月以超过**1亿美元**的交易对价，完成对全球主要企业气候信息披露组织**CDP**（前碳披露项目）的重组与控股。\n\n- **拆分结构**：交易将原本非营利性质的CDP拆分为两个独立治理的实体——由Permira控股的营利性商业公司，以及一家独立的基金会。\n- **投资者忧虑**：多位机构投资者向FT表示，引入以盈利为导向的私募资本架构恐将推高数据使用费率并影响企业披露意愿，部分机构已对继续要求被投企业向CDP提交气候数据感到“不再放心”。\n\n消息来源：[Financial Times](https://www.ft.com/content/c2084863-c2c0-41ab-b0be-40e166a62491)、[AlphaMaven](https://alpha-maven.com/story/private-equity/private-equity-deal-with-corporate-climate-data-group-causes-investor-disquiet)。",
+          "en": "Private equity firm **Permira** completed a deal worth more than **$100 million** this month to take majority control of corporate climate disclosure platform **CDP**, drawing pushback from institutional investors, the Financial Times reported on December 27.\n\n- **Two-entity split**: The transaction divides CDP into two separately governed organizations: a for-profit business majority-owned by Permira and a separate nonprofit foundation.\n- **Investor backlash**: Several asset managers told the FT that introducing a profit-driven private equity structure risks higher data fees and friction in corporate reporting, leaving them uncomfortable continuing to urge portfolio companies to submit climate disclosures to CDP.\n\nSources: [Financial Times](https://www.ft.com/content/c2084863-c2c0-41ab-b0be-40e166a62491), [AlphaMaven](https://alpha-maven.com/story/private-equity/private-equity-deal-with-corporate-climate-data-group-causes-investor-disquiet)."
+        },
+        "sources": [
+          {
+            "name": "Financial Times",
+            "url": "https://www.ft.com/content/c2084863-c2c0-41ab-b0be-40e166a62491",
+            "lang": "en"
+          },
+          {
+            "name": "AlphaMaven",
+            "url": "https://alpha-maven.com/story/private-equity/private-equity-deal-with-corporate-climate-data-group-causes-investor-disquiet",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "beijing-shanghai-hsr-first-nonstop-trains-dec28",
+        "originalLang": "zh",
+        "title": {
+          "zh": "全国铁路12月28日实施2027年一季度新图：京沪高铁首开一站直达列车，4小时08分通达",
+          "en": "China's Q1 2027 rail timetable launches Dec 28 with first nonstop Beijing-Shanghai HSR trains"
+        },
+        "summary": {
+          "zh": "12月28日零时起，全国铁路实施2027年一季度列车运行图并启用新动车组车次编码体系；京沪高铁首次开行4列一站直达列车，最快4小时08分；衡水至黄骅港高铁等新线同步开通。",
+          "en": "China's national rail network adopted its Q1 2027 timetable at 00:00 Dec 28, introducing four nonstop Beijing-Shanghai high-speed trains (4h 08m) alongside new lines including Hengshui-Huanghua Port HSR."
+        },
+        "body": {
+          "zh": "12月28日零时起，全国铁路正式实施**2027年第一季度列车运行图**，同步落地第二批列车车次变更并启用新版动车组车次编码体系，客货列车开行对数均创历史新高。\n\n- **京沪首开一站直达**：新图实施后，京沪高铁全部采用复兴号动车组按时速350公里高标运行，并首次在北京南站与上海虹桥站之间开行**4列一站直达列车**（如G14次上午9时20分自上海虹桥始发），中途一站不停，全程最快仅需**4小时08分**。\n- **多条新线同步投运**：河北衡水至黄骅港高速铁路、银川至巴彦浩特铁路亦于12月28日同日开通运营，进一步织密京津冀及西北区域铁路网。\n\n消息来源：[上观新闻](https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1236139)、[澎湃新闻（经济日报财经早餐）](https://www.thepaper.cn/newsDetail_forward_34799386)。",
+          "en": "At 00:00 on December 28, China's national railway network implemented its **Q1 2027 timetable**, rolling out a new EMU train-numbering system and pushing both passenger and freight train pairs to record highs.\n\n- **First nonstop Beijing-Shanghai trains**: Operating Fuxing smart EMUs at 350 km/h across the corridor, the Beijing-Shanghai High-Speed Railway launched **four nonstop trains** between Beijing South and Shanghai Hongqiao—such as G14 departing at 09:20—cutting end-to-end travel time to **4 hours and 8 minutes** with zero intermediate stops.\n- **New routes open**: The Hengshui–Huanghua Port High-Speed Railway in Hebei and the Yinchuan–Bayanhot Railway also entered service on December 28.\n\nSources: [Shangguan News](https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1236139), [The Paper / Economic Daily](https://www.thepaper.cn/newsDetail_forward_34799386)."
+        },
+        "sources": [
+          {
+            "name": "上观新闻",
+            "url": "https://www.jfdaily.com/staticsg/res/html/web/newsDetail.html?id=1236139",
+            "lang": "zh"
+          },
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34799386",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "cnnc-xuwei-nuclear-heating-unit2-construction",
+        "originalLang": "zh",
+        "title": {
+          "zh": "全球首个核能与石化大规模耦合项目迎新节点：中核江苏徐圩一期2号机组核岛开工",
+          "en": "CNNC starts Unit 2 nuclear island at Jiangsu Xuwei nuclear-petrochemical coupling project"
+        },
+        "summary": {
+          "zh": "12月27日，中核集团江苏徐圩核能供热发电厂一期2号“华龙一号”机组完成核岛首罐混凝土浇筑，实现三台机组同年开工；项目建成后年供工业蒸汽3250万吨，系全球首个核能石化大规模耦合工程。",
+          "en": "On Dec 27, CNNC poured first nuclear-island concrete for Unit 2 (Hualong One) at Jiangsu Xuwei Nuclear Heating & Power Plant—the world's first large-scale nuclear-petrochemical coupling project supplying 32.5M tonnes of steam yearly."
+        },
+        "body": {
+          "zh": "12月27日，中核集团旗下中国核电控股建设的**江苏徐圩核能供热发电厂一期工程2号机组**（“华龙一号”）启动核岛第一罐混凝土浇筑（FCD），标志着一期工程全面进入“双堆型、多机组”并行建设新阶段。\n\n- **同年三机开工**：徐圩一期规划建设2台“华龙一号”压水堆及1台“炽龙一号”高温气冷堆机组。继1号、3号机组分别于今年1月和11月开工后，2号机组顺利实现FCD，使该项目成为首个实现三台机组同年启动主体建设的核电项目。\n- **核能耦合石化**：作为全球首个核能与石化产业大规模耦合项目，徐圩项目建成后预计每年可向连云港徐圩新区石化产业集群供应**3250万吨**低碳工业蒸汽，为高耗能化工基地脱碳提供示范样本。\n\n消息来源：[广州日报](https://huacheng.gz-cmc.com/pages/2026/12/27/abd680205d6f4ff4818ae310faa736f5.html)、[澎湃新闻](https://www.thepaper.cn/newsDetail_forward_34799386)。",
+          "en": "On December 27, China National Nuclear Power (under CNNC) poured the first nuclear-island concrete (FCD) for **Unit 2 (Hualong One)** at Phase 1 of the **Jiangsu Xuwei Nuclear Heating & Power Plant**, advancing the project into parallel multi-unit, dual-reactor construction.\n\n- **Three units in one year**: Phase 1 pairs two Hualong One pressurized water reactors with one high-temperature gas-cooled reactor. Following groundbreakings for Units 1 and 3 in January and November, Unit 2 makes Xuwei the first nuclear project to launch main construction on three units within the same calendar year.\n- **Industrial decarbonization**: As the world's first large-scale nuclear-petrochemical coupling project, the plant is designed to deliver **32.5 million tonnes** of industrial steam annually to nearby petrochemical clusters once operational.\n\nSources: [Guangzhou Daily](https://huacheng.gz-cmc.com/pages/2026/12/27/abd680205d6f4ff4818ae310faa736f5.html), [The Paper](https://www.thepaper.cn/newsDetail_forward_34799386)."
+        },
+        "sources": [
+          {
+            "name": "广州日报",
+            "url": "https://huacheng.gz-cmc.com/pages/2026/12/27/abd680205d6f4ff4818ae310faa736f5.html",
+            "lang": "zh"
+          },
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34799386",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "shenzhen-border-crossings-top-300-million-2026",
+        "originalLang": "zh",
+        "title": {
+          "zh": "深圳口岸年内出入境人员历史首次突破3亿人次，外籍旅客同比大增26%",
+          "en": "Shenzhen border crossings surpass 300 million in 2026 for first time as foreign entries jump 26%"
+        },
+        "summary": {
+          "zh": "新华社12月27日报道，深圳边检总站年内查验出入境人员历史首次突破3亿人次（达3.0017亿），其中内地居民1.13亿增20%、港澳台居民1.78亿增5.5%、外籍人员917万大增26%。",
+          "en": "Shenzhen border checkpoints surpassed 300 million crossings in 2026 for the first time (300.17M as of Dec 27), including 113M mainland residents (+20%), 178M HK/Macao/Taiwan residents (+5.5%), and 9.17M foreigners (+26%)."
+        },
+        "body": {
+          "zh": "新华社12月27日发自深圳的报道显示，截至27日上午10时，深圳出入境边防检查总站今年累计查验出入境人员历史首次突破**3亿人次**（达3.0017亿人次）。\n\n- **客流结构**：其中内地居民达1.13亿人次（同比升20%）、港澳台居民1.78亿人次（同比升5.5%）、外籍人员917万人次（同比大增26%）。今年以来，经深圳口岸出入境的香港居民日均达48万人次、内地居民日均31万人次，单日客流年内5次刷新历史纪录，峰值达115万人次。\n- **驱动因素**：粤港澳大湾区“一小时生活圈”深度融合叠加中国免签“朋友圈”持续扩容、国际航线恢复，共同推升跨境双向客流创下里程碑。\n\n消息来源：[新华社](https://www.news.cn/20261227/fec9e5ea009d4c9faea193d652ec6a71/c.html)、[观点网](https://www.guandian.hk/article/20261227/10107886.html)。",
+          "en": "As of 10:00 a.m. on December 27, Shenzhen's border inspection checkpoints recorded more than **300 million crossings** (300.17 million) in 2026—a historic first, Xinhua reported.\n\n- **Breakdown**: The total includes 113 million mainland residents (+20% YoY), 178 million Hong Kong, Macao, and Taiwan residents (+5.5% YoY), and 9.17 million foreign nationals (+26% YoY). Daily flows averaged 480,000 Hong Kong residents and 310,000 mainland residents, with single-day crossings breaking records five times to peak at 1.15 million.\n- **Drivers**: Deepening Greater Bay Area \"one-hour living circle\" integration alongside China's expanding visa-free policies and international flight routes propelled the milestone.\n\nSources: [Xinhua](https://www.news.cn/20261227/fec9e5ea009d4c9faea193d652ec6a71/c.html), [Guandian](https://www.guandian.hk/article/20261227/10107886.html)."
+        },
+        "sources": [
+          {
+            "name": "新华社",
+            "url": "https://www.news.cn/20261227/fec9e5ea009d4c9faea193d652ec6a71/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "观点网",
+            "url": "https://www.guandian.hk/article/20261227/10107886.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "trump-refuses-to-sign-ai-chip-export-bill",
+        "angle": {
+          "zh": "拆解特朗普“嘴上骂法案侮辱中国、行动上却放任自动生效”的政治算计，以及国会全票通过与白宫台海风险预警之间的深层裂痕。",
+          "en": "Unpack Trump's split move—denouncing the AI chip bill as 'insulting' to China while letting it become law—and the rift between a unanimous Congress and White House Taiwan warnings."
+        }
+      },
+      {
+        "storyId": "openai-claims-full-birch-swinnerton-dyer-proof",
+        "angle": {
+          "zh": "从OpenAI一周内连发2478页预印本与Lean代码切入，探讨“AI+形式化验证”正在如何改写数学发现与同行评审的门槛与节奏。",
+          "en": "Use OpenAI's 2,478-page BSD preprints and Lean code to examine how AI plus formal verification is reshaping mathematical discovery and peer review."
+        }
+      },
+      {
+        "storyId": "cnnc-xuwei-nuclear-heating-unit2-construction",
+        "angle": {
+          "zh": "结合江苏徐圩全球首个核能石化耦合项目年供3250万吨蒸汽，讲清中国核电如何从单纯发电走向为高耗能工业基地直接“供热脱碳”。",
+          "en": "Highlight how CNNC's Xuwei nuclear-petrochemical project (32.5M tonnes/yr steam) signals China's pivot from nuclear electricity toward direct industrial-heat decarbonization."
+        }
+      }
+    ]
+  }
+}

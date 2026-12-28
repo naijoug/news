@@ -3,7 +3,7 @@
   "date": "2026-12-29",
   "lead": {
     "zh": "古巴宣布与美断交并促请安理会紧急开会；中国《人工智能法（草案）》首次提请人大审议，金融法草案进入三审；OpenAI四季度营收增速放缓、单季烧钱135亿美元；10年期美债收益率升至5.04%。",
-    "en": "Cuba severs U.S. ties and seeks an emergency UN meeting; China's draft AI Law enters first reading and Financial Law third reading; FT says OpenAI's Q4 growth slowed amid $13.5B burn; U.S. 10-year yield hits 5.04%."
+    "en": "Cuba severs U.S. ties and seeks UN meeting; China's draft AI Law enters first reading and Financial Law third; FT says OpenAI Q4 growth slowed amid $13.5B burn; U.S. 10-year yield hits 5.04%."
   },
   "am": {
     "tech": [
@@ -40,7 +40,7 @@
         "originalLang": "zh",
         "title": {
           "zh": "腾讯混元发布物理世界智能体Hypa：复用编程智能体框架操控机器人，仿真成功率翻近一倍至64.7%",
-          "en": "Tencent Hunyuan unveils physical-world agent Hypa, reusing coding-agent harnesses to double robot task success"
+          "en": "Tencent Hunyuan unveils Hypa, reusing coding agents to double robot task success"
         },
         "summary": {
           "zh": "腾讯混元12月28日公布物理世界智能体Hypa及Hy4-Hypa模型，直接复用Claude Code、Codex等编程智能体框架操控机械臂，将双臂仿真任务成功率从34.0%提至64.7%，单任务成本降59%。",
@@ -73,7 +73,7 @@
         "originalLang": "en",
         "title": {
           "zh": "谷歌AI Studio将开放免费应用部署，支持Claude Code、Codex等外部编程智能体直接托管",
-          "en": "Google AI Studio to allow free app deployments from external coding agents including Claude Code and Codex"
+          "en": "Google AI Studio to let Claude Code and Codex deploy apps for free"
         },
         "summary": {
           "zh": "谷歌正准备在AI Studio中向外部编程智能体开放免费应用部署能力，允许使用Anthropic Claude Code和OpenAI Codex的开发者直接将生成的应用在线托管，但具体配额与上线日期尚未公布。",
@@ -103,7 +103,7 @@
         "originalLang": "en",
         "title": {
           "zh": "更新：古巴宣布与美国断交并要求安理会紧急开会，特朗普警告美方“可能一路走到底”",
-          "en": "Update: Cuba severs diplomatic ties with U.S. and seeks emergency UN meeting as Trump warns U.S. 'may go all the way'"
+          "en": "Update: Cuba severs U.S. ties, seeks UN meeting as Trump warns U.S. 'may go all the way'"
         },
         "summary": {
           "zh": "美军F-35空袭哈瓦那军事设施后，古巴周一宣布与美国断绝外交关系、勒令美外交人员离境并暂停移民遣返航班，同时请求联合国安理会召开紧急会议；特朗普则放话美方“可能一路走到底”。",
@@ -137,7 +137,7 @@
         "thread": "ukraine-talks",
         "title": {
           "zh": "更新：泽连斯基预警俄军正筹备约70枚导弹大规模空袭，直指乌能源与交通基础设施",
-          "en": "Update: Zelenskiy warns Russia is preparing a massive strike with around 70 missiles on Ukrainian infrastructure"
+          "en": "Update: Zelenskiy warns Russia is preparing 70-missile strike on Ukrainian infrastructure"
         },
         "summary": {
           "zh": "乌克兰总统泽连斯基12月28日援引国防情报局局长汇报称，俄军正筹备动用约70枚各型导弹发动新一轮大规模空袭，重点瞄准乌能源、供水与交通设施，企图破坏第二阶段停火安排。",
@@ -190,7 +190,7 @@
         "originalLang": "en",
         "title": {
           "zh": "美股周一小幅收跌、10年期美债收益率升至5.04%，特朗普炮轰美联储为“最危险敌人”",
-          "en": "Wall Street slips with 10-year yield at 5.04% as Trump blasts the Fed as America's 'most dangerous enemy'"
+          "en": "Wall Street slips with 10-year yield at 5.04% as Trump blasts Fed as 'most dangerous enemy'"
         },
         "summary": {
           "zh": "美袭古巴与芯片出口管制阴影下，美股周一收跌，标普500跌0.16%、纳指跌0.38%，10年期美债收益率升至5.04%；与此同时，特朗普发文痛批美联储是比中俄更危险的“最大敌人”，施压降息。",
@@ -223,7 +223,7 @@
         "originalLang": "en",
         "title": {
           "zh": "意大利电缆巨头普睿司曼斥资2.25亿欧元全现金收购荷兰TKH光纤业务，加码超大规模数据中心供应",
-          "en": "Italy's Prysmian to acquire TKH Group's optical fibre business for €225 million in all-cash deal"
+          "en": "Italy's Prysmian to buy TKH Group's optical fibre unit for €225M in all-cash deal"
         },
         "summary": {
           "zh": "意大利电缆制造商普睿司曼12月28日宣布以2.25亿欧元（约2.41亿美元）企业价值全现金收购荷兰TKH集团光纤业务，标的预计2026年营收1.26亿欧元，助力扩充面向全球超大规模云商的产能。",
@@ -251,7 +251,7 @@
         "originalLang": "en",
         "title": {
           "zh": "日本央行12月会议意见摘要出炉：有委员称距紧缩区间尚远、呼吁继续加息应对日元贬值通胀",
-          "en": "Bank of Japan December opinions highlight calls for further rate hikes amid weak-yen inflation risks"
+          "en": "BOJ December opinions highlight calls for further rate hikes amid weak-yen inflation"
         },
         "summary": {
           "zh": "日本央行公布12月货币政策会议意见摘要，多名委员热议日元贬值带来的通胀传导风险，有委员强调政策利率距紧缩区间仍有相当距离、警告不宜推迟加息，另有委员呼吁视经济动能变化保持灵活。",
@@ -286,7 +286,7 @@
         "originalLang": "zh",
         "title": {
           "zh": "《中华人民共和国人工智能法（草案）》首次提请全国人大常委会审议：共6章81条，确立分级分类与全生命周期安全治理",
-          "en": "China submits landmark draft Artificial Intelligence Law (81 articles) to top legislature for first review"
+          "en": "China submits 81-article draft Artificial Intelligence Law to top legislature for review"
         },
         "summary": {
           "zh": "《中华人民共和国人工智能法（草案）》12月28日提请十四届全国人大常委会第二十六次会议初次审议。草案共6章81条，统筹发展与安全，明确建立国家AI协调机制、分级分类监管与关键AI特别规定。",
@@ -319,7 +319,7 @@
         "originalLang": "zh",
         "title": {
           "zh": "金融法草案提请全国人大常委会三审：适当性管理前移至“推介”端，实行金融投资者分类保护",
-          "en": "China's draft Financial Law enters third reading, tightening marketing rules and tiered investor protection"
+          "en": "China's draft Financial Law enters third reading with tighter marketing and investor rules"
         },
         "summary": {
           "zh": "定位于金融法律体系“1”的金融法草案12月28日提请全国人大常委会三次审议。三审稿将客户适当性管理从销售端前移至“推介”端，禁止误导欺诈营销，并明确金融机构对委托第三方服务依法担责。",
@@ -347,7 +347,7 @@
         "originalLang": "zh",
         "title": {
           "zh": "工信部：2026年前11个月电信业务收入1.57万亿元同比降2.8%，不变价业务总量增7.1%、5G基站达530.6万个",
-          "en": "MIIT: China's Jan–Nov telecom revenue slips 2.8% YoY to 1.57 trillion yuan even as constant-price volume rises 7.1%"
+          "en": "MIIT: China Jan–Nov telecom revenue slips 2.8% YoY to 1.57T yuan as volume grows 7.1%"
         },
         "summary": {
           "zh": "工信部12月28日公布前11个月通信业运行数据：电信业务收入累计1.57万亿元、同比降2.8%，按上年不变价计算的业务总量同比增7.1%，凸显“量增价降”压力；截至11月末全国5G基站达530.6万个。",

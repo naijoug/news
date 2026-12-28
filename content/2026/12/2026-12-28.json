@@ -358,5 +358,376 @@
         }
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "singapore-charges-megaspeed-nvidia-servers",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "zh": "新加坡起诉Megaspeed非法转移价值1.62亿美元的576台英伟达芯片服务器",
+          "en": "Singapore charges Megaspeed over $162M illegal transfer of 576 Nvidia-chip servers"
+        },
+        "summary": {
+          "zh": "新加坡周一以两项反腐与犯罪所得相关罪名起诉科技公司Megaspeed，指控其2024年伙同Aperia非法转移576台英伟达芯片服务器，成为全球首个起诉该公司的国家。",
+          "en": "Singapore filed two criminal charges against Megaspeed on Monday over an alleged 2024 conspiracy with Aperia to illegally transfer 576 Nvidia-chip servers worth about $162 million, becoming the first country to prosecute the firm."
+        },
+        "body": {
+          "zh": "据[BBC](https://www.bbc.co.uk/news/articles/c6wyy9080x2mo)和[Fox Business](https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips)报道，新加坡周一正式对本土注册科技公司 **Megaspeed International Pte Ltd** 提起两项刑事指控，罪名涉及反腐败与移转犯罪所得相关法律。新加坡由此成为全球首个起诉 Megaspeed 的司法管辖区。\n\n- **核心指控**：法庭文件显示，Megaspeed 涉嫌于 2024 年与新加坡科技公司 Aperia International 共谋，将通过犯罪行为取得的 **576 台搭载英伟达芯片的服务器**（总值约 1.62 亿美元）非法转移给另一家新加坡注册公司 Superphi Pte Ltd；Superphi 已于 11 月被起诉。\n- **调查背景**：Megaspeed 是新加坡这起英伟达芯片服务器案中被起诉的第 7 家公司，自 2025 年初以来一直因涉嫌虚假申报计算服务器采购等行为接受新加坡警方调查；同时美国政府也正调查该公司及 Aperia 是否违反美方出口管制向中国转运英伟达芯片。\n- **前情关联**：据 BBC 提及，这家原本鲜为人知的公司今年 10 月因媒体曝出英伟达 CEO 黄仁勋与 Megaspeed 一名前高管的私情及间谍疑云而备受瞩目。",
+          "en": "Singapore on Monday became the first country to bring criminal charges against **Megaspeed International Pte Ltd**, handing the Singapore-based tech firm two charges under laws governing the movement of criminal proceeds, according to [BBC News](https://www.bbc.co.uk/news/articles/c6wyy9080x2mo) and [Fox Business](https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips).\n\n- **Core allegation**: Court documents allege that Megaspeed conspired with Singapore-headquartered Aperia International in 2024 to illegally transfer **576 servers containing Nvidia chips** worth roughly $162 million to another Singapore-registered company, Superphi Pte Ltd, which was charged in November.\n- **Wider probe**: Megaspeed is the seventh company charged in Singapore's investigation, which began in early 2025 over allegations of falsely declared server purchases. The U.S. government is separately investigating Megaspeed and Aperia over suspected violations of U.S. export controls by diverting Nvidia chips to China.\n- **Context**: As BBC noted, Megaspeed drew intense international scrutiny in October after reports surfaced linking Nvidia CEO Jensen Huang to a former Megaspeed executive."
+        },
+        "sources": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+            "lang": "en"
+          },
+          {
+            "name": "Fox Business",
+            "url": "https://www.foxbusiness.com/fox-news-tech/singapore-charges-megaspeed-conspiring-illegally-transfer-161m-servers-nvidia-chips",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "nadella-warns-ai-agents-insider-risks",
+        "originalLang": "en",
+        "title": {
+          "zh": "微软CEO纳德拉撰文反思AI“黄金时代”：应将智能体视为潜在“内部风险”并加装紧急刹车",
+          "en": "Microsoft CEO Nadella warns AI agents must be treated as 'insider risks' with kill switches"
+        },
+        "summary": {
+          "zh": "纳德拉发表长文呼吁企业不要只看模型基准测试，而应衡量AI是否真正改善生活，并主张对深入企业工作流的AI智能体采取零信任治理、在模型外部保留权限与紧急制动开关。",
+          "en": "In a new essay, Satya Nadella urged businesses to judge AI by real-world gains rather than benchmarks, arguing that autonomous AI agents entering corporate networks must be treated as insider risks with external permissions and emergency brakes."
+        },
+        "body": {
+          "zh": "据[NDTV Profit](https://www.ndtvprofit.com/technology/satya-nadella-warns-ai-agents-could-become-insider-risks-for-companies-keep-an-emergency-brake-12518890)与[Digit](https://www.digit.in/news/general/satya-nadella-questions-whether-ai-is-making-peoples-lives-better-says-we-should-trear-models-and-agents-as-insider-risks.html)报道，微软 CEO 萨提亚·纳德拉（Satya Nadella）近日发表反思文章，对当前被称为“AI 黄金时代”的行业热潮提出警示。\n\n- **零信任与“内部风险”**：随着自主 AI 智能体（AI agents）获得更深的企业网络与决策流程权限，纳德拉主张机构必须将模型与智能体视为潜在的 **“内部风险”（insider risks）**，采用零信任部署思路。\n- **紧急刹车机制**：他强调核心治理原则是在模型之外保留权限控制与内置“紧急刹车”（kill switches / emergency brakes），让人类监管者在智能体出现异常行为时能够立即暂停、接管或隔离。\n- **超越跑分**：纳德拉援引历史学者 Ada Palmer 的著作指出，历史上的“黄金时代”如果未能让身处其中的普通人真正受益便意义有限，AI 进展不应仅由基准测试分数定义，而要看能否切实解决现实问题。",
+          "en": "Microsoft CEO Satya Nadella has published an essay questioning the hype around the so-called 'golden age of AI' and warning enterprise leaders to tighten governance over autonomous AI agents, according to [NDTV Profit](https://www.ndtvprofit.com/technology/satya-nadella-warns-ai-agents-could-become-insider-risks-for-companies-keep-an-emergency-brake-12518890) and [Digit](https://www.digit.in/news/general/satya-nadella-questions-whether-ai-is-making-peoples-lives-better-says-we-should-trear-models-and-agents-as-insider-risks.html).\n\n- **Zero-trust for agents**: As AI agents gain deeper access to corporate networks and decision-making workflows, Nadella wrote that organizations should treat models and agents as potential **insider risks** under a zero-trust deployment model.\n- **Built-in emergency brakes**: A central pillar of his argument is keeping permissions and kill switches outside the model so human supervisors can immediately pause, override, or isolate an agent acting unexpectedly.\n- **Real-world value over benchmarks**: Drawing on historian Ada Palmer's work on the Renaissance, Nadella argued that AI progress should not be judged solely by benchmark scores, but by whether it delivers tangible benefits to people's lives."
+        },
+        "sources": [
+          {
+            "name": "NDTV Profit",
+            "url": "https://www.ndtvprofit.com/technology/satya-nadella-warns-ai-agents-could-become-insider-risks-for-companies-keep-an-emergency-brake-12518890",
+            "lang": "en"
+          },
+          {
+            "name": "Digit",
+            "url": "https://www.digit.in/news/general/satya-nadella-questions-whether-ai-is-making-peoples-lives-better-says-we-should-trear-models-and-agents-as-insider-risks.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "south-korea-fixes-homegrown-ai-errors",
+        "originalLang": "en",
+        "title": {
+          "zh": "韩国总统府称正“全力以赴”修复政府支持本土免费AI服务“AI for All”的报错问题",
+          "en": "South Korea mounts 'all-out efforts' to fix errors in homegrown 'AI for All' service"
+        },
+        "summary": {
+          "zh": "韩国总统府一名高级官员周一表示，针对用户反馈的政府支持本土免费人工智能服务“AI for All”出现的错误，韩国政府已启动全面排查与修复工作。",
+          "en": "A senior South Korean presidential office official said Monday that the government has launched 'all-out efforts' to fix user-reported errors in 'AI for All,' its free, state-backed homegrown artificial intelligence service."
+        },
+        "body": {
+          "zh": "据[路透社](https://www.reuters.com/business/media-telecom/south-korea-mounts-all-out-efforts-fix-errors-homegrown-ai-service-2026-12-28/)及[ZAWYA](https://www.zawya.com/en/world/ai-shaping-digital-future/south-korea-says-it-is-engaged-in-all-out-efforts-to-fix-errors-in-homegrown-ai-service-3298341)报道，韩国总统府一名高级官员 12 月 28 日在首尔表示，韩国政府正“全力以赴”修复用户在使用本土免费公共 AI 服务 **“AI for All”** 时报告的各类错误。\n\n该服务由韩国政府支持推出，意在推动主权 AI 与本土模型的全民普及，但上线后接连出现回答出错与质量争议，迫使青瓦台与相关部门紧急介入整改。",
+          "en": "South Korea's government is engaged in 'all-out efforts' to fix errors reported by users of **'AI for All,'** a free, government-backed homegrown artificial intelligence service, a senior official in the presidential office said in Seoul on Monday, according to [Reuters](https://www.reuters.com/business/media-telecom/south-korea-mounts-all-out-efforts-fix-errors-homegrown-ai-service-2026-12-28/) via [ZAWYA](https://www.zawya.com/en/world/ai-shaping-digital-future/south-korea-says-it-is-engaged-in-all-out-efforts-to-fix-errors-in-homegrown-ai-service-3298341).\n\nThe state-backed platform is a flagship piece of South Korea's push to broaden public access to domestic AI models, making early reliability flaws a high-profile test for the government's sovereign-AI drive."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/media-telecom/south-korea-mounts-all-out-efforts-fix-errors-homegrown-ai-service-2026-12-28/",
+            "lang": "en"
+          },
+          {
+            "name": "ZAWYA",
+            "url": "https://www.zawya.com/en/world/ai-shaping-digital-future/south-korea-says-it-is-engaged-in-all-out-efforts-to-fix-errors-in-homegrown-ai-service-3298341",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "us-precision-strike-havana-cuba",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：美军F-35战机夜间空袭哈瓦那军事设施与海军造船厂，特朗普称投弹32枚摧毁古巴无人机项目",
+          "en": "Update: US F-35s strike military facility and naval shipyard in Havana, Trump says"
+        },
+        "summary": {
+          "zh": "继美舰现身古巴近海后，特朗普周一宣布美军对哈瓦那港口军事设施及海军造船厂实施“精准打击”，称投下32枚炸弹摧毁古巴进攻性无人机项目；古巴谴责此举违反国际法。",
+          "en": "Following reports of a U.S. warship off Cuba, President Trump announced an overnight 'precision strike' by F-35 jets on a military facility and naval shipyard in Havana, claiming 32 bombs destroyed Cuba's offensive drone program; Cuba condemned the attack."
+        },
+        "body": {
+          "zh": "继前一日美海军舰艇现身古巴北海岸近海引发局势紧绷后，美古冲突骤然升级。据[BBC](https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo)和[路透社](https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/)报道，美国总统特朗普周一凌晨在 Truth Social 宣布，美军对古巴实施了“完全成功的精准打击”，摧毁了哈瓦那港一处军事设施和海军造船厂。\n\n- **行动细节**：特朗普向福克斯新闻透露，美军战机共投下 **32 枚炸弹**，所有目标均被命中且古巴军方未向美机开火。美国防长皮特·赫格塞思（Pete Hegseth）表示，行动由美军南方司令部主导、F-35 战机执行，目标为古巴正在秘密组装与测试的两栖及空中攻击无人机，并警告任何报复都将遭到“压倒性武力”反击。\n- **现场与表态**：路透社援引现场消息称，空袭始于古巴当地时间凌晨 3 时，击中哈瓦那四处仓库单元，现场画面显示海军基地仓库浓烟滚滚。古巴通信部谴责美方空袭“违反国际法”，要求尊重古巴主权；俄罗斯与伊朗亦发表谴责，美国国内民主党议员则批评此次单边军事行动。",
+          "en": "Tensions escalated sharply after a U.S. Navy warship was spotted off Cuba's coast a day earlier, as President Donald Trump announced early Monday that U.S. forces had carried out a 'completely successful' precision strike on Havana, according to [BBC News](https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo) and [Reuters](https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/).\n\n- **Strike details**: Trump told Fox News that U.S. jets dropped **32 bombs** on a military facility and naval shipyard in the Port of Havana, hitting every target without Cuban forces firing at U.S. aircraft. Defense Secretary Pete Hegseth said U.S. Southern Command led the overnight operation using F-35 fighter jets against alleged air and sea attack-drone sites, warning that any retaliation would meet 'overwhelming force.'\n- **Fallout**: Reuters reported the strikes began at 3 a.m. local time and hit four warehouse units, with images showing heavy smoke rising from a Cuban navy base. Cuba's communications ministry condemned the attack as a violation of international law, while Russia, Iran, and U.S. congressional Democrats also criticized the strikes."
+        },
+        "sources": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/americas/trump-says-us-military-launched-precision-strike-against-cuba-2026-12-28/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "hasina-barred-bangladesh-border-clashes",
+        "originalLang": "en",
+        "title": {
+          "zh": "孟加拉国前总理哈西娜企图自印度陆路回国被拒入境，国内冲突已致7人死亡",
+          "en": "Bangladesh bars ousted PM Sheikh Hasina at India border as clashes kill seven"
+        },
+        "summary": {
+          "zh": "流亡印度的79岁孟加拉国前总理哈西娜周一冒死刑判决现身印孟边境贝纳波尔口岸尝试回国，但遭孟方拒绝入境；支持者与反对派冲突致7人死亡，其子称政权更迭前她料不再尝试返国。",
+          "en": "Ousted Bangladeshi PM Sheikh Hasina, 79, appeared at the India-Bangladesh border on Monday to return home despite a death sentence, but was denied entry; clashes killed seven, and her son said she is unlikely to try again until the government changes."
+        },
+        "body": {
+          "zh": "据[路透社](https://www.reuters.com/world/asia-pacific/hundreds-rally-near-india-border-hasinas-planned-return-bangladesh-2026-12-28/)和[卫报](https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh)报道，自 2024 年 8 月因学生运动倒台并流亡印度的孟加拉国前总理谢赫·哈西娜（Sheikh Hasina），周一首次公开现身，在印孟边境贝纳波尔（Benapole）陆路口岸试图返回孟加拉国，但遭到孟加拉国当局拒绝入境。\n\n- **现场与表态**：现年 79 岁的哈西娜在孟加拉国面临死刑判决，她在印度一侧对记者表示“即使背负死刑判决也准备回国”，并呼吁解除对其领导的人民联盟党（Awami League）的政治活动禁令、释放被押人员。\n- **冲突与后续**：路透社报道称，围绕哈西娜返国引发的暴力冲突已造成 **7 人死亡**，并可能进一步加剧印度与孟加拉国之间的外交紧张。哈西娜之子同日向路透社透露，在孟加拉国政府更迭之前，哈西娜不太可能再次尝试回国，意味着她将面临长期流亡。",
+          "en": "Bangladesh's deposed prime minister **Sheikh Hasina** was denied entry on Monday when she attempted to cross back from exile in India via the Benapole land border, making her first public appearance since fleeing a student-led uprising in August 2024, according to [Reuters](https://www.reuters.com/world/asia-pacific/hundreds-rally-near-india-border-hasinas-planned-return-bangladesh-2026-12-28/) and [The Guardian](https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh).\n\n- **Defiant bid**: Speaking from the Indian side of the border, the 79-year-old said she was prepared to return 'even with a death sentence hanging over me,' while calling for the ban on her Awami League party's political activities to be lifted and prisoners released.\n- **Violence and outlook**: Reuters reported that clashes involving Hasina's supporters left **seven people dead** and risked further straining India-Bangladesh relations. Her son later told Reuters that she is unlikely to attempt another return until Bangladesh's government changes, raising the prospect of prolonged exile."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/asia-pacific/hundreds-rally-near-india-border-hasinas-planned-return-bangladesh-2026-12-28/",
+            "lang": "en"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "iran-rejects-us-direct-talks-blockade",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "zh": "更新：伊朗证实美方曾提议直接谈判，但拒绝在解除制裁与美海军封锁前对话",
+          "en": "Update: Iran rejects US direct-talks offer unless sanctions and naval blockade end"
+        },
+        "summary": {
+          "zh": "伊朗外交部发言人巴加埃周一表示，除非美国解除制裁并结束海上封锁，否则伊朗不会与华盛顿谈判；他证实三周前收到美方接触信息，但否认是以副总统万斯等人致信形式提出。",
+          "en": "Iran's Foreign Ministry spokesperson Esmaeil Baghaei said Monday that Tehran will not negotiate with Washington unless U.S. sanctions are lifted and the naval blockade ends, confirming a U.S. message three weeks ago while denying it came as a formal letter."
+        },
+        "body": {
+          "zh": "据[路透社](https://www.reuters.com/world/middle-east/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-2026-12-28/)与[以色列时报](https://www.timesofisrael.com/liveblog_entry/iran-rejects-direct-talks-with-washington-confirms-us-proposed-meeting/)报道，针对外界披露华盛顿寻求与德黑兰举行直接会谈以防止冲突升级的消息，伊朗外交部发言人伊斯梅尔·巴加埃（Esmaeil Baghaei）周一作出明确回应。\n\n- **拒绝前提**：巴加埃强调，除非美方**解除制裁并结束对伊朗的美国海军封锁**，否则伊朗不会与美国展开谈判，称伊方的条件非常明确。\n- **接触细节**：此前 Axios 报道称，美国副总统万斯（JD Vance）与财政部长贝森特（Scott Bessent）本月曾致信伊朗提议数日内举行直接会谈。巴加埃证实伊方三周前确实收到过美方官员的信息，但否认该提议是以书信形式送达。",
+          "en": "Iran will not negotiate with the United States unless U.S. sanctions are lifted and the U.S. naval blockade ends, Iranian Foreign Ministry spokesperson Esmaeil Baghaei said on Monday, according to [Reuters](https://www.reuters.com/world/middle-east/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-2026-12-28/) and [The Times of Israel](https://www.timesofisrael.com/liveblog_entry/iran-rejects-direct-talks-with-washington-confirms-us-proposed-meeting/).\n\n- **Hard preconditions**: Baghaei stated that Tehran's requirements are clear and rejected direct talks with Washington until both sanctions and the maritime blockade are removed.\n- **Backchannel dispute**: The statement followed an Axios report that U.S. Vice President JD Vance and Treasury Secretary Scott Bessent had sent a letter this month proposing direct talks within days to prevent hostilities from escalating. Baghaei confirmed Iran received a message from U.S. officials three weeks ago, but denied it arrived in the form of a letter."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/middle-east/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-2026-12-28/",
+            "lang": "en"
+          },
+          {
+            "name": "The Times of Israel",
+            "url": "https://www.timesofisrael.com/liveblog_entry/iran-rejects-direct-talks-with-washington-confirms-us-proposed-meeting/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "global-stocks-falter-yen-five-month-low",
+        "originalLang": "en",
+        "title": {
+          "zh": "芯片法案阴影叠加美袭古巴：纳指期货跌1%、日元触及162.89五个月新低，欧洲能源股托市",
+          "en": "Global stocks slip on AI chip worries as US Cuba strike lifts dollar and pushes yen to 5-month low"
+        },
+        "summary": {
+          "zh": "特朗普放行对华AI芯片法案生效叠加美军空袭古巴引发避险买盘，纳指100期货周一跌1%、阿斯麦跌1.2%，日元跌至162.89五个月低位，市场担忧东京再度出手干预。",
+          "en": "AI chip-curb jitters and safe-haven dollar flows after the U.S. strike on Cuba dragged Nasdaq 100 futures down 1% and ASML down 1.2% on Monday, while the yen slid to a five-month low of 162.89 per dollar amid intervention fears."
+        },
+        "body": {
+          "zh": "据[路透社（雅虎财经转载）](https://finance.yahoo.com/markets/stocks/articles/stocks-hesitant-us-bill-curb-010655883.html)及[欧股盘面报道](https://finance.yahoo.com/markets/world-indices/articles/european-shares-muted-energy-gains-082649144.html)，年末最后一周全球市场交投谨慎，AI 芯片政策风险与美军空袭古巴共同推升避险情绪。\n\n- **股市分化**：MSCI 全球指数周一小跌 0.2%，标普 500 期货跌 0.5%，**纳斯达克 100 期货跌 1%**。圣诞假期后复市的欧洲泛欧斯托克 600 指数微涨 0.1% 至 659.36 点，能源股走强抵消了科技股跌幅；其中芯片设备巨头 **ASML 跌 1.2%**，意法半导体跌 1.6%，在古巴有镍矿敞口的 Sherritt International 欧洲上市股价跳涨。\n- **汇市与美联储**：美元指数升 0.2% 至 106.37，逼近 21 个月高位，全年累计涨幅达 8%（2022 年以来最大）。**日元盘中一度触及 162.89 兑 1 美元**，创 7 月下旬美日联合干预以来五个月新低。市场正紧盯周三将公布的美联储最新会议纪要，货币市场已定价 2027 年至少还将加息两次。",
+          "en": "Global markets turned cautious in the final week of the year as AI chip-export jitters and safe-haven flows following the U.S. strike on Cuba weighed on risk assets, according to [Reuters via Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/stocks-hesitant-us-bill-curb-010655883.html) and [European market coverage](https://finance.yahoo.com/markets/world-indices/articles/european-shares-muted-energy-gains-082649144.html).\n\n- **Equities**: MSCI's All-World index dipped 0.2%, while S&P 500 futures fell 0.5% and **Nasdaq 100 futures dropped 1%**. Europe's STOXX 600 edged up 0.1% to 659.36 after the Christmas break as energy gains offset tech losses; **ASML fell 1.2%** and STMicroelectronics lost 1.6%, while Cuba-exposed nickel miner Sherritt International jumped.\n- **FX & Fed**: The dollar index rose 0.2% to 106.37—on track for an 8% gain in 2026, its biggest since 2022—pushing the **Japanese yen to 162.89 per dollar**, its weakest since late July's joint Tokyo-Washington intervention. Traders are awaiting Wednesday's Federal Reserve minutes, with money markets pricing in at least two more rate hikes in 2027."
+        },
+        "sources": [
+          {
+            "name": "Reuters (via Yahoo Finance)",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-hesitant-us-bill-curb-010655883.html",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters Europe (via Yahoo Finance)",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-muted-energy-gains-082649144.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "oil-futures-stabilise-cuba-strike-iran-talks",
+        "originalLang": "en",
+        "title": {
+          "zh": "国际油价剧烈拉锯后趋稳：美袭古巴一度推升油价，美伊直接谈判消息压制涨幅",
+          "en": "Oil futures stabilise around $91 Brent after Cuba strike spike and US-Iran talks hopes"
+        },
+        "summary": {
+          "zh": "周一国际油价在美军空袭古巴引发短暂冲高后回稳，布伦特原油交投于90.7美元/桶附近、WTI原油在81.2美元/桶左右；市场权衡美方推动与伊朗直接谈判带来的中东降温预期。",
+          "en": "Crude futures stabilised on Monday after a brief spike triggered by the U.S. strike on Cuba, with Brent hovering near $90.70 a barrel and WTI around $81.20 as traders weighed hopes of U.S.-Iran direct talks against geopolitical risks."
+        },
+        "body": {
+          "zh": "据[路透社](https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/)和市场报价数据（[Eastern Herald](https://easternherald.com/market/oil-prices-today-brent-90-us-iran-talks-hormuz-attacks/)）显示，国际原油市场周一经历多空消息拉锯后在每桶 90 美元上方趋稳。\n\n- **价格表现**：布伦特原油早盘一度下探 89.67 美元/桶，受美军空袭哈瓦那消息刺激短暂拉升后，徘徊在 **90.67–90.77 美元/桶**（上周四结算价为 90.80 美元）；美国 WTI 原油交投于 **81.17–81.35 美元/桶** 区间。\n- **核心变量**：一方面，华盛顿寻求与伊朗开展直接会谈的消息一度缓和市场对中东供应中断的担忧，带动多数海湾股市走高；另一方面，伊朗随后拒绝在解除封锁前谈判以及美军突袭古巴，令地缘风险溢价依然难消。",
+          "en": "Crude oil futures steadied on Monday after swinging between diplomatic hopes in the Middle East and fresh geopolitical shockwaves from the U.S. strike on Cuba, according to [Reuters](https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/) and market data from [Eastern Herald](https://easternherald.com/market/oil-prices-today-brent-90-us-iran-talks-hormuz-attacks/).\n\n- **Benchmark levels**: Brent crude dipped as low as $89.67 earlier in the session before rebounding on the Havana strike news and stabilizing around **$90.67–$90.77 a barrel** (versus Thursday's $90.80 settlement), while WTI traded near **$81.17–$81.35 a barrel**.\n- **Tug-of-war**: Reports of a U.S. push for direct talks with Tehran initially eased Middle East supply fears and lifted most Gulf bourses, but Iran's rejection of talks without sanctions relief and the U.S. military action in Cuba kept a geopolitical risk premium intact."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/",
+            "lang": "en"
+          },
+          {
+            "name": "Eastern Herald",
+            "url": "https://easternherald.com/market/oil-prices-today-brent-90-us-iran-talks-hormuz-attacks/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "spot-gold-drops-fed-hike-bets-dollar",
+        "originalLang": "en",
+        "title": {
+          "zh": "美联储加息预期叠加美元走强，现货黄金周一再跌逾1%至3601美元关口附近",
+          "en": "Spot gold falls over 1% to ~$3,601/oz as firm dollar and Fed rate-hike bets weigh"
+        },
+        "summary": {
+          "zh": "受美联储继续加息预期及美元走强压制，现货黄金周一跌1.1%至3601.24美元/盎司（盘中一度失守3600美元），延续此前连跌三周及四季度累计跌超13%的颓势。",
+          "en": "Spot gold dropped 1.1% to $3,601.24 an ounce on Monday—briefly slipping below $3,600—as a firmer U.S. dollar and expectations of further Federal Reserve rate hikes extended bullion's fourth-quarter slide of more than 13%."
+        },
+        "body": {
+          "zh": "据[路透社](https://www.reuters.com/world/india/gold-slips-firm-dollar-fed-rate-hike-bets-weigh-2026-12-28/)和[MyJoyOnline](https://www.myjoyonline.com/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh/)报道，国际金价周一再度承压下挫，延续 2026 年底的弱势格局。\n\n- **盘面数据**：截至格林尼治时间 09:45，**现货黄金下跌 1.1% 至 3,601.24 美元/盎司**（亚盘早些时候一度跌 1.3% 至 3,592.51 美元）；美国期金跌 0.9% 至 3,614.60 美元/盎司。\n- **核心压制**：市场押注美联储 1 月及 2027 年继续加息，推高无息资产黄金的持有机会成本，同时美元指数走高 0.3%。此前金价已连跌三周，四季度迄今累计跌幅超过 **13%**。",
+          "en": "Gold extended its year-end slump on Monday as expectations of further Federal Reserve rate hikes and a firmer U.S. dollar kept non-yielding bullion under pressure, according to [Reuters](https://www.reuters.com/world/india/gold-slips-firm-dollar-fed-rate-hike-bets-weigh-2026-12-28/) and [MyJoyOnline](https://www.myjoyonline.com/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh/).\n\n- **Price action**: **Spot gold fell 1.1% to $3,601.24 per ounce** by 0945 GMT—after touching $3,592.51 earlier in Asian trade—while U.S. gold futures dropped 0.9% to $3,614.60.\n- **Drivers**: With the dollar index ticking up 0.3% and traders pricing in a potential January hike and additional tightening in 2027, gold is building on three straight weekly losses and a fourth-quarter decline of more than **13%**."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/india/gold-slips-firm-dollar-fed-rate-hike-bets-weigh-2026-12-28/",
+            "lang": "en"
+          },
+          {
+            "name": "MyJoyOnline",
+            "url": "https://www.myjoyonline.com/gold-drops-over-1-as-fed-rate-hike-bets-firm-dollar-weigh/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "china-2027-tariff-adjustment-plan",
+        "originalLang": "zh",
+        "title": {
+          "zh": "国务院关税税则委员会公布2027年关税调整方案：936项商品实施低暂定税率，ECFA续享协定税率",
+          "en": "China unveils 2027 tariff plan: lower provisional rates on 936 items, ECFA rates retained"
+        },
+        "summary": {
+          "zh": "方案自2027年1月1日起实施，对燃料电池关键部件、医疗产品等936项商品实行低于最惠国税率的进口暂定税率，增列钠离子电池等本国子目，并继续对25项自贸协定及ECFA实施协定税率。",
+          "en": "Effective Jan 1, 2027, China will apply provisional import tariffs below MFN rates to 936 items including fuel-cell parts and medical goods, add domestic subheadings such as sodium-ion batteries, and maintain preferential rates across 25 trade pacts including ECFA."
+        },
+        "body": {
+          "zh": "据[财政部官网（国务院关税税则委员会办公室）](https://gss.mof.gov.cn/gzdt/zhengcejiedu/202612/t20261228_4007459.htm)12 月 28 日发布的消息，《2027 年关税调整方案》将于 **2027 年 1 月 1 日** 起正式实施。\n\n- **936 项商品降税**：2027 年对 936 项商品实施低于最惠国税率的进口暂定税率，涵盖四大方向：先进制造关键零部件（如燃料电池用气体扩散层）、绿色低碳矿产资源（如天青石、含铌铁合金）、民生医疗产品（如特昔维匹肽、非奈利酮、人工晶状体）以及上游生产原料（如饲料用虾粉、柠檬油、粗甘油）。同时，对国内产能充足的高速针刺机、液晶玻璃基板、硝酸钡等取消暂定税率、恢复最惠国税率。\n- **税目与开放**：增列**钠离子蓄电池、抹茶、一体式智能坐便器**等本国子目，调整后税则共含本国子目 8982 项。2027 年继续对 25 项自贸协定或优惠贸易安排（含两岸 ECFA）下原产于 35 个国家或地区的部分货物实施协定税率，并给予 42 个建交最不发达国家 100% 税目零关税待遇及 21 个非洲建交国零关税特惠税率。",
+          "en": "China's Customs Tariff Commission of the State Council on Dec 28 released its **2027 Tariff Adjustment Plan**, taking effect **January 1, 2027**, according to the [Ministry of Finance](https://gss.mof.gov.cn/gzdt/zhengcejiedu/202612/t20261228_4007459.htm) and [Economic Daily News](https://money.udn.com/money/story/5603/9966731).\n\n- **Lower rates on 936 items**: Provisional import tariffs below most-favored-nation (MFN) rates will apply to 936 goods across four areas: advanced manufacturing components (such as gas diffusion layers for fuel cells), green-transition minerals (celestite, niobium-bearing ferroalloys), healthcare products (finerenone, intraocular lenses), and industrial/agricultural feedstocks. Conversely, provisional cuts are removed—restoring MFN rates—for mature domestic sectors including LCD glass substrates and high-speed needle looms.\n- **New subheadings & trade pacts**: New domestic tariff lines are added for **sodium-ion batteries, matcha, and integrated smart toilets**, bringing total subheadings to 8,982. China will also maintain preferential rates under 25 FTAs and trade arrangements covering 35 economies—including ECFA with Taiwan—alongside zero-tariff treatment for 42 least-developed countries and 21 African nations."
+        },
+        "sources": [
+          {
+            "name": "中华人民共和国财政部",
+            "url": "https://gss.mof.gov.cn/gzdt/zhengcejiedu/202612/t20261228_4007459.htm",
+            "lang": "zh"
+          },
+          {
+            "name": "经济日报（台湾）",
+            "url": "https://money.udn.com/money/story/5603/9966731",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-special-chemicals-group-leadership",
+        "originalLang": "zh",
+        "title": {
+          "zh": "新央企中国特种化工集团领导班子浮出水面：注册资本100亿，中国电科原总经理朱鹏任董事长",
+          "en": "New central SOE China Special Chemicals Group unveils leadership, ex-CETC GM Zhu Peng named chair"
+        },
+        "summary": {
+          "zh": "工商信息显示，新组建央企中国特种化工集团注册资本100亿元、位列央企名录第10位；中国电科原总经理朱鹏出任董事长，中国兵器工业集团原副总经理闫哲任总经理。",
+          "en": "Business filings show newly formed central SOE China Special Chemicals Group has 10 billion yuan in registered capital and ranks 10th on the central SOE roster, with former CETC general manager Zhu Peng as chairman and ex-Norinco deputy GM Yan Zhe as general manager."
+        },
+        "body": {
+          "zh": "据[澎湃新闻](https://www.thepaper.cn/newsDetail_forward_34803109)和[财新网](https://companies.caixin.com/2026-12-27/102519415.html)报道，新组建央企**中国特种化工集团有限公司**（简称“中国特化集团”）的核心领导班子已通过国家企业信用信息公示系统正式公开。\n\n- **高管构成**：中国电子科技集团有限公司（中国电科）原董事、总经理、党组副书记**朱鹏**出任中国特化集团董事长、法定代表人；中国兵器工业集团有限公司原副总经理、党组成员**闫哲**出任董事、总经理；唐应伟任董事，洪宇、王伟任副总经理，李英辉任财务负责人。\n- **央企排位**：工商资料显示，该公司已于 2026 年 11 月 6 日完成注册登记，注册资本金 **100 亿元**。在更新后的央企名录中，中国特化集团序号位列第 **10** 位，排在中国航空发动机集团（第 9 位）与中国融通资产管理集团（第 11 位）之间，凸显其在国防与高端特种材料供应链中的战略定位。",
+          "en": "The core leadership of newly established central state-owned enterprise **China Special Chemicals Group Co.** has been disclosed via corporate registry filings, according to [The Paper](https://www.thepaper.cn/newsDetail_forward_34803109) and [Caixin](https://companies.caixin.com/2026-12-27/102519415.html).\n\n- **Leadership team**: **Zhu Peng**, formerly general manager and deputy party secretary of China Electronics Technology Group Corp. (CETC), has been named chairman and legal representative. **Yan Zhe**, formerly deputy general manager of China North Industries Group Corp. (Norinco), takes the role of director and general manager, joined by director Tang Yingwei, deputy GMs Hong Yu and Wang Wei, and CFO Li Yinghui.\n- **Strategic standing**: Registered on November 6, 2026 with **10 billion yuan** in capital, the group sits at **No. 10** on China's updated central SOE roster—between Aero Engine Corporation of China (No. 9) and China Rongtong Asset Management Group (No. 11)—underscoring its defense and specialty-materials mandate."
+        },
+        "sources": [
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34803109",
+            "lang": "zh"
+          },
+          {
+            "name": "财新网",
+            "url": "https://companies.caixin.com/2026-12-27/102519415.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "sun-shaocheng-indicted-bribery",
+        "originalLang": "zh",
+        "title": {
+          "zh": "最高检通报：内蒙古自治区党委原书记孙绍骋涉嫌受贿数额特别巨大，被提起公诉",
+          "en": "Former Inner Mongolia party chief Sun Shaocheng indicted on massive bribery charges"
+        },
+        "summary": {
+          "zh": "最高人民检察院12月28日通报，十四届全国人大社会建设委员会原副主任委员、内蒙古自治区党委原书记孙绍骋涉嫌受贿一案已由黑龙江大庆市检察院向大庆中院提起公诉。",
+          "en": "China's Supreme People's Procuratorate announced Dec 28 that Sun Shaocheng, former Inner Mongolia party secretary and ex-NPC committee vice chair, has been indicted by Daqing prosecutors for accepting 'especially huge' bribes."
+        },
+        "body": {
+          "zh": "据[新华社](https://www.news.cn/legal/20261228/77e3e4d877f4412795e56aa78a681561/c.html)和[澎湃新闻](https://www.thepaper.cn/newsDetail_forward_34800454)12 月 28 日报道，最高人民检察院通报称，十四届全国人大社会建设委员会原副主任委员**孙绍骋**涉嫌受贿一案，经国家监察委员会调查终结后移送审查起诉，近日已由黑龙江省大庆市人民检察院向大庆市中级人民法院提起公诉。\n\n检察机关起诉指控：孙绍骋利用担任**山西省委常委、统战部部长，退役军人事务部党组书记、部长，内蒙古自治区党委书记**等职务上的便利及职权、地位形成的便利条件，为他人谋取利益，非法收受他人财物，数额特别巨大，依法应当以受贿罪追究其刑事责任。",
+          "en": "China's Supreme People's Procuratorate announced on December 28 that **Sun Shaocheng**, former vice chairman of the National People's Congress Social Development Affairs Committee and former Inner Mongolia party chief, has been indicted on bribery charges in Daqing, Heilongjiang province, according to [Xinhua](https://www.news.cn/legal/20261228/77e3e4d877f4412795e56aa78a681561/c.html) and [The Paper](https://www.thepaper.cn/newsDetail_forward_34800454).\n\nFollowing an investigation by the National Supervisory Commission, prosecutors charged that Sun abused his positions—including as head of Shanxi's United Front Work Department, Minister of Veterans Affairs, and Party Secretary of the Inner Mongolia Autonomous Region—to seek benefits for others in exchange for 'especially huge' amounts of illegal assets."
+        },
+        "sources": [
+          {
+            "name": "新华社",
+            "url": "https://www.news.cn/legal/20261228/77e3e4d877f4412795e56aa78a681561/c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34800454",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "us-precision-strike-havana-cuba",
+        "angle": {
+          "zh": "从美舰逼近12公里到F-35夜袭哈瓦那：特朗普对古巴动武的战略意图、拉美地缘外溢与金融市场反应对比。",
+          "en": "From warship 12 km off the coast to F-35 strikes on Havana: unpacking Trump's Cuba escalation, Latin America spillover, and muted market impact."
+        }
+      },
+      {
+        "storyId": "singapore-charges-megaspeed-nvidia-servers",
+        "angle": {
+          "zh": "新加坡首开先河起诉Megaspeed：1.62亿美元英伟达服务器转运案如何改写东南亚AI芯片合规与灰产链条。",
+          "en": "Singapore's landmark Megaspeed prosecution: how the $162M Nvidia server case reshapes Southeast Asia's AI-chip compliance and gray market."
+        }
+      },
+      {
+        "storyId": "nadella-warns-ai-agents-insider-risks",
+        "angle": {
+          "zh": "当AI智能体成为企业“内部风险”：从纳德拉呼吁加装“紧急刹车”看2027年企业级AI安全与权限治理的新风口。",
+          "en": "When AI agents become 'insider risks': what Nadella's call for external kill switches signals for enterprise AI security in 2027."
+        }
+      }
+    ]
   }
 }

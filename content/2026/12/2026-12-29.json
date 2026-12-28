@@ -1,0 +1,398 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-29",
+  "lead": {
+    "zh": "古巴宣布与美断交并促请安理会紧急开会；中国《人工智能法（草案）》首次提请人大审议，金融法草案进入三审；OpenAI四季度营收增速放缓、单季烧钱135亿美元；10年期美债收益率升至5.04%。",
+    "en": "Cuba severs U.S. ties and seeks an emergency UN meeting; China's draft AI Law enters first reading and Financial Law third reading; FT says OpenAI's Q4 growth slowed amid $13.5B burn; U.S. 10-year yield hits 5.04%."
+  },
+  "am": {
+    "tech": [
+      {
+        "id": "openai-q4-revenue-growth-slows-ft",
+        "originalLang": "en",
+        "title": {
+          "zh": "英国金融时报：OpenAI四季度营收未达内部目标、增速放缓，2027年万亿美元IPO前景承压",
+          "en": "FT: OpenAI's revenue growth slows and Q4 misses internal targets ahead of 2027 IPO"
+        },
+        "summary": {
+          "zh": "《金融时报》称OpenAI四季度营收未达内部目标，自夏季年化收入触及500亿美元后增速放缓；最新一季现金消耗达135亿美元，投资者在2027年上半年IPO前加大对其成本与盈利回报的审视。",
+          "en": "The Financial Times reports OpenAI's Q4 results missed internal targets as revenue growth decelerated from a $50B annualized run rate this summer, while $13.5B in quarterly cash burn intensifies scrutiny ahead of a targeted 1H 2027 IPO."
+        },
+        "body": {
+          "zh": "据英国《金融时报》12月28日援引知情人士报道，OpenAI的营收增速已明显放缓，第四季度业绩未能达到公司内部目标，令市场质疑其能否在计划中的2027年首次公开募股（IPO）前支撑起超过1万亿美元的估值。\n\n报道指出，自今年夏季年化收入突破500亿美元以来，这家ChatGPT开发商的增长动能有所减弱。与此同时，竞争对手Anthropic今年表现跑赢OpenAI，并已率先推进公开市场上市筹备，令OpenAI面临更激烈的商业竞争。\n\n- **巨额烧钱与资本开支压力**：OpenAI最新一个季度的现金消耗高达135亿美元，凸显其计划在2030年前投入约6000亿美元用于算力基础设施建设的沉重财务负担。\n- **IPO时间表与投资者诉求**：OpenAI的目标是在2027年上半年完成上市，但投资者正越来越强烈地要求管理层严控成本，并从庞大的用户基数中证明更扎实的变现与回报能力。",
+          "en": "OpenAI's revenue growth has decelerated and its fourth-quarter results fell short of internal targets, raising questions over whether the ChatGPT maker can justify a valuation above $1 trillion ahead of its planned 2027 initial public offering, the Financial Times reported on Monday, citing people familiar with the matter.\n\nGrowth has slowed since OpenAI reached an annualized revenue run rate of $50 billion over the summer. At the same time, the company faces intensifying competition from rival Anthropic, which has outperformed OpenAI this year and moved ahead with its own public-market plans.\n\n- **Heavy cash burn**: OpenAI recorded $13.5 billion in cash burn in its latest quarter, underscoring the financial strain of plans to spend roughly $600 billion on computing infrastructure through 2030.\n- **Investor pressure before listing**: With OpenAI targeting a first-half 2027 listing, investors are increasingly pressing leadership to rein in costs and demonstrate stronger monetization and returns from its expanding user base."
+        },
+        "sources": [
+          {
+            "name": "Yahoo Finance / Investing.com (citing FT)",
+            "url": "https://ca.finance.yahoo.com/news/openai-revenue-growth-slows-q4-055012277.html",
+            "lang": "en"
+          },
+          {
+            "name": "TipRanks",
+            "url": "https://www.tipranks.com/news/openai-misses-q4-revenue-targets-as-growth-slows-ahead-of-2027-ipo",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "tencent-hunyuan-hy4-hypa-robot-agent",
+        "originalLang": "zh",
+        "title": {
+          "zh": "腾讯混元发布物理世界智能体Hypa：复用编程智能体框架操控机器人，仿真成功率翻近一倍至64.7%",
+          "en": "Tencent Hunyuan unveils physical-world agent Hypa, reusing coding-agent harnesses to double robot task success"
+        },
+        "summary": {
+          "zh": "腾讯混元12月28日公布物理世界智能体Hypa及Hy4-Hypa模型，直接复用Claude Code、Codex等编程智能体框架操控机械臂，将双臂仿真任务成功率从34.0%提至64.7%，单任务成本降59%。",
+          "en": "Tencent Hunyuan unveiled Hypa and Hy4-Hypa on Dec 28, reusing coding-agent harnesses such as Claude Code and Codex to control robotic arms—lifting dual-arm simulation success from 34.0% to 64.7% while cutting per-task cost by 59%."
+        },
+        "body": {
+          "zh": "12月28日，腾讯混元公布物理世界智能体研究成果Hypa（Hunyuan Physical Agent），并发布基于Hy4基座模型训练的机器人操作专用模型Hy4-Hypa，探索将通用数字AI智能体直接拓展至物理世界。\n\n腾讯混元团队提出，物理世界不必另起炉灶打造与数字世界割裂的智能体系——现有编程智能体与计算机操作智能体已具备机器人所需的推理、任务规划、工具调用和长程执行能力。Hypa直接复用Claude Code、Codex等成熟编程智能体的运行框架，仅通过五个基础接口操控机器人，且不向模型提供物体精确坐标或任务完成状态等仿真器“特权信息”，迫使模型完全依靠视觉观测与推理判断进展。\n\n- **基准测试大幅跃升**：在RoboDojo和RoboTwin 2.0双臂桌面操作仿真基准上，Hy4-Hypa相比原版Hy4将平均成功率从34.0%提升至64.7%（+30.7个百分点），Token消耗减少约66%，单任务成本由1.28美元降至0.52美元（降幅约59%），中位交互轮数由66轮缩减至18轮。\n- **跨形态迁移能力**：尽管机器人训练数据（10万条，混合30万条通用智能体轨迹，由自动化数据合成系统AutoRoboTask生成）全部来自固定式双臂桌面场景，Hy4-Hypa在未针对性训练的RoboCasa365移动单臂厨房仿真任务中，成功率仍从23%翻倍至46%。团队表示后续将推进真机验证与大规模强化学习训练。",
+          "en": "Tencent Hunyuan unveiled its physical-world agent research, Hypa (Hunyuan Physical Agent), along with a robot-manipulation model called Hy4-Hypa built on Hy4 Base on Dec 28, testing whether general-purpose digital AI agents can be extended directly into robotics.\n\nRather than building an isolated robotics stack, the team argues that existing coding and computer-use agents already possess the reasoning, planning, tool-use, and long-horizon execution skills robots need. Hypa reuses established coding-agent harnesses such as Claude Code and Codex through five core tools, withholding privileged simulator state (such as exact object coordinates) so the model must rely strictly on visual observation and reasoning.\n\n- **Major benchmark gains**: On the RoboDojo and RoboTwin 2.0 dual-arm desktop benchmarks, Hy4-Hypa lifted average task success from 34.0% to 64.7% (+30.7 percentage points) versus baseline Hy4, cut token usage by roughly 66%, reduced per-task cost by 59% from $1.28 to $0.52, and shortened median turns from 66 to 18.\n- **Cross-embodiment transfer**: Trained on 300,000 general agent trajectories plus 100,000 robot trajectories generated with its AutoRoboTask pipeline exclusively on fixed dual-arm setups, Hy4-Hypa still doubled zero-shot success on RoboCasa365 mobile single-arm kitchen tasks from 23% to 46%. Tencent plans to move next to real-robot validation and large-scale reinforcement learning."
+        },
+        "sources": [
+          {
+            "name": "新浪科技 / IT之家",
+            "url": "https://finance.sina.com.cn/tech/digi/2026-12-28/doc-inkftcmz0192799.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "AlphaSignal",
+            "url": "https://alphasignal.ai/news/tencent-s-hypa-lets-coding-agents-control-robots-doubling-task-success-to-64-7",
+            "lang": "en"
+          },
+          {
+            "name": "TencentAI_News (X)",
+            "url": "https://x.com/TencentAI_News/status/2137594190574092483",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "google-ai-studio-free-coding-agent-deploys",
+        "originalLang": "en",
+        "title": {
+          "zh": "谷歌AI Studio将开放免费应用部署，支持Claude Code、Codex等外部编程智能体直接托管",
+          "en": "Google AI Studio to allow free app deployments from external coding agents including Claude Code and Codex"
+        },
+        "summary": {
+          "zh": "谷歌正准备在AI Studio中向外部编程智能体开放免费应用部署能力，允许使用Anthropic Claude Code和OpenAI Codex的开发者直接将生成的应用在线托管，但具体配额与上线日期尚未公布。",
+          "en": "Google is preparing to let external coding agents—including rival tools such as Claude Code and OpenAI's Codex—deploy apps to AI Studio for free, expanding zero-cost hosting previews though quotas and a launch date remain unpublished."
+        },
+        "body": {
+          "zh": "据12月28日多家科技媒体报道，谷歌AI Studio即将推出面向外部编程智能体的免费应用部署功能，不仅覆盖自家生态，还将直接向Anthropic的Claude Code和OpenAI的Codex等竞争对手编程智能体开放托管入口。\n\n这一举措意味着开发者在外部终端或IDE中用第三方AI编程工具生成Web应用后，无需单独配置绑定结算账户的Google Cloud Run项目，即可一键获得AI Studio上的免费在线预览与托管环境。\n\n- **生态卡位意图明显**：在AI编程智能体快速成为开发者默认入口的背景下，谷歌试图借助零门槛托管与底层云服务粘性，把使用竞品模型的开发者留在Google生态之内。\n- **细节待定**：目前谷歌尚未公布免费部署的具体用量配额、并发限制以及正式上线时间表；需要生产级自定义部署的团队仍需通过绑定计费的Cloud Run MCP路径操作。",
+          "en": "Google is preparing to open free app deployments in Google AI Studio to external coding agents, including rival tools such as Anthropic's Claude Code and OpenAI's Codex, according to tech reports on Dec 28.\n\nThe upcoming capability will let developers who build applications in third-party agent harnesses publish live previews directly to AI Studio at no cost, lowering friction compared with the separate Cloud Run MCP route that requires a developer's own Google Cloud project and active Cloud Billing.\n\n- **Ecosystem play**: As autonomous coding agents become the primary workflow for developers, Google is using free hosting to keep builders anchored inside its platform even when they choose competing frontier models.\n- **Details pending**: Google has not yet published exact free-tier quotas, usage limits, or an official release date for the deployment feature."
+        },
+        "sources": [
+          {
+            "name": "Crypto Briefing",
+            "url": "https://cryptobriefing.com/google-ai-studio-free-deployments-coding-agents/",
+            "lang": "en"
+          },
+          {
+            "name": "NeoTeo",
+            "url": "https://www.neoteo.com/en/google-ai-studio-agent-deployment-preview-and-options",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "cuba-severs-us-ties-un-security-council",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：古巴宣布与美国断交并要求安理会紧急开会，特朗普警告美方“可能一路走到底”",
+          "en": "Update: Cuba severs diplomatic ties with U.S. and seeks emergency UN meeting as Trump warns U.S. 'may go all the way'"
+        },
+        "summary": {
+          "zh": "美军F-35空袭哈瓦那军事设施后，古巴周一宣布与美国断绝外交关系、勒令美外交人员离境并暂停移民遣返航班，同时请求联合国安理会召开紧急会议；特朗普则放话美方“可能一路走到底”。",
+          "en": "Following Monday's U.S. airstrikes on Havana, Cuba severed diplomatic relations with Washington, ordered U.S. diplomats out, suspended deportation flights, and called for an emergency UN Security Council meeting; Trump warned the U.S. 'may go all the way.'"
+        },
+        "body": {
+          "zh": "继美军F-35战机周一凌晨空袭古巴哈瓦那军事设施与造船厂之后，美古对抗在隔夜进一步急剧升级。古巴外长布鲁诺·罗德里格斯·帕里利亚周一召开电视新闻发布会，正式代表古巴共和国宣布与美国政府断绝外交关系。\n\n古巴方面同时下令美方外交人员在规定期限内撤离，宣布暂停接收美国遣返古巴移民的航班，并正式要求联合国安理会就此召开紧急会议。古巴国家主席迪亚斯-卡内尔在哈瓦那抗议集会上重申，古巴不对美国构成威胁，但绝不会放弃捍卫主权的权利。\n\n- **特朗普释放更强硬信号**：尽管此前声称空袭旨在摧毁古巴进攻性无人机与导弹项目，特朗普周一仍拒绝排除采取进一步军事行动的可能，向媒体表示美方“准备好继续下去”“可能一路走到底”，并宣称“古巴将会自由”，引发外界对华盛顿寻求更迭古巴政权的担忧。\n- **国际社会反应撕裂**：路透社与《卫报》报道称，此次单边军事打击引发广泛国际批评，俄罗斯、中国及多国领导人予以谴责，美国盟友内部立场出现明显分歧，而阿根廷与哥伦比亚部分政界声音则对美方行动表示支持。",
+          "en": "Tensions between Washington and Havana escalated sharply on Monday after early-morning U.S. F-35 airstrikes hit Cuban military sites. In a televised news conference, Cuban Foreign Minister Bruno Rodríguez Parrilla formally declared the severance of diplomatic relations with the United States.\n\nHavana ordered U.S. diplomatic personnel to leave within a strict deadline, suspended deportation flights carrying Cuban migrants from the United States, and requested an emergency session of the UN Security Council. Addressing protesters in Havana, President Miguel Díaz-Canel reiterated that Cuba poses no threat to the United States but will not surrender its sovereign right to self-defense.\n\n- **Trump signals possible escalation**: While initially framing the operation as a precision strike against an offensive drone and missile program, President Donald Trump refused to rule out further military action if diplomacy fails, warning the U.S. \"may go all the way\" and declaring \"Cuba will be free.\"\n- **Divided global reaction**: The unilateral attack drew sharp condemnation from Russia, China, and numerous world leaders and exposed rifts among U.S. allies, while drawing backing from leaders in Argentina and Colombia, according to Reuters and The Guardian."
+        },
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+            "lang": "en"
+          },
+          {
+            "name": "UPI",
+            "url": "https://www.upi.com/Top_News/World-News/2026/12/28/latam-cuba-us-attack-reactions/6491798471991/",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/americas/cuba-calls-emergency-meeting-un-security-council-after-us-strikes-2026-12-28/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "zelenskiy-warns-russia-70-missile-strike",
+        "originalLang": "en",
+        "thread": "ukraine-talks",
+        "title": {
+          "zh": "更新：泽连斯基预警俄军正筹备约70枚导弹大规模空袭，直指乌能源与交通基础设施",
+          "en": "Update: Zelenskiy warns Russia is preparing a massive strike with around 70 missiles on Ukrainian infrastructure"
+        },
+        "summary": {
+          "zh": "乌克兰总统泽连斯基12月28日援引国防情报局局长汇报称，俄军正筹备动用约70枚各型导弹发动新一轮大规模空袭，重点瞄准乌能源、供水与交通设施，企图破坏第二阶段停火安排。",
+          "en": "Ukrainian President Volodymyr Zelenskiy warned on Dec 28, citing military intelligence, that Russia is preparing a new large-scale attack involving roughly 70 missiles targeting energy, water, and transport infrastructure ahead of the planned second ceasefire phase."
+        },
+        "body": {
+          "zh": "据路透社与乌克兰国家通讯社12月28日报道，乌克兰总统泽连斯基在政府电话会议后发文警告称，最新军事情报显示俄罗斯正准备对乌克兰基础设施发动新一轮大规模导弹袭击。\n\n泽连斯基援引乌克兰国防部情报总局局长奥列赫·伊瓦先科（Oleh Ivashchenko）的汇报称，此次潜在打击可能动用约70枚不同类型的导弹，主要目标包括乌克兰的能源设施、供水系统以及交通基础设施。\n\n- **直指停火进程**：泽连斯基表示，俄方的行动模式并未改变，“第二阶段停火本应启动，但俄罗斯企图以破坏第一阶段停火的同样方式，削弱第二阶段停火的意义。”\n- **战局背景**：此前圣诞48小时停火破裂后，俄军周日已对基辅及乌多地发动无人机袭击造成4人死亡，基辅再现局部停电。",
+          "en": "Ukrainian President Volodymyr Zelenskiy warned on Dec 28 that intelligence indicates Russia is preparing a new mass missile strike against Ukraine's critical infrastructure, Reuters and Ukrinform reported.\n\nWriting after a government conference call, Zelenskiy cited a briefing from Defense Intelligence chief Oleh Ivashchenko indicating the planned assault could involve around 70 missiles of various types aimed primarily at energy facilities, water supply systems, and transport networks.\n\n- **Ceasefire under threat**: Zelenskiy said Moscow's approach has not changed, accusing Russia of seeking to undermine the planned second phase of the ceasefire in the same way it disrupted the first.\n- **Escalating winter pressure**: The warning comes a day after Russian drone strikes on Kyiv and other regions killed four people and triggered fresh blackouts following the collapse of the 48-hour Christmas truce."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/europe/zelenskiy-says-russia-gearing-up-new-mass-attacks-infrastructure-2026-12-28/",
+            "lang": "en"
+          },
+          {
+            "name": "Ukrinform",
+            "url": "https://www.ukrinform.net/rubric-ato/4199592-russia-preparing-missile-attack-with-about-70-missiles-zelensky-warns.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "israel-reassesses-gas-exports-ai-power",
+        "originalLang": "en",
+        "title": {
+          "zh": "路透：因本土AI数据中心用电需求激增，以色列拟重新评估天然气出口政策",
+          "en": "Reuters: Israel to reassess natural gas export policy as local AI energy needs grow"
+        },
+        "summary": {
+          "zh": "路透社12月28日报道，随着本土人工智能算力与数据中心建设推动电力需求快速攀升，以色列计划重新评估其天然气出口政策，以权衡区域出口承诺与国内长期能源保障。",
+          "en": "Israel plans to reassess its natural gas export policy as surging electricity demand from local artificial intelligence infrastructure and data centers reshapes domestic energy planning, Reuters reported on Dec 28."
+        },
+        "body": {
+          "zh": "据路透社12月28日报道，以色列正准备重新评估其天然气出口政策，核心诱因在于本土人工智能基础设施和数据中心扩张所带来的用电需求快速攀升。\n\n天然气发电在以色列电力结构中占据关键地位，而以色列近年来一直将地中海海上气田作为向周边国家出口的重要筹码。此次政策重估反映出AI算力热潮对实体能源供应的深远外溢效应——不仅在欧美引发电网扩容竞赛，也开始直接改写中东产气国的出口与内需平衡。",
+          "en": "Israel is set to reassess its natural gas export policy as growing electricity demand from local artificial intelligence projects and data centers increases pressure on long-term domestic energy supplies, Reuters reported on Dec 28.\n\nNatural gas is a cornerstone of Israel's power generation as well as a key regional export asset from its offshore Mediterranean fields. The policy review underscores how the global AI infrastructure buildout is reshaping energy trade priorities beyond the United States and Europe, forcing gas-producing nations to weigh export commitments against rising local power demand."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/energy/israel-reassess-natural-gas-export-policy-local-ai-energy-needs-grow-2026-12-28/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "wall-street-slips-10y-yield-5-04-trump-fed",
+        "originalLang": "en",
+        "title": {
+          "zh": "美股周一小幅收跌、10年期美债收益率升至5.04%，特朗普炮轰美联储为“最危险敌人”",
+          "en": "Wall Street slips with 10-year yield at 5.04% as Trump blasts the Fed as America's 'most dangerous enemy'"
+        },
+        "summary": {
+          "zh": "美袭古巴与芯片出口管制阴影下，美股周一收跌，标普500跌0.16%、纳指跌0.38%，10年期美债收益率升至5.04%；与此同时，特朗普发文痛批美联储是比中俄更危险的“最大敌人”，施压降息。",
+          "en": "U.S. stocks closed modestly lower Monday—S&P 500 down 0.16%, Nasdaq down 0.38%—as the 10-year Treasury yield ticked up to 5.04% and President Trump blasted the Federal Reserve as America's 'biggest and most dangerous enemy.'"
+        },
+        "body": {
+          "zh": "周一（12月28日）美股在地缘政治升温与高利率压力夹击下小幅收跌。截至收盘，标普500指数下跌0.16%至7,418.97点（年内仍累涨8.4%），纳斯达克综合指数下跌0.38%至25,090.63点，道指微跌0.11%，小盘股罗素2000跌0.34%，VIX恐慌指数升至15.4。\n\n债汇与大宗商品市场方面，高收益率与强美元继续压制风险资产与贵金属：\n\n- **美债与汇率**：10年期美债收益率上行1个基点至5.04%，30年期报5.44%，2年期持平于4.85%；美元指数上涨0.33%至106.41，美元兑日元升0.55%至162.69。\n- **原油与黄金**：WTI原油收跌1.0%至80.12美元/桶，现货黄金下跌1.1%至约3,607美元/盎司（盘中一度跌破3,600美元关口）。\n- **特朗普再度猛烈抨击美联储**：在市场押注美联储可能于明年1月27日会议上再加息25个基点之际，特朗普发文称美联储是美国“最大、最危险的敌人”，甚至超过中国或俄罗斯，要求美国享有全球最低利率，并声称国债利息支出已成联邦最大开支（无党派机构负责任联邦预算委员会数据显示，2026年美债利息为1.1万亿美元，位列社保与医保之后的第三大支出）。此番言论再度引发市场对美联储独立性的担忧。",
+          "en": "U.S. equities finished modestly lower on Monday, Dec 28 as investors weighed the U.S. airstrikes on Cuba, chip-export curbs, and stubbornly high borrowing costs. The S&P 500 slipped 0.16% to 7,418.97 (still up 8.4% year-to-date), the Nasdaq Composite fell 0.38% to 25,090.63, the Dow dipped 0.11%, the Russell 2000 lost 0.34%, and the VIX volatility index rose to 15.4.\n\nHigher yields and a firmer dollar continued to weigh across asset classes:\n\n- **Bonds & FX**: The 10-year Treasury yield edged up 1 bp to 5.04% (30-year at 5.44%, 2-year unchanged at 4.85%). The U.S. dollar index climbed 0.33% to 106.41, pushing USD/JPY up 0.55% to 162.69.\n- **Commodities**: WTI crude fell 1.0% to $80.12 a barrel, while gold slid 1.1% to around $3,607 an ounce after briefly dipping below $3,600.\n- **Trump escalates Fed attack**: As traders debate the odds of another 25 bps rate hike at the Jan 27 meeting, President Donald Trump blasted the Federal Reserve on social media as America's \"biggest and most dangerous enemy\"—ahead of China or Russia—demanding the lowest interest rates in the world. Trump also claimed debt interest is the largest federal expense, though the Committee for a Responsible Federal Budget puts 2026 net interest at $1.1 trillion, third behind Social Security and Medicare."
+        },
+        "sources": [
+          {
+            "name": "Globicus",
+            "url": "https://globicus.com/daily-markets-2026-12-28/",
+            "lang": "en"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia",
+            "lang": "en"
+          },
+          {
+            "name": "ABC News",
+            "url": "https://abcnews.com/Business/trump-federal-reserve-biggest-dangerous-enemy-us/story?id=139219725",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "prysmian-acquires-tkh-optical-fibre-225m-eur",
+        "originalLang": "en",
+        "title": {
+          "zh": "意大利电缆巨头普睿司曼斥资2.25亿欧元全现金收购荷兰TKH光纤业务，加码超大规模数据中心供应",
+          "en": "Italy's Prysmian to acquire TKH Group's optical fibre business for €225 million in all-cash deal"
+        },
+        "summary": {
+          "zh": "意大利电缆制造商普睿司曼12月28日宣布以2.25亿欧元（约2.41亿美元）企业价值全现金收购荷兰TKH集团光纤业务，标的预计2026年营收1.26亿欧元，助力扩充面向全球超大规模云商的产能。",
+          "en": "Italian cablemaker Prysmian agreed on Dec 28 to buy Dutch tech firm TKH Group's optical fibre business in an all-cash deal valuing it at €225 million ($240.66M), bolstering its capacity to supply global AI hyperscalers."
+        },
+        "body": {
+          "zh": "据路透社与普睿司曼（Prysmian）12月28日公告，意大利电缆巨头普睿司曼已达成协议，以2.25亿欧元（约合2.4066亿美元）的企业价值，通过全现金交易收购荷兰科技企业TKH集团（TKH Group）的光纤业务及相关资产。\n\n- **财务规模**：普睿司曼披露，被收购的光纤业务预计2026年将实现1.26亿欧元营收与3300万欧元EBITDA（息税折旧摊销前利润），最终收购对价将在交割时按无现金/无负债及正常化营运资金基准确定。\n- **战略意图**：普睿司曼表示，此次并购将显著扩大其数字解决方案（Digital Solutions）板块的工业规模，增强面向全球超大规模云服务商（hyperscalers）及数据中心客户的光纤光缆供应能力。",
+          "en": "Italy's Prysmian agreed on Dec 28 to acquire the optical fibre business and associated assets of Dutch technology company TKH Group in an all-cash transaction at an enterprise value of €225 million ($240.66 million), Reuters and Prysmian reported.\n\n- **Deal metrics**: The acquired unit is projected to generate €126 million in revenue and €33 million in EBITDA in 2026, with the final purchase price subject to debt-free, cash-free, and normalized working-capital adjustments at closing.\n- **Strategic fit**: Prysmian said the deal adds industrial scale to its Digital Solutions division and strengthens its ability to supply global hyperscalers and data-center operators amid rising AI connectivity demand."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/technology/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-2026-12-28/",
+            "lang": "en"
+          },
+          {
+            "name": "Prysmian",
+            "url": "https://www.prysmian.com/en/media/press-releases/prysmian-to-acquire-tkh-groups-optical-fiber-activities-to-support-digital-solutions-growth",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "boj-december-opinions-further-rate-hikes-yen",
+        "originalLang": "en",
+        "title": {
+          "zh": "日本央行12月会议意见摘要出炉：有委员称距紧缩区间尚远、呼吁继续加息应对日元贬值通胀",
+          "en": "Bank of Japan December opinions highlight calls for further rate hikes amid weak-yen inflation risks"
+        },
+        "summary": {
+          "zh": "日本央行公布12月货币政策会议意见摘要，多名委员热议日元贬值带来的通胀传导风险，有委员强调政策利率距紧缩区间仍有相当距离、警告不宜推迟加息，另有委员呼吁视经济动能变化保持灵活。",
+          "en": "The Bank of Japan's December Summary of Opinions revealed debate over weak-yen inflation risks, with one board member warning against delaying rate hikes and noting policy remains well short of a tightening zone, while another urged flexibility if momentum shifts."
+        },
+        "body": {
+          "zh": "日本央行最新公布了12月货币政策会议的意见摘要（Summary of Opinions），清晰折射出委员会内部围绕日元持续走弱与加息节奏的博弈。周一纽约尾盘美元兑日元已升至162.69附近，逼近五个月低位。\n\n- **鹰派声音呼吁继续加息**：有委员指出，当前日本政策利率距离真正进入货币紧缩区间仍有“相当距离”，警告不宜推迟进一步加息，并重点讨论了日元疲软对国内物价的持续推升效应。\n- **保留灵活应对空间**：也有委员提醒，若日本经济动能出现转向，央行必须保持政策灵活性（包括必要时降息）。结合此前东京12月核心CPI同比升至3.1%创一年半新高，市场正密切评估日本央行2027年初的下一步加息窗口。",
+          "en": "The Bank of Japan published the Summary of Opinions from its December monetary policy meeting, underscoring active debate among policymakers over weak-yen inflation risks as USD/JPY climbed toward 162.69 on Monday.\n\n- **Hawkish push for further hikes**: One member warned against holding off on rate increases and noted that Japan's policy rate remains at a \"considerable distance\" from a genuinely tightening zone, while discussions highlighted how persistent yen depreciation is feeding through to domestic prices.\n- **Call for flexibility**: Another member stressed that the central bank must remain flexible—including cutting rates if economic momentum shifts. Combined with Tokyo's December core CPI jumping to 3.1%, markets are closely watching the BOJ's early-2027 tightening path."
+        },
+        "sources": [
+          {
+            "name": "Bank of Japan",
+            "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/",
+            "lang": "en"
+          },
+          {
+            "name": "Tankiji",
+            "url": "https://tankiji.com/en/japan-main-20261229-bank-of-japan-december-opinions-further-rate-hikes/",
+            "lang": "en"
+          },
+          {
+            "name": "Nippon.com",
+            "url": "https://www.nippon.com/en/articles/-/59617",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "china-draft-ai-law-first-reading-npc",
+        "originalLang": "zh",
+        "title": {
+          "zh": "《中华人民共和国人工智能法（草案）》首次提请全国人大常委会审议：共6章81条，确立分级分类与全生命周期安全治理",
+          "en": "China submits landmark draft Artificial Intelligence Law (81 articles) to top legislature for first review"
+        },
+        "summary": {
+          "zh": "《中华人民共和国人工智能法（草案）》12月28日提请十四届全国人大常委会第二十六次会议初次审议。草案共6章81条，统筹发展与安全，明确建立国家AI协调机制、分级分类监管与关键AI特别规定。",
+          "en": "China submitted its draft Artificial Intelligence Law (6 chapters, 81 articles) to the NPC Standing Committee for a first reading on Dec 28, establishing a national coordination mechanism, tiered regulation, full-lifecycle safety controls, and special rules for critical AI."
+        },
+        "body": {
+          "zh": "据新华社12月28日报道，《中华人民共和国人工智能法（草案）》已提请十四届全国人大常委会第二十六次会议初次审议。作为我国人工智能领域的基础性、综合性立法，草案共设6章81条，在为各行业应用发展预留制度空间的同时，系统框定了发展、治理与国际合作规则。\n\n草案主要围绕五大板块展开：\n\n- **总体要求与全生命周期安全**：坚持统筹发展和安全，明确国家建立人工智能协调机制，完善高效协同的创新体系，构建覆盖人工智能全生命周期的安全风险防治体系。\n- **促进创新与产业发展**：加强全链条创新能力建设和全要素生态培育，科学评估并应对AI对社会的影响，推动技术研发、应用推广与产业落地。\n- **分级分类与关键AI特别规定**：建立分级分类治理机制与动态适应监管体系，提出伦理准则与一般安全规定，并对“关键人工智能”的治理作出特别规定。\n- **国际合作与法律责任**：提出推动构建公正合理的全球AI规则体系，同时对不履行安全义务、造成安全风险或严重后果以及危害AI自身安全等行为明确法律责任。",
+          "en": "China's draft Artificial Intelligence Law was submitted to the 26th session of the 14th National People's Congress Standing Committee for its first reading on Dec 28, Xinhua and Reuters reported. Positioned as China's foundational, comprehensive AI statute, the 6-chapter, 81-article draft sets nationwide rules across development, governance, and international cooperation while leaving room for sector-specific adoption.\n\nKey pillars of the draft include:\n\n- **National coordination & full-lifecycle safety**: Balances development and security by establishing a national AI coordination mechanism and a safety risk-prevention system spanning the entire AI lifecycle.\n- **Innovation & ecosystem support**: Promotes full-chain R&D, factor-market ecosystem building, industry application, and scientific assessment of AI's societal impact.\n- **Tiered regulation & critical AI**: Introduces classified, risk-tiered oversight and dynamic regulatory adaptation, sets ethical and general safety baselines, and establishes special governance rules for \"critical AI\" systems.\n- **Global rules & legal liability**: Advocates broad international cooperation on fair global AI governance while specifying legal liabilities for failing safety duties, causing severe risks, or undermining AI system security."
+        },
+        "sources": [
+          {
+            "name": "新华社 / 光明网",
+            "url": "https://legal.gmw.cn/2026-12/28/content_39178387.htm",
+            "lang": "zh"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/",
+            "lang": "en"
+          },
+          {
+            "name": "中证网",
+            "url": "https://www.cs.com.cn/xwzx/01/2026/12/28/detail_2026122810062377.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-financial-law-draft-third-reading",
+        "originalLang": "zh",
+        "title": {
+          "zh": "金融法草案提请全国人大常委会三审：适当性管理前移至“推介”端，实行金融投资者分类保护",
+          "en": "China's draft Financial Law enters third reading, tightening marketing rules and tiered investor protection"
+        },
+        "summary": {
+          "zh": "定位于金融法律体系“1”的金融法草案12月28日提请全国人大常委会三次审议。三审稿将客户适当性管理从销售端前移至“推介”端，禁止误导欺诈营销，并明确金融机构对委托第三方服务依法担责。",
+          "en": "China's overarching draft Financial Law entered its third reading at the NPC Standing Committee on Dec 28, extending client suitability checks upstream to marketing and promotion, banning misleading sales, and holding institutions liable for third-party vendors."
+        },
+        "body": {
+          "zh": "据新华社与21世纪经济报道，金融法草案12月28日提请十四届全国人大常委会第二十六次会议进行三次审议。作为我国金融领域管总的基础性、综合性、统领性法律，金融法定位于金融法律体系中的“1”，此前已分别于2026年6月和11月完成一审和二审。\n\n此次三审稿在规范市场营销与强化投资者保护方面进一步细化：\n\n- **适当性管理关口前移**：明确“推介”金融产品和服务同样应当遵守客户适当性管理要求，将合规防线从“销售端”前移至“推介端”，严禁以误导、欺诈等方式营销，并要求市场参与主体“及时”履行信息披露义务。\n- **投资者分类保护**：明确根据金融消费者、投资者从事金融活动的经验、专业能力等因素，实行差异化、分类保护制度。\n- **压实第三方外包责任与服务实体**：规定金融机构委托第三方机构提供相关服务须严格设定选聘条件、订立书面合同，并依法对第三方行为承担责任；同时新增“加强对建设现代化产业体系的金融支持”等条款。",
+          "en": "China's draft Financial Law was submitted to the 14th NPC Standing Committee for its third reading on Dec 28, following earlier reviews in June and November 2026, Xinhua and 21st Century Business Herald reported. Positioned as the foundational \"No. 1\" overarching statute of China's financial legal framework, the third draft tightens consumer and investor protections.\n\n- **Suitability moved upstream**: Extends client suitability requirements from final sales to the promotion and marketing (\"推介\") of financial products and services, bans misleading or fraudulent marketing, and mandates timely information disclosure.\n- **Tiered investor protection**: Establishes differentiated protection regimes based on financial consumers' and investors' experience and professional capability.\n- **Third-party accountability & real-economy focus**: Requires financial institutions outsourcing services to set strict selection standards, sign written contracts, and bear legal responsibility for third-party conduct, while adding clauses strengthening financial support for modern industrial systems."
+        },
+        "sources": [
+          {
+            "name": "新华社 / 澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34800736",
+            "lang": "zh"
+          },
+          {
+            "name": "21世纪经济报道",
+            "url": "https://m.21jingji.com/article/20261228/herald/741e2f132c1625056e2fd96723ac4073.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "miit-jan-nov-2026-telecom-revenue-down-2-8-pct",
+        "originalLang": "zh",
+        "title": {
+          "zh": "工信部：2026年前11个月电信业务收入1.57万亿元同比降2.8%，不变价业务总量增7.1%、5G基站达530.6万个",
+          "en": "MIIT: China's Jan–Nov telecom revenue slips 2.8% YoY to 1.57 trillion yuan even as constant-price volume rises 7.1%"
+        },
+        "summary": {
+          "zh": "工信部12月28日公布前11个月通信业运行数据：电信业务收入累计1.57万亿元、同比降2.8%，按上年不变价计算的业务总量同比增7.1%，凸显“量增价降”压力；截至11月末全国5G基站达530.6万个。",
+          "en": "MIIT data released Dec 28 showed China's Jan–Nov telecom revenue fell 2.8% YoY to 1.57 trillion yuan while constant-price business volume rose 7.1%, underscoring pricing pressure even as 5G base stations reached 5.306 million."
+        },
+        "body": {
+          "zh": "12月28日，工业和信息化部运行监测协调局发布2026年前11个月通信业经济运行情况。数据显示，尽管网络基建与用户流量保持扩张，但运营商营收端仍面临“量增收降”的存量竞争压力。\n\n- **收入与业务量分化**：前11个月，全国电信业务收入累计完成1.57万亿元，同比下降2.8%；而按照上年不变价计算的电信业务总量同比增长7.1%。\n- **新型基建持续扩张**：截至11月末，全国5G基站总数达到530.6万个，比上年末净增46.8万个；5G、千兆宽带与物联网用户规模继续扩大，移动互联网接入流量保持较快增长。",
+          "en": "China's Ministry of Industry and Information Technology (MIIT) released Jan–Nov 2026 telecom sector figures on Dec 28, showing continued divergence between expanding usage and declining top-line revenue.\n\n- **Volume up, revenue down**: Cumulative telecom business revenue reached 1.57 trillion yuan in the first 11 months of 2026, down 2.8% year-on-year, even as telecom business volume measured at constant prior-year prices grew 7.1% YoY.\n- **Infrastructure buildout continues**: By the end of November, China's 5G base station count reached 5.306 million—a net addition of 468,000 from year-end 2025—alongside steady growth in 5G, gigabit broadband, IoT subscribers, and mobile data traffic."
+        },
+        "sources": [
+          {
+            "name": "工业和信息化部",
+            "url": "https://www.miit.gov.cn/gxsj/tjfx/txy/art/2026/art_f5bcf8c5bb73439f92238962bc3b33e5.html",
+            "lang": "zh"
+          },
+          {
+            "name": "观点网",
+            "url": "https://www.guandian.hk/article/20261228/10108357.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "openai-q4-revenue-growth-slows-ft",
+        "angle": {
+          "zh": "单季烧钱135亿美元与四季度失速：在2027年万亿美元IPO前夜，拆解OpenAI与Anthropic的商业化效率及算力资本开支天花板。",
+          "en": "Burning $13.5B a quarter as growth slows: comparing OpenAI and Anthropic's monetization efficiency and compute-capex burden ahead of 2027 IPOs."
+        }
+      },
+      {
+        "storyId": "china-draft-ai-law-first-reading-npc",
+        "angle": {
+          "zh": "中国《人工智能法（草案）》首次提请人大审议：从6章81条的“分级分类”与“关键AI特别规定”，看中美欧三地AI监管路线的最新分化。",
+          "en": "China's 81-article draft AI Law enters first reading: how its tiered oversight and 'critical AI' rules diverge from U.S. and EU regulatory tracks."
+        }
+      },
+      {
+        "storyId": "tencent-hunyuan-hy4-hypa-robot-agent",
+        "angle": {
+          "zh": "从写代码到控机械臂：腾讯混元Hypa复用编程智能体框架把机器人仿真成本砍半，通用数字智能体是否正在重塑具身智能路线？",
+          "en": "From writing code to moving robot arms: how Tencent's Hypa reuses coding-agent harnesses to halve simulation costs and reshape embodied AI."
+        }
+      }
+    ]
+  }
+}

@@ -394,5 +394,321 @@
         }
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "anthropic-claude-desktop-antifraud-test-ended",
+        "originalLang": "zh",
+        "title": {
+          "zh": "Anthropic承认Claude Desktop反欺诈检测测试，称未读取聊天内容并开始删除已收集数据",
+          "en": "Anthropic says it ended a Claude Desktop anti-fraud test and is deleting collected device data"
+        },
+        "summary": {
+          "zh": "Anthropic 12月29日称，12月15日至27日在不到10%的Claude Desktop个人账号上测试反欺诈检测，收集设备与网络信息，但未读取聊天或文档；测试已关闭，相关数据正在删除。",
+          "en": "Anthropic said on Dec 29 that an anti-fraud test ran on fewer than 10% of personal Claude Desktop accounts from Dec 15 to 27, collecting device and network details but not chats or documents. The test is off and the data is being deleted."
+        },
+        "body": {
+          "zh": "IT之家12月29日报道，Anthropic当天在官网发文，宣布已关闭此前在Claude Desktop开展的反欺诈检测测试，并开始删除测试期间收集的数据。\n\nAnthropic称，测试于2026年12月15日至27日运行，仅覆盖使用Claude Desktop的不到10%的Free、Pro、Max和Ultra个人账号。Team、Enterprise企业账号未受影响。公司表示，测试旨在识别批量创建虚假账号、转售账号等滥用行为，但也承认加入应用程序的代码访问范围超出实际测试所需。\n\n- **收集了什么**：设备标识符、硬件信息、操作系统版本、磁盘加密与杀毒软件状态、网络连接类型（包括是否使用代理），以及地区、时区、语言、是否远程访问、是否由企业或学校管理等。部分设备标识符经哈希后发送。\n- **没有收集什么**：Anthropic强调，检测没有读取聊天记录、文档内容，也没有收集键盘输入，且无法控制用户设备。测试不涉及Claude API、终端版Claude Code、Team和Enterprise账号。\n- **后续处理**：iOS、安卓版Claude此前也包含类似测试代码，现已关闭。桌面端稳定版20.3155.2已移除相关代码。用户无需申请删除，公司将自行处理，法律要求保留的少量数据除外。",
+          "en": "Anthropic said on its website on Dec 29 that it had shut down an anti-fraud detection test in Claude Desktop and had begun deleting data collected during the test, IT Home reported.\n\nThe company said the test ran from Dec 15 to Dec 27, 2026, and covered fewer than 10% of personal Free, Pro, Max and Ultra accounts using Claude Desktop. Team and Enterprise accounts were not affected. Anthropic said the test was meant to spot abuse such as mass creation of fake accounts and account resale, but acknowledged that code added to the app had broader access than the test required.\n\n- **What was collected**: device identifiers, hardware details, operating-system version, disk-encryption and antivirus status, network type including proxy use, plus region, time zone, language, remote-access status, and whether the computer was managed by a company or school. Some identifiers were hashed before sending.\n- **What was not collected**: Anthropic said the checks did not read chats or documents, did not collect keystrokes, and could not control users' devices. The test did not cover Claude API accounts, the Claude Code terminal, or Team and Enterprise accounts.\n- **What happens next**: Similar test code had also been in the iOS and Android Claude apps and has been turned off. Desktop stable version 20.3155.2 removed the code. Users do not need to request deletion; Anthropic said it will handle that itself, except for a small amount of data it is legally required to keep."
+        },
+        "sources": [
+          {
+            "name": "IT之家",
+            "url": "https://www.ithome.com/1/049/283.htm",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "openai-bsd-proofs-pass-88-outside-checks",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：OpenAI的BSD猜想形式化证明通过全部88项外部检查，但尚未证明陈述对应论文中的数学主张",
+          "en": "Update: OpenAI's BSD formal proofs pass all 88 outside checks"
+        },
+        "summary": {
+          "zh": "MIT数学家Andrew Sutherland 12月29日报告，OpenAI关于BSD猜想的Lean证明在加入两处补丁后通过全部88项外部检查。这些检查核对的是形式化陈述，并不证明它们等同于论文所宣称的数学结果。",
+          "en": "MIT mathematician Andrew Sutherland said on Dec 29 that OpenAI's Lean proofs on the Birch and Swinnerton-Dyer conjecture passed all 88 outside checks after two patches. The checks do not show the statements match the papers' claims."
+        },
+        "body": {
+          "zh": "这是对12月28日上午所记“OpenAI宣称AI证出完整BSD猜想”的后续。当时OpenAI发布8篇共2478页预印本及Lean代码，宣称模型给出了完整的Birch and Swinnerton-Dyer猜想证明。\n\n据Radixical 12月29日更新，MIT数学家Andrew Sutherland当天报告外部复核完成：在作者提供两处补丁后，九项挑战得以完成，全部88项外部检查通过，被检查的陈述本身没有改变。\n\n- **此前进展**：OpenAI 12月19日的版本只宣称两个秩相等。Sutherland对该批Lean证明的外部重放通过了全部48项检查。\n- **新主张更宽**：12月25日的8篇文稿把主张扩展到数域上的阿贝尔簇，包括有理数域上的每一条椭圆曲线，而不只是秩相等。\n- **检查的边界**：通过检查只说明形式化陈述在计算机复核中成立，并不确立这些陈述就是论文中的数学主张。克莱数学研究所称这项工作具有历史意义，但奖项仍取决于严格的人类理解，并要求符合条件的发表、经过两年以及数学界的广泛接受。",
+          "en": "This updates the Dec 28 morning item on OpenAI's claim that an AI system had produced a full proof of the Birch and Swinnerton-Dyer conjecture, released as eight preprints totaling 2,478 pages plus Lean code.\n\nRadixical, updated Dec 29, reported that MIT mathematician Andrew Sutherland said the outside replay was complete. After two author-supplied patches, nine of the challenges could be finished, and all 88 outside checks passed. The statements being checked stayed the same.\n\n- **Earlier check**: OpenAI's Dec 19 release had claimed only that the two ranks match. Sutherland's outside replay of those Lean proofs passed all 48 of its checks.\n- **A wider claim**: The eight manuscripts dated Dec 25 claim the full BSD formula for every abelian variety over a number field, including every elliptic curve over the rationals.\n- **What the checks do not show**: Passing them verifies the formal statements, not that those statements express the mathematics claimed in the papers. The Clay Mathematics Institute has called the work historic, but the prize still waits on rigorous human understanding, qualifying publication, two years, and broad acceptance among mathematicians."
+        },
+        "sources": [
+          {
+            "name": "Radixical",
+            "url": "https://radixical.com/openai-birch-swinnerton-dyer-rank",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "china-telecom-zte-6g-50g-fronthaul-trial",
+        "originalLang": "zh",
+        "title": {
+          "zh": "中国电信联合中兴完成面向6G的50Gb/s前传光模块试验，40公里传输零丢包",
+          "en": "China Telecom and ZTE finish a 6G 50Gb/s fronthaul trial, with zero packet loss over 40 km"
+        },
+        "summary": {
+          "zh": "中国电信研究院12月29日宣布，与中兴通讯用单通道50Gb/s光模块完成全球首次面向6G前传的40公里实时传输试验，在U6G频段验证大带宽、长距离承载，最远40公里零丢包。",
+          "en": "China Telecom Research Institute said on Dec 29 that it and ZTE completed what it called the world's first 40-km real-time 6G fronthaul trial using a single-channel 50Gb/s optical module, with zero packet loss at the longest distance."
+        },
+        "body": {
+          "zh": "IT之家12月29日报道，中国电信研究院宣布，与中兴通讯依托中国电信北京6G应用创新实验室，采用单通道50Gb/s光模块完成面向6G前传的40公里实时传输试验。\n\n研究院介绍，6G前传设备预计至少支持32流空分复用，前传带宽需求将大幅上升。在中低流量密度区域，单通道50Gb/s光模块可复用现有前传产业链，成本较低，但此前尚未经过端到端实测。\n\n- **试验设置**：选取U6G频段6725MHz至7125MHz共400MHz连续频谱，搭建端到端实时传输系统。\n- **业务承载**：400MHz载波的空口业务经该光模块承载后，单个测试终端下行速率超过10Gb/s（对应8层空分复用），上行超过1.4Gb/s（对应4层空分复用）。\n- **传输质量**：团队用光模块信噪比做链路监测，并在两类G.652光纤上构造极限色散链路。最远40公里仍零丢包、纠错后无误码。研究院称下一步将推进现网验证。",
+          "en": "China Telecom Research Institute said on Dec 29 that, with ZTE and using China Telecom's Beijing 6G application innovation lab, it completed a 40-kilometer real-time fronthaul transmission trial for 6G with a single-channel 50Gb/s optical module, IT Home reported.\n\nThe institute said 6G fronthaul equipment is expected to support at least 32-stream spatial multiplexing, sharply raising bandwidth needs. In areas of low to medium traffic density, a single-channel 50Gb/s module can reuse the existing fronthaul supply chain at lower cost, but that route had not previously been tested end to end.\n\n- **Setup**: The trial used 400 MHz of contiguous spectrum in the U6G band, from 6725 MHz to 7125 MHz, in an end-to-end real-time system.\n- **Service carriage**: After the air-interface service was carried over the module, one test terminal exceeded 10 Gb/s downlink, corresponding to 8-layer spatial multiplexing, and 1.4 Gb/s uplink, corresponding to 4 layers.\n- **Link quality**: The team monitored the link from the module's signal-to-noise ratio and built extreme-dispersion paths on two types of G.652 fiber. At up to 40 km the system still had zero packet loss and no errors after correction. The institute said it will next move toward live-network verification."
+        },
+        "sources": [
+          {
+            "name": "IT之家",
+            "url": "https://www.ithome.com/1/049/328.htm",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "democrats-war-powers-resolution-cuba-strikes",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：民主党称将于下周提出战争权力决议，禁止对古巴采取进一步军事行动",
+          "en": "Update: Democrats plan a war powers resolution next week to bar further action on Cuba"
+        },
+        "summary": {
+          "zh": "美军空袭古巴后，民主党人称政府通报未能证明存在直接或紧迫威胁。众议院民主党领袖杰弗里斯表示，民主党将于下周提出战争权力决议，禁止对古巴的军事敌对行动。",
+          "en": "After the U.S. strikes on Cuba, Democrats said an administration briefing did not show a direct or imminent threat. House Democratic leader Hakeem Jeffries said Democrats would introduce a war powers resolution next week to prohibit military hostilities against Cuba."
+        },
+        "body": {
+          "zh": "这是对古巴遭美军打击一事的后续。12月29日上午已记录古巴宣布与美国断交、要求安理会紧急开会，以及特朗普称美方“可能一路走到底”。新的进展是美国国会民主党准备用战争权力程序限制进一步行动。\n\nBBC报道，两党多名资深议员周一听取了政府对空袭的通报。民主党表示不满意，认为没有听到足以证明古巴构成威胁的证据。参议院少数党领袖舒默称，在一小时通话中，“没有一位政府官员能指出任何对美国或其利益的直接或紧迫威胁”。\n\n- **决议时间**：即将在明年1月民主党掌控众议院后出任领导职务的杰弗里斯说，民主党将于下周提出战争权力决议，禁止对古巴的军事敌对行动。舒默表示，国会拥有战争权力、军费控制权和强制作证的权力，“我们打算使用它们”。\n- **是否事先通报**：舒默等人称空袭前未获咨询。特朗普周一告诉记者“我们告诉了国会”。一名政府官员称“八人帮”曾获通知；即将卸任的共和党众议院议长约翰逊说，鲁比奥在打击开始前不久告知了他。\n- **外交层面**：巴西、加拿大和墨西哥外长12月28日发表联合声明，对局势表示深切担忧，呼吁克制与降级，避免进一步军事行动。安理会定于12月29日就古巴局势举行公开通报会；截至上海时间傍晚，本次简报未采用会议结果。",
+          "en": "This updates the Cuba story. Tuesday morning's edition recorded Cuba's decision to sever diplomatic ties with the United States, its request for an emergency UN Security Council meeting, and Trump's warning that Washington \"may go all the way.\" The new development is a Democratic push in Congress to limit further military action.\n\nThe BBC reported that senior members of both parties were briefed by the administration on Monday's strikes. Democrats said they were not given sufficient evidence of a Cuban threat. Senate Minority Leader Chuck Schumer said that \"in a one-hour call, no one from the Trump Administration could point to a shred of any direct or imminent threat to the US or our interests.\"\n\n- **The resolution**: Hakeem Jeffries, poised to lead the House when Democrats take control in January, said Democrats would introduce a war powers resolution next week that will \"prohibit military hostilities against Cuba.\" Schumer said Congress has war powers, control over military funding, and authority to compel testimony, and \"we intend to use them.\"\n- **Prior notice**: Schumer and other lawmakers said they were not consulted beforehand. Trump told reporters Monday, \"We told Congress and Congress has been seeing it.\" An administration official said the gang of eight was alerted. Outgoing Republican Speaker Mike Johnson said Marco Rubio informed him shortly before the strikes began.\n- **Diplomacy**: The foreign ministers of Brazil, Canada and Mexico said in a joint statement dated Dec 28 that they were deeply concerned and called for restraint, de-escalation and no further military action. The Security Council was scheduled to hold an open briefing on Cuba on Dec 29. This evening edition does not report an outcome of that meeting."
+        },
+        "sources": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
+            "lang": "en"
+          },
+          {
+            "name": "Global Affairs Canada",
+            "url": "https://www.canada.ca/en/global-affairs/news/2026/12/joint-statement-by-the-foreign-ministers-of-canada-brazil-and-mexico-on-the-situation-in-cuba.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "russia-overnight-169-drones-ukraine-dec29",
+        "originalLang": "en",
+        "thread": "ukraine-talks",
+        "title": {
+          "zh": "更新：俄军夜间向乌克兰发射169架无人机，防空击落或干扰130架，23处地点遇袭",
+          "en": "Update: Russia launches 169 drones at Ukraine overnight; 130 are downed or jammed"
+        },
+        "summary": {
+          "zh": "乌克兰空军12月29日称，俄军当夜发射169架攻击与诱饵无人机，防空部队击落或电子干扰其中130架，敌方空中武器击中全国23处地点。泽连斯基此前预警的大规模导弹袭击尚未在该通报中出现。",
+          "en": "Ukraine's Air Force said on Dec 29 that Russia launched 169 attack and decoy drones overnight, that air defenses shot down or jammed 130 of them, and that enemy aerial weapons hit 23 locations. The mass missile strike Zelenskiy had warned about was not part of this report."
+        },
+        "body": {
+          "zh": "这是对12月29日上午“泽连斯基预警俄军正筹备约70枚导弹大规模空袭”的后续。当天的实际打击，按乌克兰空军通报，仍是大规模无人机袭击，而不是那轮导弹打击。\n\n乌克兰新闻社The New Voice of Ukraine援引空军12月29日报告称，俄军在29日夜间从奥廖尔、米列罗沃和近卫军村方向，发射169架沙赫德类攻击无人机，其中包括129架喷气动力无人机，以及Gerbera无人机和Parodiya类诱饵无人机。\n\n- **拦截情况**：截至上午7:30的初步数据，防空部队击落或干扰130架，其中包括94架喷气动力无人机。当时空中仍有最多约10架攻击无人机，袭击仍在持续。\n- **受损范围**：军方称敌方空中武器击中23处地点，被击落无人机或其残骸坠落在另外14处。多个州发布了空袭警报，当局还报告了弹道导弹威胁。\n- **背景**：泽连斯基12月28日援引国防情报局称，俄方准备用约70枚导弹打击能源、供水和交通设施。乌总参谋部随后表示，大规模袭击预计在未来48小时内发生。",
+          "en": "This updates Tuesday morning's item in which Zelenskiy warned that Russia was preparing a mass strike of about 70 missiles. The overnight attack reported by Ukraine's Air Force on Dec 29 was a large drone barrage, not that missile strike.\n\nThe New Voice of Ukraine, citing the Air Force, said Russia attacked overnight into Dec 29 with 169 Shahed-type attack drones, including 129 jet-powered drones, plus Gerbera drones and Parodiya-type decoys, launched from the directions of Oryol, Millerovo and Gvardeyskoye.\n\n- **Interceptions**: Preliminary data as of 7:30 a.m. showed air defenses downed or jammed 130 drones, including 94 jet-powered ones. Up to about 10 attack drones were still airborne, and the attack was ongoing.\n- **Damage**: The military said enemy aerial weapons hit 23 sites, while downed drones or debris fell at 14 others. Air-raid alerts were declared in several oblasts, and authorities also reported a threat of ballistic missiles.\n- **Background**: On Dec 28 Zelenskiy, citing military intelligence, said Russia was preparing about 70 missiles aimed at energy, water and transport sites. Ukraine's General Staff later said the mass attack was expected within the next 48 hours."
+        },
+        "sources": [
+          {
+            "name": "The New Voice of Ukraine",
+            "url": "https://english.nv.ua/russian-war/drone-attack-on-ukraine-air-defense-downs-or-jams-130-of-169-russian-uavs-50671640.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "un-alarming-reports-eastern-sudan-gedaref",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：联合国称苏丹东部加达里夫州出现“令人警觉”的平民伤亡报告，跨境冲突风险上升",
+          "en": "Update: UN cites 'alarming' civilian casualty reports in eastern Sudan's Gedaref"
+        },
+        "summary": {
+          "zh": "联合国人道事务负责人汤姆·弗莱彻表示，收到苏丹东部加达里夫州平民伤亡、数千人逃离的“令人警觉”报告。当地已有超过5.5万名难民和15万名流离失所者面临战火风险。",
+          "en": "UN humanitarian chief Tom Fletcher said the UN had received 'alarming' reports of civilian casualties and thousands fleeing fighting in Sudan's eastern Gedaref state. More than 55,000 refugees and 150,000 displaced people already living there are at risk."
+        },
+        "body": {
+          "zh": "这是对12月26日下午“苏丹指责埃塞俄比亚借快速支援部队发动宣战式侵略”的后续。BBC报道，联合国对苏丹东部靠近埃塞俄比亚边境的战事升级表示担忧。\n\n联合国人道事务负责人汤姆·弗莱彻说，机构收到加达里夫州平民伤亡以及数千人逃离战斗的“令人警觉”报告。苏丹军方称，正在与从埃塞俄比亚进入苏丹的快速支援部队作战。苏丹周日召回驻埃塞俄比亚大使，此前已宣布邻国为“侵略国”；埃塞俄比亚否认相关指控。\n\n- **人道压力**：弗莱彻说，已生活在加达里夫的超过5.5万名难民和超过15万名流离失所者面临持续战斗的风险，东部人道响应“已被拉伸到崩溃边缘”。\n- **外溢担忧**：他警告存在“更广泛地区冲突的阴影”，并称敌对行动可能蔓延至埃塞俄比亚，令已面临冲突、粮食不安全和服务匮乏的社区更加不安。",
+          "en": "This updates the Dec 26 afternoon item in which Sudan accused Ethiopia of a war-like aggression carried out through the Rapid Support Forces. The BBC reported that the United Nations is concerned about escalating fighting in eastern Sudan near the Ethiopian border.\n\nUN humanitarian chief Tom Fletcher said his office had received \"alarming\" reports of civilian casualties and of thousands of people fleeing fighting in Gedaref state. Sudan's army says it is fighting RSF members who crossed into Sudan from Ethiopia. Sudan recalled its ambassador to Ethiopia on Sunday after declaring its neighbour an \"aggressor state.\" Ethiopia has denied the allegations.\n\n- **Humanitarian strain**: Fletcher said more than 55,000 refugees and over 150,000 displaced people already living in Gedaref were at risk, and that the humanitarian response in eastern Sudan was \"already stretched to breaking point.\"\n- **Spillover**: He warned of the \"spectre looming of a wider regional conflict\" and said a potential spillover into Ethiopia raised further concerns for communities already facing conflict, food insecurity and limited access to essential services."
+        },
+        "sources": [
+          {
+            "name": "BBC News",
+            "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "asia-chip-stocks-rebound-taiex-kospi-dec29",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "zh": "亚太芯片股周二反弹：台湾加权指数涨2.39%，韩国综合指数涨1.93%，港股涨幅收窄",
+          "en": "Asian chip stocks rebound: Taiex up 2.39%, Kospi up 1.93%, Hong Kong gain fades"
+        },
+        "summary": {
+          "zh": "12月29日，投资者回补此前因美国芯片出口限制而抛售的芯片股，台湾加权指数收涨2.39%，韩国综合指数涨1.93%，日经225涨1.35%。恒生指数收涨0.50%，早盘涨幅回吐过半。",
+          "en": "On Dec 29 investors bought back chip stocks sold over new U.S. export limits. Taiwan's Taiex closed up 2.39%, South Korea's Kospi rose 1.93% and the Nikkei 225 gained 1.35%. The Hang Seng rose 0.50% after giving up more than half of its early gain."
+        },
+        "body": {
+          "zh": "Asymmetry 12月29日亚洲收盘综述显示，芯片权重较高的台北和首尔领涨。报道称，投资者回补周一因新的美国出口限制而卖出的芯片股，古巴未对周一美国空袭作出报复也提供了支撑。\n\n- **主要指数**：台湾加权指数收于38774.44点，涨2.39%；韩国综合指数收于5238.44点，涨1.93%；日经225收于60755.81点，涨1.35%；东证指数涨1.02%。恒生指数收于22496.09点，涨0.50%；沪深300涨0.31%，上证指数涨0.25%。印度Sensex在报道时仍在交易，盘中跌0.83%。\n- **修复程度**：按收盘价计算，台湾加权指数收复了周一跌幅的五倍以上，并高于12月23日大跌前的收盘点位。日经收复周一跌幅的2.7倍，韩国综合指数收复93%，恒生指数只收复36%。\n- **个股**：台积电仅涨0.94%，联发科涨5.76%。台湾成交额5270亿新台币，略低于周一。",
+          "en": "Asymmetry's Dec 29 Asia close said chip-heavy Taipei and Seoul led gains as investors bought back chip stocks sold a day earlier over new U.S. export limits. Cuba's lack of retaliation for Monday's U.S. strike also helped. Hong Kong gave up more than half of its early gain.\n\n- **Major indexes**: The Taiex closed at 38,774.44, up 2.39%. The Kospi closed at 5,238.44, up 1.93%. The Nikkei 225 closed at 60,755.81, up 1.35%, and Topix rose 1.02%. The Hang Seng closed at 22,496.09, up 0.50%. The CSI 300 rose 0.31% and the Shanghai Composite rose 0.25%. India's Sensex was still trading and was down 0.83%.\n- **How much was recovered**: Measured from closing levels, the Taiex regained more than five times Monday's point loss and finished above its close before a 3.6% drop on Dec 23. The Nikkei regained 2.7 times its Monday loss, the Kospi recovered 93%, and the Hang Seng got back only 36%.\n- **Stocks**: TSMC rose just 0.94%, while MediaTek gained 5.76%. Taiwan turnover was NT$527 billion, slightly below Monday's."
+        },
+        "sources": [
+          {
+            "name": "Asymmetry",
+            "url": "https://asymmetry.news/asia-close-december-29-2026/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "mature-node-foundry-prices-up-20-percent-2027q1",
+        "originalLang": "zh",
+        "title": {
+          "zh": "台媒：成熟制程晶圆代工报价2027年一季度或上涨多达两成",
+          "en": "Taiwan media: mature-node foundry prices may rise by as much as 20% in the first quarter of 2027"
+        },
+        "summary": {
+          "zh": "《经济日报》报道，成熟制程晶圆代工报价将在2027年第一季度上涨多达两成。台积电、三星正压缩8英寸产能，AI服务器带动电源管理与功率半导体需求，8英寸产线利用率已接近九成。",
+          "en": "Taiwan's Economic Daily News reported that mature-node foundry prices will rise by as much as 20% in the first quarter of 2027. TSMC and Samsung are shrinking 8-inch capacity, AI servers are lifting demand for power chips, and 8-inch utilization is near 90%."
+        },
+        "body": {
+          "zh": "IT之家12月29日援引台媒《经济日报》报道，成熟制程晶圆代工报价将在2027年第一季度上涨多达两成。\n\n从供需看，晶圆代工两大巨头台积电、三星电子正逐步压缩8英寸产能，把精力集中于12英寸。人工智能产业持续扩张，尤其是高功耗服务器升级，带动电源管理芯片和功率半导体需求同步上升。报道还提到，大国政策变动引发供应链局部化，实际可利用的产能因此下滑。\n\n集邦咨询指出，全球十大晶圆代工企业的8英寸产线利用率在2026年回升10%，已接近九成，预计明年这部分产能供给仍将相当吃紧，涨价难以避免。",
+          "en": "IT Home on Dec 29 cited Taiwan's Economic Daily News as reporting that mature-node foundry prices will rise by as much as 20% in the first quarter of 2027.\n\nOn supply and demand, foundry leaders TSMC and Samsung Electronics are gradually cutting 8-inch capacity and concentrating on 12-inch lines. The AI buildout, especially upgrades of high-power servers, is lifting demand for power-management and power semiconductors. The report also said policy shifts among major economies are localizing supply chains and reducing usable capacity.\n\nTrendForce said 8-inch utilization at the world's top 10 foundries rose 10% in 2026 and is now close to 90%. It expects supply in that segment to remain tight next year, making price increases hard to avoid."
+        },
+        "sources": [
+          {
+            "name": "IT之家",
+            "url": "https://www.ithome.com/1/049/247.htm",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "jd-suqian-physical-ai-centers-nirvana-plan",
+        "originalLang": "zh",
+        "title": {
+          "zh": "京东在宿迁布局智能体、机器人、无人车、无人机四大运控中心，称“涅槃计划”要保住一线岗位",
+          "en": "JD.com adds four operations centers in Suqian to protect frontline jobs"
+        },
+        "summary": {
+          "zh": "京东12月29日宣布在江苏宿迁布局智能体、机器人、无人车、无人机四大全球运控中心。CEO许冉称，刘强东启动的“涅槃计划”旨在AI和机器人浪潮中尽量保住一线员工岗位，并已签约超过120所学校开展转训。",
+          "en": "JD.com said on Dec 29 that it is setting up global operations centers in Suqian for agents, robots, autonomous vehicles and drones. CEO Xu Ran said Richard Liu's Nirvana Plan aims to protect frontline jobs amid AI and robotics, with more than 120 schools signed for retraining."
+        },
+        "body": {
+          "zh": "IT之家12月29日报道，京东集团当天宣布在江苏宿迁布局智能体、机器人、无人车、无人机四大全球运控中心，与当地已有的全球客服中心、全球培训中心共同组成六大全球运营中心。\n\n京东集团CEO许冉表示，创始人刘强东今年在内部启动“涅槃计划”，根本目的是在AI、机器人浪潮中尽最大努力保住员工、尤其是一线员工的岗位。她说，京东已在全国签约超过120所学校，计划分批培训员工新技能，并计划建立80个机器人产业基地、10个培训认证中心，帮助一线员工学习机器人维修等技能。\n\n- **五年规划**：京东称未来五年将以JoyAI、具身智能和六大中心推进物理AI，完成超百亿次真实世界任务，采集超千万小时具身智能数据，并采购300万台机器人、100万台无人车及10万架无人机。\n- **就业口径**：公司称六大中心已带动超10万人就业，累计培训超百万人次，并直接创造近20个AI相关新岗位。",
+          "en": "JD.com said on Dec 29 that it is setting up four global operations centers in Suqian, Jiangsu, for agents, robots, autonomous vehicles and drones, IT Home reported. Together with the existing global customer-service and training centers there, they form six global operations centers.\n\nCEO Xu Ran said founder Richard Liu launched an internal \"Nirvana Plan\" this year, aimed at protecting employees, especially frontline staff, in the AI and robotics wave. She said JD has signed more than 120 schools nationwide to retrain staff in batches, and plans 80 robot industry bases and 10 training and certification centers to teach skills such as robot maintenance.\n\n- **Five-year plan**: JD said it will use JoyAI, embodied intelligence and the six centers to pursue physical AI, complete more than 10 billion real-world tasks, collect more than 10 million hours of embodied-intelligence data, and buy 3 million robots, 1 million autonomous vehicles and 100,000 drones.\n- **Jobs**: The company said the six centers have supported more than 100,000 jobs, trained more than 1 million people cumulatively, and directly created nearly 20 new AI-related roles."
+        },
+        "sources": [
+          {
+            "name": "IT之家",
+            "url": "https://www.ithome.com/1/049/324.htm",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "china-four-loan-interest-subsidies-extended-2027",
+        "originalLang": "zh",
+        "title": {
+          "zh": "六部门延续四类贷款贴息至2027年底，中央财政拟向国家融资担保基金增资100亿元",
+          "en": "China extends four loan-interest subsidies through 2027"
+        },
+        "summary": {
+          "zh": "财政部等六部门12月29日通知，将中小微企业、设备更新、服务业经营主体和个人消费贷款贴息延续至2027年12月31日，扩大经办机构和服务业支持范围，并拟向国家融资担保基金增资100亿元。",
+          "en": "Six agencies said on Dec 29 that interest subsidies for SME, equipment, service and consumer loans will run through Dec 31, 2027, with more lenders and sectors covered and 10 billion yuan planned for the national guarantee fund."
+        },
+        "body": {
+          "zh": "证券时报·人民财讯12月29日援引央视财经报道，财政部、国家发展改革委、工业和信息化部、商务部、中国人民银行、金融监管总局等多部门当天发布通知，延续并优化财政金融协同促内需政策。新安排自2027年1月1日起施行。\n\n- **延长期限**：中小微企业贷款贴息、设备更新贷款贴息、服务业经营主体贷款贴息、个人消费贷款贴息延续至2027年12月31日，到期后可视情研究延长。\n- **增加经办机构**：开展相关信贷业务的银行均可办理面向中小微企业和服务业经营主体的贴息；个人消费贷款贴息的经办范围扩大到银行、消费金融公司和汽车金融公司。\n- **拓展支持范围**：服务业经营主体贷款贴息在餐饮住宿、健康、养老、托育、家政、文化娱乐、旅游、体育、数字、绿色、零售等11类之外，纳入居民出行、居民住房、教育培训、互联网销售等生活性服务业。\n- **担保支持**：中央财政将向国家融资担保基金增加注资100亿元，用于向省级担保机构注资，优先支持促进就业创业、配套风险补偿、拓展业务和降低担保费率成效较好的机构。",
+          "en": "Securities Times, citing CCTV Finance, reported that the Ministry of Finance, the National Development and Reform Commission, the Ministry of Industry and Information Technology, the Ministry of Commerce, the People's Bank of China and the National Financial Regulatory Administration issued a notice on Dec 29 to extend and adjust fiscal-financial policies aimed at domestic demand. The changes take effect on Jan 1, 2027.\n\n- **Longer term**: Interest subsidies for loans to small and micro firms, equipment upgrades, service businesses and personal consumption will continue through Dec 31, 2027, and may be extended further.\n- **More lenders**: Banks that make the relevant loans may handle the business and service subsidies. Personal consumer-loan subsidies may also be handled by consumer-finance and auto-finance companies.\n- **Wider scope**: The service-business subsidy, already covering 11 consumer fields including catering, health, elderly care, childcare, housekeeping, culture, tourism, sports, digital, green and retail, will add resident travel, housing, education and training, and internet sales.\n- **Guarantees**: The central government will add 10 billion yuan to the national financing guarantee fund so it can inject capital into provincial guarantee institutions, prioritizing those with better results on jobs, risk sharing, business expansion and lower guarantee fees."
+        },
+        "sources": [
+          {
+            "name": "证券时报",
+            "url": "https://stcn.com/article/detail/4400216.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-space-launches-99-record-2026",
+        "originalLang": "zh",
+        "title": {
+          "zh": "国家航天局：2026年中国航天发射99次创历史新高，商业航天占三分之二",
+          "en": "China sets a record 99 space launches in 2026, two-thirds of them commercial"
+        },
+        "summary": {
+          "zh": "国家航天局12月29日说，2026年中国航天发射99次，再创历史新高，其中商业航天发射66次。全年完成11次海上发射，并实现重复使用运载火箭海上、陆地回收双突破。",
+          "en": "China's national space agency said on Dec 29 that the country carried out 99 launches in 2026, a record, including 66 commercial launches. It completed 11 sea launches and achieved both sea and land recovery of reusable rockets."
+        },
+        "body": {
+          "zh": "中新社12月29日报道，据国家航天局当天消息，2026年中国航天发射99次，发射次数再创新高。其中商业航天发射66次，占全年航天发射次数的三分之二。\n\n报道称，2026年中国实现重复使用运载火箭海上、陆地回收双突破，全年完成11次海上发射，形成陆地为主、海上为辅的发射格局。\n\n国家航天局局长单忠德表示，商业航天正从研发试验、飞行验证转向批量发射、规模组网。今年国家航天局继续完善商业航天法规、政策、许可准入、标准质量和安全监管体系，并向商业航天企业开放共享8类20项试验设备设施，共建共享7个公共试验与中试验证平台。他预计2027年中国航天发射次数将突破100次。",
+          "en": "China News Service reported on Dec 29, citing the China National Space Administration, that China carried out 99 space launches in 2026, another record. Commercial launches accounted for 66 of them, two-thirds of the year's total.\n\nThe report said China achieved both sea and land recovery of reusable launch vehicles in 2026 and completed 11 sea launches, forming a pattern led by land launches and supplemented by launches at sea.\n\nCNSA head Shan Zhongde said commercial spaceflight is shifting from research trials and flight verification toward batch launches and large-scale constellation deployment. This year the agency continued to build rules on commercial space law, policy, licensing, standards and safety oversight, and opened 20 facilities across eight categories to commercial firms, while jointly building seven public test and pilot platforms. He said launches are expected to exceed 100 in 2027."
+        },
+        "sources": [
+          {
+            "name": "中国新闻网",
+            "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756760.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-first-national-monoclonal-antibody-procurement",
+        "originalLang": "zh",
+        "title": {
+          "zh": "单抗类生物药首次全国集采在合肥开标，8个品种全部采购成功",
+          "en": "China opens its first national purchase of monoclonal antibody drugs"
+        },
+        "summary": {
+          "zh": "单抗类生物药首次全国集采12月29日在安徽合肥开标，8个注射剂品种全部采购成功。7000余家医药机构参与，需求量1460多万支，24家企业的45个产品拟中选，患者预计2027年6月底前用上中选药品。",
+          "en": "The first national volume purchase of monoclonal antibody drugs opened in Hefei on Dec 29, and all eight products were procured. Demand topped 14.6 million units, and selected drugs are expected to reach patients by the end of June 2027."
+        },
+        "body": {
+          "zh": "新华社合肥12月29日电，单抗类生物药首次全国集采当天在安徽合肥开标，8个单抗类注射剂品种全部采购成功。全国共7000余家医药机构参与，采购需求量1460多万支。25家企业的50个产品投标，24家企业的45个产品拟中选。\n\n纳入品种包括阿达木单抗、贝伐珠单抗、地舒单抗、利妥昔单抗、曲妥珠单抗、托珠单抗、英夫利西单抗等，治疗领域覆盖结直肠癌、肺癌、乳腺癌、慢性淋巴细胞白血病等重大疾病，以及类风湿关节炎、强直性脊柱炎、骨质疏松等需要长期用药的慢性病。预计患者可在2027年6月底前用上中选药品。",
+          "en": "Xinhua reported from Hefei on Dec 29 that China's first national centralized procurement of monoclonal antibody drugs opened that day, and all eight injectable products were successfully procured. More than 7,000 medical institutions participated, with demand of more than 14.6 million units. Fifty products from 25 companies were bid, and 45 products from 24 companies were proposed as winners.\n\nThe products include adalimumab, bevacizumab, denosumab, rituximab, trastuzumab, tocilizumab and infliximab. They are used for major diseases including colorectal, lung and breast cancer and chronic lymphocytic leukemia, and for chronic conditions that need long-term treatment, such as rheumatoid arthritis, ankylosing spondylitis and osteoporosis. Patients are expected to be able to use the selected drugs by the end of June 2027."
+        },
+        "sources": [
+          {
+            "name": "中国新闻网",
+            "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756763.shtml",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "anthropic-claude-desktop-antifraud-test-ended",
+        "angle": {
+          "zh": "反欺诈测试为何越界：从Claude Desktop收集设备指纹却未告知用户，看桌面AI客户端的隐私边界和账号风控。",
+          "en": "Why an anti-fraud test went too far: Claude Desktop collected device fingerprints, raising the privacy line for desktop AI clients."
+        }
+      },
+      {
+        "storyId": "china-four-loan-interest-subsidies-extended-2027",
+        "angle": {
+          "zh": "贴息延期一年：四类贷款贴息延至2027年底，加上100亿元担保基金注资，财政金融如何继续托住民营投资和居民消费。",
+          "en": "Subsidies extended by a year: how interest support through 2027 and a 10 billion yuan guarantee injection keep backing private investment and household spending."
+        }
+      },
+      {
+        "storyId": "democrats-war-powers-resolution-cuba-strikes",
+        "angle": {
+          "zh": "空袭之后的国会约束：民主党拟在下周提出战争权力决议，1月两院易手前后，美国对古巴动武还能走多远。",
+          "en": "Congress after the strikes: Democrats plan a war powers resolution next week, testing how far U.S. military action against Cuba can go as control of Congress changes in January."
+        }
+      }
+    ]
   }
 }

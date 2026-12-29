@@ -1,0 +1,375 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-30",
+  "lead": {
+    "zh": "谷歌证实Gemini 4两款模型代码被盗；安理会就美袭古巴交锋、俄乌即将换俘1400人；美股收跌；中国发布2027年“国补”与央企稳市新政。",
+    "en": "Google confirms Gemini 4 code theft; UN Security Council clashes over Cuba strikes as Russia and Ukraine set 1,400-POW swap; Wall Street slips; China unveils 2027 trade-in subsidies."
+  },
+  "am": {
+    "tech": [
+      {
+        "id": "google-gemini-4-code-stolen-breach",
+        "originalLang": "en",
+        "title": {
+          "zh": "谷歌证实黑客入侵测试环境窃取Gemini 4两款模型代码，美执法部门介入调查",
+          "en": "Google confirms hacker stole code from two Gemini 4 AI models in breach"
+        },
+        "summary": {
+          "zh": "谷歌12月29日披露，黑客于圣诞夜及圣诞节当天利用员工凭证漏洞侵入测试环境，窃取Gemini 4 Hydrogen与Carbon两款最新AI模型代码，美执法部门已介入调查。",
+          "en": "Google disclosed on Dec 29 that a hacker exploited an employee-credential vulnerability over Christmas to breach a testing environment and steal code from Gemini 4 Hydrogen and Carbon."
+        },
+        "body": {
+          "zh": "据《卫报》与路透社12月29日报道，谷歌当天发布安全公告称，一名攻击者在平安夜与圣诞节期间利用涉及员工凭证的漏洞，侵入托管其AI模型的测试环境，并复制了旗下最新两款前沿模型 **Gemini 4 Hydrogen** 与 **Gemini 4 Carbon** 的软件代码。\n\n- **调查进展**：谷歌未披露代码外泄的具体范围，但表示正配合美国执法部门追查攻击者身份；据媒体报道，美国联邦调查局（FBI）已介入调查。\n- **行业背景**：谷歌在公告中指出，此次事件发生在针对谷歌及其他AI公司模型代码的一系列渗透与窃取企图之中。安全界普遍担忧，新一代高能力AI工具正被用于大规模自动化漏洞探测与凭证攻击。\n- **市场影响**：消息引发外界对前沿大模型核心资产保护的关注，字母表（Alphabet）股价周二收跌逾1%。",
+          "en": "According to The Guardian and Reuters on Dec 29, Google disclosed that an attacker breached a testing environment hosting its AI models on Christmas Eve and Christmas Day by exploiting a vulnerability involving an employee credential, copying software code linked to two of its latest frontier models: **Gemini 4 Hydrogen** and **Gemini 4 Carbon**.\n\n- **Investigation**: Google did not detail the full scope of the theft, saying it is working with law enforcement to identify the attacker; reports indicate the FBI is investigating.\n- **Broader threat**: Google noted the breach occurred amid a wave of attempts to access or exfiltrate proprietary AI model code at both Google and rival labs.\n- **Market reaction**: Alphabet shares slipped more than 1% on Tuesday as investors weighed security risks around frontier AI intellectual property."
+        },
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "nvidia-ai-chip-dominance-google-meta-pressure",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "zh": "路透：黄仁勋风波未息叠加谷歌扩产，英伟达AI芯片掌控力出现松动",
+          "en": "Reuters: Nvidia's grip on AI chips loosens as Google ramps output and Meta leases TPUs"
+        },
+        "summary": {
+          "zh": "路透社援引知情人士称，谷歌预计明年在台积电等代工厂的AI芯片产量将基本追平英伟达，Meta亦签约租用Crux AI所持大部分2027年谷歌TPU产能，英伟达议价权受考验。",
+          "en": "Reuters reports Google expects its AI chip production at foundries like TSMC to roughly match Nvidia's next year, while Meta agreed to lease most of Crux AI's 2027 Google TPU capacity."
+        },
+        "body": {
+          "zh": "路透社12月29日报道，在黄仁勋闪电离任又重返英伟达CEO岗位一个月后，这家AI算力霸主正同时面临华盛顿政治风波与大客户加速“去英伟达化”的双重考验。\n\n- **谷歌扩产追平**：两名知情人士透露，正在对外扩大自研AI芯片销售的谷歌预计，明年其在台积电等晶圆代工厂的AI芯片产量将大致追平英伟达。\n- **Meta大单转向TPU**：另一名消息人士称，英伟达核心客户Meta近期已达成协议，将租用由谷歌与黑石支持的合资公司 **Crux AI** 所持有的大部分2027年谷歌张量处理单元（TPU）产能。\n- **格局变化**：长期以来，中小云厂商和科技巨头因担心触怒英伟达而失去芯片配额，不敢贸然转向竞品；随着黄仁勋个人争议与华盛顿监管压力升温，客户正获得更大的议价空间。",
+          "en": "A month after Jensen Huang's abrupt departure and return as Nvidia CEO, the chipmaker is facing growing competition from its largest customers alongside mounting political troubles in Washington, Reuters reported on Dec 29.\n\n- **Google production ramp**: Two people familiar with Google's plans said the company expects its AI chip output at contract foundries such as TSMC to roughly match Nvidia's next year as it expands external sales.\n- **Meta TPU deal**: Another source said Meta recently agreed to lease most of the 2027 Google TPU capacity held by **Crux AI**, a joint venture backed by Google and Blackstone.\n- **Shifting leverage**: Industry executives told Reuters that customers who once feared losing Nvidia allocation are now more willing to test alternatives, giving buyers greater bargaining power ahead of Huang's January CES appearance."
+        },
+        "sources": [
+          {
+            "name": "Reuters (via Yahoo Finance)",
+            "url": "https://ca.finance.yahoo.com/news/nvidias-grip-ai-market-loosens-170325386.html",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "us-house-ai-hearing-musk-altman-amodei-feb-9",
+        "originalLang": "en",
+        "title": {
+          "zh": "美国众议院定于2月9日举行AI监管听证会，马斯克、奥尔特曼等五大CEO将作证",
+          "en": "US House sets Feb 9 AI regulation hearing with Musk, Altman, Zuckerberg, Pichai and Amodei"
+        },
+        "summary": {
+          "zh": "候任美国众议院能源与商业委员会主席帕隆宣布，2月9日将召集OpenAI、Meta、谷歌、Anthropic与xAI五位掌门人出席听证会，推动制定具有约束力的AI监管护栏。",
+          "en": "Incoming House Energy and Commerce Chair Frank Pallone set a Feb 9 hearing with OpenAI, Meta, Google, Anthropic and xAI CEOs as Democrats prepare a push for enforceable AI rules."
+        },
+        "body": {
+          "zh": "据法新社与《卫报》12月29日报道，候任美国众议院能源与商业委员会主席、民主党人弗兰克·帕隆（Frank Pallone）宣布，将于2027年2月9日召开重磅AI听证会。\n\n- **五位证人名单**：OpenAI CEO萨姆·奥尔特曼（Sam Altman）、Meta CEO马克·扎克伯格（Mark Zuckerberg）、谷歌及字母表CEO桑达尔·皮查伊（Sundar Pichai）、Anthropic CEO达里奥·阿莫代伊（Dario Amodei），以及SpaceX与xAI掌门人埃隆·马斯克（Elon Musk）。\n- **监管方向**：这将是民主党重掌众议院后的首批重大科技立法考验之一。议员们正酝酿要求对前沿模型实施独立安全审计，并强化对消费者与劳动者的保护。\n- **表态**：帕隆称，美国公众希望国会为AI确立清晰且具强制执行力的“交通规则”。",
+          "en": "Incoming US House Energy and Commerce Committee Chair Frank Pallone announced on Dec 29 that five leading AI executives will testify on February 9, 2027, marking an early test of the incoming Democratic-controlled Congress's regulatory agenda.\n\n- **Witnesses**: Sam Altman (OpenAI), Mark Zuckerberg (Meta), Sundar Pichai (Alphabet/Google), Dario Amodei (Anthropic), and Elon Musk (SpaceX/xAI).\n- **Policy goals**: Lawmakers have proposed independent safety audits for advanced models alongside stronger protections for consumers and workers.\n- **Chair's statement**: Pallone said Americans want Congress to deliver \"strong, enforceable guardrails\" and expressed hope the companies would engage constructively."
+        },
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "unsc-cuba-us-clash-havana-strikes",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：安理会就美空袭古巴召开紧急会议，美古激烈交锋、英法未表态支持美方",
+          "en": "Update: US and Cuba clash at emergency UN Security Council meeting over Havana strikes"
+        },
+        "summary": {
+          "zh": "继古巴宣布与美断交后，联合国安理会12月29日召开紧急会议。古巴斥美军空袭为“懦夫式侵略”，美代表沃尔茨强硬辩护，英法等盟友拒绝支持美方军事行动。",
+          "en": "Following Cuba's diplomatic break, the UN Security Council met Tuesday in New York. Cuba called the US strikes 'cowardly aggression,' US envoy Mike Waltz defended them, and Britain and France declined to back the action."
+        },
+        "body": {
+          "zh": "继古巴12月29日早些时候宣布与美国断交并要求联合国安理会召开紧急会议后，安理会当天在纽约举行紧急磋商，美古双方展开激烈外交交锋。\n\n- **新进展**：古巴常驻联合国代表谴责美军对哈瓦那军事设施与海军造船厂的空袭是“懦夫式侵略”，严重危及地区与全球安全，呼吁安理会紧急制止美方进一步动武。\n- **美方辩护**：美国常驻联合国代表迈克·沃尔茨（Mike Waltz）在会上举起写有“90英里、几分钟即达（90 Miles. Minutes Away）”的展板，为美方先发制人打击古巴无人机与导弹项目辩护。\n- **盟友分歧**：路透社称，英国与法国在紧急会议上均拒绝支持美国动武，多国代表批评美方行径违反国际法，白宫正就下一步行动面临内外质疑。",
+          "en": "Following Cuba's decision to sever diplomatic ties with Washington, the UN Security Council convened an emergency session in New York on Dec 29, featuring sharp exchanges between US and Cuban envoys.\n\n- **What's new**: Cuba's UN representative condemned the overnight US airstrikes on Havana military sites and a naval shipyard as \"cowardly aggression\" endangering regional and global security, urging the council to prevent further attacks.\n- **US defense**: US envoy Mike Waltz defended the strikes while holding a visual board reading \"90 Miles. Minutes Away,\" arguing Cuba's drone and missile program posed a direct threat.\n- **Allied pushback**: Reuters reported that Britain and France declined to support the US strikes at the emergency meeting, while numerous delegations criticized the use of force as a violation of international law."
+        },
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/legal/government/trump-faces-mounting-questions-over-cuba-strikes-us-weighs-next-steps-2026-12-29/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "russia-ukraine-1400-pow-swap-dec-30-31",
+        "originalLang": "en",
+        "thread": "ukraine-talks",
+        "title": {
+          "zh": "更新：俄乌定于12月30日至31日各换俘700人，完成美方斡旋的3400人换俘协议",
+          "en": "Update: Russia and Ukraine to swap 1,400 POWs on Dec 30–31 to finish US-brokered deal"
+        },
+        "summary": {
+          "zh": "俄谈判代表梅金斯基确认，俄乌将于12月30日至31日各自释放700名战俘，完成美方斡旋的3400人规模换俘收官；但基辅30日凌晨再度遭到俄军空袭。",
+          "en": "Russian chief negotiator Vladimir Medinsky confirmed Russia and Ukraine will each release 700 POWs on Dec 30–31 to complete a 3,400-prisoner US-brokered swap, even as Russian strikes hit Kyiv early Dec 30."
+        },
+        "body": {
+          "zh": "据《莫斯科时报》与路透社12月29日报道，俄罗斯总统助理、首席谈判代表弗拉基米尔·梅金斯基（Vladimir Medinsky）及国家杜马议员萨拉利耶夫证实，俄乌双方将于12月30日至31日各自释放700名战俘，共计1400人。\n\n- **换俘全貌**：这是白宫特使贾里德·库什纳上周提出的“节前交换3400名战俘”计划的最后阶段；此前俄方已有1002名军人于12月15日至16日获释回国。\n- **谈判现状**：尽管换俘成为特朗普政府11月重启和平谈判以来唯一可见的实质成果，双方在停战核心条件上依然分歧悬殊。自2022年以来，双方已累计交换逾1.8万名军民被扣押人员。\n- **战事未歇**：就在换俘启动之际，路透社12月30日凌晨快讯称，俄军再度对基辅发动空袭并击中市内建筑，凸显年终短暂停火安排的脆弱性。",
+          "en": "Russian chief peace negotiator Vladimir Medinsky and State Duma lawmaker Shamsail Saraliyev confirmed on Dec 29 that Russia and Ukraine will each release 700 prisoners of war over Dec 30–31, totaling 1,400.\n\n- **Final phase**: The two-day release concludes a US-brokered 3,400-POW exchange sought by White House envoy Jared Kushner ahead of the holidays, following an earlier swap on Dec 15–16 that returned 1,002 Russian servicemen.\n- **Talks stalled elsewhere**: The prisoner swap remains the only tangible outcome of peace talks rebooted by Washington in November, with Moscow and Kyiv still far apart on terms to end the war.\n- **Ongoing strikes**: Even as the exchange approached, Reuters reported early Dec 30 that Russian air attacks again struck buildings in Kyiv."
+        },
+        "sources": [
+          {
+            "name": "The Moscow Times",
+            "url": "https://www.themoscowtimes.com/2026/12/29/russia-and-ukraine-to-complete-us-brokered-prisoner-swap-this-week-a812635",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/europe/russia-ukraine-exchange-1400-prisoners-war-december-30-31-2026-12-29/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "us-hormuz-total-control-iranian-sea-drone-destroyed",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "zh": "更新：特朗普称美军已“完全控制”霍尔木兹海峡，美军击毁疑布雷的伊朗无人艇",
+          "en": "Update: Trump claims 'total control' of Hormuz as US destroys Iranian sea drone"
+        },
+        "summary": {
+          "zh": "特朗普称美方已“完全控制”霍尔木兹海峡、伊朗正处“最后阶段”，但对伊港口海军封锁持续；美军中央司令部通报击毁一艘疑企图布雷的伊朗无人艇。",
+          "en": "Trump claimed the US has 'total control' of the Strait of Hormuz while keeping its naval blockade of Iranian ports in place; CENTCOM said US aircraft destroyed an Iranian sea drone suspected of laying mines."
+        },
+        "body": {
+          "zh": "据CNBC与英国《防务杂志》12月29日报道，美伊在霍尔木兹海峡的对峙在军事摩擦与外交喊话间持续拉锯。\n\n- **白宫表态**：特朗普在海湖庄园对记者宣称，美国已取得霍尔木兹海峡的“完全控制权”，目前运出的石油甚至高于开战前水平，并称伊朗处于“最后阶段”、美方“目前未与伊朗交战”，但美军对伊朗港口的海上封锁仍未解除。\n- **海上交火**：美国中央司令部（CENTCOM）29日公布视频并通报，美军战机于12月28日使用精确制导弹药击毁一艘由伊朗伊斯兰革命卫队从中部海岸发射、疑似企图在霍尔木兹海峡布设水雷的无人水面艇。\n- **伊方立场**：德黑兰方面敦促华盛顿证明其外交诚意，重申直接谈判取决于美方满足解除制裁与封锁等条件。",
+          "en": "Tensions in the Strait of Hormuz persisted on Dec 29 amid competing claims of control and fresh maritime intercepts, CNBC and UK Defence Journal reported.\n\n- **Trump's claim**: Speaking at Mar-a-Lago, President Donald Trump declared the US has \"total control\" of the Strait of Hormuz and said Iran is in its \"final period,\" adding the US is \"not fighting now with Iran\" even as the naval blockade of Iranian ports remains in effect.\n- **Sea drone strike**: US Central Command (CENTCOM) released footage showing a US military aircraft destroying an IRGC-launched uncrewed surface vessel on Dec 28 suspected of attempting to lay mines in the waterway.\n- **Tehran's terms**: Iran urged Washington to prove it is serious about diplomacy, reiterating that talks depend on the US meeting its conditions."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+            "lang": "en"
+          },
+          {
+            "name": "UK Defence Journal",
+            "url": "https://ukdefencejournal.org.uk/american-aircraft-blows-up-iranian-drone-boat-in-hormuz/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "wall-street-slips-tech-chips-oil-gold-fall-dec-29",
+        "originalLang": "zh",
+        "title": {
+          "zh": "美股周二全线收跌、半导体与中概股承压，美元走强压低油价与黄金",
+          "en": "Wall Street slips Tuesday as chipmakers and China ADRs fall; stronger dollar weighs on oil and gold"
+        },
+        "summary": {
+          "zh": "12月29日美股三大指数收跌，标普500跌0.34%报7393.40点，纳指跌0.61%；美光、Arm跌约4%，金龙指数跌3.79%；美元指数升至106.807，WTI原油与黄金双双收跌。",
+          "en": "US stocks closed lower on Dec 29, with the S&P 500 down 0.34% to 7,393.40 and Nasdaq off 0.61%. Micron and Arm fell ~4%, the Golden Dragon China Index dropped 3.79%, and oil and gold slid as the dollar hit 106.807."
+        },
+        "body": {
+          "zh": "当地时间12月29日，受AI监管与安全消息、美联储加息预期及年末获利回吐影响，美国股债汇商普遍承压，仅油气能源与稀土板块逆势走强。\n\n- **股市表现**：道指微跌0.05%，标普500指数跌0.34%至7393.40点，纳指跌0.61%。科技与芯片股领跌，美光科技跌超4%，Arm跌近4%，SK海力士跌超3%，Anthropic跌超2%，英伟达、谷歌、台积电、AMD均跌超1%。纳斯达克金龙中国指数收跌3.79%报5241.14点。\n- **汇市与大宗**：ICE美元指数涨0.38%报106.807点；WTI原油收跌1.20%报78.93美元/桶，布伦特原油跌0.87%报89.37美元/桶；COMEX黄金收跌1.3%报3556.2美元/盎司。\n- **利率预期**：CME“美联储观察”工具显示，市场预计美联储2027年1月加息25个基点的概率高达85%。",
+          "en": "US equities, crude oil, and precious metals closed lower on Dec 29 as investors digested AI oversight headlines, rising rate-hike expectations, and year-end caution, while energy and rare-earth stocks outperformed.\n\n- **Equities**: The Dow dipped 0.05%, the S&P 500 fell 0.34% to 7,393.40, and the Nasdaq slid 0.61%. Chip and memory shares led losses: Micron dropped over 4%, Arm fell nearly 4%, SK Hynix lost over 3%, Anthropic declined over 2%, and Nvidia and Alphabet slipped over 1%. The Nasdaq Golden Dragon China Index fell 3.79% to 5,241.14.\n- **Dollar & commodities**: The ICE Dollar Index rose 0.38% to 106.807, pressuring commodities. WTI crude fell 1.20% to $78.93/bbl, Brent eased 0.87% to $89.37/bbl, and COMEX gold dropped 1.3% to $3,556.2/oz.\n- **Fed bets**: CME FedWatch priced an 85% probability of a 25 bps Federal Reserve rate hike in January."
+        },
+        "sources": [
+          {
+            "name": "每日经济新闻",
+            "url": "https://www.mrjjxw.com/articles/2026-12-30/4690960.html",
+            "lang": "zh"
+          },
+          {
+            "name": "Morningstar / Dow Jones",
+            "url": "https://www.morningstar.com/news/dow-jones/202612294199/sp-500-falls-034-to-739340-data-talk",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "us-rare-earth-stocks-rally-china-chip-bill",
+        "originalLang": "en",
+        "title": {
+          "zh": "对华AI芯片禁令元旦生效在即，市场押注中方反制推高美国稀土与关键矿产股",
+          "en": "US rare earth and critical mineral stocks surge on China retaliation bets ahead of Jan 1 chip curb"
+        },
+        "summary": {
+          "zh": "随着美国限制对华出售AI芯片的法案将于1月1日生效，投资者押注北京可能收紧稀土出口反制，Critical Metals大涨19.4%，USA Rare Earth涨13.1%，关键矿产板块普涨。",
+          "en": "With the US AI chip export curb against China taking effect Jan 1, investors bet Beijing could restrict rare earths in retaliation, lifting Critical Metals 19.4% and USA Rare Earth 13.1%."
+        },
+        "body": {
+          "zh": "据Stock Analysis与Benzinga 12月29日报道，在特朗普表态将放行对华AI芯片出口限制法案于2027年1月1日生效后，美国稀土及关键矿产概念股迎来资金追捧。\n\n- **领涨个股**：Critical Metals（CRML）单日大涨19.4%，USA Rare Earth（USAR）上涨13.1%（自12月18日国会通过法案以来累涨逾35%），Energy Fuels（UUUU）涨5.8%，MP Materials（MP）收涨1.3%；锑与深海矿产股UAMY和TMC分别涨14%与18%。\n- **交易逻辑**：市场人士指出，稀土永磁材料广泛用于电动车、消费电子与军工装备，而中国掌控全球主导份额，投资者押注中美科技摩擦升级将抬高非中国供应链的战略溢价。\n- **风险提示**：分析师也提醒，部分中小矿企基本面仍偏脆弱，例如USA Rare Earth股价较6月高点仍低79%，本月早些时候还曾预警存在融资违约风险。",
+          "en": "US rare-earth and critical-mineral equities rallied sharply after President Trump signaled he will let the bill curbing AI chip sales to China become law on January 1, Stock Analysis and Benzinga reported on Dec 29.\n\n- **Top movers**: Critical Metals (CRML) surged 19.4%, USA Rare Earth (USAR) climbed 13.1% (up over 35% since Dec 18), Energy Fuels (UUUU) gained 5.8%, and MP Materials (MP) edged up 1.3%, while US Antimony (+14%) and TMC (+18%) also jumped.\n- **Market thesis**: Investors are betting Beijing could retaliate by tightening exports of rare earths essential for EVs, electronics, and defense magnets, boosting the scarcity premium of non-Chinese producers.\n- **Caveat**: Analysts noted speculative risks remain high—USAR is still 79% below its June peak and recently warned of a potential default on a $1.6B funding deal."
+        },
+        "sources": [
+          {
+            "name": "Stock Analysis",
+            "url": "https://stockanalysis.com/news/rare-earth-stocks-rise-chip-bill-china-retaliation/",
+            "lang": "en"
+          },
+          {
+            "name": "Benzinga",
+            "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64482777/usa-rare-earth-stock-climbs-whats-happening-tuesday",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "szse-chinext-market-making-rules-active-etfs",
+        "originalLang": "zh",
+        "title": {
+          "zh": "深交所发布创业板股票做市交易细则并施行，首批主动ETF机构持有占比升至45.5%",
+          "en": "SZSE launches ChiNext market-making rules as institutional share in active ETFs hits 45.5%"
+        },
+        "summary": {
+          "zh": "深交所12月29日发布并施行创业板股票做市交易业务细则，明确做市商须以自有资金专用账户开展报价；同时首批18只主动ETF上市首月机构持有份额占比由26.5%升至45.5%。",
+          "en": "SZSE issued and enacted ChiNext stock market-making rules on Dec 29 requiring proprietary funds and dedicated accounts, while institutional ownership in China's first 18 active ETFs jumped from 26.5% to 45.5% in month one."
+        },
+        "body": {
+          "zh": "据财联社12月30日早报披露，A股市场微观流动性建设与产品创新同步推进。\n\n- **创业板做市落地**：深交所12月29日发布《深圳证券交易所创业板股票做市交易业务细则》及配套业务指南，自发布之日起施行。细则要求做市商使用自有资金、通过做市专用证券账户开展业务，考核指标涵盖最大买卖价差、最小报价金额与报价参与率，双边回应报价业务暂不实施。\n- **主动ETF扩容在即**：首批18只主动ETF上市满月运行平稳，机构持有份额占比由上市初期的26.5%大幅攀升至45.5%，险资等中长期资金已分批进场。监管层正研究推出主动ETF联接基金及第二批主动ETF产品。",
+          "en": "China's onshore equity market rolled out new liquidity rules and saw rising institutional inflows into active ETFs, CLS reported on Dec 30.\n\n- **ChiNext market-making**: The Shenzhen Stock Exchange released and immediately enacted its ChiNext stock market-making rules on Dec 29. Market makers must use proprietary capital via dedicated accounts and meet maximum bid-ask spread, minimum quote size, and participation-rate benchmarks; two-way request-for-quote services are deferred for now.\n- **Active ETF traction**: Across China's first batch of 18 active ETFs, institutional ownership climbed from 26.5% at launch to 45.5% after one month as insurers and long-term funds entered. Regulators are studying feeder funds and a second batch of active ETFs."
+        },
+        "sources": [
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2576325",
+            "lang": "zh"
+          },
+          {
+            "name": "21财经",
+            "url": "https://m.21jingji.com/article/20261229/herald/2a15e08724cedbfa7a37b68660bdf751.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "china-2027-trade-in-subsidy-policy",
+        "originalLang": "zh",
+        "title": {
+          "zh": "两部门印发2027年“两新”国补政策：新能源车最高补2万元，纳入清洁机器人与适老改造",
+          "en": "China unveils 2027 trade-in subsidies: up to 20,000 yuan for NEVs, adding cleaning robots"
+        },
+        "summary": {
+          "zh": "国家发改委、财政部印发2027年大规模设备更新与消费品以旧换新通知，消费品补贴聚焦新能源车（最高2万元）、家庭安全节能适老改造及扫地擦窗机器人、北方煤改气壁挂炉三大类。",
+          "en": "NDRC and MOF issued China's 2027 equipment-upgrade and consumer trade-in policy, covering NEVs (up to 20,000 yuan), home safety/elderly upgrades plus cleaning robots, and northern gas boilers."
+        },
+        "body": {
+          "zh": "12月29日晚，经国务院同意，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2026〕1897号），明确2027年“国补”优化后的三大消费支持方向。\n\n- **新能源车替代**：报废旧车购置新能源乘用车或新能源皮卡补车价12%（上限2万元）；置换购置补8%（上限1.5万元）；个人新购补6%（上限1.3万元）。\n- **家庭安全适老与清洁机器人**：1级能效燃气灶具/热水器、1级水效卫浴及扫地、擦窗机器人均补贴售价15%（单件上限500元）；燃气报警器与自闭阀等安防配件补50%；扶手、淋浴椅等适老改造补30%（每人上限500元）。\n- **北方清洁取暖与设备更新**：北方“煤改气”用户更换燃气壁挂炉补30%（上限1800元，低保特困户补50%、上限3000元）；设备更新端新增住宅电梯更新与老旧小区加装电梯、二次供水设施改造及新能源公交电池更新等。",
+          "en": "China's National Development and Reform Commission (NDRC) and Ministry of Finance issued the 2027 large-scale equipment upgrade and consumer trade-in notice on Dec 29, refining national subsidies into three consumer categories.\n\n- **NEV incentives**: Individuals receive 12% (capped at 20,000 yuan) for scrapping an old vehicle to buy a new-energy passenger car or pickup, 8% (up to 15,000 yuan) for trade-ins, and 6% (up to 13,000 yuan) for new purchases.\n- **Home safety, elderly care & cleaning robots**: Level-1 gas stoves/water heaters, water-saving bathroom fixtures, and sweeping or window-cleaning robots get a 15% subsidy (capped at 500 yuan each). Gas leak alarms and safety valves receive 50%, while elderly handrails and shower chairs receive 30% (up to 500 yuan).\n- **Clean heating & equipment upgrades**: Northern coal-to-gas households replacing wall-hung gas boilers get 30% (up to 1,800 yuan, or 50% / 3,000 yuan for low-income families), alongside equipment upgrades for residential elevators, water supply systems, and electric city buses."
+        },
+        "sources": [
+          {
+            "name": "21财经（央视新闻）",
+            "url": "https://m.21jingji.com/article/20261229/herald/1828f067b3de8c8334e57a3b3d48abbd.html",
+            "lang": "zh"
+          },
+          {
+            "name": "中国政府网",
+            "url": "https://www.gov.cn/zhengce/202612/content_7089970.htm",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "sasac-central-soe-buybacks-market-stabilization",
+        "originalLang": "zh",
+        "title": {
+          "zh": "国务院国资委部署央企常态化稳市机制：加大回购增持力度并给予考核加分与容错免责",
+          "en": "SASAC backs regular central-SOE buybacks with KPI bonuses and safe-harbor rules"
+        },
+        "summary": {
+          "zh": "国资委12月29日明确，指导央企将股票回购注销作为长期投资者回报安排，鼓励中国诚通、中国国新等用足回购增持贷款，并将稳市成效纳入负责人考核加分且按规容错免责。",
+          "en": "SASAC said on Dec 29 it will guide central SOEs to make buybacks and cancellations a regular investor-return tool, back full use of buyback loans, reward executives in KPI scores, and grant safe-harbor exemptions."
+        },
+        "body": {
+          "zh": "12月29日，国务院国资委有关负责同志就健全中央企业常态化稳市机制答记者问，从资金工具、业绩考核与监管容错三方面释放明确政策信号。\n\n- **常态化回购增持**：国资委将指导中央企业把股票回购注销作为市值管理的重要工具和长期性、基础性投资者回报安排，并督导中国诚通、中国国新及具备条件的央企用好用足股票回购增持贷款。\n- **考核正向激励**：对稳市工作取得积极成效的企业，在央企负责人经营业绩考核中给予加分奖励；因稳市操作对经济效益、资产负债率等指标造成负面影响的，在考核评价中予以剔除。\n- **包容审慎容错**：明确在忠实勤勉、未牟私利的前提下，对回购增持可能产生的账面损失给予客观评价，落实“三个区分开来”，按规定程序容错免责。",
+          "en": "China's State-owned Assets Supervision and Administration Commission (SASAC) outlined a normalized market-stabilization mechanism for central state-owned enterprises on Dec 29.\n\n- **Regular buybacks**: SASAC will guide central SOEs to treat share buybacks and cancellations as a core market-cap management and long-term investor-return tool, urging China Chengtong, China Reform Holdings, and eligible SOEs to fully utilize stock buyback and re-lending loans.\n- **KPI incentives**: Executives achieving strong market-stabilization results will receive bonus points in performance evaluations, while any negative impact on profit or debt-to-asset metrics caused by stabilization efforts will be excluded from assessments.\n- **Safe-harbor protection**: Under the \"three distinctions\" principle, potential losses from diligent, non-self-dealing buybacks and stake increases will be evaluated objectively with formal exemption from liability."
+        },
+        "sources": [
+          {
+            "name": "21财经（新华社）",
+            "url": "https://m.21jingji.com/article/20261229/herald/0b310d6d36b800c688143d273164e27c.html",
+            "lang": "zh"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2576325",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "shanghai-20000-embodied-ai-robots-2028",
+        "originalLang": "zh",
+        "title": {
+          "zh": "上海发布“模塑申城”2.0方案：2028年推动2万台具身智能机器人实景应用",
+          "en": "Shanghai targets 20,000 embodied AI robots and 850B+ yuan AI industry by 2028"
+        },
+        "summary": {
+          "zh": "上海市政府办公厅12月29日印发“模塑申城”2.0实施方案，提出到2028年推动2万台具身智能机器人实景应用、AI产业规模超8500亿元，并加速L3/L4自动驾驶量产。",
+          "en": "Shanghai's municipal government unveiled its 'Model Shanghai' 2.0 plan on Dec 29, targeting 20,000 embodied AI robots in real-world use, an 850B+ yuan AI industry, and L3/L4 autonomous driving mass production by 2028."
+        },
+        "body": {
+          "zh": "上海市人民政府办公厅12月29日发布《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》，被视为2024年底“模塑申城”1.0的升级版，围绕16项重点任务勾勒未来三年AI产业路线图。\n\n- **核心量化目标**：到2028年，推动 **2万台具身智能机器人** 实景应用，多款新型智能终端出货量超千万台；重点领域智能体应用普及率达85%，培育100个以上标志性智能原生产品，孵化AI创新企业3000家以上，带动全市AI产业规模突破 **8500亿元人民币**。\n- **重点抓手**：方案提出构建智能体互联协议、应用商店与技能市场，研发端侧原生智能体操作系统以提升AI PC与AI手机市占率，并加快L3/L4级自动驾驶汽车在智能出租、重卡与公交场景的量产落地。",
+          "en": "The Shanghai Municipal Government General Office released its \"Model Shanghai\" 2.0 implementation plan on Dec 29, setting a three-year roadmap across 16 key tasks to accelerate the city's AI economy.\n\n- **2028 targets**: Deploy **20,000 embodied AI robots** in real-world scenarios, ship over 10 million next-generation smart terminals, reach 85% AI agent adoption in key industries, cultivate 100+ flagship AI-native products, incubate 3,000+ AI startups, and grow Shanghai's AI industry beyond **850 billion yuan**.\n- **Key initiatives**: Shanghai plans to build agent interconnection protocols and skill marketplaces, develop on-device native agent operating systems for AI PCs and smartphones, and accelerate mass production of L3/L4 autonomous vehicles across robotaxis, heavy trucks, and buses."
+        },
+        "sources": [
+          {
+            "name": "21财经（中国新闻社）",
+            "url": "https://m.21jingji.com/article/20261229/herald/5110e765d3613eb925fa70948f121f62.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "google-gemini-4-code-stolen-breach",
+        "angle": {
+          "zh": "前沿AI模型的护城河有多脆弱：一个员工凭证攻破测试环境，从Gemini 4代码失窃看AI实验室的网络安全攻防战。",
+          "en": "How fragile is a frontier AI moat? What the Christmas breach of Gemini 4 code reveals about credential security at top AI labs."
+        }
+      },
+      {
+        "storyId": "nvidia-ai-chip-dominance-google-meta-pressure",
+        "angle": {
+          "zh": "从“不敢得罪英伟达”到Meta大手笔租用谷歌TPU：大厂自研芯片产能追平后，AI算力定价权如何改写？",
+          "en": "From fearing Nvidia allocation cuts to Meta leasing Google TPUs: how custom silicon at TSMC scale is reshaping AI compute pricing power."
+        }
+      },
+      {
+        "storyId": "china-2027-trade-in-subsidy-policy",
+        "angle": {
+          "zh": "2027年“国补”风向大变：剔除常规大家电后，政策为何重仓新能源车、适老化改造与家庭清洁机器人？",
+          "en": "China's 2027 trade-in pivot: why subsidies are concentrating on NEVs, elderly home upgrades, and cleaning robots."
+        }
+      }
+    ]
+  }
+}

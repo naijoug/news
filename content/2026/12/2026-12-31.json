@@ -1,0 +1,359 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2026-12-31",
+  "lead": {
+    "zh": "美联储纪要放鹰拖累美股三连跌、道指失守五万点；华为年营收首破万亿元，反间谍法实施条例出台；Anthropic击退黑客入侵，韩国斥资逾九万亿韩元押注前沿AI。",
+    "en": "Hawkish Fed minutes sink Wall Street for a third day; Huawei tops 1 trillion yuan in 2026 revenue; Anthropic fends off hackers as South Korea backs a $6.76B frontier AI venture."
+  },
+  "am": {
+    "tech": [
+      {
+        "id": "anthropic-blocks-hacking-attempts-google-breach",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：路透独家称Anthropic在谷歌遭窃同期击退黑客入侵，未现代码或数据泄露",
+          "en": "Update: Anthropic fended off hacking attempts around time of Google AI breach, Reuters reports"
+        },
+        "summary": {
+          "zh": "据路透社援引知情人士报道，Anthropic在谷歌Gemini 4测试环境遭黑客入侵的同一时间段内也探测并阻断了类似入侵企图，目前没有迹象表明其源代码、模型权重或客户与员工数据受损。",
+          "en": "Reuters reports that Anthropic detected and blocked hacking attempts similar to Google's Gemini 4 breach around the same timeframe, with no sign its source code, model weights, or customer and employee data were compromised."
+        },
+        "body": {
+          "zh": "继谷歌证实黑客在12月24日至25日入侵其独立测试云环境并窃取Gemini 4 Hydrogen与Gemini 4 Carbon两款模型代码后，路透社12月30日独家披露，Anthropic在相近时间窗口内也遭遇了类似的网络入侵企图，并成功予以阻断。\n\n- **核心进展**：知情人士称，Anthropic尚未发现任何资产失窃迹象，源代码、模型与权重均未受影响，客户及员工数据亦未遭触及。\n- **溯源尚不明朗**：路透社称目前无法确认针对Anthropic与谷歌的攻击是否出自同一黑客组织。Anthropic尚未公开披露具体遇袭时间及拦截细节，美国网络安全和基础设施安全局（CISA）暂未回应置评请求，联邦调查局（FBI）拒绝置评。\n- **行业背景**：谷歌此前预警称，已监测到多起针对谷歌及其他AI公司访问、蒸馏或窃取模型代码的企图，凸显前沿AI实验室正成为高价值网络攻击目标。",
+          "en": "Following Google's disclosure that attackers breached a standalone cloud testing environment on Dec. 24–25 to steal code from Gemini 4 Hydrogen and Gemini 4 Carbon, Reuters exclusively reported on Dec. 30 that Anthropic detected and fended off similar intrusion attempts around the same time.\n\n- **What is new**: A person familiar with the matter said Anthropic has no indication anything was stolen; its source code, models, and model weights were unaffected, and customer and employee data were left untouched.\n- **Attribution unclear**: Reuters could not determine whether the same attacker targeted both companies. Anthropic has not publicly detailed when the attempts occurred or how they were stopped; CISA did not immediately respond to a comment request and the FBI declined to comment.\n- **Broader pressure**: Google previously warned it has observed multiple attempts to access, distill, or steal AI model code across the industry, underscoring heightened cybersecurity risks facing frontier AI labs."
+        },
+        "sources": [
+          {
+            "name": "SiliconANGLE",
+            "url": "https://siliconangle.com/2026/12/30/anthropic-reportedly-fends-off-intrusion-attempts-after-google-model-theft/",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "south-korea-9t-won-frontier-ai-company",
+        "originalLang": "en",
+        "title": {
+          "zh": "韩国批准至少9万亿韩元公私合营计划，组建本土前沿AI模型公司对标OpenAI",
+          "en": "South Korea approves at least $6.76B public-private venture to build frontier AI models"
+        },
+        "summary": {
+          "zh": "韩国政府12月30日批准投资至少9万亿韩元（约67.6亿美元）设立公私合营前沿AI模型企业，目标开发2万亿参数以上大模型并配备1万颗英伟达Vera Rubin GPU，力争追赶中美领先模型。",
+          "en": "South Korea approved a plan to invest at least 9 trillion won ($6.76 billion) in a public-private frontier AI developer targeting models of at least 2 trillion parameters and 10,000 Nvidia Vera Rubin GPUs."
+        },
+        "body": {
+          "zh": "韩国政府12月30日在部长级会议上正式批准前沿AI模型开发企业组建方案，计划到2030年由公共财政与民营财团共同出资至少9万亿韩元（约67.6亿美元），以弥补单一项目难以追赶中美头部模型的短板。\n\n- **出资与股权结构**：韩国政府将在2030年前投入4.64万亿韩元，民营财团需等额或超额配套（大企业牵头财团需出资6.97万亿韩元）。公共部门持股比例将低于30%，民营参与方持股至少70%。\n- **算力与技术门槛**：竞标财团须提交获取1万颗英伟达Vera Rubin GPU、训练数据及人才的方案，具备开发至少2万亿参数模型的能力；官方此前亦提出向10万亿参数级别发起挑战。\n- **时间表与管控**：财团申请截止日期为2027年3月31日，政府计划于7月宣布合资公司成立。最前沿模型将仅通过API提供而不公开权重，经安全验证的较小模型则向商用开源，同时限制公司总部与核心技术向海外转移。",
+          "en": "South Korea's government approved a ministerial plan on Dec. 30 to back a public-private frontier AI venture with at least 9 trillion won ($6.76 billion) through 2030, aiming to close the gap with leading U.S. and Chinese labs such as OpenAI and Anthropic.\n\n- **Funding and ownership**: The government will invest 4.64 trillion won by 2030, with private consortia required to match or exceed that sum (a large-company-led consortium must commit 6.97 trillion won). Public entities will hold under 30%, leaving private partners with at least 70%.\n- **Compute and model targets**: Bidding consortia must present plans to secure 10,000 Nvidia Vera Rubin GPUs, training data, and engineering talent capable of building models with at least 2 trillion parameters.\n- **Timeline and safeguards**: Applications are due March 31, with the venture's launch slated for announcement in July. Flagship models will be served via API without releasing weights, smaller safety-verified models will be open-sourced for commercial use, and overseas transfers of headquarters or core tech will be restricted."
+        },
+        "sources": [
+          {
+            "name": "The Korea Times",
+            "url": "https://www.koreatimes.co.kr/business/tech-science/20261230/korea-to-invest-at-least-676-bil-to-set-up-frontier-ai-model-developer",
+            "lang": "en"
+          },
+          {
+            "name": "SBS News",
+            "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008916951",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "us-chip-curbs-hit-thailand-sea-data-centers",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "zh": "更新：美对华芯片出口管制外溢东南亚，先进芯片断供迫使泰国拟与华盛顿谈判保数据中心投资",
+          "en": "Update: US AI chip curbs dry up supplies to Thailand, prompting talks to safeguard data centers"
+        },
+        "summary": {
+          "zh": "随着美国新一轮AI芯片出口管制法案落地前收紧漏洞，先进半导体厂商已暂停向泰国买家交付高端芯片，拖累当地数据中心投资前景；泰国政府正筹备与美方谈判并制定过渡措施以稳定投资者信心。",
+          "en": "As U.S. AI chip export restrictions tighten loopholes, chipmakers have suspended advanced chip deliveries to Thai buyers, prompting Bangkok to prepare talks with Washington and interim measures to protect data center investment."
+        },
+        "body": {
+          "zh": "美国旨在封堵对华先进AI芯片绕道出口的新法案尚未正式生效，其外溢冲击已迅速波及东南亚数据中心建设热潮。\n\n- **新进展**：据《联合早报》援引泰国《民族报》报道，泰国国家经济和社会发展委员会（NESDC）秘书长兼数据中心政策委员会秘书达努查（Danucha Pichayanan）透露，先进半导体制造商在美方最新出口管制法案生效前便已停止履行泰国买家的先进芯片订单，给泰国拟建数据中心与AI投资项目带来直接打击。\n- **政策应对**：泰国数据中心政策委员会正准备召开会议制定临时缓冲措施，同时筹备与美国政府展开进一步谈判，力求化解芯片断供危机、恢复投资者信心并推动项目复工。\n- **区域波及**：香港经济日报亦报道称，美方严堵中资通过东南亚租用算力的渠道，已引发东南亚部分数据中心折价求售，并令台湾AI服务器供应链面临存货积压压力。",
+          "en": "Even before the latest U.S. AI chip export control legislation takes effect, its efforts to close transshipment and cloud-rental loopholes are already reverberating across Southeast Asia's data center boom.\n\n- **What is new**: According to Lianhe Zaobao citing The Nation, Danucha Pichayanan—secretary-general of Thailand's National Economic and Social Development Council (NESDC) and secretary of its Data Centre Policy Committee—said advanced semiconductor manufacturers had already stopped filling orders for Thai buyers, dealing a blow to prospective data center and AI investments.\n- **Bangkok's response**: Thailand's Data Centre Policy Committee is preparing interim measures to cushion the shock while laying the groundwork for further talks with Washington to resolve the supply halt and restore investor confidence.\n- **Regional ripple**: HKET also reported that tighter U.S. curbs on Chinese firms renting overseas compute have triggered discounted sell-offs at some Southeast Asian data centers and raised inventory pressures across Taiwan's AI server supply chain."
+        },
+        "sources": [
+          {
+            "name": "Lianhe Zaobao",
+            "url": "https://www.zaobao.com.sg/en/news/sea/thailand-plans-talks-us-safeguard-data-centre-investment-advanced-chip-supplies-dry",
+            "lang": "en"
+          },
+          {
+            "name": "HKET",
+            "url": "https://inews.hket.com/article/4248522/us-chip-controls-sea-data-center-selloff-taiwan-ai-servers",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "russia-ukraine-swap-700-pows-plan-jan-7-exchange",
+        "originalLang": "en",
+        "thread": "ukraine-talks",
+        "title": {
+          "zh": "更新：俄乌在白俄罗斯先行各换350名战俘，乌方称拟于1月7日前后再换1000人",
+          "en": "Update: Russia and Ukraine swap 350 POWs each in Belarus, Kyiv flags another 1,000-person swap"
+        },
+        "summary": {
+          "zh": "在美国与阿联酋斡旋下，俄乌12月30日在白俄罗斯完成新一轮两日换俘的首批交接，双方各释放350名战俘；乌执政党议会党团领袖称双方计划于1月7日前后再各换500人，使总换俘人数升至4400人。",
+          "en": "Russia and Ukraine exchanged 350 prisoners of war each in Belarus on Wednesday under U.S. and UAE mediation, while a senior Ukrainian lawmaker said another 500-for-500 swap is planned around Jan. 7."
+        },
+        "body": {
+          "zh": "在俄乌双方前一日夜间互射远程武器之后、短暂新年停火生效前夕，两国于12月30日正式启动为期两天的战俘交换行动。\n\n- **首批交接落地**：俄罗斯国防部称，此次在白俄罗斯境内进行的换俘行动由美国与阿联酋共同协助斡旋，俄乌双方周三各交接350名战俘；乌克兰总统泽连斯基证实已有350名乌军士兵回国。其余批次预计于周四继续在白俄罗斯完成，以收官本月早些时候启动、总额逾3400人的换俘协议。\n- **新增换俘计划**：乌克兰执政党人民公仆党议会党团领袖阿拉哈米亚（Davyd Arakhamia）周三披露，俄乌计划在1月7日前后再进行一次各500人的换俘，届时本轮累计换俘总数将升至4400人（双方各2200人）。俄方官员尚未证实这一新计划。\n- **人道议题进展**：阿拉哈米亚还称，双方已就家庭团聚问题达成原则性协议，明年将围绕该议题展开“非常积极的工作”。",
+          "en": "Hours after overnight long-range strikes and ahead of a brief holiday ceasefire, Russia and Ukraine began their two-day prisoner-of-war exchange in Belarus on Dec. 30.\n\n- **First tranche completed**: Russia's Defense Ministry said the United States and the United Arab Emirates helped broker the exchange of 350 POWs from each side on Wednesday, and Ukrainian President Volodymyr Zelenskyy confirmed 350 Ukrainian soldiers returned home. Additional swaps are expected Thursday to complete this month's 3,400-plus prisoner exchange.\n- **Further swap flagged**: Davyd Arakhamia, parliamentary head of Ukraine's governing party, said Wednesday that another 500-for-500 swap is planned for around Jan. 7, which would lift the total exchanged to 4,400 (2,200 per side). Russian officials have not confirmed the new plan.\n- **Family reunification**: Arakhamia added that Kyiv and Moscow reached an agreement in principle on family reunification issues, with active work expected in the new year."
+        },
+        "sources": [
+          {
+            "name": "PBS News (AP)",
+            "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "houthis-claim-attacks-saudi-sites-aramco-jazan-tanker",
+        "originalLang": "en",
+        "title": {
+          "zh": "胡塞武装宣称袭击沙特四处目标，数小时前沙特阿美吉赞炼油厂一艘油轮遇袭",
+          "en": "Houthis claim attacks on four Saudi sites hours after tanker struck at Aramco Jazan refinery"
+        },
+        "summary": {
+          "zh": "英国海上贸易行动办公室称一艘停靠在沙特阿美红海沿岸吉赞炼油厂的油轮周三遭不明抛射物击中、船员安全；数小时后也门胡塞武装宣称袭击了沙特两座港口、艾卜哈机场及利雅得一座发电站。",
+          "en": "Yemen's Iran-aligned Houthis claimed attacks on four Saudi sites—including two ports, Abha airport, and a Riyadh power station—hours after UKMTO reported a tanker was struck at Saudi Aramco's Jazan refinery."
+        },
+        "body": {
+          "zh": "美以对伊朗战事引发的地区外溢冲突12月30日进一步波及红海与沙特能源基础设施。\n\n- **吉赞炼油厂油轮遇袭**：英国海军下属的英国海上贸易行动办公室（UKMTO）通报，格林威治时间周三01:46，一艘位于沙特靠近也门边境红海沿岸、日加工能力达40万桶原油的沙特阿美吉赞（Jazan）炼油厂的油轮遭不明抛射物击中。UKMTO称船员均安全，暂未发现环境污染影响。\n- **胡塞武装宣称扩大打击**：数小时后，获伊朗支持的也门胡塞武装宣称对沙特境内四处目标发动袭击，包括两座港口、艾卜哈（Abha）机场以及首都利雅得的一座发电站。沙特政府媒体办公室尚未就UKMTO通报或胡塞声明作出即时确认。\n- **冲突背景**：沙特与胡塞武装在维持四年相对平静后于今年7月重燃战火，作为今年2月美以打击伊朗所引发战争的地区外溢，双方跨境空袭与能源设施遇袭持续搅动全球能源市场。",
+          "en": "Spillover from the U.S.-Israel war with Iran reached Saudi Red Sea energy infrastructure on Dec. 30, with Yemen's Iran-aligned Houthis claiming a wave of cross-border strikes.\n\n- **Jazan tanker hit**: The British navy-affiliated United Kingdom Maritime Trade Operations (UKMTO) reported that an unidentified projectile struck a tanker at 01:46 GMT Wednesday at Saudi Aramco's 400,000-barrel-per-day Jazan refinery near the Yemeni border. The crew was safe and no environmental impact was identified.\n- **Houthi claims**: Hours later, the Houthis said they attacked four sites in Saudi Arabia—two ports, Abha airport, and a power station in Riyadh. Saudi authorities did not immediately confirm the claims or comment on the UKMTO report.\n- **Regional spillover**: Fighting between Riyadh and the Houthis resumed in July after four years of relative calm, driven by the broader Middle East conflict that erupted when the U.S. and Israel attacked Iran in February."
+        },
+        "sources": [
+          {
+            "name": "Reuters (via Yahoo News)",
+            "url": "https://www.yahoo.com/news/world/articles/saudi-civil-defence-lifts-danger-030342183.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "trump-notifies-congress-cuba-strikes-havana-crackdown",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：特朗普正式通报国会对古巴空袭系“有限且有节制”，人权组织称古巴加强打压异见人士",
+          "en": "Update: Trump formally notifies Congress of Cuba strikes as rights groups warn of Havana crackdown"
+        },
+        "summary": {
+          "zh": "美联社12月30日报道，特朗普已正式致函国会通报对哈瓦那海军造船厂的空袭，称行动“有限、有节制且旨在减少平民伤亡”；另据消息称国务卿鲁比奥在空袭后曾与劳尔·卡斯特罗之孙通话，而人权组织称古巴当局正拘押与监控异见人士。",
+          "en": "President Trump formally notified Congress that U.S. airstrikes on a Havana naval shipyard were 'limited, measured, planned,' as AP reported Secretary of State Marco Rubio spoke with Raúl Castro's grandson and rights groups warned of a crackdown inside Cuba."
+        },
+        "body": {
+          "zh": "美军周一夜间空袭哈瓦那军事设施后，华盛顿与哈瓦那12月30日均出现新动向。\n\n- **白宫正式通报国会**：在周二致爱荷华州共和党参议员查克·格拉斯利（Chuck Grassley）的正式函件中，特朗普将美军空袭哈瓦那海军造船厂定性为“有限、有节制、有计划”的行动，称其执行方式旨在最大限度减少平民伤亡，并符合保护美国海外利益与国家安全的职责。\n- **美古幕后接触细节曝光**：一名知情人士向美联社透露，周一空袭发生后，美国国务卿鲁比奥曾与古巴前领导人劳尔·卡斯特罗的孙子劳尔·吉列尔莫·罗德里格斯·卡斯特罗（Raúl Guillermo Rodríguez Castro）通电话。\n- **古巴国内收紧管控**：包括Justicia 11J在内的人权组织向美联社表示，空袭之后古巴政府加大了对活动人士、记者及异见人士的威慑，采取拘押、监控及包围住所等手段，并告知被拘人员“战时局势要求更严格的执法”，引发外界对更大规模逮捕潮的担忧。",
+          "en": "New diplomatic and domestic fallout emerged on Dec. 30 following Monday's U.S. airstrikes on military facilities in Havana.\n\n- **Congressional notification**: In a formal letter sent Tuesday to Sen. Chuck Grassley (R-Iowa), President Donald Trump called the strikes on a Havana naval shipyard \"limited, measured, planned, and executed in a manner designed to minimize civilian casualties,\" saying the action served U.S. national security.\n- **Backchannel contact**: A person familiar with the situation told the Associated Press that Secretary of State Marco Rubio spoke by phone after Monday's operation with Raúl Guillermo Rodríguez Castro, grandson of former Cuban leader Raúl Castro.\n- **Domestic crackdown warning**: Rights groups, including Justicia 11J, told AP that Cuban authorities have detained, surveilled, and encircled the homes of activists, journalists, and dissidents since the strikes, telling detainees that the island's \"wartime situation\" demands stricter enforcement."
+        },
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://www.nvdaily.com/associated_press_national/ap-news-summary-at-2-21-p-m-est/article_5e7baea0-7630-5136-8585-a84f90493c4e.html",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "fed-december-minutes-hawkish-2027-rate-hikes",
+        "originalLang": "en",
+        "title": {
+          "zh": "美联储12月会议纪要释放强硬鹰派信号：几乎所有官员支持2027年继续加息，不排除50基点大幅加息",
+          "en": "Fed December minutes show strong lean to more 2027 rate hikes, with 50 bps moves on the table"
+        },
+        "summary": {
+          "zh": "美联储12月30日公布的12月8日至9日会议纪要显示，“几乎所有与会官员”均认为在基准前景下有必要于2027年进一步加息；部分官员认为若通胀未能向2%回落，明年可能需采取超过25个基点的大幅加息。",
+          "en": "Minutes from the Fed's Dec. 8–9 meeting released Wednesday showed 'almost all participants' expect further rate hikes in 2027 under baseline outlooks, with a couple warning hikes larger than 25 bps could be needed if inflation stalls."
+        },
+        "body": {
+          "zh": "美联储于美东时间12月30日下午公布12月8日至9日政策会议纪要，整体基调显著偏鹰，强化了市场对2027年货币政策持续收紧的预期。\n\n- **普遍支持继续加息**：在12月会议将联邦基金利率目标区间上调25个基点至4.00%–4.25%后，纪要显示“几乎所有与会者”均判断在各自基准经济前景下进一步提高利率区间可能是合适的，多名官员指出经济预测摘要（SEP）有助于向市场传递政策需渐进收紧的信号。12月点阵图已指向2027年再加息两至三次。\n- **大幅加息摆上桌面**：纪要披露，有数名官员在12月会议上就认为加息50个基点具有“合理性”，最终才同意先加25个基点；还有两名官员认为，若2027年通胀未能展现令人信服地向2%目标回落的进展，幅度超过25个基点的加息可能变得合适。\n- **通胀担忧升温**：官员们预计尽管总体通胀有所回落，核心通胀仍将维持高位，令美联储在2027年面临更高的抗通胀紧迫感。",
+          "en": "Minutes of the Federal Reserve's Dec. 8–9 policy meeting, released Wednesday afternoon, underscored a markedly hawkish consensus heading into 2027.\n\n- **Broad backing for more hikes**: After raising the federal funds target range by 25 basis points to 4.00%–4.25% in December, \"almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate under their baseline outlooks.\" The December dot plot already penciled in two to three hikes in 2027.\n- **Jumbo hikes on the table**: Several officials saw \"merit\" in a 50-basis-point hike even at the December meeting before settling on 25 bps, and a couple judged that increases larger than 25 bps could become appropriate in 2027 if inflation fails to show convincing progress toward 2%.\n- **Persistent core inflation**: Policymakers noted heightened inflation concern, expecting core inflation to stay elevated even as headline readings ease."
+        },
+        "sources": [
+          {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/economy/article/fed-officials-see-gradual-rate-hikes-but-jumbo-hikes-are-on-the-table-for-2027-195613350.html",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "wall-street-drops-third-day-dow-below-50000-dec-30",
+        "originalLang": "en",
+        "title": {
+          "zh": "鹰派纪要重挫美股三连跌：道指跌近500点失守五万关口，标普收跌0.84%、小盘股跌逾1.5%",
+          "en": "Wall Street falls for third straight day on Fed minutes; Dow slips below 50,000, S&P down 0.84%"
+        },
+        "summary": {
+          "zh": "受美联储鹰派会议纪要冲击，美股12月30日全线收跌并录得三连阴：标普500指数跌0.84%报7331.44点，道指下挫493.43点失守50000点关口，纳指跌0.83%，罗素2000小盘股跌1.53%，美元走强压制日元。",
+          "en": "U.S. stocks fell for a third straight session Wednesday after hawkish Fed minutes: the S&P 500 dropped 0.84% to 7,331.44, the Dow lost 493.43 points to close below 50,000, the Nasdaq fell 0.83%, and the Russell 2000 slid 1.53%."
+        },
+        "body": {
+          "zh": "美联储12月会议纪要周三下午落地后，美股市场卖压迅速扩大，芯片股与利率敏感板块领跌，主要股指全线录得连续第三个交易日下跌。\n\n- **主要指数表现**：截至美东时间12月30日收盘，标普500指数下跌0.84%，报7331.44点；道琼斯工业平均指数大跌493.43点（跌幅0.98%），收报49962.51点，再度失守50000点整数关口；纳斯达克综合指数跌0.83%，报24729.82点；对利率更敏感的罗素2000小盘股指数下挫1.53%，报2645.17点。\n- **板块普跌**：标普500指数11大板块无一幸免，材料（-1.5%）、通信服务（-1.4%）与公用事业（-1.3%）跌幅居前，医疗保健与可选消费相对抗跌，各跌0.6%。\n- **汇市联动**：鹰派加息前景同时提振美元走强，美元指数维持在22个月高位附近，日元回吐日内部分涨幅、持续承压。",
+          "en": "Selling accelerated across U.S. equities on Dec. 30 after the Federal Reserve's hawkish minutes reinforced expectations of higher-for-longer rates in 2027, with chip stocks and small caps leading losses.\n\n- **Index closes**: The S&P 500 fell 0.84% to 7,331.44 for its third consecutive decline. The Dow Jones Industrial Average dropped 493.43 points, or 0.98%, to 49,962.51, slipping back below 50,000. The Nasdaq Composite lost 0.83% to 24,729.82, while the small-cap Russell 2000 slid 1.53% to 2,645.17.\n- **Broad sector weakness**: All 11 S&P 500 sectors finished lower, led by materials (-1.5%), communication services (-1.4%), and utilities (-1.3%), with health care and consumer discretionary down 0.6% each.\n- **FX reaction**: The hawkish minutes boosted the U.S. dollar near a 22-month high, trimming earlier gains in the Japanese yen."
+        },
+        "sources": [
+          {
+            "name": "Asymmetry News",
+            "url": "https://asymmetry.news/closing-bell-recap-december-30-2026/",
+            "lang": "en"
+          },
+          {
+            "name": "FXStreet",
+            "url": "https://www.fxstreet.com/news/japanese-yen-trims-some-gains-as-hawkish-fed-minutes-boost-the-usd-202612301922",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "stellantis-sells-starplus-battery-jv-stake-samsung-sdi",
+        "originalLang": "en",
+        "title": {
+          "zh": "Stellantis作价约8.11亿美元将美电池合资49%股权售予三星SDI，收缩电动化押注",
+          "en": "Stellantis sells 49% US battery JV stake to Samsung SDI for $811M in cost-cutting drive"
+        },
+        "summary": {
+          "zh": "汽车巨头Stellantis 12月30日同意以约1.08万亿韩元（8.106亿美元）现金，将美国电池合资企业StarPlus Energy剩余49%股权出售给合作伙伴三星SDI，以缓解现金压力并调整美国电动车战略。",
+          "en": "Stellantis agreed Wednesday to sell its 49% stake in U.S. battery joint venture StarPlus Energy to partner Samsung SDI for about 1.08 trillion won ($810.6 million) in cash as it cuts costs and overhauls its EV strategy."
+        },
+        "body": {
+          "zh": "面对美国电动车需求不及预期与自身现金流承压，跨国车企Stellantis进一步收缩北美电池重资产布局。\n\n- **交易条款**：根据12月30日监管公告，三星SDI将以约1.08万亿韩元（约8.106亿美元）现金收购Stellantis持有的StarPlus Energy合资公司49%股权，交易完成后三星SDI将成为全资股东。双方在联合声明中称将继续保持合作，未来仍可能在电池供应上协同。\n- **项目背景**：Stellantis与三星SDI于2021年组建StarPlus Energy，原承诺在美国印第安纳州科科莫（Kokomo）投资25亿美元并创造1400个岗位。\n- **战略转向**：彭博社报道指出，特朗普政府政策调整削弱插电式电动车需求后，Stellantis自今年2月起便寻求退出该合资项目以止损。此举也是CEO安东尼奥·菲洛萨（Antonio Filosa）今年5月启动的全面降本扭亏计划一部分；面对中国车企激烈竞争，Stellantis股价2026年年内已累计下挫约70%。",
+          "en": "Stellantis is scaling back its heavy U.S. battery manufacturing commitments amid weaker-than-expected American EV demand and mounting cash pressures.\n\n- **Deal terms**: Under a regulatory filing on Dec. 30, Samsung SDI will pay about 1.08 trillion won ($810.6 million) in cash to buy Stellantis's 49% stake in StarPlus Energy, becoming sole owner. Both companies said in a joint statement they will maintain their partnership and may still collaborate on battery supply.\n- **Venture history**: Formed in 2021, StarPlus Energy had pledged $2.5 billion in investment and 1,400 new jobs in Kokomo, Indiana, where Stellantis already operates engine and transmission plants.\n- **Turnaround context**: Bloomberg noted Stellantis began exploring an exit in February after Trump administration policy shifts undermined plug-in vehicle demand. The divestment forms part of CEO Antonio Filosa's broader cost-cutting turnaround plan unveiled in May as Stellantis—whose shares have plunged roughly 70% in 2026—battles nimbler Chinese rivals."
+        },
+        "sources": [
+          {
+            "name": "Bloomberg (via Yahoo Finance)",
+            "url": "https://finance.yahoo.com/technology/articles/stellantis-offloads-stake-us-battery-082659111.html",
+            "lang": "en"
+          },
+          {
+            "name": "Stellantis",
+            "url": "https://www.stellantis.com/en/news/press-releases/2026/december/stellantis-reaches-strategic-agreement-to-sell-starplus-energy-stake-to-samsung-sdi",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "huawei-2026-revenue-tops-1-trillion-yuan",
+        "originalLang": "zh",
+        "title": {
+          "zh": "华为2026年销售收入预计首破1万亿元创历史新高，2027年押注算力基础设施与AI工厂",
+          "en": "Huawei projects 2026 revenue above 1 trillion yuan for first time, focusing 2027 on AI compute"
+        },
+        "summary": {
+          "zh": "华为轮值董事长徐直军12月30日发表2027年新年致辞披露，华为2026年销售收入预计超过1万亿元人民币、首次跨越万亿门槛并创历史新高；2027年将把有限资源集中投入AI工厂竞争力与算力基础设施建设。",
+          "en": "Huawei Rotating Chairman Eric Xu disclosed in his 2027 New Year address that 2026 revenue is expected to exceed 1 trillion yuan for the first time, with 2027 strategy centered on AI compute infrastructure and 'AI factories.'"
+        },
+        "body": {
+          "zh": "12月30日，华为轮值董事长徐直军发表题为《战略聚焦，激发活力，全力以赴抓住时代机遇》的2027年新年致辞，披露公司年度营收历史性跨越万亿元大关。\n\n- **核心业绩**：华为2026年销售收入预计超过1万亿元人民币，创下历史新高（2025年全球销售收入为8809亿元、净利润680亿元）。\n- **关键业务进展**：致辞披露，华为2026年助力运营商建成60万个5G-A站点、服务1.8亿用户；昇腾950系列产品已开始规模服务互联网企业与模型公司，支撑大模型训练与推理；鸿蒙手机及平板/PC设备总数突破1亿台，跨越生态规模临界点；同时基于六年实践总结出芯片设计“韬定律”。\n- **2027年战略聚焦**：徐直军强调算力基础设施是“确定性的大机会”，华为将把有限资源投入构筑AI工厂竞争力、解决供应瓶颈与算力基建，坚持硬件与服务商业变现，盘古大模型则定位于服务华为自身产品与算力平台并持续开源以促进昇腾生态，强调“该投入的投足，该收缩的收缩，该关闭的关闭”。",
+          "en": "In his 2027 New Year address published Dec. 30, Huawei Rotating Chairman Eric Xu announced that the company's annual revenue has crossed the 1-trillion-yuan threshold for the first time.\n\n- **Headline milestone**: Huawei projects 2026 sales revenue to surpass 1 trillion yuan, setting a record high after posting 880.9 billion yuan in revenue and 68 billion yuan in net profit in 2025.\n- **Operational highlights**: Xu said Huawei helped telecom carriers build 600,000 5G-A base stations serving 180 million users; its Ascend 950 AI chip series began serving internet firms and model developers at scale; and HarmonyOS phones, tablets, and PCs exceeded 100 million devices, crossing an ecosystem scale threshold.\n- **2027 strategic focus**: Calling compute infrastructure a \"certain major opportunity,\" Xu said Huawei will concentrate limited resources on \"AI factory\" competitiveness and supply bottlenecks while sticking to hardware-and-service monetization, positioning Pangu models to support Huawei's own products and open-source Ascend ecosystem, and enforcing discipline to \"invest fully where needed, shrink what should shrink, and close what should close.\""
+        },
+        "sources": [
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34812784",
+            "lang": "zh"
+          },
+          {
+            "name": "21财经",
+            "url": "https://m.21jingji.com/article/20261230/herald/a492d486444f14fc1c221528d4258e66.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-counter-espionage-law-implementation-regulations",
+        "originalLang": "zh",
+        "title": {
+          "zh": "李强签署国务院令公布《反间谍法实施条例》：共6章46条，明年2月1日起施行",
+          "en": "China issues Counter-Espionage Law implementation regulations, effective February 1, 2027"
+        },
+        "summary": {
+          "zh": "国务院总理李强日前签署第855号国务院令，公布共6章46条的《中华人民共和国反间谍法实施条例》，自2027年2月1日起施行，细化涉间谍与危害国安行为认定情形、安全防范责任及调查处置程序。",
+          "en": "Premier Li Qiang signed State Council Decree No. 855 promulgating the 46-article Implementation Regulations of the Counter-Espionage Law, taking effect Feb. 1, 2027 to detail security duties, countermeasures, and investigation procedures."
+        },
+        "body": {
+          "zh": "新华社12月30日报道，国务院总理李强签署第855号国务院令，正式公布《中华人民共和国反间谍法实施条例》（共6章46条），自2027年2月1日起施行。\n\n- **领导体制与反制授权**：《条例》明确国务院国家安全主管部门主管全国反间谍工作，授权国家安全主管部门等根据工作需要，对间谍组织及其成员、敌对组织及其成员采取反制、限制和其他惩戒措施，并细化完善涉间谍行为以及间谍行为以外的危害国家安全行为的认定情形。\n- **安全防范责任**：细化国家机关、企事业单位等主体责任及安全防范重点单位责任，明确非法获取国家秘密文件、数据、资料、物品的情形与专用间谍器材范围，并要求加强重要国家机关、国防军工单位周边安全控制区域的反间谍防范。\n- **调查处置与执法监督**：细化“其他关系国家安全和利益的文件、数据等”的认定评估程序以及查询相关财产信息的程序，同时要求国家安全机关加强涉案财物管理和执法规范化建设，依法接受监督。",
+          "en": "Xinhua reported on Dec. 30 that Premier Li Qiang signed State Council Decree No. 855 promulgating the six-chapter, 46-article Implementation Regulations of the Counter-Espionage Law, effective Feb. 1, 2027.\n\n- **Governance and countermeasures**: The regulations place nationwide counter-espionage work under the State Council's national security authority, authorize countermeasures, restrictions, and sanctions against espionage or hostile organizations and their members, and refine criteria for identifying both espionage and other acts endangering national security.\n- **Preventive obligations**: They specify duties for state organs, enterprises, and key security units, define illegal acquisition of state-secret files, data, and items as well as specialized espionage equipment, and tighten security control zones around major state organs and defense facilities.\n- **Investigations and oversight**: The rules detail evaluation procedures for other files and data bearing on national security and interests, clarify procedures for inquiring into related property information, and mandate standardized law enforcement and property management under legal oversight."
+        },
+        "sources": [
+          {
+            "name": "新华社 / 中国政府网",
+            "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7090053.htm",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "hk-ipo-delays-year-end-shift-to-quality",
+        "originalLang": "zh",
+        "title": {
+          "zh": "优艾智合机器人、精实测控接连临门暂缓港股上市，下半年新股首日破发率近半",
+          "en": "Hong Kong IPOs hit year-end pause as robotics and test-equipment firms delay listings"
+        },
+        "summary": {
+          "zh": "证券时报12月31日报道，原定年末挂牌的工业具身智能企业优艾智合机器人与测试装备商精实测控同日宣布暂缓港股IPO，2026年港股招股后延迟或终止案例升至9家，下半年新股首日破发率接近五成。",
+          "en": "Embodied-AI robotics firm Youibot and test-equipment maker Jingshi both paused their Hong Kong IPOs just ahead of debut, bringing 2026 post-bookbuilding delays or cancellations to nine as nearly half of H2 debuts broke issue price."
+        },
+        "body": {
+          "zh": "临近年末，港股新股市场冷热分化加剧，多家已完成招股的企业选择在挂牌前夕主动“踩刹车”。\n\n- **临门暂缓案例**：冲刺港股18C章的工业具身智能企业优艾智合机器人（原计划12月30日挂牌、募资5.63亿港元、公开发售孖展认购达371倍）与测试装备厂商精实测控于12月28日同日宣布延迟全球发售及上市计划。据LiveReport统计，2026年港股累计已有9家公司在完成招股后延迟或终止上市。\n- **破发率攀升与情绪降温**：Wind数据显示，剔除介绍上市后，2026年下半年公开发行上市的51只港股新股中有24只在上市首日破发，占比接近一半，显著高于上半年不足两成的破发率；同时港交所主板在审上市申请高达605家，供给挤压令发行人更审慎选择窗口。\n- **次新股解禁承压**：财华社数据显示，12月30日港股三大指数虽集体收涨（恒指涨1.01%），但上市满一年次新股及物理AI、AI应用概念股遭遇集中解禁重挫，五一视界、深演智能、卧安机器人单日跌幅均超过53%。",
+          "en": "Year-end divergence in Hong Kong's IPO market deepened as multiple issuers hit pause on listings immediately before trading.\n\n- **Last-minute pauses**: Industrial embodied-AI firm Youibot—seeking HK$563 million under Chapter 18C with 371x retail margin subscription—and test-equipment supplier Jingshi both announced on Dec. 28 they were delaying their global offerings citing market conditions. LiveReport counts nine Hong Kong IPOs delayed or terminated after bookbuilding in 2026.\n- **Rising debut losses**: Wind data cited by Securities Times shows 24 of 51 public Hong Kong IPOs in the second half of 2026 fell below their offer price on debut—nearly 50%, up sharply from under 20% in the first half—while HKEX's Main Board backlog swelled to 605 active applications.\n- **Lock-up pressure**: Even as the Hang Seng Index rose 1.01% on Dec. 30, Finet reported steep lock-up expiry sell-offs across year-old AI and robotics debutants, with several names plunging more than 53% in a single session."
+        },
+        "sources": [
+          {
+            "name": "证券时报 / 新浪财经",
+            "url": "https://cj.sina.com.cn/article/norm_detail?url=https%3A%2F%2Ffinance.sina.com.cn%2Fjjxw%2F2026-12-31%2Fdoc-inkfyafs9104306.shtml&finpagefr=w_110",
+            "lang": "zh"
+          },
+          {
+            "name": "财华社",
+            "url": "https://www.finet.hk/newscenter/news_content/6b34c4ad230829ba6550d125",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "huawei-2026-revenue-tops-1-trillion-yuan",
+        "angle": {
+          "zh": "拆解华为首破万亿营收背后的算力押注：昇腾950与鸿蒙破亿如何重塑中国AI硬件格局，对比美国芯片管制下的全球算力分叉。",
+          "en": "Break down Huawei's first 1-trillion-yuan year: how Ascend 950 and 100M HarmonyOS devices reshape China's AI stack alongside U.S. chip curbs."
+        }
+      },
+      {
+        "storyId": "us-chip-curbs-hit-thailand-sea-data-centers",
+        "angle": {
+          "zh": "从泰国数据中心先进芯片断供切入，写一篇中美AI芯片出口管制如何冲击东南亚中转算力与台湾服务器链的跨国产业链分析。",
+          "en": "Trace how U.S. AI chip export curbs are hitting Southeast Asian data center builds and forcing Thailand into urgent talks with Washington."
+        }
+      },
+      {
+        "storyId": "fed-december-minutes-hawkish-2027-rate-hikes",
+        "angle": {
+          "zh": "2027年美联储释放继续加息甚至50基点信号意味着什么？结合道指失守五万点与日元承压，做一期跨年宏观与资产配置前瞻。",
+          "en": "What a hawkish Fed eyeing 2027 rate hikes—and even 50 bps moves—means for equities, the dollar, and the yen heading into the new year."
+        }
+      }
+    ]
+  }
+}

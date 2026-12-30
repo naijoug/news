@@ -371,5 +371,351 @@
         }
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "oracle-broadcom-15-7b-loan-openai-jalapeno-chips",
+        "originalLang": "en",
+        "title": {
+          "zh": "甲骨文拟向博通举债至多157亿美元，采购OpenAI自研芯片“Jalapeño”并回租",
+          "en": "Oracle lines up up to $15.7B loan from Broadcom to buy OpenAI's custom Jalapeño chips"
+        },
+        "summary": {
+          "zh": "据The Information及监管文件，甲骨文已与博通敲定至多157亿美元固定利率5.5%的融资协议，拟买断OpenAI定制芯片“Jalapeño”后再租回给OpenAI运行AI模型。",
+          "en": "Oracle has arranged up to $15.7 billion in 5.5% fixed-rate financing from Broadcom to buy OpenAI's custom Jalapeño AI chips and lease them back to OpenAI, according to The Information and matching regulatory filings."
+        },
+        "body": {
+          "zh": "据CNBC与路透社援引The Information 12月30日报道，甲骨文已安排向芯片设计合作伙伴博通（Broadcom）借款至多157亿美元，用于采购OpenAI自研定制AI芯片“Jalapeño”，随后再将这些算力硬件回租给OpenAI用于模型推理与运行。\n\n- **监管文件相互印证**：甲骨文与博通在各自的监管文件中披露了完全匹配的融资条款，但均未公开交易对手名称或具体芯片型号。\n- **融资期限与利率**：甲骨文可在2029年3月29日前提取该笔资金，固定年利率为5.5%；截至11月30日尚未提取余额。报道称芯片采购总额可能超过贷款额度。\n- **算力融资闭环**：供应商（博通）向云厂商（甲骨文）提供巨额债权融资，后者购入定制ASIC芯片并回租给头部模型实验室（OpenAI），凸显AI基础设施进入“以债换算力”的深度绑定阶段。",
+          "en": "Oracle has arranged to borrow up to $15.7 billion from Broadcom to purchase OpenAI's custom Jalapeño AI chips and lease them back to OpenAI, CNBC and Reuters reported on Dec. 30, citing The Information.\n\n- **Matching filings**: Oracle and Broadcom disclosed identical financing terms in separate regulatory filings, though neither named its counterparty or identified the chips.\n- **Loan structure**: Oracle may draw funds through March 29, 2029, at a fixed 5.5% annual interest rate, and reported no outstanding borrowings as of Nov. 30. Total chip purchases could exceed the loan facility.\n- **Vendor-financed compute**: Having Broadcom finance Oracle's purchase of custom ASICs to lease back to OpenAI underscores how aggressively AI infrastructure builders are using vendor debt to scale alternatives to off-the-shelf GPUs."
+        },
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "anthropic-apologizes-claude-umber-finch-device-scan",
+        "originalLang": "en",
+        "title": {
+          "zh": "Anthropic就Claude隐蔽扫描用户设备致歉：叫停“Umber Finch”测试并删数据",
+          "en": "Anthropic apologizes for hidden 'Umber Finch' device checks in Claude apps and deletes data"
+        },
+        "summary": {
+          "zh": "因未充分告知用户便在Claude桌面及移动应用中部署“Umber Finch”反欺诈设备检测模块，Anthropic公开致歉，称已终止测试、将删除已采集数据并推送更新移除代码。",
+          "en": "Following backlash over a hidden 'Umber Finch' anti-fraud device-fingerprinting module in Claude apps, Anthropic apologized, ended the test, and pledged to delete collected data and remove the code."
+        },
+        "body": {
+          "zh": "据The Decoder与MacRumors报道，Anthropic因在Claude应用中静默部署名为“Umber Finch”的设备检测测试模块引发隐私争议，现已公开致歉并全面叫停。\n\n- **影响范围与时间**：该反欺诈测试于2026年12月15日至27日在Claude桌面端运行，影响不到10%的Free、Pro、Max与Ultra个人账户；Team、Enterprise及API账户未受影响。Anthropic亦证实移动端应用进行了类似检测。\n- **官方回应与补救**：Anthropic承认代码“做得过头”且未向用户充分说明设备识别方式，称测试源于账户滥用激增。公司已关停该模块，除法律要求保留的极少数情形外将删除全部已采集数据，并将通过软件更新彻底移除非活跃代码。",
+          "en": "Anthropic has apologized and shut down a hidden device-identification experiment called 'Umber Finch' after users discovered the module scanning local device details in Claude Desktop, The Decoder and MacRumors reported.\n\n- **Scope and timeline**: The anti-fraud test ran from Dec. 15 to Dec. 27, 2026, affecting fewer than 10% of Free, Pro, Max, and Ultra consumer accounts, while excluding Team, Enterprise, and API users. Anthropic confirmed mobile apps ran similar checks.\n- **Remediation**: Saying a sharp spike in account abuse prompted the experiment, Anthropic acknowledged the code went too far and lacked transparent notice. It is deleting collected data except where legally required to retain it and will strip the inactive code in an upcoming software update."
+        },
+        "sources": [
+          {
+            "name": "The Decoder",
+            "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+            "lang": "en"
+          },
+          {
+            "name": "MacRumors",
+            "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "telegram-open-sources-tinyasr-apache-2-speech-model",
+        "originalLang": "en",
+        "title": {
+          "zh": "Telegram以Apache 2.0开源34MB离线语音识别模型TinyASR，支持75种语言",
+          "en": "Telegram open-sources 34 MB offline speech recognition model TinyASR under Apache 2.0"
+        },
+        "summary": {
+          "zh": "Telegram将端侧语音识别库TinyASR转为Apache 2.0开源协议，单语言包仅30至38 MiB、约6000万参数，无需GPU即可在手机、电脑与浏览器离线运行。",
+          "en": "Telegram relicensed its on-device speech recognition library TinyASR under Apache 2.0, offering 30–38 MiB INT4 packs (~60M parameters) covering 75 languages offline on phones, CPUs, and browsers."
+        },
+        "body": {
+          "zh": "据MarkTechPost报道，Telegram已将端侧语音识别库及模型集合TinyASR正式切换至Apache 2.0开源许可，覆盖75种语言及文字变体，主打零服务器成本、纯本地离线转写。\n\n- **极致轻量与跨平台**：TinyASR采用Rust运行时搭配INT4量化权重（约6000万参数），每个语言包仅30至38 MiB，支持手机、笔记本、服务器CPU及浏览器WebAssembly运行，无需GPU，长音频通过滑动窗口流式处理。\n- **双阶段解码与基准表现**：先以快速贪心解码输出实时字幕，再通过beam width为4的全上下文第二阶段精修。自测数据显示，其在197项共享基准中有193项优于Whisper Small，与Apple Speech打成35平；在FLEURS阿拉伯语上词错率低至5.0%。",
+          "en": "Telegram has moved TinyASR, its on-device speech recognition library and model collection covering 75 languages and script variants, to the Apache 2.0 license, MarkTechPost reported.\n\n- **Compact footprint**: Pairing a Rust runtime with INT4-quantized ~60M-parameter models (Zipformer and Zapformer encoders), each language pack weighs 30 to 38 MiB and runs offline on phones, laptop/server CPUs, and browsers via WebAssembly with no GPU required.\n- **Two-pass accuracy**: Fast greedy decoding streams live text before a beam-width-4 full-context pass refines output. In self-reported benchmarks, TinyASR beats Whisper Small on 193 of 197 shared tests and ties Apple Speech 35–35, scoring 5.0% WER on FLEURS Arabic."
+        },
+        "sources": [
+          {
+            "name": "MarkTechPost",
+            "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "russia-fires-55-missiles-350-drones-ukraine-before-truce",
+        "originalLang": "en",
+        "thread": "ukraine-talks",
+        "title": {
+          "zh": "更新：新年停火前夕俄军向乌克兰发射约55枚导弹和350架无人机，基辅多处遇袭",
+          "en": "Update: Russia launches ~55 missiles and 350 drones at Ukraine hours before New Year truce"
+        },
+        "summary": {
+          "zh": "继泽连斯基预警大规模空袭后，俄军12月30日凌晨向基辅及乌能源与军事设施发射约55枚导弹和近350架无人机，距离美方斡旋的48小时新年停火生效仅剩数小时。",
+          "en": "Hours after Zelenskiy warned of an imminent barrage, Russia fired around 55 missiles and nearly 350 drones at Kyiv and Ukrainian energy sites early Dec. 30, just ahead of a US-brokered 48-hour New Year truce."
+        },
+        "body": {
+          "zh": "在俄乌定于12月30日至31日交换1400名战俘、且美方斡旋的48小时新年停火即将生效之际，俄军于12月30日凌晨对乌克兰发动大规模空袭。\n\n- **空袭规模与伤损**：据路透社与法新社（经《印度教徒报》）报道，乌克兰总统泽连斯基称俄军共发射约55枚导弹及近350架无人机。基辅午夜过后传出至少四声巨响，市长克利奇科表示第聂伯河东岸两处地点遭击中，乌部分地区供水供电中断。\n- **停火节点**：此次由美国斡旋的48小时停火定于格林尼治时间12月30日21时01分（北京时间12月31日凌晨5时01分）生效，是圣诞及新年期间三轮阶段性停火中的第二轮。",
+          "en": "Following President Volodymyr Zelenskiy's warning a day earlier, Russia unleashed a major aerial barrage on Ukraine early Dec. 30, hours before a US-brokered New Year ceasefire was due to take effect alongside a planned 1,400-prisoner swap.\n\n- **Scale of the strike**: Zelenskiy said Russia launched around 55 missiles and nearly 350 drones, according to Reuters and AFP (via The Hindu). At least four loud explosions rocked Kyiv shortly after midnight; Mayor Vitali Klitschko reported hits at two sites on the eastern bank of the Dnipro River, with power and water disrupted in parts of the country.\n- **Truce countdown**: The 48-hour pause in fighting — the second of three US-brokered Christmas and New Year truces — is scheduled to begin at 21:01 GMT on Dec. 30."
+        },
+        "sources": [
+          {
+            "name": "The Hindu (AFP)",
+            "url": "https://www.thehindu.com/news/international/russia-fires-missiles-on-kyiv-hours-before-new-year-truce/article71871111.ece",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/russia-launches-around-55-missiles-350-drones-ukraine-zelenskiy-says-2026-12-30/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "iran-claims-tankers-hit-mines-hormuz-shipping-warning",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "zh": "更新：伊朗称多艘油轮在霍尔木兹海峡触雷起火，伊总统称全球经济命脉系于海峡稳定",
+          "en": "Update: Iran claims oil tankers hit mines near Strait of Hormuz, issues fresh shipping warnings"
+        },
+        "summary": {
+          "zh": "继特朗普宣称美军“完全控制”霍尔木兹海峡后，伊朗军方12月30日宣称多艘关闭应答器的油轮在海峡以东触雷或爆炸起火，并警告船企勿擅闯禁区；伊朗总统亦发声警示风险。",
+          "en": "Countering US claims of full control over the Strait of Hormuz, Iranian naval authorities claimed Dec. 30 that multiple oil tankers struck mines or exploded east of the waterway, issuing fresh warnings to shippers."
+        },
+        "body": {
+          "zh": "在特朗普宣称美军已“完全控制”霍尔木兹海峡并击毁伊朗无人布雷艇后，伊朗方面于12月30日接连释放强硬信号。\n\n- **伊方称多船触雷起火**：据伊朗国家电视台（IRIB）及ANI报道，伊朗海军宣称又有三艘油轮在霍尔木兹海峡以东禁行区关闭导航与识别系统航行时触雷起火并失去动力；伊朗革命卫队海军亦称另有两艘走私路线油轮发生爆炸起火，但上述说法尚无独立证实。\n- **航运警告与外交表态**：革命卫队警告称美方“走私油轮”不得靠近海峡一海里以内，并宣称伊方对水道的掌控是“既成事实”。伊朗总统佩泽希齐扬周三也在社交平台发文称，全球经济的脉搏流经霍尔木兹海峡，伊朗人民的安全不容谈判。",
+          "en": "A day after President Donald Trump claimed the US had achieved 'total control' of the Strait of Hormuz, Iran issued a barrage of military claims and warnings on Dec. 30.\n\n- **Unverified tanker incidents**: In statements carried by state broadcaster IRIB and reported by ANI, the Iranian Navy claimed three additional oil tankers caught fire and were immobilized after hitting naval mines east of the strait while sailing with tracking systems off; the IRGC Navy separately claimed two tankers exploded on unauthorized routes. None of the claims have been independently verified.\n- **Warnings to shippers**: The IRGC warned that US oil vessels cannot approach within one nautical mile of the strait, while President Masoud Pezeshkian posted Wednesday that the global economy's pulse flows through Hormuz and his people's security is non-negotiable."
+        },
+        "sources": [
+          {
+            "name": "ANI",
+            "url": "https://www.aninews.in/news/world/middle-east/iran-claims-tankers-hit-mines-and-caught-fire-near-strait-of-hormuz-warns-shipping-firms20261230131428/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "trump-vows-free-cuba-mar-a-lago-latin-america-summit",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：特朗普在海湖庄园拉美右翼峰会上誓言打造“自由古巴”，并称鲁比奥正与古方接触",
+          "en": "Update: Trump vows 'free Cuba' at Mar-a-Lago summit with Latin American allies after strikes"
+        },
+        "summary": {
+          "zh": "美军空袭古巴引发安理会交锋后，特朗普在海湖庄园宴请布克莱、米莱等拉美盟友，为军事打击辩护并重申“将采取一切必要行动”，同时称国务卿鲁比奥正与古巴进行“极佳会谈”。",
+          "en": "After UN Security Council clashes over US strikes on Cuba, Trump rallied right-wing Latin American allies at Mar-a-Lago, vowing a 'free Cuba' and 'whatever is necessary' while claiming Rubio is holding talks with Havana."
+        },
+        "body": {
+          "zh": "在联合国安理会就美军空袭古巴激烈交锋之后，美国总统特朗普于当地时间周二晚在佛罗里达州海湖庄园主持“美洲之盾”（Shield of the Americas）私人晚宴，集结拉美右翼盟友为其军事行动背书。\n\n- **强硬表态与拉美盟友站台**：据《国家报》英文版与路透社12月30日报道，萨尔瓦多总统布克莱、阿根廷总统米莱等出席晚宴，但多位地区国家领导人缺席。特朗普为打击古巴辩护并誓言在西半球清除共产主义，重申“将采取一切必要行动”，并吹嘘“我们有格陵兰、有委内瑞拉，还有更多事情正在发生”。\n- **边打边谈信号**：特朗普同时宣称美国国务卿鲁比奥正与古巴方面进行“极其良好的会谈”，但在全球多国警告勿发动新一轮空袭的背景下，美古局势仍高度紧张。",
+          "en": "Following heated clashes at the UN Security Council over US airstrikes on Cuba, President Donald Trump hosted right-wing Latin American leaders at Mar-a-Lago on Tuesday evening to rally regional support, El País and Reuters reported on Dec. 30.\n\n- **Defiant rhetoric**: Attended by allies including El Salvador's Nayib Bukele and Argentina's Javier Milei under Trump's 'Shield of the Americas' grouping — though several regional leaders stayed away — Trump vowed a 'free Cuba' and insisted 'We'll do whatever is necessary,' boasting, 'We have Greenland, we have Venezuela, and many other things are happening.'\n- **Parallel talks claim**: Even as international capitals warned against further strikes, Trump claimed Secretary of State Marco Rubio was having 'extremely good talks' with Havana."
+        },
+        "sources": [
+          {
+            "name": "El País English",
+            "url": "https://english.elpais.com/usa/2026-12-30/trump-basks-in-support-from-latin-americas-far-right-after-attack-on-cuba.html",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "smbc-acquires-62-pct-yes-bank-7-5b-india-fdi",
+        "originalLang": "en",
+        "title": {
+          "zh": "日本三井住友银行拟斥资至多75亿美元控股印度YES Bank 62%，创印金融业最大外资纪录",
+          "en": "Japan's SMBC to take 62% controlling stake in India's YES Bank in up to $7.5B landmark deal"
+        },
+        "summary": {
+          "zh": "YES Bank董事会12月30日批准复合交易方案，日本三井住友银行（SMBC）将注入至多5318亿卢比新资本、合并在印业务并发起要约收购，合并后跃居印度第五大私营银行。",
+          "en": "YES Bank's board approved a composite deal on Dec. 30 for Japan's SMBC to acquire at least a 62% stake via up to ₹53,180 crore in fresh capital, merging its India operations to create India's fifth-largest private lender."
+        },
+        "body": {
+          "zh": "据《商业标准报》（Business Standard）与路透社12月30日报道，日本三井住友银行（SMBC）将通过一项总规模最高达75亿美元（约7000亿卢比）的复合交易，拿下印度私营银行YES Bank至少62%的控股权。\n\n- **交易结构与定价**：方案已于12月30日获YES Bank董事会批准，包括SMBC注入最高5318亿卢比（约57亿美元）一级资本、将SMBC现有印度银行业务并入YES Bank，以及按每股22.10卢比向公众股东发起26%的要约收购。\n- **里程碑意义**：若按最高注资额计，这将成为印度金融服务业史上最大规模外商直接投资（FDI），也是日本对印最大单笔投资，合并后实体将成为印度第五大私营银行。",
+          "en": "Japan's Sumitomo Mitsui Banking Corporation (SMBC) is set to take at least a 62% controlling stake in India's YES Bank in a composite transaction valued at up to $7.5 billion (around ₹70,000 crore), Business Standard and Reuters reported on Dec. 30.\n\n- **Deal structure**: Approved by YES Bank's board on Wednesday, the plan combines up to ₹53,180 crore (~$5.7 billion) in fresh capital infusion, the amalgamation of SMBC's Indian banking operations into YES Bank, and a 26% open offer to public shareholders at ₹22.10 per share.\n- **Record cross-border bet**: At maximum primary infusion, the deal marks the largest-ever foreign direct investment in India's financial services sector and Japan's largest investment into India, creating the country's fifth-largest private sector lender."
+        },
+        "sources": [
+          {
+            "name": "Business Standard",
+            "url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/india/japans-smbc-invest-57-bln-indias-yes-bank-take-majority-stake-2026-12-30/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "gold-hovers-near-month-low-ahead-of-fed-minutes",
+        "originalLang": "en",
+        "title": {
+          "zh": "美联储纪要公布前金价徘徊月内低位，2026年累跌逾17%料创2013年以来最差年度表现",
+          "en": "Gold hovers near one-month low ahead of Fed minutes, set for steepest annual drop since 2013"
+        },
+        "summary": {
+          "zh": "受强势美元、高企美债收益率及市场押注美联储2027年继续加息压制，现货黄金12月30日在3565美元/盎司附近小幅企稳，全年累计跌幅已超17%，连跌第四个月。",
+          "en": "Pressured by a firm US dollar, elevated Treasury yields, and expectations of further Fed tightening into 2027, spot gold hovered near $3,565/oz on Dec. 30, on pace for a 17%+ annual drop — its worst year since 2013."
+        },
+        "body": {
+          "zh": "据雅虎财经（Investing.com）与路透社12月30日报道，国际金价在连续两个交易日各跌逾1%后于周三小幅反弹，但仍承压于一个多月低位附近，市场静待美联储最新一次政策会议纪要释放利率线索。\n\n- **价格与年度走势**：截至格林尼治时间12月30日06时，现货黄金上涨0.6%至每盎司3565.41美元，美国期金报3575.17美元。黄金正迈向连续第四个月下跌，2026年迄今累计跌幅超过17%，恐创2013年以来最大年度跌幅。\n- **核心压制因素**：美元指数维持2026年高位叠加美债收益率高企，显著抬升了持有无息黄金的机会成本；投资者高度关注美联储纪要对2027年通胀路径及潜在加息节奏的表述。",
+          "en": "Gold edged up on Wednesday after two consecutive sessions of 1%+ declines, but remained pinned near a one-month low as traders awaited minutes from the Federal Reserve's latest policy meeting, Investing.com (via Yahoo Finance) and Reuters reported.\n\n- **Prices and annual slide**: Spot gold rose 0.6% to $3,565.41/oz by 06:00 GMT, while US gold futures stood at $3,575.17/oz. Bullion is heading for a fourth straight monthly drop and has shed more than 17% in 2026 — its steepest yearly loss since 2013.\n- **Macro headwinds**: A surging US dollar and elevated Treasury yields have raised the opportunity cost of holding non-yielding bullion, with markets watching the Fed minutes for clues on further rate hikes in 2027."
+        },
+        "sources": [
+          {
+            "name": "Yahoo Finance (Investing.com)",
+            "url": "https://finance.yahoo.com/markets/commodities/articles/gold-holds-losses-investors-await-015140402.html",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-minutes-rate-clues-2026-12-30/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "dixon-hkc-display-jv-terminated-over-china-approvals",
+        "originalLang": "en",
+        "title": {
+          "zh": "因中方监管审批逾期，印度电子巨头Dixon终止与惠科显示模组合资计划并改由全资推进",
+          "en": "India's Dixon ends display JV with China's HKC over pending approvals, shares hit 10% limit down"
+        },
+        "summary": {
+          "zh": "因中方所需监管审批未能在约定截止日前落地，印度电子代工龙头Dixon与惠科（HKC）协商终止合资协议，引发Dixon股价12月30日跌停；公司称将全资推进显示项目，惠科继续提供技术支持。",
+          "en": "Dixon Technologies called off its equity joint venture with Chinese display maker HKC after Chinese regulatory approvals missed the agreed deadline, sending Dixon shares down 10% on Dec. 30 as it pivots to 100% ownership."
+        },
+        "body": {
+          "zh": "据Moneycontrol与ET Now 12月30日报道，印度电子制造龙头Dixon Technologies因与中国显示面板厂商惠科（HKC）的合资协议告吹，股价周三盘中触及10%跌停。\n\n- **终止原因**：Dixon董事总经理Atul Lall向分析师表示，由于惠科方面需向中国监管部门申请的部分审批未能在约定截止日期前完成，双方决定终止原定由惠科持股26%的股权认购协议，以免拖慢项目进度。\n- **后续安排**：Dixon将通过全资子公司100%持有该显示模组制造业务，计划未来三至四年投入至多120亿卢比资本开支，目标营收700亿卢比。公司强调惠科仍将作为技术合作伙伴提供技术转移、工程支持与零部件供应，商业化量产仍计划于明年4月启动。",
+          "en": "Shares of Indian electronics manufacturing leader Dixon Technologies hit the 10% lower circuit on Dec. 30 after the company terminated its proposed display-module joint venture with Chinese panel maker HKC, Moneycontrol and ET Now reported.\n\n- **Approval bottleneck**: Managing director Atul Lall told analysts that regulatory approvals required on the Chinese side failed to clear before the agreed long-stop date, prompting both sides to mutually end the equity pact that would have given HKC a 26% stake.\n- **Solo execution**: Dixon will now take 100% ownership of the display business via a wholly owned subsidiary, investing up to ₹1,200 crore over 3–4 years with a ₹7,000 crore revenue target. HKC will remain a partner for technology transfer, engineering support, and component sourcing ahead of an April commercial launch."
+        },
+        "sources": [
+          {
+            "name": "Moneycontrol",
+            "url": "https://www.moneycontrol.com/technology/dixon-hkc-jv-called-off-over-pending-chinese-approvals-dixon-eyes-multiple-global-partners-for-display-technology-md-atul-lall-article-14113591.html",
+            "lang": "en"
+          },
+          {
+            "name": "ET Now",
+            "url": "https://www.etnownews.com/markets/dixon-technologies-shares-hit-10-lower-circuit-after-hkc-jv-termination-what-investors-should-know-article-156739459",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "china-seven-ministries-2027-2029-sme-integration-plan",
+        "originalLang": "zh",
+        "title": {
+          "zh": "工信部等七部门印发大中小企业协同融通三年行动计划：支持大企业战略入股与并购重组",
+          "en": "Seven Chinese ministries launch 2027–2029 action plan to integrate large firms and innovative SMEs"
+        },
+        "summary": {
+          "zh": "12月30日下午，工信部、财政部、商务部、国资委等七部门联合发文，鼓励大企业以股权投资和并购整合创新型中小企业、开放算力与中试资源，并推动国企率先试用首购。",
+          "en": "MIIT, MOF, MOFCOM, SASAC, and three other ministries issued a 2027–2029 plan on Dec. 30 backing equity stakes and M&A in innovative SMEs, opening R&D and computing resources, and prioritizing SOE first purchases."
+        },
+        "body": {
+          "zh": "12月30日下午，工信部、财政部、商务部、国务院国资委、国家知识产权局、国家数据局、全国工商联等七部门联合印发《推动大中小企业协同融通发展三年行动计划（2027—2029年）》，据券商中国（新浪财经）报道，政策围绕资本纽带、创新资源开放与订单首购三大主线部署。\n\n- **资本与并购整合**：支持大企业依法通过股权投资、战略入股及并购重组整合掌握关键核心技术的优质中小企业，同时鼓励大企业培育内部创业团队与产业链孵化。\n- **开放算力与中试平台**：引导大企业向中小企业开放研发平台、科研仪器、试验场地与**算力**等资源，编制制造业中试平台目录，并探索在国企内部设立独立创新单元，面向民营中小企业团队竞标入驻与股权合作。\n- **“发榜揭榜”与国企首购**：常态化开展大企业“发榜”、中小企业“揭榜”，推动国有企业率先试用、首购中小企业创新产品，并在国家重点研发计划中单设面向中小企业的项目。",
+          "en": "On the afternoon of Dec. 30, seven Chinese bodies — including MIIT, the Ministry of Finance, MOFCOM, SASAC, CNIPA, the National Data Administration, and ACFIC — jointly issued the *Three-Year Action Plan for Promoting Coordinated and Integrated Development of Large, Medium, and Small Enterprises (2027–2029)*, Quanshang China (via Sina Finance) reported.\n\n- **Capital ties and M&A**: Large enterprises are encouraged to take strategic equity stakes in or acquire innovative SMEs holding core technologies, and to spin out specialized supply-chain startups.\n- **Shared computing and pilot testing**: Major firms will open R&D platforms, testing sites, **computing power**, and manufacturing pilot-testing directories to SMEs. State-owned enterprises will also explore standalone innovation units open to private SME teams through competitive bidding and equity partnerships.\n- **SOE first-purchase support**: The plan normalizes challenge-based procurement ('large firms post needs, SMEs answer') and pushes SOEs to be first adopters and buyers of innovative SME products."
+        },
+        "sources": [
+          {
+            "name": "新浪财经 / 券商中国",
+            "url": "https://finance.sina.com.cn/stock/roll/2026-12-30/doc-inkfxfaa9312843.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-a-shares-dec-30-shanghai-up-moutai-10m-high",
+        "originalLang": "zh",
+        "title": {
+          "zh": "A股12月30日放量分化：沪指三连阳涨0.59%，贵州茅台创10个月新高、逾4100股下跌",
+          "en": "China A-shares diverge on Dec. 30: Shanghai Composite rises 0.59% as Moutai hits 10-month high"
+        },
+        "summary": {
+          "zh": "12月30日A股成交放量至1.25万亿元，沪指涨0.59%报3583.57点实现三连阳，创业板指跌0.19%；资金涌入食品饮料、煤炭与石化等红利权重，机械设备等小盘板块领跌。",
+          "en": "A-share turnover rose to ¥1.25 trillion on Dec. 30 as the Shanghai Composite gained 0.59% to 3,583.57 for a third straight rise, while over 4,100 stocks fell amid rotation from machinery into staples, coal, and oil."
+        },
+        "body": {
+          "zh": "据澎湃新闻报道，12月30日A股三大指数涨跌互现、大小盘显著分化，全市场呈现“权重护盘、个股普跌”的年末调仓格局。\n\n- **指数与成交**：截至收盘，上证综指涨0.59%报3583.57点（日K三连阳），深证成指涨0.06%报10324.18点，创业板指跌0.19%报2195.34点。沪深两市成交12502亿元，较前一交易日放量856亿元；两市及北交所仅1365家上涨，4128家下跌。\n- **板块轮动**：食品饮料、煤炭、石油石化与银行等红利蓝筹走强，龙头贵州茅台涨超2%创10个月新高并重回“924”行情高位区间；机械设备、电机、减速器及社会服务板块领跌，多只中小盘个股跌停。",
+          "en": "Mainland A-shares closed mixed with sharp divergence between blue chips and small caps on Dec. 30 as year-end capital rotated into defensive dividend plays, The Paper reported.\n\n- **Indices and turnover**: The Shanghai Composite climbed 0.59% to 3,583.57 (a third straight daily gain), the Shenzhen Component edged up 0.06% to 10,324.18, and the ChiNext fell 0.19% to 2,195.34. Combined turnover expanded by ¥85.6 billion to ¥1.2502 trillion, though 4,128 stocks declined against just 1,365 advancers.\n- **Sector rotation**: Consumer staples, coal, petrochemicals, and banks led gains — with Kweichow Moutai rising over 2% to a 10-month high — while machinery, motors, robotics reducers, and social services tumbled."
+        },
+        "sources": [
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34815004",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-six-ministries-2027-loan-subsidies-10b-guarantee",
+        "originalLang": "zh",
+        "title": {
+          "zh": "财政部等六部门延续2027年四类贷款贴息并扩围消费金融，中央财政增资担保基金100亿元",
+          "en": "Six Chinese ministries extend loan subsidies through 2027, add ¥10B to guarantee fund"
+        },
+        "summary": {
+          "zh": "财政部、发改委、央行等六部门发文优化财政金融协同促内需政策，明年起延续中小微、设备更新、服务业与个人消费四类贴息至2027年底，并向国家融资担保基金增资100亿元。",
+          "en": "Six ministries including MOF, NDRC, and PBOC extended interest subsidies for SME, equipment-upgrade, services, and consumer loans through end-2027 from Jan. 1, adding ¥10 billion to the national guarantee fund."
+        },
+        "body": {
+          "zh": "继2027年“两新”国补细则出炉后，财政部、国家发展改革委、工信部、商务部、中国人民银行、金融监管总局等六部门联合发布通知，延续并优化财政金融协同促内需政策，自2027年1月1日起施行（据证券时报网援引央视财经）。\n\n- **四类贴息延至2027年底**：中小微企业贷款贴息、设备更新贷款贴息、服务业经营主体贷款贴息、个人消费贷款贴息统一延续至2027年12月31日，到期后可视情继续延长。\n- **放宽经办机构与支持领域**：个人消费贷款贴息经办机构扩围至合规银行、消费金融公司与汽车金融公司；服务业贴息在原有11类消费领域基础上，新增居民出行、住房服务、教育培训与互联网销售服务。\n- **百亿注资担保体系**：中央财政向国家融资担保基金增加注资100亿元，通过“国家—省—市”三级联动向省级担保机构注资，重点支持稳就业创业与降担保费率。",
+          "en": "Complementing the 2027 consumer trade-in subsidies, six agencies — MOF, NDRC, MIIT, MOFCOM, PBOC, and NFRA — jointly issued a notice extending and expanding fiscal-financial domestic-demand support from Jan. 1, 2027, Securities Times (citing CCTV Finance) reported.\n\n- **Extended through end-2027**: Interest-rate subsidies for micro/small business loans, equipment-upgrade loans, service-sector business loans, and personal consumer loans are all extended to Dec. 31, 2027.\n- **Broader lenders and sectors**: Consumer-loan subsidy eligibility expands to consumer-finance and auto-finance firms alongside banks, while service-sector coverage adds travel, housing services, education/training, and online retail.\n- **¥10 billion guarantee injection**: The central government will inject an extra ¥10 billion into the National Financing Guarantee Fund to strengthen national-provincial-municipal risk sharing and lower guarantee fees."
+        },
+        "sources": [
+          {
+            "name": "证券时报网 / 央视财经",
+            "url": "https://stcn.com/article/detail/4400379.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "oracle-broadcom-15-7b-loan-openai-jalapeno-chips",
+        "angle": {
+          "zh": "AI基建的“供应商金融”时代：博通借钱给甲骨文买OpenAI定制芯片再回租，这笔157亿美元三角闭环会如何改写算力估值与杠杆风险？",
+          "en": "Vendor financing hits AI compute: what Broadcom's $15.7B loan to Oracle for OpenAI's Jalapeño chips means for ASIC economics and balance-sheet leverage."
+        }
+      },
+      {
+        "storyId": "anthropic-apologizes-claude-umber-finch-device-scan",
+        "angle": {
+          "zh": "当主打安全的AI公司栽在“静默扫描”上：从Claude Umber Finch风波看AI桌面客户端的反欺诈边界与用户信任成本。",
+          "en": "When a safety-first AI lab stumbles on hidden telemetry: lessons from Anthropic's 'Umber Finch' device-check backlash for desktop AI apps."
+        }
+      },
+      {
+        "storyId": "smbc-acquires-62-pct-yes-bank-7-5b-india-fdi",
+        "angle": {
+          "zh": "日本大行出海扫货的亚洲样本：三井住友75亿美元控股印度YES Bank，为何日资金融资本正在加速重仓印度内需？",
+          "en": "Japan's megabanks go big on India: why SMBC is betting up to $7.5B for control of YES Bank in India's largest financial-services FDI."
+        }
+      }
+    ]
   }
 }

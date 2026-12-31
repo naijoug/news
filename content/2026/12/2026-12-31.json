@@ -355,5 +355,363 @@
         }
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "tencent-2027-ai-new-year-letter",
+        "originalLang": "zh",
+        "title": {
+          "zh": "腾讯总办发2027新年全员信：核心业务开启AI新一轮创业，Hy模型日调用超100T",
+          "en": "Tencent 2027 Letter: Core Businesses Enter AI Entrepreneurship Wave, Hy Tops 100T Daily Tokens"
+        },
+        "summary": {
+          "zh": "12月31日，马化腾、刘炽平及腾讯总办联合发布2027年新年全员信，披露Hy模型日均Token调用量跃升至100T以上、WorkBuddy居AI ToB办公第一，并提出三大AI战略方向。",
+          "en": "Tencent CEO Pony Ma, President Martin Lau, and the executive office issued a joint 2027 New Year letter revealing its Hy model surpassed 100T daily tokens and setting three AI strategic priorities."
+        },
+        "body": {
+          "zh": "据澎湃新闻与新浪科技报道，12月31日，腾讯董事会主席兼CEO马化腾、总裁刘炽平及全体总办成员联合署名向员工发布2027年新年内部信，回顾2026年业绩并部署2027年AI战略。\n\n- **AI新业务进展**：内部信披露，腾讯Hy模型已进入国内第一梯队，凭借性价比推动Token调用量跃升至每天100T以上；AI办公产品WorkBuddy位居AI ToB办公行业第一；小微加速融入微信生态，元宝的产品体验与留存持续提升。\n- **核心业务表现**：在消费承压背景下，微信及视频号、小程序、小店生态稳步增长；游戏深耕AI创新；广告借助AI打开增量空间、增速跑赢行业大盘；腾讯云在国内外市场提速。\n- **2027三大方向**：一是坚定发展AI新业务，从“连接的普惠”走向“智能的普惠”；二是让所有核心业务站在AI革命最前线，开启“新一轮创业”；三是以联合作战凝聚整体优势，核心业务与AI新业务双向赋能。总办同时直言，管理团队须率先打破过往成功经验的路径依赖，让组织跟上技术进化速度。",
+          "en": "On December 31, Tencent Chairman and CEO Pony Ma, President Martin Lau, and the executive office sent a joint 2027 New Year letter to all staff reviewing 2026 results and outlining next year's AI push, according to The Paper and Sina Tech.\n\n- **AI milestones**: Tencent said its Hy model has entered China's top tier, driving token consumption past 100 trillion per day; its WorkBuddy suite ranked No. 1 in AI enterprise office software; Xiaowei is being integrated deeper into WeChat; and Yuanbao improved user retention.\n- **Core resilience**: Despite soft consumer spending, WeChat's Video Accounts, Mini Programs, and Mini Shops expanded steadily, AI-boosted advertising outpaced industry growth, gaming deepened AI innovation, and Tencent Cloud accelerated domestically and overseas.\n- **Three priorities for 2027**: Pushing from inclusive connectivity to inclusive intelligence; putting all core businesses on the front line of the AI revolution for a 'new round of entrepreneurship'; and pairing core units with new AI teams in joint operations. Management warned that past success can limit imagination and urged leaders to change first."
+        },
+        "sources": [
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34823011",
+            "lang": "zh"
+          },
+          {
+            "name": "新浪科技",
+            "url": "https://finance.sina.com.cn/tech/roll/2026-12-31/doc-inkfzctk0351625.shtml",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "spacex-anthropic-grok-access-restored",
+        "originalLang": "en",
+        "title": {
+          "zh": "马斯克称SpaceX与Anthropic模型纠纷已解决并恢复访问，特斯拉签下长期协议",
+          "en": "Musk Says SpaceX Restored Anthropic Claude Access After Grok Dispute, Tesla Signs Long-Term Deal"
+        },
+        "summary": {
+          "zh": "纽约时报披露SpaceX工程师暗中用Claude训练Grok导致访问中断后，马斯克在X回应称纠纷已在数日内以“常识方式”解决并恢复访问，特斯拉也于上周与Anthropic签署长期使用协议。",
+          "en": "Following a New York Times report that SpaceX lost Claude access over covertly using it to train Grok, Elon Musk said the dispute was resolved within days and Tesla signed a long-term Anthropic deal."
+        },
+        "body": {
+          "zh": "据路透社与彭博社报道，《纽约时报》日前披露，Anthropic投诉SpaceX工程师暗中使用其Claude模型协助训练竞争对手聊天机器人Grok后，SpaceX与特斯拉员工一度失去Anthropic模型访问权限。\n\n- **马斯克回应**：马斯克周三在X发文称，与Anthropic的纠纷“以常识方式迅速解决”，他在数日内恢复了访问权限，并称自己此前因所谓“受污染数据（tainted data）”争议一度切断了SpaceX与特斯拉对Anthropic的调用。\n- **淡化训练数据影响**：马斯克反驳了部分报道细节，称Grok的训练规模约为130万亿个token，涉及争议的数据占比极小。\n- **特斯拉长期合作**：马斯克同时透露，特斯拉已于上周与Anthropic签署长期使用协议，双方目前关系“非常积极”。",
+          "en": "According to Reuters and Bloomberg, The New York Times reported that SpaceX and Tesla employees lost access to Anthropic's Claude models after Anthropic complained that SpaceX engineers had covertly used Claude to help train rival chatbot Grok.\n\n- **Musk's response**: Posting on X on Wednesday, Elon Musk said he had cut off Anthropic at SpaceX and Tesla over a 'tainted data' dispute, adding that 'the dispute with Anthropic was resolved rapidly in a common sense way and I restored access within a few days.'\n- **Downplaying data scale**: Musk pushed back on parts of the report, saying Grok is trained on roughly 130 trillion tokens and downplaying the scope of any disputed inputs.\n- **Long-term Tesla pact**: Musk also disclosed that Tesla signed a long-term usage agreement with Anthropic last week, describing the relationship with Anthropic as 'very positive.'"
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+            "lang": "en"
+          },
+          {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "jpmorgan-google-tpu-output-rival-nvidia-2027",
+        "originalLang": "en",
+        "thread": "nvidia-chips",
+        "title": {
+          "zh": "更新：摩根大通预计谷歌2027年TPU出货翻倍至950万颗，逼近英伟达1030万颗GPU",
+          "en": "Update: JPMorgan Sees Google 2027 TPU Shipments Doubling to 9.5M, Nearly Matching Nvidia GPUs"
+        },
+        "summary": {
+          "zh": "摩根大通最新AI追踪报告预计，谷歌2027年TPU出货量将从今年的460万颗翻倍至950万颗，直逼英伟达预计的1030万颗GPU；瑞银更预测谷歌有望在封装量上小幅反超。",
+          "en": "JPMorgan's latest AI Tracker projects Google will ship 9.5 million TPUs in 2027—more than double 2026's 4.6 million—nearly matching Nvidia's 10.3 million GPUs, while UBS sees Google edging ahead."
+        },
+        "body": {
+          "zh": "继路透社此前报道谷歌扩产动摇英伟达AI芯片主导地位后，华尔街投行给出了具体出货测算。据Crypto Briefing援引摩根大通最新AI追踪报告称，谷歌正从英伟达的大客户加速转变为产量旗鼓相当的竞争对手。\n\n- **摩根大通测算**：2027年谷歌TPU出货量预计达950万颗，较2026年估算的460万颗翻倍有余；同期英伟达GPU出货量预计增长约16%，从890万颗升至1030万颗。\n- **瑞银更为激进**：瑞银（UBS）预计谷歌2027年TPU封装出货量可能达到约900万颗，略高于英伟达预计的880万颗GPU。\n- **产业链意义**：在台积电等晶圆代工厂产能持续紧俏的背景下，谷歌自研芯片放量不仅挤压英伟达的长期议价空间，也印证超大规模云厂商加速转向定制ASIC的趋势。",
+          "en": "Following earlier Reuters reporting on pressure to Nvidia's AI chip dominance, Wall Street analysts have put concrete shipment numbers on Google's ramp. According to JPMorgan's latest AI Tracker cited by Crypto Briefing, Google is rapidly shifting from Nvidia customer to volume rival.\n\n- **JPMorgan forecast**: Google is projected to ship 9.5 million TPUs in 2027, more than double its estimated 4.6 million in 2026, compared with Nvidia's projected 10.3 million GPUs (up roughly 16% from 8.9 million).\n- **UBS projection**: UBS estimates Google could reach about 9 million TPU packages in 2027 versus 8.8 million Nvidia GPUs, slightly overtaking Nvidia on unit volume.\n- **Industry impact**: With foundry capacity at TSMC tight, Google's steep TPU expansion underscores hyperscalers' pivot toward custom silicon and intensifies competition around Nvidia's Rubin-era rollout."
+        },
+        "sources": [
+          {
+            "name": "Crypto Briefing",
+            "url": "https://cryptobriefing.com/jpmorgan-google-tpu-nvidia-gpu-output/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "trump-weighs-fresh-major-strikes-iran",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "zh": "更新：纽约时报称特朗普正权衡对伊朗发动新一轮大规模空袭，海湖庄园闭门评估选项",
+          "en": "Update: NYT Reports Trump Is Weighing a Fresh Round of Major Military Strikes Against Iran"
+        },
+        "summary": {
+          "zh": "据《纽约时报》援引美以官员称，鉴于霍尔木兹海峡冲突升级且外交谈判陷入僵局，特朗普正认真考虑对伊朗发动新一轮大规模军事打击，美方高官周三已在海湖庄园会商。",
+          "en": "The New York Times reports that President Trump is seriously weighing renewed major military strikes on Iran amid Strait of Hormuz clashes and stalled diplomacy, with top officials meeting at Mar-a-Lago."
+        },
+        "body": {
+          "zh": "据《印度快报》与路透社援引《纽约时报》报道，在霍尔木兹海峡周边冲突持续升级、美伊外交谈判毫无进展的背景下，美国总统特朗普正认真权衡对伊朗发动新一轮大规模军事打击。\n\n- **高层闭门会商**：报道援引美以官员称，特朗普政府高级官员周三在佛罗里达州海湖庄园（Mar-a-Lago）开会讨论了军事选项，副总统万斯等高层也参与了相关评估。目前特朗普尚未作出最终决定，潜在打击的时间与规模仍未明确。\n- **政府内部分歧**：报道指出，特朗普政府内部对重启大规模空袭的后果存在分歧，担忧战事进一步外溢至中东能源与航运通道。\n- **区域冲击**：消息曝光后，海湾主要股市周四应声回落，国际油价盘中大涨逾5%。此前一天，伊朗方面刚宣称多艘油轮在霍尔木兹海峡触雷。",
+          "en": "US President Donald Trump is seriously weighing a new round of major military strikes against Iran amid escalating clashes around the Strait of Hormuz and a deadlock in diplomatic talks, The Indian Express and Reuters reported, citing The New York Times.\n\n- **Mar-a-Lago consultations**: Senior administration officials met Wednesday at Trump's Mar-a-Lago estate in Florida to review military options, with Vice President JD Vance also involved in discussions. US and Israeli officials said Trump has not made a final decision, and the timing and scale remain unclear.\n- **Internal divisions**: The report noted divisions inside the administration over the fallout of renewed major strikes on regional stability and energy transit.\n- **Market fallout**: Major Gulf stock markets retreated Thursday on the report while crude oil jumped more than 5%, compounding tensions a day after Iran claimed tankers struck mines in the Strait of Hormuz."
+        },
+        "sources": [
+          {
+            "name": "The Indian Express",
+            "url": "https://indianexpress.com/article/world/trump-weighs-iran-strikes-pickaxe-mountain-strait-of-hormuz-11027771/",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/middle-east/major-gulf-bourses-retreat-report-saying-trump-is-weighing-fresh-iran-attacks-2026-12-31/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "russia-accuses-ukraine-new-year-truce-pow-swap",
+        "originalLang": "en",
+        "thread": "ukraine-talks",
+        "title": {
+          "zh": "更新：俄乌新年停火生效并完成本周1400名战俘交换，俄方指责乌军420次违约",
+          "en": "Update: Russia Accuses Ukraine of 420 New Year Truce Violations as 1,400-POW Swap Wraps"
+        },
+        "summary": {
+          "zh": "俄乌12月31日至1月2日新年停火生效，双方在美阿斡旋下再各换350名战俘、完成本周1400人换俘；但俄国防部指责乌方420次违反停火，同时承认全线交火强度整体下降。",
+          "en": "As the Dec. 31–Jan. 2 New Year ceasefire began, Russia and Ukraine swapped another 350 POWs each to finish this week's 1,400-prisoner exchange, while Moscow accused Kyiv of 420 truce violations."
+        },
+        "body": {
+          "zh": "据路透社与美联社12月31日报道，俄罗斯与乌克兰商定的新年停火协议（12月31日至1月2日）正式生效，双方随后还将迎来1月6日至8日的东正教圣诞节停火。\n\n- **本周换俘收官**：继前一日各换350人后，俄乌周四在美国与阿联酋斡旋下再各交换350名被俘军人，本周累计换俘人数达到1400人。\n- **违约指控**：俄罗斯国防部宣称俄军严格遵守停火，但指责乌军自停火生效以来共违约420次，包括257次FPV无人机袭击、79次弹药投掷以及13次火炮和迫击炮轰击。乌克兰方面暂未就俄方指控作出即时回应。\n- **战线态势**：尽管互指不断，俄国防部向官媒“红星”电视台表示，已观察到整条前线的交火强度出现整体下降。",
+          "en": "A New Year ceasefire agreed by Russia and Ukraine took effect for December 31 through January 2, to be followed by an Orthodox Christmas truce from January 6 to January 8, Reuters and AP reported Thursday.\n\n- **Prisoner swap completed**: Moscow and Kyiv exchanged another 350 servicemen each in a deal mediated by the United States and the United Arab Emirates, bringing this week's total POW exchange to 1,400.\n- **Violation claims**: Russia's Defence Ministry said its forces were strictly observing the truce but accused Ukraine of 420 violations since it began—including 257 FPV drone strikes, 79 ammunition drops, and 13 artillery and mortar bombardments. Ukraine had no immediate comment.\n- **Lower intensity**: Even amid the accusations, the Russian ministry told its official Zvezda outlet that overall firing intensity had declined across the entire front line."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/europe/russia-accuses-ukraine-violating-new-year-truce-700-pows-are-exchanged-2026-12-31/",
+            "lang": "en"
+          },
+          {
+            "name": "AP News",
+            "url": "https://apnews.com/bd174b4676c52a669054ea42af13f14a",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "houthis-threaten-riyadh-tower-saudi-intercepts-missile",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：胡塞武装警告疏散利雅得54层商业大厦，沙特联军拦截导弹并在也门空袭致12人死",
+          "en": "Update: Houthis Threaten 54-Storey Riyadh Tower as Saudi Coalition Downs Missile, Strikes Yemen"
+        },
+        "summary": {
+          "zh": "继袭击沙特能源设施后，也门胡塞武装周四凌晨将利雅得54层的马吉杜尔大厦列为打击目标并要求疏散，沙特联军随后拦截一枚射向利雅得的弹道导弹；也门胡塞卫生部门称沙特空袭致12人死亡。",
+          "en": "Escalating beyond energy sites, Yemen's Houthis urged evacuation of Riyadh's 54-storey Al Majdoul tower early Thursday before the Saudi coalition downed a ballistic missile; Houthis said a Saudi strike in Yemen killed 12."
+        },
+        "body": {
+          "zh": "沙特与也门胡塞武装的对抗在岁末急剧升级。据路透社与Geopolitiki报道，在胡塞武装宣称袭击沙特阿美吉赞炼油厂周边目标后，战火进一步逼近沙特首都核心商业区。\n\n- **威胁利雅得地标**：当地时间周四凌晨，胡塞武装公开要求立即疏散位于利雅得法赫德国王大道上的54层商业摩天大楼“马吉杜尔大厦（Al Majdoul）”，宣称其为合法打击目标，沙特当局一度向首都发布警报。\n- **拦截弹道导弹**：不到两小时后，沙特领导的联军宣布防空系统拦截并摧毁了一枚射向利雅得地区的胡塞弹道导弹，但未说明该大厦是否为具体目标。\n- **也门反击伤亡**：另据路透社援引胡塞武装卫生部门发言人称，沙特周三在也门达利省（Al Dalea）对一辆汽车发动空袭，造成12人死亡。",
+          "en": "Fighting between Saudi Arabia and Yemen's Houthis escalated sharply into year-end, moving from energy facilities toward the heart of the Saudi capital, according to Reuters and Geopolitiki.\n\n- **Riyadh skyscraper warning**: Early Thursday, the Houthis issued an immediate evacuation warning for Al Majdoul, a 54-storey commercial tower on Riyadh's King Fahd Road, declaring it a legitimate target and prompting a brief danger alert in the capital.\n- **Missile intercepted**: Less than two hours later, the Saudi-led coalition announced its air defences intercepted and destroyed a Houthi ballistic missile fired toward the Riyadh area, without confirming whether the tower was the intended target.\n- **Deadly strike in Yemen**: Separately, a spokesman for the Houthi health ministry told Reuters that a Saudi airstrike on a vehicle in Yemen's Al Dalea province killed 12 people on Wednesday."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/middle-east/yemens-houthis-urge-evacuation-riyadh-commercial-tower-say-it-is-target-2026-12-30/",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/middle-east/saudi-airstrike-kills-12-people-yemen-houthi-health-ministry-says-2026-12-30/",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "trump-15-percent-refined-copper-tariff-jan-1",
+        "originalLang": "en",
+        "title": {
+          "zh": "特朗普签署公告元旦起对进口精炼铜加征15%关税，国际铜价与海内外铜矿股大涨",
+          "en": "Trump Imposes 15% Tariff on Refined Copper Imports Starting Jan. 1, Lifting Copper and Miners"
+        },
+        "summary": {
+          "zh": "白宫公布总统公告，依据《1962年贸易扩展法》232条款自2027年1月1日起对美国进口精炼铜产品加征15%从价关税；消息引爆铜价飙升，A股与海外铜矿板块集体走强。",
+          "en": "President Trump signed a Section 232 proclamation imposing a 15% tariff on US imports of refined copper products effective January 1, 2027, sending copper prices and mining stocks sharply higher."
+        },
+        "body": {
+          "zh": "据白宫官网公告及路透社、彭博社12月31日报道，美国总统特朗普签署题为《进一步加强调整美国铜进口措施》的总统公告，大幅扩大美国对关键金属的关税壁垒。\n\n- **关税细则**：公告援引《1962年贸易扩展法》第232条款（以国家安全为由），规定除特别豁免外，所有列入附件清单的进口精炼铜产品自2027年1月1日起统一加征15%的从价关税。\n- **政策脉络**：这是特朗普继2025年7月第10962号公告以及2026年4月、6月接连调整钢铝铜关税之后，首次将高额232关税直接延伸至精炼铜环节。\n- **市场反应**：公告落地后，国际铜价应声飙升，海外铜矿股普遍走高；A股有色金属板块周四同步大涨，洛阳钼业、北方铜业、金诚信、藏格矿业等多只个股涨停。",
+          "en": "President Donald Trump signed a presidential proclamation imposing a 15% import duty on refined copper products effective January 1, 2027, according to the White House, Reuters, and Bloomberg.\n\n- **Section 232 expansion**: Issued under Section 232 of the Trade Expansion Act of 1962 on national-security grounds, the proclamation applies a 15% ad valorem tariff to all refined copper products listed in its annex unless exempted.\n- **Policy trajectory**: The move builds on Trump's July 2025 copper tariff proclamation and subsequent April and June 2026 modifications across steel, aluminum, and copper, extending duties directly to refined copper.\n- **Market reaction**: Copper prices spiked on the announcement and global copper miners rallied, with Chinese non-ferrous stocks such as CMOC and Northern Copper hitting their daily upside limits on Thursday."
+        },
+        "sources": [
+          {
+            "name": "The White House",
+            "url": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/trump-signs-proclamation-imposing-15-import-duty-refined-copper-january-1-2026-12-31/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "oil-surges-5-percent-us-futures-slip-dec-31",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "zh": "美伊空袭预期叠加胡塞袭击利雅得引爆油价涨逾5%，布油逼近89美元、美股期货承压",
+          "en": "Oil Jumps Over 5% on Iran Strike Report and Riyadh Threat; US Stock Futures Slip on Final Day"
+        },
+        "summary": {
+          "zh": "受《纽约时报》称特朗普权衡再袭伊朗及胡塞威胁利雅得影响，周四布伦特原油大涨5.5%至88.99美元、WTI涨5.7%至80.68美元；美股三大股指期货全线走低，道指期货跌0.5%。",
+          "en": "Brent crude jumped 5.5% to $88.99 and WTI climbed 5.7% to $80.68 Thursday after reports Trump is weighing fresh Iran strikes and Houthi attacks on Riyadh, dragging US stock futures lower."
+        },
+        "body": {
+          "zh": "2026年最后一个交易日，中东地缘风险再度主导全球资产定价。据路透社与《华尔街日报》12月31日报道，油价急涨令本已承压的欧美股市期货进一步走弱。\n\n- **原油飙升**：盘中布伦特原油期货大涨5.5%至每桶88.99美元，美国WTI原油期货涨5.7%至每桶80.68美元。盛宝银行大宗商品策略主管奥勒·汉森指出，圣诞与新年假期之间的低流动性放大了涨幅，但更重要的是市场正带着高度地缘不确定性迈入2027年。\n- **美股期货与美债承压**：截至美东时间早盘，标普500和纳斯达克100期货均下跌0.4%，道指期货跌0.5%，美债同步走弱；叠加昨日美联储鹰派纪要，美股或以四连跌收官2026年。\n- **美元坚挺**：避险情绪叠加美联储2027年加息预期，美元维持高位震荡。",
+          "en": "Middle East geopolitical risk dominated global markets on the final trading day of 2026, sending crude sharply higher and weighing on equity futures, Reuters and The Wall Street Journal reported Thursday.\n\n- **Crude spike**: Front-month Brent crude futures rose 5.5% to $88.99 a barrel while WTI gained 5.7% to $80.68. Saxo Bank commodity strategist Ole Hansen said thin holiday liquidity amplified the move, adding that markets are entering 2027 with heavy geopolitical uncertainty underpinning prices.\n- **Equities and Treasurys slip**: S&P 500 and Nasdaq futures each fell 0.4% and Dow futures slipped 0.5%, with US Treasurys also weakening as rising oil compounded Wednesday's hawkish Fed minutes.\n- **Dollar firm**: Safe-haven flows and 2027 Fed rate-hike expectations kept the US dollar elevated heading into the new year."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/energy/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-riyadh-2026-12-31/",
+            "lang": "en"
+          },
+          {
+            "name": "WSJ",
+            "url": "https://www.wsj.com/finance/commodities-futures/stock-futures-and-treasurys-weaken-as-oil-prices-climb-on-last-day-of-2026-8bb5f36e",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "china-a-shares-hk-hang-seng-2026-year-end-close",
+        "originalLang": "zh",
+        "title": {
+          "zh": "A股港股2026年收官：沪指全年跌9.02%重返3600点，恒指三年首跌11.15%、科指跌36%",
+          "en": "China A-Shares & Hong Kong Close 2026: Shanghai Down 9.02%, Hang Seng Drops 11.15%, Tech -36%"
+        },
+        "summary": {
+          "zh": "12月31日A股收官日逾4700股上涨，沪指涨0.76%报3610.97点，全年跌9.02%、创业板指跌30.47%；港股半日市恒指涨0.22%报22773.48点，全年跌11.15%、恒生科技指数跌36.03%。",
+          "en": "On Dec. 31, Shanghai rose 0.76% to 3,610.97 to finish 2026 down 9.02% while ChiNext lost 30.47%; Hong Kong's Hang Seng closed up 0.22% at 22,773.48, down 11.15% for the year as Hang Seng Tech plunged 36.03%."
+        },
+        "body": {
+          "zh": "12月31日，A股与港股迎来2026年最后一个交易日，两地主要指数均以小幅收红作别“先扬后抑”的2026年。据新浪财经与财联社数据：\n\n- **A股全年表现**：收官日沪指涨0.76%报3610.97点，深成指涨1.68%报10497.77点，创业板指涨1.45%报2227.20点，全市场逾4700只个股上涨，网络安全、人形机器人与有色金属领涨。全年来看，沪指跌9.02%（5月曾触及4258.86点近11年新高，11月回踩3455.04点），深成指跌22.38%，创业板指跌30.47%，科创50跌7.87%。\n- **A股结构分化**：高股息红利资产逆势走强，建行、中信、江苏银行等年涨超30%，煤炭板块领涨；上半年大涨的AI算力硬件下半年深度回撤，中际旭创、芯原股份等较年内高点回撤超70%。个股涨幅榜首为联讯仪器（+959.61%），宇树科技、长鑫科技等年涨超300%。\n- **港股全年表现**：港股半日市恒指涨0.22%报22773.48点，全年累跌11.15%（三年来首次年线收跌）；国企指数全年跌13.02%；恒生科技指数全年大跌36.03%。蓝筹中药明康德与联想年涨逾倍，快手跌65%，AI大模型股智谱年内累涨超190%。",
+          "en": "China A-shares and Hong Kong equities closed out 2026 with modest final-day gains after a volatile year marked by an early rally and a steep second-half pullback, according to Sina Finance and Cailian Press.\n\n- **A-shares wrap**: On Dec. 31, the Shanghai Composite gained 0.76% to 3,610.97, Shenzhen rose 1.68% to 10,497.77, and ChiNext added 1.45% to 2,227.20 with over 4,700 advancers led by cybersecurity, humanoid robotics, and non-ferrous metals. For full-year 2026, Shanghai fell 9.02%, Shenzhen 22.38%, ChiNext 30.47%, and STAR 50 7.87%.\n- **Sector divergence**: High-dividend banks (CCB, CITIC Bank, Bank of Jiangsu up >30%) and coal outperformed, while AI compute hardware suffered >70% drawdowns from peaks. Lianxun Instruments led individual gainers (+959.61%), with Unitree and CXMT up over 300%.\n- **Hong Kong wrap**: In a half-day session, the Hang Seng edged up 0.22% to 22,773.48, finishing 2026 down 11.15%—its first annual drop in three years. The HSCEI fell 13.02% and the Hang Seng Tech Index tumbled 36.03%, even as WuXi AppTec and Lenovo doubled and Zhipu gained over 190%."
+        },
+        "sources": [
+          {
+            "name": "新浪财经",
+            "url": "https://finance.sina.com.cn/tob/2026-12-31/doc-inkfzctn1002894.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "财联社",
+            "url": "https://www.cls.cn/detail/2578238",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "xi-jinping-cppcc-new-year-tea-party-2026-gdp",
+        "originalLang": "zh",
+        "title": {
+          "zh": "习近平在全国政协新年茶话会讲话：预计2026年经济增长4.6%左右、总量约148万亿元",
+          "en": "Xi Jinping at CPPCC Tea Party: China 2026 GDP Estimated Up ~4.6% to ~148 Trillion Yuan"
+        },
+        "summary": {
+          "zh": "新华社受权发布习近平12月31日在全国政协新年茶话会上的讲话，披露2026年“十五五”开局之年预计GDP增长4.6%左右、总量约148万亿元，并明确2027年将召开中共二十一大。",
+          "en": "In a Dec. 31 speech at the CPPCC New Year tea party published by Xinhua, President Xi Jinping said China's 2026 GDP is estimated to grow ~4.6% to ~148 trillion yuan and highlighted the 21st CPC Congress in 2027."
+        },
+        "body": {
+          "zh": "新华社12月31日受权发布中共中央总书记、国家主席、中央军委主席习近平在全国政协新年茶话会上的讲话全文。\n\n- **2026年经济成绩单**：习近平指出，2026年是“十五五”开局之年，中国顺利完成经济社会发展主要目标任务，实现“十五五”良好开局。预计2026年全年经济增长4.6%左右，增速继续位居全球主要经济体前列，经济总量约148万亿元；新质生产力引领带动作用增强，动能向新、结构向优态势更趋明显。\n- **政治与外交回顾**：讲话回顾了2026年庆祝建党105周年、召开二十届五中全会、推进港澳融入国家发展大局、深化两岸交流合作以及推动落实四大全球倡议等重点工作。\n- **2027年主线**：习近平强调，2027年将召开中国共产党第二十一次全国代表大会，要坚持稳中求进工作总基调，更好统筹国内国际两个大局、统筹发展和安全，推动经济持续向新向优向好发展，迎接中共二十一大召开。",
+          "en": "Xinhua published the full text of President Xi Jinping's December 31 address at the Chinese People's Political Consultative Conference (CPPCC) New Year tea party.\n\n- **2026 economic readout**: Marking 2026 as the opening year of the 15th Five-Year Plan, Xi said China achieved its main economic and social targets, with full-year GDP estimated to grow around 4.6% to roughly 148 trillion yuan—remaining among the fastest-growing major economies—driven by 'new quality productive forces.'\n- **Policy highlights**: Xi reviewed the 105th anniversary of the CPC, the Fifth Plenum of the 20th Central Committee, support for Hong Kong and Macao's integration into national development, cross-strait exchanges, and China's four global initiatives.\n- **2027 agenda**: Noting that the 21st CPC National Congress will convene in 2027, Xi called for adhering to the principle of seeking progress while maintaining stability, balancing development and security, and keeping the economy on a steady upward trajectory."
+        },
+        "sources": [
+          {
+            "name": "新华社（腾讯新闻）",
+            "url": "https://news.qq.com/rain/a/20261231A0CCCE00",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-december-2026-pmi-rises-nbs",
+        "originalLang": "zh",
+        "title": {
+          "zh": "国家统计局：12月制造业PMI升至49.5%，大型企业与服务业双双重返扩张区间",
+          "en": "NBS: China Dec. Manufacturing PMI Edges Up to 49.5% as Large Firms and Services Expand"
+        },
+        "summary": {
+          "zh": "国家统计局12月31日公布，12月制造业PMI升0.1个百分点至49.5%，非制造业升0.3个百分点至50.0%，综合PMI产出指数升0.4个百分点至50.4%；大型企业与服务业重回扩张，但中小企与价格指数仍偏弱。",
+          "en": "China's official December manufacturing PMI rose 0.1 points to 49.5%, non-manufacturing hit 50.0%, and composite output reached 50.4%, with large enterprises and services returning to expansion while SMEs lagged."
+        },
+        "body": {
+          "zh": "12月31日，国家统计局服务业调查中心与中国物流与采购联合会联合发布2026年12月中国采购经理指数（PMI）。国家统计局首席统计师霍丽慧解读称，当月经济总体产出较上月扩张。\n\n- **制造业小幅回升**：12月制造业PMI为49.5%（环比升0.1个百分点）。其中生产指数升0.7个百分点至51.2%，保持扩张；新订单指数微降0.1个百分点至49.3%，需求仍显不足。高技术制造业（50.4%）和装备制造业（50.2%）持续位于扩张区间。\n- **大小企业分化加剧**：大型企业PMI环比跃升1.2个百分点至50.8%，重返荣枯线上方；但中型企业（48.1%，降1.7个百分点）和小型企业（47.0%，降0.8个百分点）景气均有所回落。\n- **价格与非制造业**：受大宗商品价格回落影响，原材料购进价格（47.1%）与出厂价格（45.2%）指数继续下行。非制造业商务活动指数升至50.0%临界点，其中服务业升0.5个百分点至50.2%重返扩张，建筑业受寒潮拖累降至48.8%。",
+          "en": "On December 31, China's National Bureau of Statistics (NBS) and CFLP released the December 2026 Purchasing Managers' Index, showing overall economic output expanding modestly.\n\n- **Manufacturing edges higher**: Official manufacturing PMI ticked up 0.1 percentage points to 49.5%. Production climbed 0.7 points to 51.2%, while new orders edged down 0.1 points to 49.3%, signaling soft demand. High-tech (50.4%) and equipment manufacturing (50.2%) remained in expansion.\n- **Widening firm-size split**: Large enterprises jumped 1.2 points to 50.8%, returning to expansion, whereas medium-sized (48.1%, -1.7) and small firms (47.0%, -0.8) weakened.\n- **Prices and services**: Input price (47.1%) and output price (45.2%) gauges fell further amid softer commodities. Non-manufacturing PMI rose 0.3 points to 50.0% as services rebounded 0.5 points to 50.2%, offsetting cold-weather drag in construction (48.8%)."
+        },
+        "sources": [
+          {
+            "name": "国家统计局",
+            "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261231_1966219.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-2026-box-office-34-billion-yuan",
+        "originalLang": "zh",
+        "title": {
+          "zh": "2026年中国内地电影总票房约340亿元同比下滑35%，年度前五均为国产片",
+          "en": "China 2026 Film Box Office Ends Near 34 Billion Yuan, Down 35% YoY With Domestic Top 5"
+        },
+        "summary": {
+          "zh": "截至12月31日，2026年中国内地电影总票房突破340亿元，较2025年的518.32亿元回落约35%，观影人次约8.67亿、破亿影片仅约40部；《飞驰人生3》等五部国产片包揽年度前五。",
+          "en": "China's 2026 mainland box office topped 34 billion yuan—down roughly 35% from 2025's 51.83 billion—with ~867 million admissions and ~40 films crossing 100M yuan, led by five domestic releases."
+        },
+        "body": {
+          "zh": "据腾讯新闻与大河报12月31日统计，在告别2025年《哪吒之魔童闹海》推高的518.32亿元超级大盘后，2026年中国内地电影市场明显收缩。\n\n- **核心数据**：截至12月31日，2026年全国电影总票房（含预售）突破340亿元，最终预计落在341亿至342亿元区间，同比下滑约35%（缩水近180亿元）；全年观影人次约8.67亿，平均票价回落至39.2元左右。\n- **头部与腰部承压**：全年票房破亿元的影片仅约40部，创近十年低位，中小成本影片与影院盈利均面临较大压力；岁末贺岁档（11月27日至12月31日）集结逾70部中外影片，贡献票房超17亿元。\n- **国产片主导榜单**：《飞驰人生3》《欢迎来龙餐馆》《功夫女足》《八仙！》《给阿嬷的情书》暂列2026年度票房榜前五位，前五席位全部由国产片占据。",
+          "en": "China's mainland cinema market contracted sharply in 2026 after 2025's 51.832 billion yuan surge propelled by 'Ne Zha 2,' according to Dec. 31 year-end data from Tencent News and Dahe Daily.\n\n- **Headline figures**: Full-year box office (including presales) crossed 34 billion yuan and is projected to finish around 34.1–34.2 billion yuan—down roughly 35% (nearly 18 billion yuan) year on year. Admissions totaled about 867 million, with average ticket prices easing to ~39.2 yuan.\n- **Supply and theater strain**: Only about 40 films exceeded 100 million yuan, a near-decade low, squeezing mid-budget productions and theater margins. The year-end holiday window (Nov. 27–Dec. 31) brought over 70 titles and topped 1.7 billion yuan.\n- **Domestic sweep**: Five Chinese releases—led by 'Pegasus 3' (《飞驰人生3》), 'Welcome to Dragon Restaurant,' 'Shaolin Women's Soccer,' 'Eight Immortals!,' and 'Love Letter to Grandma'—swept the annual top five."
+        },
+        "sources": [
+          {
+            "name": "腾讯新闻",
+            "url": "https://news.qq.com/rain/a/20261231A0B72200",
+            "lang": "zh"
+          },
+          {
+            "name": "大河报（今日头条）",
+            "url": "https://www.toutiao.com/article/7725290453259518483/",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "tencent-2027-ai-new-year-letter",
+        "angle": {
+          "zh": "拆解腾讯2027全员信里的“二次创业”信号：日调用100T Token背后，大厂如何打破组织惯性、把核心业务全面AI化。",
+          "en": "Unpack Tencent's 'new entrepreneurship' memo: beyond 100T daily tokens, how a tech giant fights organizational inertia to put core products on the AI front line."
+        }
+      },
+      {
+        "storyId": "trump-15-percent-refined-copper-tariff-jan-1",
+        "angle": {
+          "zh": "从钢铝到精炼铜：美国元旦落地15%精炼铜关税，如何冲击全球AI数据中心与电网基建的铜供应链？",
+          "en": "From steel and aluminum to refined copper: how Trump's Jan. 1 15% copper tariff hits global supply chains for AI data centers and power grids."
+        }
+      },
+      {
+        "storyId": "china-a-shares-hk-hang-seng-2026-year-end-close",
+        "angle": {
+          "zh": "2026年中国资产年终复盘：为何红利股大涨30%而AI硬件回撤70%、恒生科技跌36%？给2027年普通投资者的启示。",
+          "en": "2026 China equities post-mortem: why dividend banks jumped 30% while AI hardware dropped 70% and Hang Seng Tech fell 36%—and what it signals for 2027."
+        }
+      }
+    ]
   }
 }

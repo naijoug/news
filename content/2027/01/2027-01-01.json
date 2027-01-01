@@ -371,5 +371,365 @@
         }
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "white-house-ai-safety-auditors-deadline",
+        "originalLang": "en",
+        "title": {
+          "zh": "八家美AI巨头年底前聘请外部安全审计机构，履约白宫《超级智能协议》",
+          "en": "Eight Major AI Firms Hire External Safety Auditors Under White House Accord"
+        },
+        "summary": {
+          "zh": "美国国家情报总监杰伊·克莱顿向Semafor透露，OpenAI、Anthropic、Meta、谷歌、SpaceX、英伟达、亚马逊与微软已赶在12月31日截止日前聘请独立外部安全审计机构，并设立内部保障团队与董事会级独立委员会。",
+          "en": "DNI Jay Clayton told Semafor that OpenAI, Anthropic, Meta, Google, SpaceX, Nvidia, Amazon, and Microsoft met a Dec. 31 deadline under the White House Accord on Super Intelligence by hiring outside safety auditors and forming board-level oversight committees."
+        },
+        "body": {
+          "zh": "据Semafor援引美国国家情报总监杰伊·克莱顿（Jay Clayton）12月31日表态报道，签署非约束性《白宫超级智能协议》（White House Accord on Super Intelligence）的八家主要科技与AI公司——OpenAI、Anthropic、Meta、谷歌、SpaceX、英伟达，以及较晚加入的亚马逊和微软——已全部赶在2026年12月31日截止日前完成首阶段履约。\n\n具体履约动作包括：\n\n- 聘请独立的外部安全审计机构对前沿模型安全进行外部监督；\n- 在企业内部指定专门的模型安全保障团队；\n- 设立独立的董事会级委员会以监督内部安全控制流程。\n\n报道指出，按时委任外部审计方有助于强化特朗普政府“AI企业可实现行业自律、无需国会严苛立法”的政策叙事。不过，各方接下来仍需在2027年1月31日前明确合规审查标准与“安全模型”的具体界定，而外部AI审计本身在方法论上仍处于早期探索阶段。",
+          "en": "OpenAI, Anthropic, Meta, Google, SpaceX, Nvidia, Amazon, and Microsoft have all met a December 31 deadline to hire independent external safety auditors under the non-binding White House Accord on Super Intelligence, Director of National Intelligence Jay Clayton told Semafor on Thursday.\n\nUnder the first-phase commitments, the eight signatories have:\n\n- Engaged independent outside firms to monitor model safety;\n- Designated internal safety assurance teams;\n- Created independent board-level committees to oversee internal controls.\n\nMeeting the year-end deadline strengthens the Trump administration's argument that leading AI developers can police themselves without broad congressional mandates. Signatories now face a January 31, 2027 milestone to establish formal compliance review standards, even as the industry still lacks consensus on how to define and audit a 'safe' frontier model."
+        },
+        "sources": [
+          {
+            "name": "Semafor (via aVenture Research)",
+            "url": "https://aventure.vc/news/2026-12-31-exclusive-ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+            "lang": "en"
+          },
+          {
+            "name": "AI Weekly",
+            "url": "https://aiweekly.co/alerts/white-house-says-openai-anthropic-google-meta-spacex-nvidia-amazon-and",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "us-state-ai-laws-take-effect-2027",
+        "originalLang": "en",
+        "title": {
+          "zh": "美多州AI新法元旦生效：覆盖前沿模型安全、自动化决策与AI裁员告知",
+          "en": "Wave of US State AI Laws Takes Effect Jan. 1 Across Frontier Models and Hiring"
+        },
+        "summary": {
+          "zh": "2027年1月1日起，加州、科罗拉多、纽约等八个美国州的新一批AI监管法规正式实施，覆盖招聘与信贷等高风险自动化决策的人工复核权、加州AI裁员披露义务，以及纽约州针对前沿模型开发商的RAISE法案。",
+          "en": "New AI statutes took effect Jan. 1 across eight US states—including California, Colorado, and New York—mandating human review for consequential automated decisions, AI layoff disclosures, chatbot safeguards, and frontier-model safety rules."
+        },
+        "body": {
+          "zh": "在联邦层面仍以自愿协议为主的背景下，美国州级AI立法在2027年元旦迎来集中落地期。据Moring AI与LawSignals梳理，自1月1日起，加州、科罗拉多、纽约、佐治亚、明尼苏达、康涅狄格、华盛顿和俄勒冈八州的多项AI新规同步生效。\n\n核心变化包括：\n\n- **自动化决策与人工复核**：科罗拉多州SB 26-189法案要求在就业、信贷、住房、保险与医疗等重大决策中，若AI产生实质影响，必须提供告知、不利决定解释、更正渠道及人工复核；加州CCPA配套规则亦要求对替代人类判断的自动化决策提供事前通知及退出或人工申诉机制。\n- **职场与消费场景**：加州要求雇主在裁员通知中披露AI是否为原因之一，并允许客服场景下的用户要求转接人工；医保机构不得仅凭AI自动拒赔；四个州新增针对AI陪伴聊天机器人的保护规范。\n- **前沿模型与内容溯源**：纽约州《RAISE法案》对前沿模型开发商施加安全义务，大型在线平台亦面临更严格的内容来源标注要求。",
+          "en": "While Washington leans on voluntary industry accords, mandatory state-level AI regulation expanded sharply on January 1, 2027, with new rules taking effect in California, Colorado, New York, Georgia, Minnesota, Connecticut, Washington, and Oregon, according to compliance summaries from Moring AI and LawSignals.\n\nKey requirements now in force include:\n\n- **Automated decisions:** Colorado's SB 26-189 requires notice, explanations of adverse outcomes, correction paths, and human review when AI materially shapes job, lending, housing, insurance, or healthcare decisions. California's updated CCPA rules add pre-use notices and opt-out or human-appeal rights.\n- **Workplace and consumer protections:** California layoff notices must disclose when AI is a factor, customers can request a human instead of a chatbot, health plans cannot deny care solely via AI, and four states added guardrails for companion chatbots.\n- **Frontier models and provenance:** New York's RAISE Act places binding obligations on frontier model developers, alongside new content-provenance rules for major online platforms."
+        },
+        "sources": [
+          {
+            "name": "Moring AI",
+            "url": "https://www.moring.ai/learn/ai-laws-january-2027/",
+            "lang": "en"
+          },
+          {
+            "name": "LawSignals",
+            "url": "https://lawsignals.com/new-laws/2027/ai-legislation/california",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "tesla-2026-recap-robotaxi-cybercab-fsd",
+        "originalLang": "en",
+        "title": {
+          "zh": "特斯拉2026年回顾：Robotaxi无人里程破2000万英里，FSD付费用户超170万",
+          "en": "Tesla 2026 Recap: Robotaxi Tops 20M Unsupervised Miles, FSD Hits 1.7M Paid Users"
+        },
+        "summary": {
+          "zh": "特斯拉发布2026年度回顾，披露累计产量突破1000万辆，无监管Robotaxi已在八座城市完成2000万英里行驶，FSD付费用户超170万；无方向盘Cybercab已于得州量产并在12月完成首批私人交付。",
+          "en": "Tesla's 2026 year-in-review highlighted its 10 millionth vehicle, 20 million unsupervised Robotaxi miles across eight cities, and over 1.7 million paying FSD users, alongside Giga Texas Cybercab production and first private deliveries."
+        },
+        "body": {
+          "zh": "据Drive Tesla与X平台整理，特斯拉在12月31日发布2026年度回顾，集中展示其在自动驾驶、整车制造与人形机器人领域的年度进展。特斯拉称，公司全年累计产量突破1000万辆里程碑，无监管Robotaxi车队已完成2000万英里（约3220万公里）行驶，全自动驾驶（FSD）付费用户规模超过170万。\n\n具体进展包括：\n\n- **Robotaxi与Cybercab**：特斯拉2026年1月在奥斯汀启动无监管Robotaxi服务，12月已扩展至8座城市，仅奥斯汀一地注册的Cybercab便超过1200辆；得州超级工厂2月下线首批无方向盘、无踏板的量产Cybercab，11月以29,990美元开放个人预订并于12月完成首批私人交付。\n- **FSD全球化与版本迭代**：荷兰4月成为首个批准FSD的欧盟国家，特斯拉12月进一步赢得欧盟层面批准投票，并在中国部分车型上获批；11月推出的FSD v15宣称将安全关键干预率改善25倍，同时在6月向北美HW3老车主推送了FSD v14 Lite。",
+          "en": "Tesla released its 2026 year-in-review on December 31, highlighting the production of its 10 millionth vehicle alongside rapid expansion in autonomous driving and robotics, according to Drive Tesla and Tesla's official recap on X.\n\nMajor milestones cited by the automaker include:\n\n- **Robotaxi and Cybercab:** After launching unsupervised Robotaxi rides in Austin in January, Tesla expanded the service to eight cities by December and logged 20 million unsupervised miles (32.2 million km). Austin alone now has over 1,200 registered Cybercabs. Giga Texas began producing the steering-wheel-free Cybercab in February, personal orders opened in November at $29,990, and first private deliveries took place in December.\n- **FSD adoption and approvals:** Paying FSD subscribers surpassed 1.7 million. Following the Netherlands' April approval, Tesla won an EU-wide FSD approval vote in December and gained approval on select trims in China. Tesla also rolled out FSD v14 Lite for North American HW3 owners in June and FSD v15 in November."
+        },
+        "sources": [
+          {
+            "name": "Drive Tesla",
+            "url": "https://driveteslacanada.ca/news/tesla-2026-year-in-review/",
+            "lang": "en"
+          },
+          {
+            "name": "X Trending",
+            "url": "https://x.com/i/trending/2138831825950953714",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "ukraine-russia-new-year-ceasefire-violations-deaths",
+        "originalLang": "en",
+        "thread": "ukraine-talks",
+        "title": {
+          "zh": "更新：乌方称俄军袭击致6死15伤，俄乌两天新年停火互指违约",
+          "en": "Update: Ukraine Says Russian Strikes Killed 6 as Both Sides Allege Truce Breaches"
+        },
+        "summary": {
+          "zh": "继早间报称新年停火大致维持后，乌克兰总参谋部1月1日向美联社表示，美方斡旋的两天新年停火启动以来，俄军袭击已造成乌方6人死亡、15人受伤，并指控俄方违约逾5700次；俄乌双方互相指责破坏停火。",
+          "en": "In a deterioration from earlier reports that the truce was holding, Ukraine's General Staff told the AP on Jan. 1 that Russian attacks killed six and wounded 15 after the US-brokered two-day New Year ceasefire began, alleging over 5,700 violations."
+        },
+        "body": {
+          "zh": "早间报道显示俄乌两天新年停火在跨年夜大致维持，但1月1日战地摩擦显著升温。据美联社基辅报道，乌克兰总参谋部周五表示，在美方斡旋的新年停火生效后，俄军在乌境内的袭击已造成6人死亡、15人受伤。\n\n乌军方指控称，自周四停火开始以来，俄方累计违反停火协议超过5700次，主要集中在前线地区的无人机袭击；俄国防部与乌方则互相指责对方率先违约。\n\n此次停火计划持续至莫斯科时间1月2日午夜，是白宫主导的俄乌最新一轮谈判中为数不多的实质性进展之一。尽管双方在停火期内仍维持了战俘交换安排，但前线伤亡与密集无人机交火凸显临时休战的脆弱性。",
+          "en": "Following earlier signs that the two-day New Year's truce was largely holding, frontline violence flared on Friday. Ukraine's General Staff told the Associated Press that Russian attacks across Ukraine killed six people and wounded 15 after the US-brokered ceasefire took effect on Thursday.\n\nKyiv accused Moscow of breaching the truce more than 5,700 times, primarily through drone strikes along the front line, while both sides traded accusations of breaking the agreement.\n\nScheduled to run until midnight Moscow time on January 2, the temporary halt remains one of the few tangible outcomes of the latest White House-led negotiations between Moscow and Kyiv, underscoring how fragile any pause in fighting remains even alongside ongoing prisoner swaps."
+        },
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/russia-ukraine-war-new-year-ceasefire-kyiv-fb1f9355495cc735fd996a8810320e53",
+            "lang": "en"
+          },
+          {
+            "name": "France 24",
+            "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "trump-iran-nothing-imminent-misbehaving",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "zh": "更新：特朗普称暂未计划立即打击伊朗但斥其“不守规矩”，白宫否认美军涉南部爆炸",
+          "en": "Update: Trump Says 'Nothing Imminent' on Iran Strikes While Calling Tehran 'Misbehaving'"
+        },
+        "summary": {
+          "zh": "在市场因重启对伊打击传闻推高油价后，特朗普在海湖庄园跨年晚宴外向记者表示，对伊朗“目前没有迫在眉睫的计划”，但指责德黑兰“不守规矩”；白宫另行澄清美军昨夜未在伊朗南部发动空袭。",
+          "en": "Entering his Mar-a-Lago New Year's Eve gala, President Trump told reporters 'nothing imminent' is planned against Iran while accusing Tehran of 'misbehaving,' as the White House denied US involvement in reported explosions in southern Iran."
+        },
+        "body": {
+          "zh": "此前美媒披露白宫权衡对伊朗发动新一轮打击并引发布伦特油价飙升至90美元，美国总统特朗普在海湖庄园跨年晚宴入场时就此作出最新表态。据《以色列时报》与彭博社报道，被问及是否计划重启对伊打击时，特朗普回应称“目前没有迫在眉睫的计划”，同时补充“就算我要这么做也不会告诉你”，并指责伊朗“不守规矩”（misbehaving）。\n\n特朗普还调侃称，伊朗外长阿拉格齐（Abbas Araghchi）模仿了他常用的“已上膛待发”（locked and loaded）一词来宣示伊朗做好迎战准备。针对社交媒体流传的伊朗南部昨夜发生爆炸的未经证实消息，特朗普称自己一无所知，白宫随后另行向媒体证实美军昨夜未在伊朗实施任何打击。被问及过去一天是否曾就重启打击与以色列总理艾森科特（Gadi Eisenkot）通话时，特朗普称“从不谈论打击行动”。",
+          "en": "After reports that Washington was weighing fresh military action against Iran pushed Brent crude back to $90, President Donald Trump sought to temper expectations of an immediate strike while keeping pressure on Tehran. Entering his Mar-a-Lago resort for a New Year's Eve gala, Trump told reporters that 'nothing imminent' is planned, adding, 'I wouldn't tell you if I was going to be doing it. But they're misbehaving,' according to The Times of Israel and Bloomberg.\n\nTrump quipped that Iranian Foreign Minister Abbas Araghchi had copied his 'locked and loaded' phrase in warning of Tehran's readiness for renewed conflict. Asked about unverified reports of explosions in southern Iran, Trump said he knew nothing about them, and the White House separately told reporters that US forces carried out no overnight strikes. Trump also declined to say whether he had spoken with Israeli Prime Minister Gadi Eisenkot about potential strikes."
+        },
+        "sources": [
+          {
+            "name": "The Times of Israel",
+            "url": "https://www.timesofisrael.com/liveblog_entry/trump-says-nothing-imminent-planned-against-iran-even-though-its-misbehaving/",
+            "lang": "en"
+          },
+          {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2027-01-01/trump-says-nothing-imminent-iran-worries-new-strikes-middle-east",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "cuba-signals-us-dialogue-after-strikes",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：美军空袭后古巴释放对话信号，称愿在国际法框架下展开严肃谈判",
+          "en": "Update: Cuba Signals Openness to 'Serious' Dialogue With US Days After Airstrikes"
+        },
+        "summary": {
+          "zh": "在美军周一空袭古巴海军造船厂并导致哈瓦那断交后，古巴副外长费尔南德斯·德科西奥释放缓和信号，称存在与美方开展“有结构、严肃且负责任对话”的可能，但要求华盛顿遵守国际法；哈瓦那街头军力部署同步加强。",
+          "en": "Days after US airstrikes hit a Cuban naval shipyard and prompted Havana to sever diplomatic ties, Deputy Foreign Minister Carlos Fernández de Cossío said a 'structured, serious and responsible dialogue' with Washington remains possible if the US respects international law."
+        },
+        "body": {
+          "zh": "继早间报道古巴释放被拘异见人士并改施软禁后，古巴官方就美古危机释出最新外交表态。据美联社与半岛电视台报道，古巴副外长卡洛斯·费尔南德斯·德科西奥（Carlos Fernández de Cossío）周四表示，尽管遭到美军空袭，古美之间仍存在展开“有结构、严肃且负责任对话”的可能性，但美方必须保持尊重并遵守国际法。\n\n与此同时，哈瓦那街头的古巴军方部署在周四明显加强。本周一，特朗普政府以存在导弹与无人机威胁为由，下令空袭哈瓦那湾一处古巴海军造船厂——这是1961年以来美国对古巴采取的最大规模军事行动。古巴否认部署进攻性武器，谴责空袭构成“国际罪行”并宣布断绝外交关系，此次副外长发声被视为哈瓦那在高压之下保留外交降温渠道的信号。",
+          "en": "Cuba's leadership has signaled a potential diplomatic off-ramp days after the most significant US military action against the island since 1961. Cuban Deputy Foreign Minister Carlos Fernández de Cossío said Thursday that 'there's the possibility of a structured, serious and responsible dialogue' with Washington, provided the United States engages respectfully and abides by international law, according to the Associated Press and Al Jazeera.\n\nThe remarks came as Cuban military forces increased their visible presence in Havana. On Monday, President Donald Trump ordered airstrikes on a naval shipyard in Havana Bay, alleging missile and drone threats—claims Havana denies. Although Cuba condemned the attack as an 'international crime' and severed diplomatic ties, the deputy foreign minister's comments suggest Havana is testing whether negotiations can avert further escalation."
+        },
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/cuba-us-attack-strikes-military-16aac6eb07ca531a96da00db1421c91e",
+            "lang": "en"
+          },
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "reuters-poll-oil-prices-ease-2027-supply-surplus",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "zh": "路透调查：机构预计2027年布油均价回落至82.33美元，供应回升或扭转紧缺",
+          "en": "Reuters Poll Sees Brent Oil Easing to $82.33 Average in 2027 as Supply Grows"
+        },
+        "summary": {
+          "zh": "尽管年末地缘担忧将布油推回90美元，路透对29位经济学家的最新调查显示，市场预计2027年布伦特与WTI原油均价将分别回落至82.33美元和76.90美元，因中东出口恢复与全球增产有望推动油市转向过剩。",
+          "en": "Even after year-end war jitters lifted Brent to $90, a Reuters poll of 29 analysts forecasts Brent averaging $82.33 and WTI $76.90 in 2027 as recovering Middle East exports and rising global output tilt the market toward surplus."
+        },
+        "body": {
+          "zh": "尽管美伊紧张局势在岁末将布伦特油价推升至每桶90美元附近，华尔街与能源研究机构对2027年全年的油价中枢仍偏向回落。据路透社12月31日公布的月度调查，29位经济学家和分析师预计，2027年布伦特原油均价为每桶82.33美元，低于11月调查时的84.05美元预期；美国WTI原油均价料为76.90美元，亦低于前值78.54美元。\n\n2026年受美伊战争冲击霍尔木兹海峡航运影响，布伦特与WTI油价全年分别大涨约48%和39%，创2021年以来最大年度涨幅。受访机构认为，随着中东原油出口逐步修复以及非OPEC+产油国增产，2027年全球原油市场有望转向供应过剩，给OPEC+产量政策带来新考验。不过汇丰欧洲油气研究主管金·富斯蒂耶（Kim Fustier）提醒，柴油、汽油等成品油的航运与供应链恢复将比原油更为缓慢。",
+          "en": "Even as renewed fears of US-Iran clashes pushed Brent crude back to $90 at year-end, energy analysts expect oil prices to cool over the course of 2027. A Reuters poll of 29 economists and analysts released Dec. 31 projected Brent crude averaging $82.33 a barrel in 2027, down from November's $84.05 forecast, with US West Texas Intermediate seen averaging $76.90 versus $78.54 previously.\n\nBrent and WTI surged roughly 48% and 39% in 2026—their steepest annual gains since 2021—after the US-Iran conflict disrupted tanker traffic through the Strait of Hormuz. Analysts expect recovering Middle East exports and growing global production to swing the crude market toward a surplus in 2027, complicating OPEC+ supply management. HSBC's Kim Fustier cautioned, however, that refined fuels such as diesel and gasoline face more complex logistics and could take longer to normalize."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/energy/oil-prices-seen-easing-2027-supply-set-grow-2026-12-31/",
+            "lang": "en"
+          },
+          {
+            "name": "Lufkin Daily News (Reuters)",
+            "url": "https://lufkindailynews.com/news_reuters/business/oil-prices-seen-easing-2027-supply-set-grow-reuters-poll/article_b4169783-58fd-50f6-8ba7-df426708d34e.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "wall-street-city-analysts-2027-outlook-consensus-risks",
+        "originalLang": "en",
+        "title": {
+          "zh": "欧美机构2027年经济展望：共识押注稳健增长与AI软着陆，警惕政策与地缘黑天鹅",
+          "en": "Wall Street and City Analysts Bet on Steady 2027 Growth, Warning of Policy and AI Shocks"
+        },
+        "summary": {
+          "zh": "《卫报》与《日本时报》元旦汇总华尔街及伦敦金融城展望称，主流预期2027年全球经济稳步扩张、企业盈利推动股市走高且AI热潮软着陆，但多位投资官警告白宫强硬政策、央行再度加息与AI资本回报不确定性或引发剧烈回调。",
+          "en": "A Jan. 1 roundup by The Guardian and The Japan Times shows Wall Street and City of London strategists expecting steady 2027 growth and an AI soft landing, though skeptics warn a belligerent White House, higher rates, and AI return doubts could trigger a sharp downturn."
+        },
+        "body": {
+          "zh": "站在2027年开年节点，欧美主流金融机构对宏观与市场前景仍维持温和乐观。据《卫报》1月1日梳理华尔街与伦敦金融城分析师年度展望，市场共识预计2027年全球经济将实现稳健扩张、通胀继续缓和、企业盈利增长支撑股市上行，且美国AI投资热潮有望实现“软着陆”；在经济保持韧性的背景下，主要央行预计将进一步加息。\n\n然而，不少买方机构对共识预测的脆弱性提出警示。瑞士Syz集团首席投资官查尔斯-亨利·蒙肖（Charles-Henry Monchau）直言：“一年前，几乎没有预测者把霍尔木兹海峡关闭写进基准情景。”《日本时报》亦指出，美国经济虽以稳固基础步入2027年，但白宫强硬的对外与关税姿态、持续高企的能源地缘溢价，以及科技巨头巨额AI资本开支能否兑现真实利润，仍可能成为触发市场剧烈重估的关键风险。",
+          "en": "Entering 2027, the prevailing view across Wall Street and the City of London remains cautiously upbeat. According to a January 1 survey by The Guardian, consensus forecasts point to steady global growth, gradual disinflation, higher corporate profits lifting equities, further central bank rate hikes where demand stays resilient, and a soft landing for the US AI investment boom.\n\nYet veteran investors warn against taking that baseline for granted. 'A year ago, few forecasters had the Strait of Hormuz closing in their scenarios,' noted Charles-Henry Monchau, chief investment officer at Syz Group. Alongside reporting from The Japan Times noting solid US fundamentals entering the new year, analysts flagged three main tail risks: an aggressive White House trade and foreign policy stance, persistent energy-driven inflation pressures, and doubts over whether massive AI capital spending will deliver commensurate returns."
+        },
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+            "lang": "en"
+          },
+          {
+            "name": "The Japan Times",
+            "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-economy-2027-solid-footing-new-risks/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "china-ev-startups-2026-sales-scorecard",
+        "originalLang": "zh",
+        "title": {
+          "zh": "2026年造车新势力销量放榜：仅零跑极氪完成全年目标，零跑破百万辆",
+          "en": "China EV Startups 2026 Sales: Only Leapmotor and Zeekr Hit Targets as Leapmotor Tops 1M"
+        },
+        "summary": {
+          "zh": "1月1日多家中国造车新势力公布2026年全年成绩单：7家车企全部正增长，但仅零跑（100.3万辆）与极氪（38.2万辆）达成年度KPI，其余完成率在70%-90%区间；小米与理想12月单月均现同环比双降。",
+          "en": "Chinese EV makers released 2026 delivery tallies on Jan. 1: all seven major startups grew year-on-year, but only Leapmotor (1.003M units) and Zeekr (381.9k) met annual goals, while Xiaomi and Li Auto posted December declines."
+        },
+        "body": {
+          "zh": "据红星资本局1月1日报道，新年首日多家中国造车新势力集中披露2026年12月及全年销量，行业分化进一步加剧。在已公布数据的7家车企中，虽全部实现全年正增长，但仅有零跑与极氪两家完成年度销量目标，其余5家完成率落在70%-90%区间。\n\n主要车企2026年成绩单如下：\n\n- **零跑汽车**：全年全球交付1,003,337台（+68%），于12月28日突破百万大关，其中海外出口超24万台、覆盖50余国；12月单月交付118,848台连续6个月破10万，2027年目标定为140万台。\n- **极氪**：全年交付381,927台（+70.4%），提前一个月达标、完成率127.3%，海外销量超12万台。\n- **蔚来与小鹏**：蔚来全年交付404,451台（+24.1%）创历史新高，目标完成率82.7%-88.7%；小鹏全年交付454,897台（+6%），四季度提速至170,530台，海外交付超10万台大增123%。\n- **小米与理想承压**：理想全年增速仅0.7%，12月交付41,553台（同环比双降）；据全年与前11月数据估算，小米汽车12月交付约4.2万台，同环比均下滑约16%。",
+          "en": "China's major electric-vehicle startups released their 2026 delivery scorecards on January 1, underscoring widening divergence across the sector, according to Red Star Capital Bureau via Sina Finance. While all seven reporting brands posted positive full-year growth, only Leapmotor and Zeekr achieved their annual sales targets, with the remaining five finishing between 70% and 90% of plan.\n\nKey full-year 2026 results include:\n\n- **Leapmotor:** Delivered 1,003,337 vehicles globally (+68% YoY), crossing the 1 million mark on Dec. 28—including over 240,000 exports across 50+ markets—and setting a 1.4 million target for 2027. December deliveries hit 118,848.\n- **Zeekr:** Delivered 381,927 units (+70.4% YoY), hitting 127.3% of its annual goal with over 120,000 overseas sales.\n- **Nio and Xpeng:** Nio reached a record 404,451 deliveries (+24.1% YoY, 82.7%–88.7% of target). Xpeng delivered 454,897 units (+6% YoY) after a strong Q4 surge of 170,530, with overseas deliveries more than doubling to over 100,000.\n- **Year-end pressure:** Li Auto grew just 0.7% for the full year and delivered 41,553 units in December (down YoY and MoM), while implied December deliveries at Xiaomi fell roughly 16% both YoY and MoM to about 42,000."
+        },
+        "sources": [
+          {
+            "name": "新浪财经 / 红星资本局",
+            "url": "https://cj.sina.com.cn/articles/view/7399555658/1b90c424a02001tagk",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "china-consumption-tax-retail-shift-jan-1",
+        "originalLang": "zh",
+        "title": {
+          "zh": "中国部分消费税征收环节今起后移至零售端，涵盖小汽车、游艇与珠宝玉石",
+          "en": "China Shifts Consumption Tax to Retail Stage for Cars, Yachts, and Jewelry From Jan. 1"
+        },
+        "summary": {
+          "zh": "自2027年1月1日起，中国正式将小汽车、摩托车、游艇及贵重首饰珠宝玉石等品目的消费税征收环节由生产、进口环节后移至零售环节，二手交易免征消费税，标志着新一轮央地财税体制改革落地。",
+          "en": "Effective Jan. 1, 2027, China moves consumption tax collection from production and import to the retail stage for passenger cars, motorcycles, yachts, and precious jewelry, while exempting second-hand transactions in a landmark fiscal reform."
+        },
+        "body": {
+          "zh": "2027年1月1日起，中国消费税征收环节后移改革正式落地实施。根据官方公告及新浪财经、腾讯新闻梳理，小汽车、摩托车、游艇以及其他贵重首饰和珠宝玉石的消费税征收环节，自今日起由原先的生产、进口环节后移至零售环节。\n\n新规明确了核心税率与计税口径：\n\n- **计税依据与税率**：境内销售以向购买方收取的全部价款和价外费用（不含增值税）计税，汽车、摩托车、游艇的精品配饰与相关服务费用一并计入；摩托车250毫升税率3%、250毫升以上10%，游艇依艇长分10%和15%两档，贵重首饰及珠宝玉石税率为5%。\n- **烟花爆竹与二手豁免**：烟花爆竹实行生产进口环节10%、批发环节5%的两道征收；明确规定销售二手小汽车、摩托车、游艇及贵重首饰珠宝玉石不征收消费税。\n\n财税分析普遍认为，将汽车等大宗消费税后移至消费发生地征收并逐步下划地方，有望显著增强地方政府改善消费环境、促进终端消费的财政激励。",
+          "en": "China's long-anticipated consumption tax reform took effect on January 1, 2027, shifting tax collection from the production and import stages to the retail stage for passenger cars, motorcycles, yachts, and precious jewelry and jade, according to official notices reported by Sina Finance and Tencent News.\n\nKey provisions under the new rules include:\n\n- **Tax base and rates:** Retail-stage tax is assessed on the full pre-VAT price charged to buyers—including dealer-bundled accessories and related services for vehicles and yachts. Rates are set at 3% for 250cc motorcycles (10% above 250cc), 10%–15% for yachts by length, and 5% for precious jewelry and jade.\n- **Fireworks and second-hand exemptions:** Fireworks carry a 10% tax at production/import plus 5% at wholesale, while second-hand sales of cars, motorcycles, yachts, and jewelry are explicitly exempt from consumption tax.\n\nFiscal analysts note that moving collection closer to the point of consumption strengthens local governments' revenue incentives to stimulate retail demand rather than focusing solely on local manufacturing."
+        },
+        "sources": [
+          {
+            "name": "新浪财经",
+            "url": "https://finance.sina.com.cn/roll/2026-12-14/doc-inkeaxai3001652.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "腾讯新闻",
+            "url": "https://news.qq.com/rain/a/20261214A0HLG200",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-medical-insurance-law-dual-drug-catalog-2027",
+        "originalLang": "zh",
+        "title": {
+          "zh": "《医疗保障法》与新版医保商保“双目录”今起施行，新增51个1类创新药",
+          "en": "China's First Medical Security Law and Dual Drug Catalogs Take Effect Jan. 1"
+        },
+        "summary": {
+          "zh": "事关13.31亿参保人的《中华人民共和国医疗保障法》与新版国家基本医保药品目录、商业健康险创新药目录1月1日起同步施行，基本医保新增107种药品含创纪录的51个1类创新药，并首次将商保写入制度协同框架。",
+          "en": "China's first Medical Security Law—covering 1.331 billion enrollees—took effect Jan. 1 alongside updated basic medical insurance and commercial innovative-drug catalogs, adding 107 drugs including a record 51 Class-1 innovative therapies."
+        },
+        "body": {
+          "zh": "2027年1月1日，覆盖13.31亿参保人、参保率达95%的中国基本医疗保障体系迎来首部专门法律——《中华人民共和国医疗保障法》正式施行，2026年版国家基本医保药品目录与商业健康保险创新药品目录（“双目录”）亦于同日落地执行。\n\n据国新办吹风会及21财经、凤凰网报道，本次制度升级亮点包括：\n\n- **基本医保目录扩容**：作为国家医保局成立以来连续第九次目录调整，基本医保新增107种药品，其中51个为1类创新药（数量创历史新高）、103个为近5年内上市的新通用名药品，同时调出34种临床价值有限或长期断供药品。\n- **商保创新药协同**：首次同步推出商业健康险创新药品目录并启动创新药首发价格机制，政策明确支持职工使用医保个人账户资金购买合规商业健康保险，鼓励商保覆盖目录外合理医疗费用并扩大医保商保同步结算范围。",
+          "en": "China's basic medical insurance system—covering 1.331 billion people, or roughly 95% of the population—entered a new legal era on January 1, 2027, as the Medical Security Law took effect alongside the 2026 National Basic Medical Insurance Drug Catalog and an inaugural commercial health insurance innovative-drug catalog, according to 21st Century Business Herald and Phoenix Media.\n\nHighlights of the rollout include:\n\n- **Record innovative drug additions:** In the ninth consecutive annual catalog revision since the National Healthcare Security Administration's founding, the basic catalog added 107 drugs—including a record 51 Class-1 innovative therapies and 103 newly launched generics from the past five years—while removing 34 older or unavailable medicines.\n- **Public-commercial integration:** The new dual-catalog framework pairs basic coverage with commercial insurance for high-cost innovative therapies, launches a first-launch pricing mechanism, and supports employees using personal medical-insurance accounts to purchase qualifying commercial health plans with synchronized settlement."
+        },
+        "sources": [
+          {
+            "name": "21财经",
+            "url": "https://m.21jingji.com/article/20261224/herald/58a337fce1f26aa8243564aa75f80159.html",
+            "lang": "zh"
+          },
+          {
+            "name": "凤凰网",
+            "url": "https://feng.ifeng.com/c/8zDkmeexBb0",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-insurers-alm-rules-jan-1-transition",
+        "originalLang": "zh",
+        "title": {
+          "zh": "40万亿险资迎资产负债管理新规今起实施，设定硬性阈值并设三年过渡期",
+          "en": "China's New Asset-Liability Rules for 40T-Yuan Insurance Sector Start Jan. 1"
+        },
+        "summary": {
+          "zh": "金融监管总局发布的《保险公司资产负债管理办法》1月1日起正式施行，取代2019年暂行办法，为财险与人身险公司分别设定明确监管指标最低阈值以防范利差损与流动性风险，不达标险企可获三年过渡期。",
+          "en": "NFRA's overhaul of asset-liability management rules for China's roughly 40 trillion yuan insurance sector took effect Jan. 1, introducing binding solvency-and-liquidity floors to curb spread-loss risks alongside a three-year transition window."
+        },
+        "body": {
+          "zh": "据澎湃新闻与21财经报道，国家金融监督管理总局发布的《保险公司资产负债管理办法》（共6章46条）自2027年1月1日起正式施行，2019年发布的暂行办法同步废止，对规模约40万亿元的中国险资行业实施更精细的刚性约束。\n\n根据《办法》，监管聚焦期限结构匹配、成本收益匹配与流动性匹配三大核心目标，旨在系统防范利率风险、再投资风险、利差损风险与流动性风险。与旧规相比，新规首次为财产保险公司和人身保险公司分别设立明确的监管指标及最低阈值——例如财险公司面临沉淀资金覆盖率、收入覆盖率与流动性覆盖率均不低于100%的硬性标准，并强化高管层审议资产负债管理制度的治理责任。\n\n为确保行业平稳切换，监管部门明确对目前监管指标暂不达标的保险公司允许设置三年过渡期，同时引导险资增配高安全性和高流动性资产。",
+          "en": "China's National Financial Regulatory Administration (NFRA) put its new Measures for Asset-Liability Management of Insurance Companies into effect on January 1, 2027, replacing the 2019 interim framework across the roughly 40 trillion yuan ($5.5 trillion) insurance sector, according to The Paper and 21st Century Business Herald.\n\nSpanning six chapters and 46 articles, the rules target duration matching, cost-return alignment, and liquidity matching to contain interest-rate, reinvestment, and negative-spread risks. Unlike the 2019 rules, the new regulation sets explicit minimum thresholds separately for property-and-casualty and life insurers—including 100% floors on deposited-funds coverage, income coverage, and liquidity coverage for P&C firms—while tightening senior management accountability.\n\nTo avoid abrupt balance-sheet disruption, insurers that currently fall short of the new regulatory thresholds are granted a three-year transition period, with policy guidance encouraging higher allocations to safe, liquid assets."
+        },
+        "sources": [
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34825375",
+            "lang": "zh"
+          },
+          {
+            "name": "21财经",
+            "url": "https://m.21jingji.com/article/20260825/cdc3549d60e00f5df0686434432aef46.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "us-state-ai-laws-take-effect-2027",
+        "angle": {
+          "zh": "白宫推动AI巨头签自愿安全审计协议，加州、纽约等八州却在元旦同步落地强制立法——联邦与州级的AI监管分叉，适合拆解2027年美国科技合规走向。",
+          "en": "Federal self-regulation collides with mandatory AI laws across eight states on Jan. 1—a sharp lens for tracking 2027 US tech compliance."
+        }
+      },
+      {
+        "storyId": "china-ev-startups-2026-sales-scorecard",
+        "angle": {
+          "zh": "零跑冲破百万辆、极氪超额达标，而小米与理想年底承压——结合出海翻倍数据，适合写一篇2026中国新势力洗牌与2027淘汰赛复盘。",
+          "en": "Leapmotor's 1M milestone and surging exports vs. year-end pressure at Xiaomi and Li Auto make a strong breakdown of China's 2026 EV shakeout."
+        }
+      }
+    ]
   }
 }

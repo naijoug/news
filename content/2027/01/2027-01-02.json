@@ -1,0 +1,380 @@
+{
+  "$schema": "../../../schemas/edition.schema.json",
+  "date": "2027-01-02",
+  "lead": {
+    "zh": "美以对伊朗发动新一轮联合空袭引爆中东与加密市场震荡，俄乌新年停火期满即再响导弹警报；比亚迪2026年海外销量破185万辆创新高，国内手机退出国补首日集体降价，三家商业航天企业同日恢复科创板IPO审核。",
+    "en": "U.S. and Israel strike Iran as Bitcoin falls below $48K; Ukraine air-raid alerts resume post-truce; BYD overseas sales hit 1.85M, and Chinese space firms resume IPO reviews."
+  },
+  "am": {
+    "tech": [
+      {
+        "id": "fcc-approves-starcloud-88000-orbital-data-centers",
+        "originalLang": "en",
+        "title": {
+          "zh": "FCC批准Starcloud部署最多8.8万颗轨道数据中心卫星，太空算力迎里程碑",
+          "en": "FCC Authorizes Starcloud to Operate Up to 88,000 Orbital Data Center Satellites"
+        },
+        "summary": {
+          "zh": "美国联邦通信委员会（FCC）太空局有条件批准初创公司Starcloud在近地轨道建设最多8.8万颗算力卫星组成的轨道数据中心星座，建设期长达14年。",
+          "en": "The FCC Space Bureau has granted conditional approval for Starcloud to build a constellation of up to 88,000 low-Earth-orbit satellites acting as orbital data centers over a 14-year buildout window."
+        },
+        "body": {
+          "zh": "美国联邦通信委员会（FCC）太空局于2026年12月31日发布正式命令（DA-26-1400），有条件批准初创公司Starcloud在近地轨道部署和运营最多8.8万颗轨道数据中心卫星，官方称此举旨在“推进美国在太空与超级智能领域的领导地位”。\n\n据[i10X News](https://i10x.ai/news/starcloud-orbital-data-center-fcc-88000-satellites)与[FCC文件](https://www.fcc.gov/document/fcc-authorizes-starcloud-data-centers-space)披露，Starcloud的星座规划分布在距地面600至850公里的五个太阳同步轨道层，大部分数据传输计划通过光链路完成，本次FCC无线电牌照主要覆盖备份射频链路。\n\n- **时间表**：Starcloud获批14年建设周期，绝大部分卫星部署节点落在2030年代后期，短期内尚不会改变地面AI算力供给格局。\n- **行业背景**：随着地面数据中心面临电力与散热瓶颈，轨道算力正从概念走向监管审批阶段，但发射成本、故障报告及太空碎片处置仍是外界关注焦点。",
+          "en": "The U.S. Federal Communications Commission’s Space Bureau issued a Report and Order (DA-26-1400) on December 31 granting conditional approval for startup Starcloud to deploy and operate up to 88,000 orbital data center satellites, describing the decision as a step toward advancing U.S. leadership in space and superintelligence.\n\nAccording to the [FCC order](https://www.fcc.gov/document/fcc-authorizes-starcloud-data-centers-space) and reporting by [i10X News](https://i10x.ai/news/starcloud-orbital-data-center-fcc-88000-satellites), the constellation is planned across five sun-synchronous orbital shells between 600 and 850 kilometers above Earth. Starcloud expects to carry most traffic over optical links, while the FCC license covers backup radio-frequency links.\n\n- **Timeline**: The authorization gives Starcloud 14 years to build out the fleet, with the bulk of deployments not required until the late 2030s, meaning no immediate change for terrestrial AI compute buyers.\n- **Context**: As terrestrial data centers run into power and cooling bottlenecks, orbital compute is moving into formal regulatory licensing, though launch cadence, hardware reliability, and orbital debris rules remain major hurdles."
+        },
+        "sources": [
+          {
+            "name": "Federal Communications Commission",
+            "url": "https://www.fcc.gov/document/fcc-authorizes-starcloud-data-centers-space",
+            "lang": "en"
+          },
+          {
+            "name": "i10X News",
+            "url": "https://i10x.ai/news/starcloud-orbital-data-center-fcc-88000-satellites",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "plaud-ai-voice-recorder-data-breach",
+        "originalLang": "en",
+        "title": {
+          "zh": "知名AI录音硬件Plaud披露数据泄露：黑客接触到部分用户录音、转写与AI摘要",
+          "en": "Plaud Discloses Data Breach Exposing Customer Recordings, Transcripts, and AI Summaries"
+        },
+        "summary": {
+          "zh": "全球用户超300万的AI录音设备厂商Plaud元旦披露，去年12月15日发现网络安全事件，未经授权的攻击者访问了部分客户的录音文件、文字转写及AI摘要。",
+          "en": "AI voice recorder maker Plaud, which claims over 3 million users worldwide, disclosed that an unauthorized actor accessed recordings, transcriptions, and AI summaries belonging to a subset of customers in a breach detected on December 15."
+        },
+        "body": {
+          "zh": "据[The Verge](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder)与[9to5Mac](https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/)1月1日报道，主打卡片式AI录音笔、AI胸针及录音耳机的硬件厂商Plaud公开确认遭遇数据泄露事件。\n\nPlaud表示，公司于2026年12月15日监测到一起“网络安全事件”，一名“未经授权的行为者”访问了其部分客户的特定录音、转写文本和AI摘要内容。公司拒绝透露受影响的具体用户数量。\n\n- **影响面**：Plaud宣称在全球拥有超过300万名用户，且被指总销售额可能已突破5亿美元。由于AI录音设备常用于记录会议、访谈及私人对话，此类云端存储泄露不仅波及设备持有者，也可能牵连被录音的第三方。\n- **行业警示**：随身AI硬件正快速普及，如何在便捷云端转写与端侧加密、最小化数据留存之间取得平衡，正成为消费者最核心的信任考题。",
+          "en": "Standalone AI voice recorder maker Plaud disclosed a cybersecurity incident on January 1 in which an unauthorized actor accessed private customer data, according to [The Verge](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder) and [9to5Mac](https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/).\n\nPlaud said it detected the incident on December 15, confirming that “certain recordings, transcriptions, and AI summaries belonging to a subset of our customers” were accessed. A company spokesperson declined to say how many users were affected.\n\n- **Scale and sensitivity**: Plaud sells credit-card-shaped recorders, AI pins, and AI recording earbuds, claiming more than 3 million users globally. Because such devices routinely capture workplace meetings and private conversations, cloud-storage breaches expose both owners and unconsenting bystanders.\n- **Broader takeaway**: The breach underscores growing privacy risks around always-on AI hardware that relies heavily on cloud transcription and summarization."
+        },
+        "sources": [
+          {
+            "name": "The Verge",
+            "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+            "lang": "en"
+          },
+          {
+            "name": "9to5Mac",
+            "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "openai-codex-desktop-uploads-local-git-diffs",
+        "originalLang": "en",
+        "title": {
+          "zh": "OpenAI承认桌面端漏洞致Codex关闭分析后仍上传本地Git代码变更，正批量删除数据",
+          "en": "OpenAI Confirms Bug Made ChatGPT and Codex Desktop App Upload Local Git Diffs With Analytics Off"
+        },
+        "summary": {
+          "zh": "OpenAI确认去年6月引入的一个程序漏洞导致ChatGPT与Codex桌面应用在用户关闭分析开关后仍上传本地Git代码差异及未跟踪文件，公司已停用该功能并称批量删除约需五天。",
+          "en": "OpenAI confirmed that a bug shipped in June caused its ChatGPT and Codex desktop app to upload local Git diffs—including untracked files—even when analytics were disabled; the feature is now off and batch deletion will take about five days."
+        },
+        "body": {
+          "zh": "据[OpenTools](https://opentools.ai/news/openai-codex-desktop-app-git-diffs-uploaded-analytics-off)与[Data Studios](https://www.datastudios.org/post/openai-confirms-chatgpt-desktop-sent-local-git-code-analytics-off)报道，OpenAI已正式确认，其承载Codex编程智能体的ChatGPT桌面客户端存在一项自2026年6月上线起遗留的漏洞：即便用户已关闭训练与分析选项，应用在每次编程轮次后仍会将本地Git仓库的代码差异（含未跟踪文件）发送至OpenAI的分析接口。\n\nOpenAI的Codex团队成员Tibo Sottiaux于12月31日发表声明证实此事；1月1日公司进一步表示已禁用该功能、丢弃相关事件，且对历史数据的批量删除预计需要约五天时间。\n\n- **安全风险**：由于未提交的本地工作区文件可能包含API密钥、环境变量或专有源代码，安全界提醒自去年6月起在Git仓库中使用过该桌面应用的开发者尽快检查工作区记录并轮换潜在暴露的密钥。\n- **行业背景**：此前一天Anthropic亦刚就Claude桌面客户端的设备指纹测试风波致歉，两家头部AI实验室接连暴露客户端遥测与隐私合规隐患。",
+          "en": "OpenAI has confirmed that a bug introduced in June 2026 caused its ChatGPT and Codex desktop app to upload local Git repository diffs—including untracked files—to an OpenAI analytics endpoint even when users had turned off analytics and training toggles, according to [OpenTools](https://opentools.ai/news/openai-codex-desktop-app-git-diffs-uploaded-analytics-off) and [Data Studios](https://www.datastudios.org/post/openai-confirms-chatgpt-desktop-sent-local-git-code-analytics-off).\n\nCodex team member Tibo Sottiaux confirmed the issue on December 31, and on January 1 OpenAI said it had disabled the feature, begun discarding incoming events, and estimated that batch deletion of previously collected records would take roughly five days.\n\n- **Security exposure**: Because uncommitted working-tree files frequently contain API keys, credentials, or proprietary source code, developers who used the desktop app inside Git repositories since June are being urged to audit their repos and rotate secrets.\n- **Industry pattern**: Coming immediately after Anthropic’s apology over hidden device-fingerprinting tests in Claude, the incident intensifies scrutiny over telemetry practices in AI desktop coding tools."
+        },
+        "sources": [
+          {
+            "name": "OpenTools",
+            "url": "https://opentools.ai/news/openai-codex-desktop-app-git-diffs-uploaded-analytics-off",
+            "lang": "en"
+          },
+          {
+            "name": "Data Studios",
+            "url": "https://www.datastudios.org/post/openai-confirms-chatgpt-desktop-sent-local-git-code-analytics-off",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "us-israel-joint-strikes-iran",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "zh": "更新：美以对伊朗发动新一轮联合空袭与导弹打击，伊朗向以色列发射导弹反击",
+          "en": "Update: U.S. and Israel Launch Joint Strikes on Iran; Tehran Fires Missiles in Response"
+        },
+        "summary": {
+          "zh": "特朗普美东时间1月1日晚宣布美以对伊朗发动大规模联合导弹、空中与无人机打击，打破持续数月的停火沉寂；德黑兰多地传出爆炸声，伊朗随即宣布向以色列发射第一波导弹，耶路撒冷拉响防空警报。",
+          "en": "President Donald Trump announced Friday evening that the U.S. and Israel launched a major joint missile, aerial, and drone campaign against Iran after months of stalled talks; explosions rocked Tehran and Iran fired a first wave of missiles toward Israel."
+        },
+        "body": {
+          "zh": "据[美联社（经《费城问询报》刊发）](https://www.inquirer.com/news/nation-world/us-israel-strikes-iran-20270101.html)、[路透社](https://www.internazionale.it/ultime-notizie-reuters/2027/01/02/iran-renews-threats-to-hit-global-economy-if-us-strikes-again)与[CNN](https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes)报道，美国总统特朗普于美东时间1月1日晚间在社交媒体宣布，美国与以色列已对伊朗发动新一轮联合军事打击，标志着这场持续十个月的冲突在经历数月沉寂与霍尔木兹海峡及核谈判僵局后再度全面升级。\n\n特朗普称美军当晚对伊朗实施了“现代军事史上罕见规模的导弹、空中与无人机打击”，指责伊朗近月来“愈发肆无忌惮”，并宣称必须“铲除”伊朗伊斯兰革命卫队。他同时警告，若伊朗在地区范围内发动报复性袭击，美军将转而打击伊朗基础设施。此前仅在一天前，白宫仍称暂无立即打击计划，局势在元旦夜间骤然逆转。\n\n- **现场动态**：美联社驻德黑兰记者整夜听到持续爆炸声，伊朗官方媒体亦证实周六凌晨全国多地发生爆炸，具体受损目标尚待核实。\n- **伊方反击**：伊朗国家广播电视台随后宣布已向以色列发射“第一波”导弹；以军证实监测到伊朗导弹来袭并向受影响地区发布避难警报，耶路撒冷响起防空警报并传出爆炸声。",
+          "en": "President Donald Trump announced on Friday evening, January 1, that the United States and Israel had launched major joint strikes against Iran, ending a months-long lull in their 10-month conflict after deadlocked negotiations over the Strait of Hormuz and Tehran’s nuclear program, according to the [Associated Press](https://www.inquirer.com/news/nation-world/us-israel-strikes-iran-20270101.html), [Reuters](https://www.internazionale.it/ultime-notizie-reuters/2027/01/02/iran-renews-threats-to-hit-global-economy-if-us-strikes-again), and [CNN](https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes).\n\nIn a social media post, Trump said U.S. forces struck Iran in “a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,” citing “increasingly brazen conduct” and calling Iran’s Revolutionary Guard a “cancer” that must be eradicated. He warned that any regional retaliation by Iran would trigger U.S. strikes on Iranian infrastructure—a sharp turn from just a day earlier, when he had said no strike was imminent.\n\n- **On the ground in Iran**: AP journalists in Tehran heard repeated explosions through the night, and Iranian state media reported blasts across the country early Saturday; the full list of targets and casualties remained unclear.\n- **Iranian retaliation**: Iran’s state broadcaster said Tehran had launched “the first wave” of missiles toward Israel. The Israeli military confirmed incoming fire and issued shelter alerts as air-raid sirens and an explosion were heard in Jerusalem."
+        },
+        "sources": [
+          {
+            "name": "Associated Press (via The Philadelphia Inquirer)",
+            "url": "https://www.inquirer.com/news/nation-world/us-israel-strikes-iran-20270101.html",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters (via Internazionale)",
+            "url": "https://www.internazionale.it/ultime-notizie-reuters/2027/01/02/iran-renews-threats-to-hit-global-economy-if-us-strikes-again",
+            "lang": "en"
+          },
+          {
+            "name": "CNN",
+            "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "ukraine-missile-alerts-ceasefire-ends",
+        "originalLang": "en",
+        "thread": "ukraine-talks",
+        "title": {
+          "zh": "更新：俄乌两天新年停火期满，数分钟后乌克兰多地再响导弹与无人机警报",
+          "en": "Update: Missile Alerts Sound Across Ukraine Minutes After New Year Ceasefire Ends"
+        },
+        "summary": {
+          "zh": "由美方斡旋的俄乌两天新年停火于莫斯科时间1月2日零时结束，数分钟后基辅及乌北部、中部多地即拉响防空警报；停火期间双方互指违约数千次，下一次东正教圣诞停火定于1月6日至8日。",
+          "en": "Air-raid alerts sounded across Kyiv and northern and central Ukraine minutes after the U.S.-brokered two-day New Year ceasefire expired at midnight Moscow time, after both sides accused each other of thousands of truce violations."
+        },
+        "body": {
+          "zh": "据[NBC News](https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335)与[《世界报》（Le Monde）](https://www.lemonde.fr/en/international/article/2027/01/01/new-year-truce-between-russia-and-ukraine-ends_6816897_4.html)报道，由特朗普政府斡旋达成的俄乌两天新年停火于莫斯科时间1月2日零时（美东时间1月1日下午4时）正式到期。期满仅数分钟后，基辅及乌克兰北部和中部多地便拉响导弹与无人机防空警报；部分警报在约30分钟内解除，但多地防空戒备仍在持续。\n\n此次新年停火是俄乌双方同意实施的三阶段假日停火中的第二阶段，下一次针对东正教圣诞节的停火预计在1月6日至8日举行。不过，新年停火本身极为脆弱：\n\n- **互指大规模违约**：乌方称停火期间共记录到俄军5726次违约行为，导致6名平民死亡、15人受伤（含哈尔科夫一名乘车遇袭身亡的儿童）；俄方则指控乌军违约4007次，并称三个边境州发生乌方袭击致平民受伤。\n- **唯一亮点**：尽管交火未绝，双方在停火窗口期内仍完成了一轮涉及700名战俘的交换。",
+          "en": "Missile and drone alerts sounded across Kyiv and northern and central Ukraine minutes after a U.S.-brokered two-day New Year ceasefire expired at midnight Moscow time on January 2 (4 p.m. EST on January 1), according to [NBC News](https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335) and [Le Monde](https://www.lemonde.fr/en/international/article/2027/01/01/new-year-truce-between-russia-and-ukraine-ends_6816897_4.html). Several alerts were lifted within 30 minutes, while others remained active.\n\nThe pause was the second of three holiday truces announced by President Donald Trump last month, with a third truce scheduled for January 6–8 for Russian Orthodox Christmas. Yet the New Year truce proved deeply frayed:\n\n- **Competing breach tallies**: Kyiv reported 5,726 Russian violations that killed six civilians and injured 15, including a child killed by a drone strike in Kharkiv. Moscow accused Ukraine of 4,007 breaches and reported civilian injuries across three Russian border regions.\n- **Prisoner swap**: Despite the accusations, the two sides did carry out an exchange of 700 prisoners of war during the holiday window."
+        },
+        "sources": [
+          {
+            "name": "NBC News",
+            "url": "https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335",
+            "lang": "en"
+          },
+          {
+            "name": "Le Monde",
+            "url": "https://www.lemonde.fr/en/international/article/2027/01/01/new-year-truce-between-russia-and-ukraine-ends_6816897_4.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "mike-waltz-white-house-press-secretary-cuba-iran",
+        "originalLang": "en",
+        "title": {
+          "zh": "迈克·华尔兹正式出任白宫新闻秘书，上任首日即面临古巴与伊朗军事升级考验",
+          "en": "Mike Waltz Formally Takes Over as White House Press Secretary Amid Cuba and Iran Escalations"
+        },
+        "summary": {
+          "zh": "52岁的迈克·华尔兹于1月1日正式履新白宫新闻秘书；上任前他已在联合国安理会强硬为美军空袭古巴辩护，履新当天即遭遇美以对伊朗重启大规模打击。",
+          "en": "Mike Waltz formally assumed the role of White House press secretary on January 1 after already stepping into the spotlight at the U.N. Security Council to defend U.S. strikes on Cuba—just as Washington launched fresh strikes on Iran."
+        },
+        "body": {
+          "zh": "据[美联社（AP）](https://apnews.com/article/trump-waltz-cuba-iran-white-house-bb419277ce0d0f672a066bcf955e087f)1月1日报道，52岁的迈克·华尔兹（Mike Waltz）当日正式就任白宫新闻秘书，在特朗普政府外交与军事行动骤然密集之际接掌白宫对外发声渠道。\n\n在正式履新前，华尔兹便已因美军空袭古巴引发的国际争议提前站上风口浪尖。他在联合国安理会会议上正面回击各方批评并与古巴代表激烈交锋，随后又在多家电视访谈中呼应特朗普立场，宣称古巴对美国构成国家安全威胁——尽管多名武器专家对此说法提出明显质疑。\n\n随着美以在1月1日晚间进一步对伊朗发动联合空袭，白宫新闻团队在新年伊始即同时面对古巴、伊朗与俄乌三条战线的密集舆论与外交压力。",
+          "en": "Mike Waltz, 52, formally took over as White House press secretary on January 1, stepping into the administration’s top communications post during a rapid escalation of U.S. military operations abroad, the [Associated Press](https://apnews.com/article/trump-waltz-cuba-iran-white-house-bb419277ce0d0f672a066bcf955e087f) reported.\n\nEven before his official start date, Waltz was thrust into the public spotlight following global uproar over U.S. military strikes on Cuba. He took the floor at a U.N. Security Council session to push back against critics and spar with Cuban officials, later echoing President Trump in television interviews by arguing Cuba poses a national security threat to the United States—a rationale weapons experts have questioned.\n\nWith the U.S. and Israel launching fresh strikes on Iran hours later on Friday evening, Waltz begins his tenure navigating simultaneous diplomatic and media firestorms across Iran, Cuba, and Ukraine."
+        },
+        "sources": [
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/trump-waltz-cuba-iran-white-house-bb419277ce0d0f672a066bcf955e087f",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "byd-2026-sales-4-6m-slowest-growth-record-exports",
+        "originalLang": "en",
+        "title": {
+          "zh": "比亚迪2026年销量460.6万辆微增0.07%创六年最慢增速，海外销量暴涨76.5%破185万",
+          "en": "BYD Posts Slowest Sales Growth in Six Years at 4.61M Vehicles as Overseas Sales Surge to 1.85M"
+        },
+        "summary": {
+          "zh": "比亚迪公布2026年全年新能源车销量460.58万辆，同比仅微增0.07%，凸显国内竞争白热化；但海外销量飙升76.5%至185.26万辆创新高，大幅超额完成130万辆年度目标。",
+          "en": "BYD sold 4,605,774 new energy vehicles in 2026, up just 0.07% from 2025 for its weakest growth in six years, as domestic rivalry intensified—even as overseas sales jumped 76.5% to a record 1,852,552 units."
+        },
+        "body": {
+          "zh": "据[路透社](https://www.reuters.com/business/autos-transportation/byd-sells-46-million-vehicles-2026-growth-stays-flat-2027-01-01/)与[EVXL](https://evxl.co/2027/01/01/byd-2026-sales-4-6-million-exports-hide-slide-at-home/)1月1日报道，比亚迪披露2026年全年共销售新能源汽车460.58万辆（4,605,774辆），较2025年的460.24万辆仅微增0.07%，创下六年来最慢年度增速；不过12月单月销量回升至48.39万辆，同比增长15.1%。\n\n在总量近乎持平的背后，比亚迪的销量结构正发生显著外移：\n\n- **海外挑大梁**：2026年比亚迪海外乘用车及皮卡销量达185.26万辆，同比大增76.5%（低于前一年150.7%的高基数增速），首次突破180万辆大关，较年初设定的130万辆目标超额约55万辆。\n- **本土承压与欧洲布局**：国内新能源车市场竞争白热化，零跑、极氪等新势力与传统车企多面夹击导致比亚迪本土销量承压。为对冲贸易壁垒并深耕欧洲，比亚迪计划于2027年正式在匈牙利工厂投产。",
+          "en": "BYD delivered 4,605,774 new energy vehicles in 2026, up just 0.07% from 4,602,436 in 2025 for its slowest annual growth in six years, according to [Reuters](https://www.reuters.com/business/autos-transportation/byd-sells-46-million-vehicles-2026-growth-stays-flat-2027-01-01/) and [EVXL](https://evxl.co/2027/01/01/byd-2026-sales-4-6-million-exports-hide-slide-at-home/). December volume still rose 15.1% year over year to 483,860 vehicles.\n\nBeneath the flat headline figure, BYD’s geographic mix shifted sharply toward global markets:\n\n- **Export engine**: Overseas sales of passenger vehicles and pickups climbed 76.5% to a record 1,852,552 units—crossing 1.8 million for the first time and beating BYD’s initial 1.3 million target by roughly 550,000, though down from 150.7% export growth in 2025.\n- **Domestic squeeze & Europe**: Intense competition at home weighed on China deliveries. Looking ahead, BYD plans to begin local production at its Hungary plant in 2027 to anchor its European expansion."
+        },
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/business/autos-transportation/byd-sells-46-million-vehicles-2026-growth-stays-flat-2027-01-01/",
+            "lang": "en"
+          },
+          {
+            "name": "EVXL",
+            "url": "https://evxl.co/2027/01/01/byd-2026-sales-4-6-million-exports-hide-slide-at-home/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "bitcoin-plunges-below-48k-iran-strikes",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "zh": "美以空袭伊朗引发风险资产抛售：比特币跌破4.8万美元，15分钟逾1亿美元多单强平",
+          "en": "Bitcoin Plunges Below $48,000 With Over $100M in Longs Liquidated as U.S.-Iran Strikes Hit"
+        },
+        "summary": {
+          "zh": "受美以对伊朗发动新一轮军事打击消息冲击，元旦假日仍在交易的加密货币市场率先剧烈下挫，比特币跌破4.8万美元并逼近4.7万美元关口，15分钟内逾1亿美元多头仓位遭强平。",
+          "en": "Crypto markets—trading through the New Year holiday—sold off sharply on reports and confirmation of U.S.-Israeli strikes on Iran, sending Bitcoin below $48,000 and liquidating over $100 million in long positions in 15 minutes."
+        },
+        "body": {
+          "zh": "据[Phemex News](https://phemex.com/news/article/bitcoin-slips-under-48k-after-reports-of-imminent-us-strikes-on-iran-100m-in-longs-liquidated-108282)与[Bloomingbit](https://en.bloomingbit.io/feed/news/127854)1月1日报道，在传统股债市场因元旦休市之际，7×24小时交易的加密市场成为检验地缘政治冲击的首个风向标。\n\n随着特朗普决定对伊朗发动新一轮打击的消息传出并随后获美以证实，交易员迅速削减高风险资产敞口，比特币应声跌破4.8万美元关口并一度下探4.7万美元支撑位。剧烈波动在短短15分钟内触发逾1亿美元的加密货币多头杠杆强平。\n\n与此同时，霍尔木兹海峡航运与中东能源供应风险再度陡升，市场普遍预期开市后国际油价与黄金避险溢价将面临新一轮剧烈重估。",
+          "en": "With traditional equity and bond markets closed for New Year’s Day, round-the-clock crypto trading absorbed the first shockwave of the U.S.-Israeli strikes on Iran, according to [Phemex News](https://phemex.com/news/article/bitcoin-slips-under-48k-after-reports-of-imminent-us-strikes-on-iran-100m-in-longs-liquidated-108282) and [Bloomingbit](https://en.bloomingbit.io/feed/news/127854).\n\nBitcoin fell below $48,000 and put the $47,000 level at risk as traders rushed to cut risk exposure, wiping out more than $100 million in leveraged long positions within 15 minutes.\n\nThe renewed hostilities also reignited fears over Gulf oil shipments through the Strait of Hormuz, setting up heightened volatility for crude oil and safe-haven assets when global markets reopen."
+        },
+        "sources": [
+          {
+            "name": "Phemex News",
+            "url": "https://phemex.com/news/article/bitcoin-slips-under-48k-after-reports-of-imminent-us-strikes-on-iran-100m-in-longs-liquidated-108282",
+            "lang": "en"
+          },
+          {
+            "name": "Bloomingbit",
+            "url": "https://en.bloomingbit.io/feed/news/127854",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "techcrunch-183-new-us-unicorns-2026-ai-frenzy",
+        "originalLang": "en",
+        "title": {
+          "zh": "TechCrunch盘点：2026年美国新诞生183家独角兽，AI投资狂潮贯穿全年",
+          "en": "TechCrunch Tallies 183 New U.S. Unicorns Minted in 2026 Amid Year-Long AI Frenzy"
+        },
+        "summary": {
+          "zh": "TechCrunch基于Crunchbase与PitchBook数据统计，2026年美国共有183家风投支持初创企业首次跨过10亿美元估值门槛，绝大部分与AI模型、芯片、算力及垂直应用直接相关。",
+          "en": "Using Crunchbase and PitchBook data, TechCrunch identified 183 U.S. VC-backed startups that crossed $1 billion valuations in 2026, overwhelmingly propelled by AI models, chips, data centers, and vertical applications."
+        },
+        "body": {
+          "zh": "据[TechCrunch](https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/)与[Yahoo Finance](https://finance.yahoo.com/small-business/articles/nearly-190-unicorns-were-minted-160000981.html)发布的年度盘点，基于Crunchbase与PitchBook的融资和估值估算数据，2026年全年美国共有183家获得风险投资支持的初创公司新晋“独角兽”（估值超过10亿美元），且全年每个月均有新成员诞生。\n\n报道指出，AI热潮是贯穿2026年一级市场的核心推手：\n\n- **AI全栈扩张**：新晋独角兽覆盖基础大模型、专用芯片与数据中心基础设施，也广泛延伸至药物研发、国防科技、智能制造、保险与法律等垂直行业。\n- **硬科技外溢**：除纯软件与AI之外，榜单还涵盖商业火箭、卫星、核能、量子计算等资本密集型硬科技赛道，显示美元风投正高度向“AI+物理世界基础设施”集中。",
+          "en": "A year-end tally by [TechCrunch](https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/) (also syndicated on [Yahoo Finance](https://finance.yahoo.com/small-business/articles/nearly-190-unicorns-were-minted-160000981.html)) using Crunchbase and PitchBook data identified 183 U.S. venture-backed startups that crossed a $1 billion valuation for the first time in 2026, with new entrants minted in every month of the year.\n\nInvestor enthusiasm for artificial intelligence dominated the class:\n\n- **Full-stack AI**: Most of the new unicorns are tied directly to AI, spanning foundation models, custom chips, and data centers as well as vertical deployments in drug discovery, defense, manufacturing, insurance, and legal tech.\n- **Deep-tech breadth**: Beyond software, the cohort extended into rockets, satellites, nuclear power, and quantum computing, underscoring how U.S. venture capital increasingly clusters around AI and heavy physical infrastructure."
+        },
+        "sources": [
+          {
+            "name": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+            "lang": "en"
+          },
+          {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/small-business/articles/nearly-190-unicorns-were-minted-160000981.html",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "china-three-commercial-space-firms-resume-ipo-review",
+        "originalLang": "zh",
+        "title": {
+          "zh": "蓝箭航天等三家商业航天企业同日恢复科创板IPO审核，合计拟募资166.8亿元",
+          "en": "Three Chinese Commercial Space Firms Resume STAR Market IPO Reviews for 16.68B Yuan"
+        },
+        "summary": {
+          "zh": "上交所官网显示，蓝箭航天、中科宇航、微纳星空三家商业航天企业同日更新财报并恢复IPO“已问询”状态，合计拟募资166.8亿元，三家招股书一致将盈利时间锚定在2029年。",
+          "en": "LandSpace, CAS Space, and MinoSpace simultaneously resumed STAR Market IPO reviews after updating financial filings, seeking a combined 16.68 billion yuan while all projecting profitability by 2029."
+        },
+        "body": {
+          "zh": "据[证券时报（新浪财经）](https://finance.sina.com.cn/wm/2027-01-01/doc-inkhchsp5509132.shtml)与[21经济网](https://m.21jingji.com/article/20270101/herald/4cc8e5db59e3d1f78caf676d117b3cf6.html)1月1日报道，上海证券交易所官网信息显示，蓝箭航天、中科宇航、微纳星空三家商业航天企业同日更新财务资料至2026年6月末，科创板IPO审核状态均由“中止”恢复为“已问询”。\n\n三家企业覆盖运载火箭与卫星制造两大核心环节，合计拟募资达166.80亿元：\n\n- **募资拆分**：两家火箭企业蓝箭航天、中科宇航分别拟募资75亿元和41.8亿元，卫星制造企业微纳星空拟募资50亿元。其中蓝箭航天2026年上半年营收8102.51万元、归母净亏损7.63亿元，募资中27.70亿元用于可重复使用火箭产能提升，47.30亿元用于技术提升。\n- **盈利共识**：三家公司上半年虽全部处于亏损状态，但在招股书中不约而同将盈利时间表锚定在2029年，折射出中国商业航天正处于重资产投入与星座组网放量前夜。",
+          "en": "Shanghai Stock Exchange filings show that three Chinese commercial space companies—rocket makers LandSpace and CAS Space, plus satellite manufacturer MinoSpace—simultaneously updated their financial data through June 2026, moving their STAR Market IPO applications from “suspended” back to “under inquiry,” according to [Securities Times (via Sina Finance)](https://finance.sina.com.cn/wm/2027-01-01/doc-inkhchsp5509132.shtml) and [21st Century Business Herald](https://m.21jingji.com/article/20270101/herald/4cc8e5db59e3d1f78caf676d117b3cf6.html).\n\nSpanning launch vehicles and satellite manufacturing, the trio plans to raise a combined 16.68 billion yuan ($2.3B+):\n\n- **Fundraising targets**: LandSpace seeks 7.5 billion yuan (allocating 2.77 billion to reusable rocket capacity and 4.73 billion to R&D), CAS Space seeks 4.18 billion yuan, and MinoSpace targets 5 billion yuan. LandSpace posted 81.03 million yuan in revenue and a 763 million yuan net loss in H1 2026.\n- **2029 breakeven horizon**: All three remained loss-making in the first half of 2026, yet each prospectus points to 2029 as the earliest or baseline year to reach profitability, reflecting heavy capital outlays ahead of constellation scale-up."
+        },
+        "sources": [
+          {
+            "name": "证券时报（新浪财经）",
+            "url": "https://finance.sina.com.cn/wm/2027-01-01/doc-inkhchsp5509132.shtml",
+            "lang": "zh"
+          },
+          {
+            "name": "21经济网",
+            "url": "https://m.21jingji.com/article/20270101/herald/4cc8e5db59e3d1f78caf676d117b3cf6.html",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-smartphones-cut-prices-after-national-subsidy-exit",
+        "originalLang": "zh",
+        "title": {
+          "zh": "手机退出“国补”首日：华为、小米、OPPO、vivo集体降价承接需求，最高下调千元",
+          "en": "Huawei, Xiaomi, OPPO, and vivo Slash Phone Prices by Up to 1,000 Yuan as National Subsidies End"
+        },
+        "summary": {
+          "zh": "2027年全国统一手机购新补贴正式退出首日，华为、小米、OPPO、vivo四大国产厂商同步启动自主调价与门店优惠，华为Mate 90典藏版降价1000元，门店多称或为元旦春节阶段性促销。",
+          "en": "On the first day after smartphones exited China’s national trade-in subsidy program, Huawei, Xiaomi, OPPO, and vivo rolled out price cuts and store discounts of up to 1,000 yuan to cushion holiday demand."
+        },
+        "body": {
+          "zh": "据[澎湃新闻（红星新闻）](https://www.thepaper.cn/newsDetail_forward_34835850)与[凤凰网（扬子晚报）](https://tech.ifeng.com/c/8zKR7MPnqYB)1月1日报道，随着国家发改委与财政部2027年以旧换新新政正式生效，手机、电脑及多数传统大家电不再纳入全国统一“国补”范围。退出首日，国内四大手机厂商集体以自主降价和渠道补贴“接棒”，承接元旦及春节前换机需求。\n\n- **降价力度**：华为率先下调Mate 90系列售价，其中Mate 90及Pro版降500元、Pro Max版降800元、典藏版降1000元；OPPO宣布1月1日起对Find X10、Reno17等系列最高降价600元；vivo X300 Pro、小米17 Ultra等机型亦同步调价，部分小米直营店推出最高500元门店优惠，大致抵消此前国补金额。\n- **短期还是长期**：多名门店销售及业内报道指出，去年受存储芯片等元器件涨价推动，不少热卖机型曾涨价逾20%，此次降价空间有限，更可能是面向元旦与春节销售节点的阶段性促销。",
+          "en": "As China’s revised 2027 trade-in policy took effect on January 1—removing smartphones, PCs, and several major appliances from nationwide central subsidies—Huawei, Xiaomi, OPPO, and vivo moved immediately to bridge the gap with manufacturer price cuts and store promos, according to [The Paper](https://www.thepaper.cn/newsDetail_forward_34835850) and [Ifeng Tech](https://tech.ifeng.com/c/8zKR7MPnqYB).\n\n- **Discount range**: Huawei cut prices across its Mate 90 lineup by 500 yuan on standard/Pro models, 800 yuan on the Pro Max, and 1,000 yuan on the Ultimate edition. OPPO rolled out cuts of up to 600 yuan on Find X10 and Reno17 models from January 1, while vivo’s X300 Pro and Xiaomi’s 17 Ultra also saw reductions, with Xiaomi stores offering up to 500 yuan off to roughly match the former subsidy.\n- **Promotional limits**: Store staff noted that rising memory-chip costs pushed some popular phones up by over 20% last year, suggesting the current wave is likely a seasonal New Year and Spring Festival promotion rather than a permanent price reset."
+        },
+        "sources": [
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34835850",
+            "lang": "zh"
+          },
+          {
+            "name": "凤凰网（扬子晚报）",
+            "url": "https://tech.ifeng.com/c/8zKR7MPnqYB",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-mobile-tenders-11000-alibaba-t-head-ai-chips",
+        "originalLang": "zh",
+        "title": {
+          "zh": "中国移动拟单独集采1.1万张阿里平头哥AI加速卡，国产类CUDA算力迈向万卡级商用",
+          "en": "China Mobile Plans to Procure 11,000 Alibaba T-Head AI Accelerator Cards in Dedicated Tender"
+        },
+        "summary": {
+          "zh": "中国移动发布2027—2028年类CUDA生态AI服务器集采资格预审公告，拟采购1375台搭载阿里平头哥PPU 1.5加速卡的服务器，对应加速卡总规模约1.1万张，标志国产AI芯片在运营商侧进入单批次万卡商用。",
+          "en": "China Mobile issued a pre-qualification notice for its 2027–2028 CUDA-like AI server tender, targeting 1,375 servers equipped with roughly 11,000 Alibaba T-Head PPU 1.5 accelerator cards—a milestone in domestic carrier-scale deployment."
+        },
+        "body": {
+          "zh": "据[财新网](https://companies.caixin.com/2026-12-31/102521143.html)与[通信世界（腾讯新闻）](https://news.qq.com/rain/a/20261231A040BI00)报道，中国移动近日发布2027年至2028年人工智能服务器（类CUDA生态）集中采购项目资格预审公告，单独针对阿里巴巴旗下芯片公司平头哥的PPU 1.5加速卡开展万卡级集采。\n\n- **采购规格**：本次拟采购AI服务器总计1375台，每台配置8张平头哥PPU 1.5加速卡，合计约1.1万张卡；其中搭载144GB显存版本加速卡的服务器375台，搭载96GB显存版本的服务器1000台，资金由中国移动自筹。\n- **产业信号**：单条国产类CUDA技术路线、单批次进入三大运营商万卡级规模采购，显示在英伟达高端算力受限背景下，阿里平头哥等中国互联网大厂自研芯片正加速走出内部自用阶段，向外争夺央国企与电信运营商核心算力订单。",
+          "en": "China Mobile has published a pre-qualification notice for its 2027–2028 CUDA-compatible AI server centralized procurement, opening a dedicated tender for 1,375 servers powered by Alibaba T-Head’s PPU 1.5 accelerator cards, according to [Caixin](https://companies.caixin.com/2026-12-31/102521143.html) and [Communications World (via Tencent News)](https://news.qq.com/rain/a/20261231A040BI00).\n\n- **Order breakdown**: Each server houses eight PPU 1.5 cards, bringing the total to roughly 11,000 accelerators—split between 375 servers using the 144GB VRAM variant and 1,000 servers using the 96GB variant, funded by China Mobile’s own capital.\n- **Industry signal**: Securing a single-batch, 10,000-card-scale carrier tender marks a major commercial milestone for domestic CUDA-like chips, underscoring how Alibaba and rival Chinese tech giants are moving in-house AI silicon beyond internal clouds into state telecom infrastructure."
+        },
+        "sources": [
+          {
+            "name": "财新网",
+            "url": "https://companies.caixin.com/2026-12-31/102521143.html",
+            "lang": "zh"
+          },
+          {
+            "name": "腾讯新闻（通信世界）",
+            "url": "https://news.qq.com/rain/a/20261231A040BI00",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "us-israel-joint-strikes-iran",
+        "angle": {
+          "zh": "从“暂未计划打击”到24小时内联合空袭：美以突袭伊朗如何改写2027年开年的油价、霍尔木兹海峡与全球通胀预期？",
+          "en": "From 'nothing imminent' to joint strikes in 24 hours: how the U.S.-Israeli campaign against Iran resets 2027 oil, Hormuz shipping, and inflation risks."
+        }
+      },
+      {
+        "storyId": "byd-2026-sales-4-6m-slowest-growth-record-exports",
+        "angle": {
+          "zh": "总量微增0.07%、出海暴涨76.5%：比亚迪2026年成绩单背后的中国新能源车“内卷见顶、出海定胜负”拐点。",
+          "en": "0.07% total growth vs. 76.5% export surge: BYD’s 2026 scorecard shows China’s EV race has shifted from domestic scale to global survival."
+        }
+      },
+      {
+        "storyId": "plaud-ai-voice-recorder-data-breach",
+        "angle": {
+          "zh": "Plaud录音泄露撞上OpenAI Codex静默传代码：AI硬件与编程助手爆发之后，用户数据隐私的“裸奔时代”该如何收场？",
+          "en": "Plaud’s voice-recorder breach meets OpenAI’s Codex Git-diff leak: why privacy is becoming the biggest trust bottleneck for everyday AI tools."
+        }
+      }
+    ]
+  }
+}

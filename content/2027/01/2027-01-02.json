@@ -376,5 +376,344 @@
         }
       }
     ]
+  },
+  "pm": {
+    "tech": [
+      {
+        "id": "anthropic-audits-data-practices-sift-vendor",
+        "originalLang": "en",
+        "title": {
+          "zh": "更新：Anthropic因向第三方共享Claude对话标题与定位数据，宣布全面审计隐私实践与供应商",
+          "en": "Update: Anthropic to Audit Data Practices and Vendor Ties After Sharing Claude Titles With Sift"
+        },
+        "summary": {
+          "zh": "继12月底因“Umber Finch”设备指纹采集致歉后，Anthropic首席技术官Rahul Patil宣布将全面审计数据收集机制与第三方供应商关系，此前公司披露曾误将Claude对话标题、项目标题及少量移动端定位数据共享给反欺诈服务商Sift。",
+          "en": "After its late-December 'Umber Finch' device-fingerprinting apology, Anthropic CTO Rahul Patil announced an audit of data practices and vendor ties after disclosing it inadvertently shared Claude chat, project, and artifact titles—plus limited location data—with vendor Sift."
+        },
+        "body": {
+          "zh": "据路透社报道，Anthropic首席技术官拉胡尔·帕蒂尔（Rahul Patil）在公司X账号发文称，团队在复盘用户隐私实践与反欺诈系统时发现了失误，将全面审查数据收集流程以及第三方供应商合作关系。\n\n在12月31日发布的另一份披露公告中，Anthropic承认其曾无意间将Claude AI服务中的对话标题、项目（Project）与Artifact标题，以及有限情形下的移动端定位数据，发送给了第三方反欺诈供应商Sift。公司强调完整对话内容并未共享，但也指出由Claude自动生成的对话标题有时可能逐字包含用户的原始提示词。\n\n这是Anthropic一周内披露的第二起隐私风波——此前开发者刚曝出其桌面端“Umber Finch”反欺诈代码扫描部分用户设备环境，如今相关数据泄露也已引发集体诉讼。连续事件正令外界重新审视头部AI实验室在反欺诈风控与用户隐私边界之间的权衡。",
+          "en": "Anthropic will audit its data collection practices and third-party vendor relationships after disclosing two privacy incidents in a single week, Chief Technology Officer Rahul Patil said in a post on the company's X account, according to Reuters.\n\nIn a separate December 31 disclosure, the Claude maker acknowledged it had inadvertently shared chat, project, and artifact titles from its Claude AI service—along with mobile location data in limited cases—with Sift, a third-party fraud-prevention vendor. Anthropic stated that full conversations were not shared, though it noted that automatically generated chat titles can occasionally contain users' prompts word for word.\n\nThe Sift disclosure compounds backlash from late December's 'Umber Finch' desktop fingerprinting incident and has drawn a class action lawsuit, intensifying scrutiny of how frontier AI labs balance anti-fraud telemetry against user privacy commitments."
+        },
+        "sources": [
+          {
+            "name": "Reuters (via The Indian Express)",
+            "url": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-11030125/",
+            "lang": "en"
+          },
+          {
+            "name": "Business Standard",
+            "url": "https://www.business-standard.com/technology/artificial-intelligence/anthropic-apologises-for-sharing-claude-chat-location-data-with-vendor-127010200076_1.html",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "river-ai-2-66t-open-weight-model-7-5m",
+        "originalLang": "en",
+        "title": {
+          "zh": "xAI联创创立的River AI开源2.66万亿参数底座模型，称4人团队耗资约750万美元训成",
+          "en": "River AI Releases 2.66T-Parameter Open-Weight Model Trained by Four People for $7.5M"
+        },
+        "summary": {
+          "zh": "由xAI联合创始人Igor Babuschkin创立的River AI开源了2.66万亿参数超稀疏MoE底座模型River-1-Base，单token激活528亿参数并原生支持百万token上下文，称仅由4人团队在2304张GB300上耗时约60天、花约750万美元完成训练。",
+          "en": "River AI, founded by xAI co-founder Igor Babuschkin, released River-1-Base, a 2.66-trillion-parameter open-weight MoE base model with 52.8B active parameters and a native 1M-token context, trained by four people in ~60 days on 2,304 GB300s for roughly $7.5M."
+        },
+        "body": {
+          "zh": "由xAI联合创始人伊戈尔·巴布什金（Igor Babuschkin）创立的开源大模型初创公司River AI近日在Hugging Face发布了2.66万亿参数的开放权重底座模型River-1-Base，主打代码、数学、科学推理与长文档处理。\n\n技术参数方面，River-1-Base采用高稀疏度混合专家（MoE）架构，总参数量达2.66万亿，但每个token仅激活528亿参数（稀疏比约50.4倍），并原生支持104.8万token（1M）超长上下文。River AI披露，该模型仅由4名核心研发人员在2304张英伟达GB300 GPU上历时约60天训成，算力账单约750万美元。\n\n在头部闭源实验室2027年资本开支动辄飙向千亿美元量级的背景下，小团队以数百万美元级成本训出万亿级开源底座，再度在开发者社区引发关于极简研发组织与超稀疏架构效率极限的讨论。",
+          "en": "River AI, the open-weight startup founded by xAI co-founder Igor Babuschkin, has published River-1-Base on Hugging Face, releasing a 2.66-trillion-parameter foundation model focused on code, math, science, and long-document tasks under an open license.\n\nRiver-1-Base uses an ultra-sparse Mixture-of-Experts (MoE) design that activates 52.8 billion parameters per token—a 50.4x sparsity ratio—while supporting a native 1-million-token context window. According to the company, a four-person team trained the model over roughly 60 days on 2,304 NVIDIA GB300 GPUs at a compute cost of approximately $7.5 million.\n\nThe release arrives as major tech giants project record 2027 AI infrastructure spending, fueling fresh debate over how far small research teams and extreme sparsity can push frontier training efficiency."
+        },
+        "sources": [
+          {
+            "name": "River AI",
+            "url": "https://river.ai/river-1-base",
+            "lang": "en"
+          },
+          {
+            "name": "GPUJournal",
+            "url": "https://gpujournal.ai/story/river-1-base-open-weights-dec-31",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "arcee-ai-neo-flash-426b-layer-looping",
+        "originalLang": "en",
+        "title": {
+          "zh": "美国Arcee AI开源426B“层循环”MoE底座Neo-Flash与206B Neo-Lite",
+          "en": "Arcee AI Ships 426B Layer-Looping Open-Weight MoE Neo-Flash-Base and 206B Neo-Lite"
+        },
+        "summary": {
+          "zh": "美国模型初创公司Arcee AI发布两款开放权重底座模型：4260亿参数稀疏MoE模型Neo-Flash-Base在18万亿token上仅训约19天，引入“层循环”技术将48层网络等效深度翻倍至96层；同日还发布基于65万亿token训练的206B模型Neo-Lite。",
+          "en": "US-based Arcee AI released two open-weight base models: 426B-parameter sparse MoE Neo-Flash-Base, trained on 18T tokens in ~19 days using layer looping to double its 48-layer network to an effective 96-layer depth, alongside 206B Neo-Lite trained on 65T tokens."
+        },
+        "body": {
+          "zh": "美国人工智能公司Arcee AI于1月2日发布Neo-Flash-Base与Neo-Lite-Base两款开放权重底座模型，采用OpenMDW-1.1许可协议开放。\n\n其中最受关注的Neo-Flash-Base为4260亿参数稀疏MoE模型，拥有512K上下文长度，在18万亿token上耗时约19天完成训练。该模型引入了“层循环”（layer looping）架构设计：前向传播时，token会连续三次经过网络中间的24层，从而将原本48层的物理网络扩展出等效96层的计算深度。其MoE层包含576个路由专家、每次激活4个，单次通过激活70.4亿参数（计入循环层后为131.9亿参数）。\n\n同批发布的Neo-Lite-Base参数量为2060亿，训练数据规模达65万亿token。业内分析指出，Neo-Flash-Base目前主要面向有能力自建托管与微调的工程团队作为底座，而非开箱即用的对话成品。",
+          "en": "US-based Arcee AI has released two open-weight foundation models under the OpenMDW-1.1 license: the 426-billion-parameter sparse MoE Neo-Flash-Base and the 206-billion-parameter Neo-Lite-Base.\n\nNeo-Flash-Base was trained on 18 trillion tokens in roughly 19 days and supports a 512K context window. Architecturally, it introduces 'layer looping,' routing tokens through its middle 24 layers three times per forward pass to double its 48-layer network to an effective depth of 96 layers. Its MoE layers comprise 576 routed experts with 4 active per token, activating 7.04 billion parameters per pass (13.19 billion counting looped layers).\n\nAlongside it, Arcee released the 206B-parameter Neo-Lite-Base trained on 65 trillion tokens. Observers note that because Arcee has only published limited internal evaluations so far, Neo-Flash-Base is best treated as a base checkpoint for fine-tuning by teams with substantial hosting capacity."
+        },
+        "sources": [
+          {
+            "name": "AI Weekly",
+            "url": "https://aiweekly.co/alerts/arcee-ai-ships-neo-flash-base-a-426b-moe-with-layer-looping",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "world": [
+      {
+        "id": "us-israel-iran-moab-fordo-jalili",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "zh": "更新：美军对伊朗岛屿投掷“炸弹之母”MOAB，伊朗证实福尔多核设施遇袭、贾利利身亡",
+          "en": "Update: U.S. Drops MOAB on Iranian Island as Iran Confirms Fordo Strike and Senior Official's Death"
+        },
+        "summary": {
+          "zh": "美以联合对伊打击大幅升级：美军中央司令部证实首次在本轮行动中向霍尔木兹海峡附近伊朗岛屿投掷重约2.2万磅的GBU-43“炸弹之母”；伊朗外长证实最高领袖国安代表贾利利及妻儿身亡，伊方并向IAEA通报福尔多地下核设施遇袭。",
+          "en": "CENTCOM dropped a 22,000-pound GBU-43 'Mother of All Bombs' on an IRGC-used island near Hormuz. Iran's FM confirmed senior official Saeed Jalili was killed with his wife and son, while Tehran notified the IAEA that its underground Fordo nuclear site was struck."
+        },
+        "body": {
+          "zh": "美以自1月1日晚间重启对伊朗大规模联合打击后，战局在1月2日迅速升级。美国中央司令部（CENTCOM）证实，美军在行动初期向一座被伊朗伊斯兰革命卫队用于威胁邻国及霍尔木兹海峡商船的伊朗岛屿，投掷了一枚重约2.2万磅的GBU-43巨型空爆炸弹（MOAB，俗称“炸弹之母”）——该武器此前仅在2017年阿富汗战场投入实战。\n\n据NPR援引伊朗官媒及红新月会消息，德黑兰、库姆、伊斯法罕、卡拉季等多地传出爆炸，全国逾27个省份遭空袭，官媒称已造成至少13人死亡、20人受伤。伊朗外长阿拉格齐周六证实，伊朗最高领袖驻最高国家安全委员会代表赛义德·贾利利（Saeed Jalili）与其妻儿在空袭中身亡。同时，国际原子能机构（IAEA）向路透社证实，伊朗已正式通报其福尔多（Fordo）地下铀浓缩设施遭到袭击，IAEA正要求伊方提供核安全数据。\n\n伊朗总统佩泽希齐扬谴责美以发动“野蛮侵略”，誓言实施毁灭性回击。以色列新任总理加迪·埃森科特（Gadi Eisenkot）则称打击旨在长期削弱伊朗核与军事能力。作为报复，伊朗向以色列及多国美军基地所在地区发射多轮弹道导弹与无人机，特拉维夫凌晨响起防空警报并出现拦截爆炸。",
+          "en": "The renewed U.S.-Israeli military campaign against Iran escalated sharply on Saturday. U.S. Central Command (CENTCOM) confirmed that American forces dropped a nearly 22,000-pound GBU-43 Massive Ordnance Air Blast (MOAB)—known as the 'Mother of All Bombs'—on an Iranian island it said the Islamic Revolutionary Guard Corps used to threaten regional neighbors and Strait of Hormuz shipping. The weapon had previously been used in combat only once, in Afghanistan in 2017.\n\nIran's Red Crescent reported airstrikes across more than 27 provinces, including explosions in Tehran, Qom, Isfahan, and Karaj, while Iranian state media said at least 13 people were killed and 20 wounded. Iranian Foreign Minister Abbas Araghchi confirmed on Saturday that Saeed Jalili, a representative of Iran's supreme leader to the National Security Council, was killed alongside his wife and son. Separately, the UN nuclear watchdog IAEA said Iran confirmed attacks on its underground Fordo uranium enrichment facility, prompting the agency to seek nuclear safety information.\n\nIsraeli Prime Minister Gadi Eisenkot said the strikes aim to significantly degrade Tehran's nuclear and military capabilities over the long term, while President Trump cited Iran's 'increasingly brazen conduct.' Iranian President Masoud Pezeshkian condemned the strikes as 'savage aggression' as Tehran fired retaliatory waves of ballistic missiles and drones at Israel and regional countries hosting U.S. bases."
+        },
+        "sources": [
+          {
+            "name": "NPR",
+            "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/middle-east/un-watchdog-iaea-seeks-nuclear-safety-information-iran-2027-01-02/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "eu-russian-lng-import-ban-takes-effect",
+        "originalLang": "en",
+        "title": {
+          "zh": "欧盟全面禁止进口俄罗斯液化天然气生效，覆盖既有长期合同",
+          "en": "EU Full Ban on Russian LNG Imports Takes Effect Across Long-Term Contracts"
+        },
+        "summary": {
+          "zh": "自2027年1月1日起，欧盟正式全面停止进口俄罗斯液化天然气（LNG），连带既有长期合同下的船货亦被禁止，成为布鲁塞尔摆脱对俄能源依赖的关键一步；俄罗斯管道天然气仍可在2027年内继续进入欧盟，预计成为下一阶段禁令目标。",
+          "en": "The European Union's full ban on imports of Russian liquefied natural gas (LNG)—including cargoes under pre-existing long-term contracts—took effect at the start of 2027 as Brussels moves to phase out Russian energy, though pipeline gas remains permitted during 2027."
+        },
+        "body": {
+          "zh": "据《世界报》与法新社报道，欧盟自2027年1月1日零时起正式全面禁止进口俄罗斯液化天然气（LNG），包括此前签订的长期供应合同项下的所有船货。欧盟委员会此前已确认该禁令如期在年底生效。\n\n自2022年2月俄乌冲突爆发以来，欧盟持续压缩对俄罗斯化石能源的依赖，但俄罗斯LNG此前仍通过长期合同流向部分欧洲港口。此次全面禁运落地后，俄罗斯天然气在2027年内仅剩管道途径仍被允许进入欧盟市场，而欧盟能源脱钩路线图的下一步正是针对剩余俄管道气进口。",
+          "en": "The European Union formally ended imports of Russian liquefied natural gas (LNG) on January 1, 2027, barring deliveries even under pre-existing long-term contracts, according to Le Monde and AFP. The European Commission had confirmed ahead of year-end that the embargo would enter into force on schedule.\n\nSince Russia's invasion of Ukraine in February 2022, Brussels has steadily dismantled its reliance on Russian hydrocarbons, though seaborne Russian LNG had continued reaching several European terminals under legacy agreements. While the LNG ban closes that channel, Russian natural gas is still permitted to enter the bloc via pipeline in 2027, setting up pipeline supplies as the next phase of the EU's energy phase-out."
+        },
+        "sources": [
+          {
+            "name": "Le Monde (with AFP)",
+            "url": "https://www.lemonde.fr/en/international/article/2027/01/01/eu-ban-on-russian-gas-imports-comes-into-effect_6816856_4.html",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "irgc-bans-gulf-oil-tankers-us-suspends-hormuz",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "zh": "更新：伊朗革命卫队禁止油轮停靠波斯湾及阿曼湾港口，美军暂停霍尔木兹海峡航运支持",
+          "en": "Update: IRGC Bans Oil Tankers From Gulf Terminals as U.S. Suspends Hormuz Transit Support"
+        },
+        "summary": {
+          "zh": "为报复美以空袭，伊朗伊斯兰革命卫队宣布自周六起禁止所有油轮在波斯湾及阿曼湾油港停靠装油，并威胁打击违规港口；与此同时，美军暂停向商船提供霍尔木兹海峡通行支持，全球原油市场正严阵以待周一开盘冲击。",
+          "en": "Retaliating against U.S.-Israeli strikes, Iran's IRGC announced a ban on all oil tankers docking at Persian Gulf and Sea of Oman terminals starting Saturday and threatened to target Gulf oil ports, while the U.S. military suspended Hormuz transit support for shipping firms."
+        },
+        "body": {
+          "zh": "据彭博社、路透社及伊朗塔斯尼姆通讯社报道，伊朗伊斯兰革命卫队（IRGC）于1月2日宣布，自美东时间周六上午8时30分（当地时间下午5时）起，禁止所有油轮在波斯湾及阿曼湾的石油码头停靠装货，并警告若周六下午5时后仍有船只停靠，将把海湾石油终端列为打击目标。\n\n革命卫队声称，美以在首轮空袭中打击了伊朗民用科研与政治人士以及桥梁、电站等民用基础设施，因此伊方有权采取对等报复。这是本轮冲突爆发以来伊朗针对海湾原油航运发出的最严厉封锁威胁。\n\n与此同时，彭博社引述消息称，美国军方已暂停针对航运公司的霍尔木兹海峡通行支持措施。由于适逢周末休市，原油与航运保险市场尚未即时定价，但能源交易员与航运机构正密切评估海湾出口中断风险，周一开盘油价与运价面临剧烈波动压力。",
+          "en": "Iran's Islamic Revolutionary Guard Corps (IRGC) announced on Saturday a sweeping prohibition on all oil tankers docking at terminals in the Persian Gulf and Sea of Oman, taking effect at 8:30 a.m. ET (5:00 p.m. local time), and warned it would target Gulf oil ports if vessels dock past the deadline, according to Bloomberg and the Washington Examiner.\n\nIn a statement carried by Iran's Tasnim news agency, the IRGC argued that U.S. and Israeli strikes hit civilian figures and infrastructure such as bridges and power stations, claiming a right to reciprocate against regional energy infrastructure. It marks Tehran's sharpest escalation against oil shipping since hostilities resumed.\n\nSeparately, Reuters cited Bloomberg News reporting that the U.S. military has suspended Strait of Hormuz transit support for commercial shipping companies. With global futures markets closed for the weekend, energy traders and maritime insurers are bracing for a potential surge in crude prices and war-risk premiums when trading opens Monday."
+        },
+        "sources": [
+          {
+            "name": "Bloomberg",
+            "url": "https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm",
+            "lang": "en"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/middle-east/us-military-suspends-hormuz-transit-support-shipping-companies-bloomberg-news-2027-01-02/",
+            "lang": "en"
+          },
+          {
+            "name": "Washington Examiner",
+            "url": "https://www.washingtonexaminer.com/news/world/4850022/irgc-announces-prohibition-on-the-docking-of-all-oil-tankers-in-persian-gulf-and-sea-of-oman/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "gulf-airspace-closure-78-flights-diverted",
+        "originalLang": "en",
+        "thread": "hormuz",
+        "title": {
+          "zh": "海湾空域临时关闭冲击元旦出行：迪拜与阿布扎比今晨78架次航班改降，多家航司停飞中东",
+          "en": "UAE Airspace Closure Disrupts New Year Travel as 78 Gulf Flights Divert and Airlines Halt Routes"
+        },
+        "summary": {
+          "zh": "美伊冲突升级引发阿联酋防空警报并导致空域临时关闭，正值新年出行高峰的海湾航空枢纽受挫。Flightradar24数据显示，周六清晨阿联酋本土航司共有78架次航班被迫改降（含阿联酋航空45架次、迪拜航空23架次、阿提哈德10架次），多家国际航司停飞中东航线。",
+          "en": "Renewed Iran hostilities and UAE missile alerts closed UAE airspace early Saturday during peak New Year travel. Flightradar24 data showed 78 Emirati carrier flights diverted (45 Emirates, 23 flydubai, 10 Etihad) as global airlines halted Middle East routes."
+        },
+        "body": {
+          "zh": "据Air Journal与意大利LaPresse报道，美以对伊朗重启打击并引发导弹反击后，阿联酋防空系统于当地时间1月2日凌晨约4时20分侦测到导弹威胁，导致阿联酋空域临时关闭，迪拜国际机场与阿布扎比扎耶德国际机场运行一度中断。\n\n航班追踪平台Flightradar24统计显示，周六清晨阿联酋本土航司共有78架次航班被迫改降，约占同期航班的三分之一，其中包括阿联酋航空（Emirates）45架次、迪拜航空（flydubai）23架次以及阿提哈德航空（Etihad Airways）10架次；上述改降航班中，有18架次转降阿曼。\n\n与此同时，多家欧洲及国际航空公司紧急宣布停飞或取消飞往中东多国的航线。由于正值元旦返程与新年假期出行高峰，海湾这一连接欧亚非的核心中转走廊受阻，预计将对全球长途航网造成连锁延误。",
+          "en": "The resumption of U.S.-Israeli strikes on Iran and retaliatory missile threats brought Gulf commercial aviation to a partial standstill early Saturday, January 2. UAE air defenses detected a missile threat around 4:20 a.m. local time, triggering a temporary closure of UAE airspace and halting operations at Dubai International and Abu Dhabi's Zayed International airports.\n\nAccording to Flightradar24 data cited by Air Journal, 78 flights operated by Emirati carriers—roughly a third of morning traffic—were diverted early Saturday, including 45 Emirates flights, 23 flydubai flights, and 10 Etihad Airways flights, with 18 aircraft diverting to Oman.\n\nMultiple international airlines also suspended or canceled Middle East routes, compounding disruption across a critical Europe-Asia-Africa transit hub at the height of the New Year travel rush."
+        },
+        "sources": [
+          {
+            "name": "Air Journal",
+            "url": "https://www.air-journal.fr/en/2027-01-02-war-with-iran-resumes-disruption-at-abu-dhabi-and-dubai-airports-78-flights-diverted-this-morning-5286406.html",
+            "lang": "en"
+          },
+          {
+            "name": "LaPresse",
+            "url": "https://uk.lapresse.it/world-en/2027/01/02/iran-airlines-suspend-flights-and-cancel-routes-across-the-middle-east/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "pitchbook-us-startups-record-618b-vc-2026",
+        "originalLang": "en",
+        "title": {
+          "zh": "PitchBook：2026年美国初创企业风投融资创6185亿美元历史新高，AI独揽80%",
+          "en": "PitchBook: U.S. Startups Raised a Record $618.5 Billion in 2026, With AI Capturing 80%"
+        },
+        "summary": {
+          "zh": "PitchBook数据显示，2026年美国初创企业共完成15656笔风险投资交易，融资总额达6185亿美元创历史纪录，其中人工智能企业吸纳了80%的资金；不过四季度融资节奏已出现放缓，且新募结的风投基金数量减少。",
+          "en": "U.S. startups raised a record $618.5 billion across 15,656 venture deals in 2026, with AI companies capturing 80% of all capital, according to PitchBook data—though funding momentum cooled in the fourth quarter and fewer new venture funds closed."
+        },
+        "body": {
+          "zh": "据PitchBook最新年度统计，2026年美国风险投资市场在人工智能巨额融资轮次推动下创下历史新高：全年共达成15656笔交易，初创企业累计募资6185亿美元，其中人工智能公司拿走了高达80%的资金份额。\n\n报道指出，全年融资高度集中在头部AI实验室与算力基础设施项目，上半年（尤其是第一季度）占比显著。然而结构性降温信号在年底显现：第四季度融资增速明显回落，同时完成募资关闭的新风险投资基金数量减少，显示一级市场资金正进一步向极少数头部赢家集中，非AI赛道的融资环境依然偏紧。",
+          "en": "U.S. startups raised a record $618.5 billion in venture capital across 15,656 deals in 2026, with artificial intelligence companies capturing 80% of the total, according to PitchBook data reported by The Next Web and i10X News.\n\nMega-rounds at leading AI labs drove the surge, with more than 40% of the year's total concentrated in the first quarter alone. Beneath the headline record, however, PitchBook noted that funding slowed in the fourth quarter and fewer venture capital funds closed new vehicles—underscoring heavy capital concentration in top AI winners while leaving non-AI startups facing tighter fundraising conditions."
+        },
+        "sources": [
+          {
+            "name": "The Next Web",
+            "url": "https://thenextweb.com/news/us-startups-record-618-5-billion-2026-ai-80-percent-pitchbook",
+            "lang": "en"
+          },
+          {
+            "name": "i10X News",
+            "url": "https://i10x.ai/news/ai-startup-funding-2026-record-pitchbook",
+            "lang": "en"
+          }
+        ]
+      }
+    ],
+    "china": [
+      {
+        "id": "china-mofcom-opposes-us-connected-vehicle-act",
+        "originalLang": "zh",
+        "title": {
+          "zh": "中国商务部：坚决反对美国《2026年网联汽车安全法案》成法，将适时公布反制措施",
+          "en": "China's Commerce Ministry Opposes U.S. Connected Vehicle Security Act, Vows Countermeasures"
+        },
+        "summary": {
+          "zh": "针对美国总统特朗普签署《2026年网联汽车安全法案》，中国商务部新闻发言人回应称，美方做法是典型的单边主义与保护主义，严重违反世贸组织最惠国待遇和国民待遇等基本原则，中方坚决反对，并将适时公布反制措施。",
+          "en": "Responding to President Trump signing the 2026 Connected Vehicle Security Act, China's Ministry of Commerce condemned the measure as unilateral protectionism violating core WTO principles and pledged to announce countermeasures in due course."
+        },
+        "body": {
+          "zh": "针对白宫宣布美国总统特朗普已于美东时间2026年12月30日签署《2026年网联汽车安全法案》成法，中国商务部新闻发言人发表答记者问作出强硬回应。\n\n发言人重申，美方做法是典型的单边主义、保护主义措施，严重违反世贸组织最惠国待遇、国民待遇等基本原则，性质极其恶劣。对美国国会执意推动出台相关法案，中方表示坚决反对，将坚决采取反制措施，坚定维护国家主权、安全、发展利益，切实保护中国企业的正当权益，并明确表示“中方将适时公布反制措施”。\n\n目前具体反制清单尚未对外披露，但该表态意味着中美围绕智能网联汽车供应链、车联网软硬件与数据合规的经贸博弈将在2027年开年进一步升级。",
+          "en": "China's Ministry of Commerce (MOFCOM) issued a sharp rebuke after the White House announced that President Trump signed the 2026 Connected Vehicle Security Act into law on December 30, 2026.\n\nIn a spokesperson Q&A posted on MOFCOM's website, Beijing reiterated that the U.S. legislation represents typical unilateralism and protectionism that seriously violates fundamental WTO principles including most-favored-nation and national treatment. Expressing firm opposition to the U.S. Congress pushing the bill through, the ministry vowed to take resolute countermeasures to safeguard China's sovereignty, security, development interests, and the legitimate rights of Chinese enterprises, adding that specific countermeasures will be announced in due course.\n\nWhile details of Beijing's response have not yet been unveiled, the warning signals escalating U.S.-China friction over connected-vehicle supply chains, automotive software, and data rules entering 2027."
+        },
+        "sources": [
+          {
+            "name": "中国商务部",
+            "url": "https://www.mofcom.gov.cn/syxwfb/art/2027/art_2a85ebda58ee4f839532a50eb5093383.html",
+            "lang": "zh"
+          },
+          {
+            "name": "光明网",
+            "url": "https://world.gmw.cn/2027-01/01/content_39187052.htm",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "id": "china-draft-ai-law-public-comment-2027",
+        "originalLang": "zh",
+        "title": {
+          "zh": "《中华人民共和国人工智能法（草案）》全文公布并公开征求意见，共6章81条",
+          "en": "China Publishes Full 81-Article Draft Artificial Intelligence Law for Public Comment"
+        },
+        "summary": {
+          "zh": "《中华人民共和国人工智能法（草案）》经十四届全国人大常委会第二十六次会议初审后，已由中国人大网全文公布并向社会公开征求意见至2027年1月29日。草案共6章81条，覆盖AI发展促进、极端安全风险治理、法律责任与国际合作。",
+          "en": "After its initial NPC Standing Committee review, China published its 6-chapter, 81-article draft Artificial Intelligence Law for public comment through Jan. 29, 2027, covering AI promotion, extreme-risk governance, legal liability, and global cooperation."
+        },
+        "body": {
+          "zh": "2026年12月28日提请十四届全国人大常委会第二十六次会议初次审议的《中华人民共和国人工智能法（草案）》，已于12月31日在中国人大网全文公布，即日起面向社会公开征求意见，截止日期为2027年1月29日。\n\n草案共分为6章81条，统筹人工智能产业发展与安全治理：一方面提出支持算力基础设施、关键核心技术研发与行业应用落地；另一方面对不履行安全义务、导致安全风险或严重后果以及危害人工智能自身安全等行为明确了法律责任，同时单设条款推动人工智能国际合作与规则制定。\n\n这是中国在国家基本法律层面构建人工智能综合立法框架的关键一步，与欧美各自推进的AI监管立法形成对照，也为国内大模型与智能体企业在2027年提供了更清晰的合规预期。",
+          "en": "China's National People's Congress has published the full text of the draft Artificial Intelligence Law for public comment through January 29, 2027, following its first reading before the 26th session of the 14th NPC Standing Committee on December 28.\n\nSpanning six chapters and 81 articles, the draft seeks to balance industrial promotion with risk governance. Alongside provisions supporting AI research, compute infrastructure, and international rule-making cooperation, it establishes legal liabilities for failing to fulfill safety obligations, causing serious security risks, or compromising the security of AI systems themselves.\n\nThe release marks a milestone in Beijing's effort to establish a comprehensive statutory framework for AI governance as major economies race to define regulatory standards for frontier models and autonomous agents."
+        },
+        "sources": [
+          {
+            "name": "东方财富网（转自中国人大网/新华社）",
+            "url": "https://caifuhao.eastmoney.com/news/20270101000628433927540",
+            "lang": "zh"
+          },
+          {
+            "name": "NPC Observer",
+            "url": "https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "id": "china-new-year-day2-travel-186m-trips",
+        "originalLang": "zh",
+        "title": {
+          "zh": "交通运输部：2027年元旦假期第二天全社会跨区域人员流动量预计1.86亿人次，同比增长0.8%",
+          "en": "China Projects 186.25M Cross-Regional Trips on Day Two of New Year Holiday, Up 0.8% YoY"
+        },
+        "summary": {
+          "zh": "交通运输部1月2日预计，元旦假期第二天全社会跨区域人员流动量达18625万人次，环比下降9.2%、同比增长0.8%；其中铁路客运量1251万人次（同比增2.4%），公路人员流动量17111万人次。假期首日流动量超2.05亿人次。",
+          "en": "China's Ministry of Transport projected 186.25M cross-regional trips on Jan. 2, Day 2 of the New Year holiday—down 9.2% from Day 1 but up 0.8% YoY—including 12.51M rail trips (+2.4% YoY), after 205.53M trips on Jan. 1."
+        },
+        "body": {
+          "zh": "据澎湃新闻1月2日下午从交通运输部获悉，预计2027年1月2日（元旦假期第二天），全国全社会跨区域人员流动量为18625万人次，环比首日下降9.2%，较2026年同期增长0.8%。\n\n分方式看，铁路客运量预计1251万人次，环比下降27.4%，同比增长2.4%；公路人员流动量（含高速公路及普通国省道非营业性小客车与营业性客运）预计17111万人次。\n\n此前1月1日（元旦假期首日），全社会跨区域人员流动量预计达20553万人次，环比增长1.9%、同比微降0.9%，其中铁路客运量1888万人次（同比增长1.7%）。整体来看，2027年元旦假期前两日全国客流保持高位平稳运行，中短途自驾与铁路出行需求稳健。",
+          "en": "China's Ministry of Transport projected 186.25 million cross-regional passenger trips on January 2, 2027—the second day of the New Year holiday—down 9.2% from Day 1 but up 0.8% compared with the same period in 2026, according to The Paper.\n\nBy transport mode, railway passenger volume was estimated at 12.51 million trips (down 27.4% day-on-day, up 2.4% year-on-year), while road passenger movement—covering both private passenger vehicles and commercial buses—reached an estimated 171.11 million trips.\n\nThe figures follow 205.53 million cross-regional trips estimated for January 1 (down 0.9% YoY, with rail up 1.7% to 18.88 million), pointing to steady early-2027 holiday mobility led by rail and short-to-medium-distance driving."
+        },
+        "sources": [
+          {
+            "name": "澎湃新闻",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34839842",
+            "lang": "zh"
+          },
+          {
+            "name": "证券时报",
+            "url": "https://stcn.com/article/detail/4405021.html",
+            "lang": "zh"
+          }
+        ]
+      }
+    ],
+    "picks": [
+      {
+        "storyId": "river-ai-2-66t-open-weight-model-7-5m",
+        "angle": {
+          "zh": "4人团队花750万美元训出2.66万亿参数开源底座，对比美五大巨头1.2万亿美元资本开支，拆解超稀疏MoE如何改写大模型算力经济学。",
+          "en": "Contrast River AI's 4-person, $7.5M 2.66T open-weight model with Big Tech's $1.2T 2027 capex to unpack how ultra-sparse MoE reshapes AI economics."
+        }
+      },
+      {
+        "storyId": "irgc-bans-gulf-oil-tankers-us-suspends-hormuz",
+        "angle": {
+          "zh": "从波斯湾油轮禁靠、美军暂停护航到迪拜78架次航班改降，拆解霍尔木兹危机如何通过能源航运与欧亚中转航空两条线冲击全球市场。",
+          "en": "Trace how the Hormuz escalation hits global markets through two chokepoints—Gulf oil tanker bans and 78 diverted Dubai/Abu Dhabi flights."
+        }
+      },
+      {
+        "storyId": "china-mofcom-opposes-us-connected-vehicle-act",
+        "angle": {
+          "zh": "结合美国《2026年网联汽车安全法案》成法、中国商务部预告反制，以及比亚迪海外销量暴涨76.5%，梳理中国智能车出海的合规新红线。",
+          "en": "Connect the U.S. Connected Vehicle Security Act and China's promised countermeasures with BYD's 76.5% export surge to map EV compliance risks."
+        }
+      }
+    ]
   }
 }
